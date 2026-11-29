@@ -2845,14 +2845,14 @@
     {
       "id": "asian-fantasy-hair-groom",
       "name": "Asian Fantasy Hair Groom",
-      "nameTh": "สร้างและจัดแต่งทรงผมแฟนตาซีเอเชียใน Blender",
+      "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
       "category": "UIUX",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "CODELV8",
-      "summary": "Blender-first Asian fantasy hair grooming: MCP/CLI fallback, scalp flow, guide curves, portable hair cards and evidence-driven QA.",
-      "description": "Reference-driven Asian fantasy hair grooming with Blender or verified GroomLab fallback. Includes scalp-flow and hairdressing knowledge, MCP/CLI recipes, fail-closed capability router, static add-on inspection and deterministic guide-to-ribbon compiler. 35 synthetic tests passed; live Blender/GroomLab, complete reference hairstyle, atlas baking, simulation, independent Agent and backend performance parity NOT TESTED. Overview is an AI-generated concept, not a geometry render.",
+      "summary": "Vision reference analysis for single images and blueprints, Unified HairIR, Blender/GroomLab MCP/CLI routing, and portable hair cards.",
+      "description": "Reviewed-mask reference analysis, axial orientation, calibrated sparse landmarks, explicit hidden-region uncertainty, canonical HairIR and loss-aware guide-to-card handoff. 77 synthetic tests pass; v0.2 fixture mesh and preview unchanged. Live native Blender/GroomLab, automatic learned segmentation/depth, full image-to-guide reconstruction, PBR/dynamics and independent AI Agent remain untested or unimplemented.",
       "tags": [
         "Blender",
         "Hair Curves",
@@ -2864,7 +2864,12 @@
         "Technical Art",
         "MCP",
         "GroomLab",
-        "Backend Router"
+        "Backend Router",
+        "Vision",
+        "HairIR",
+        "Image Reference",
+        "Blueprint",
+        "Orientation Field"
       ],
       "supportedAgents": [
         "antigravity",
@@ -2899,7 +2904,15 @@
         "xianxia hair",
         "groomlab",
         "blender mcp",
-        "fallback hair groom"
+        "fallback hair groom",
+        "วิเคราะห์ภาพทรงผม",
+        "สร้างผมจากภาพเดียว",
+        "ภาพ blueprint ทรงผม",
+        "single image hair reconstruction",
+        "multiview hair",
+        "HairIR",
+        "hair mask",
+        "strand orientation"
       ],
       "path": "skills/asian-fantasy-hair-groom",
       "entryFile": "skills/asian-fantasy-hair-groom/SKILL.md",
@@ -2930,6 +2943,56 @@
           "path": "skills/asian-fantasy-hair-groom/agents/openai.yaml"
         },
         {
+          "name": "assets/overview-concept.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/assets/overview-concept.webp"
+        },
+        {
+          "name": "examples/backend-router/README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/README.md"
+        },
+        {
+          "name": "examples/backend-router/baseline-preview-v0.1.0.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-preview-v0.1.0.png"
+        },
+        {
+          "name": "examples/backend-router/baseline-qa-v0.1.0.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-qa-v0.1.0.json"
+        },
+        {
+          "name": "examples/backend-router/cards-route.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/cards-route.json"
+        },
+        {
+          "name": "examples/backend-router/full-groom-route.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/full-groom-route.json"
+        },
+        {
+          "name": "examples/backend-router/runtime.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/runtime.json"
+        },
+        {
+          "name": "examples/backend-router/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/test-log.txt"
+        },
+        {
+          "name": "examples/backend-router/version-comparison.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.json"
+        },
+        {
+          "name": "examples/backend-router/version-comparison.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.png"
+        },
+        {
           "name": "examples/diagnostic/README.md",
           "type": "reference",
           "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
@@ -2938,6 +3001,16 @@
           "name": "examples/diagnostic/card_mesh.json",
           "type": "resource",
           "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/card_mesh.json"
+        },
+        {
+          "name": "examples/diagnostic/cards.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.glb"
+        },
+        {
+          "name": "examples/diagnostic/cards.obj",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.obj"
         },
         {
           "name": "examples/diagnostic/geometry_report.json",
@@ -2950,9 +3023,204 @@
           "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/guides.json"
         },
         {
+          "name": "examples/diagnostic/preview.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/preview.png"
+        },
+        {
           "name": "examples/diagnostic/qa_evidence.json",
           "type": "resource",
           "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/qa_evidence.json"
+        },
+        {
+          "name": "examples/diagnostic/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/test-log.txt"
+        },
+        {
+          "name": "examples/vision-hairir/README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/README.md"
+        },
+        {
+          "name": "examples/vision-hairir/hairir.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/hairir.json"
+        },
+        {
+          "name": "examples/vision-hairir/handoff-report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/handoff-report.json"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/front-mask.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/front-mask.png"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/front.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/front.png"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/left-mask.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/left-mask.png"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/left.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/left.png"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/multiview.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/multiview.json"
+        },
+        {
+          "name": "examples/vision-hairir/inputs/single.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/inputs/single.json"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/front-crop.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/front-crop.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/front-mask.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/front-mask.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/front-orientation.npz",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/front-orientation.npz"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/front-orientation.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/front-orientation.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/front-overlay.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/front-overlay.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/left-crop.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/left-crop.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/left-mask.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/left-mask.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/left-orientation.npz",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/left-orientation.npz"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/left-orientation.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/left-orientation.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/left-overlay.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/left-overlay.png"
+        },
+        {
+          "name": "examples/vision-hairir/multiview/reference-analysis.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/multiview/reference-analysis.json"
+        },
+        {
+          "name": "examples/vision-hairir/qa_evidence.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/qa_evidence.json"
+        },
+        {
+          "name": "examples/vision-hairir/roundtrip/card_mesh.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/card_mesh.json"
+        },
+        {
+          "name": "examples/vision-hairir/roundtrip/cards.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/cards.glb"
+        },
+        {
+          "name": "examples/vision-hairir/roundtrip/cards.obj",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/cards.obj"
+        },
+        {
+          "name": "examples/vision-hairir/roundtrip/geometry_report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/geometry_report.json"
+        },
+        {
+          "name": "examples/vision-hairir/roundtrip/preview.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/preview.png"
+        },
+        {
+          "name": "examples/vision-hairir/single/front-crop.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-crop.png"
+        },
+        {
+          "name": "examples/vision-hairir/single/front-mask.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-mask.png"
+        },
+        {
+          "name": "examples/vision-hairir/single/front-orientation.npz",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-orientation.npz"
+        },
+        {
+          "name": "examples/vision-hairir/single/front-orientation.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-orientation.png"
+        },
+        {
+          "name": "examples/vision-hairir/single/front-overlay.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-overlay.png"
+        },
+        {
+          "name": "examples/vision-hairir/single/reference-analysis.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/reference-analysis.json"
+        },
+        {
+          "name": "examples/vision-hairir/single-analysis-only.hairir.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single-analysis-only.hairir.json"
+        },
+        {
+          "name": "examples/vision-hairir/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/test-log.txt"
+        },
+        {
+          "name": "examples/vision-hairir/version-comparison.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/version-comparison.webp"
+        },
+        {
+          "name": "examples/vision-hairir/vision-evidence.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/vision-evidence.webp"
+        },
+        {
+          "name": "references/api_reference.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/api_reference.md"
         },
         {
           "name": "references/benchmark.md",
@@ -2963,6 +3231,16 @@
           "name": "references/cards-and-export.md",
           "type": "reference",
           "path": "skills/asian-fantasy-hair-groom/references/cards-and-export.md"
+        },
+        {
+          "name": "references/hairir.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/hairir.md"
+        },
+        {
+          "name": "references/mcp-backends.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/mcp-backends.md"
         },
         {
           "name": "references/physics-and-cutting.md",
@@ -2990,6 +3268,16 @@
           "path": "skills/asian-fantasy-hair-groom/references/tool-stack.md"
         },
         {
+          "name": "references/vision-reference.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/vision-reference.md"
+        },
+        {
+          "name": "scripts/backend_router.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/backend_router.py"
+        },
+        {
           "name": "scripts/blender_import.py",
           "type": "script",
           "path": "skills/asian-fantasy-hair-groom/scripts/blender_import.py"
@@ -3010,14 +3298,44 @@
           "path": "skills/asian-fantasy-hair-groom/scripts/fixture.py"
         },
         {
+          "name": "scripts/hair_ir.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/hair_ir.py"
+        },
+        {
           "name": "scripts/inspect_addon.py",
           "type": "script",
           "path": "skills/asian-fantasy-hair-groom/scripts/inspect_addon.py"
         },
         {
+          "name": "scripts/mcp_inventory.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/mcp_inventory.py"
+        },
+        {
+          "name": "scripts/requirements-vision.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/scripts/requirements-vision.txt"
+        },
+        {
+          "name": "scripts/vision_fixture.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/vision_fixture.py"
+        },
+        {
+          "name": "scripts/vision_reference.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/vision_reference.py"
+        },
+        {
           "name": "templates/atlas-manifest.example.json",
           "type": "template",
           "path": "skills/asian-fantasy-hair-groom/templates/atlas-manifest.example.json"
+        },
+        {
+          "name": "templates/backend-manifest.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/backend-manifest.example.json"
         },
         {
           "name": "templates/example-guides.json",
@@ -3030,9 +3348,19 @@
           "path": "skills/asian-fantasy-hair-groom/templates/groom-contract.schema.json"
         },
         {
+          "name": "templates/hairir.schema.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/hairir.schema.json"
+        },
+        {
           "name": "templates/qa-evidence.example.json",
           "type": "template",
           "path": "skills/asian-fantasy-hair-groom/templates/qa-evidence.example.json"
+        },
+        {
+          "name": "templates/vision-reference.schema.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/vision-reference.schema.json"
         },
         {
           "name": "tests/test_core.py",
@@ -3040,187 +3368,101 @@
           "path": "skills/asian-fantasy-hair-groom/tests/test_core.py"
         },
         {
-          "name": "scripts/backend_router.py",
-          "type": "script",
-          "path": "skills/asian-fantasy-hair-groom/scripts/backend_router.py"
-        },
-        {
-          "name": "scripts/mcp_inventory.py",
-          "type": "script",
-          "path": "skills/asian-fantasy-hair-groom/scripts/mcp_inventory.py"
-        },
-        {
-          "name": "templates/backend-manifest.example.json",
-          "type": "template",
-          "path": "skills/asian-fantasy-hair-groom/templates/backend-manifest.example.json"
-        },
-        {
           "name": "tests/test_router.py",
           "type": "script",
           "path": "skills/asian-fantasy-hair-groom/tests/test_router.py"
         },
         {
-          "name": "references/api_reference.md",
-          "type": "reference",
-          "path": "skills/asian-fantasy-hair-groom/references/api_reference.md"
-        },
-        {
-          "name": "references/mcp-backends.md",
-          "type": "reference",
-          "path": "skills/asian-fantasy-hair-groom/references/mcp-backends.md"
-        },
-        {
-          "name": "assets/overview-concept.webp",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/assets/overview-concept.webp"
-        },
-        {
-          "name": "examples/diagnostic/cards.obj",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.obj"
-        },
-        {
-          "name": "examples/diagnostic/test-log.txt",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/test-log.txt"
-        },
-        {
-          "name": "examples/diagnostic/preview.png",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/preview.png"
-        },
-        {
-          "name": "examples/diagnostic/cards.glb",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.glb"
-        },
-        {
-          "name": "examples/backend-router/test-log.txt",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/test-log.txt"
-        },
-        {
-          "name": "examples/backend-router/runtime.json",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/runtime.json"
-        },
-        {
-          "name": "examples/backend-router/cards-route.json",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/cards-route.json"
-        },
-        {
-          "name": "examples/backend-router/version-comparison.png",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.png"
-        },
-        {
-          "name": "examples/backend-router/full-groom-route.json",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/full-groom-route.json"
-        },
-        {
-          "name": "examples/backend-router/README.md",
-          "type": "reference",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/README.md"
-        },
-        {
-          "name": "examples/backend-router/baseline-preview-v0.1.0.png",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-preview-v0.1.0.png"
-        },
-        {
-          "name": "examples/backend-router/version-comparison.json",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.json"
-        },
-        {
-          "name": "examples/backend-router/baseline-qa-v0.1.0.json",
-          "type": "resource",
-          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-qa-v0.1.0.json"
+          "name": "tests/test_vision_hairir.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/tests/test_vision_hairir.py"
         }
       ],
       "highlights": [
-        "Research-based anatomy and scalp flow rules",
-        "Deterministic curved ribbon mesh compiler and UV",
-        "Static addon package inspector",
-        "Actual synthetic geometry fixture and QA evidence",
-        "Capability-based fail-closed router with hosted-only default",
-        "Read-only MCP stdio inventory helper (mock tested)",
-        "Same-input regression and backend-specific evidence recipes"
+        "Single/multiview reviewed-mask evidence with explicit unknown regions and computed axial orientation",
+        "Calibrated sparse landmark estimates with reprojection checks; matched opaque-mask IoU and normalized boundary metrics",
+        "Unified HairIR: canonical frame, guide/region/clump/tie/root contract, exact legacy card round-trip and loss report",
+        "Blender-first verified capability routing with GroomLab and native Python fallback; hosted-only default",
+        "77/77 synthetic tests; unchanged 14-guide, 798-vertex, 1,008-triangle fixture; native DCC and independent Agent not tested"
       ],
       "examples": [
         {
-          "title": "AI Chat hosted diagnostic — actual geometry",
-          "description": "14 guides, 798 vertices, 1,008 triangles. CPU-projected actual mesh; OBJ/GLB reimport passed. Not a full hairstyle; texture and Blender likeness untested.",
-          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html",
-          "markdownPath": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
+          "title": "Vision Reference + Unified HairIR (actual synthetic diagnostic)",
+          "description": "Single and multiview image evidence, calibrated sparse landmark, explicit unknowns, HairIR round-trip, 77 tests. Not full reconstruction.",
+          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#vision",
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/vision-hairir/README.md"
         },
         {
-          "title": "v0.1.0 vs v0.2.0 — matched fixture",
-          "description": "35 tests passed; identical synthetic card geometry and preview pixels. Independent AI Agent output and live backend parity NOT TESTED.",
+          "title": "v0.2.0 vs v0.3.0 — same-input regression",
+          "description": "Original mesh SHA and preview pixels unchanged; 14 guides, 798 vertices, 1,008 triangles. No independent Agent result.",
           "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#version",
-          "markdownPath": "skills/asian-fantasy-hair-groom/examples/backend-router/README.md"
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/vision-hairir/README.md"
+        },
+        {
+          "title": "Retained v0.2.0 card diagnostic",
+          "description": "Actual opaque card geometry; OBJ/GLB reimport, not native groom or reference match.",
+          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#legacy",
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
         }
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/asian-fantasy-hair-groom.workflow.json",
         "htmlPath": "assets/skill-workflows/asian-fantasy-hair-groom.html",
-        "revision": "1e36b44e3cb37b04dbf804d95adade3b327ae864",
+        "revision": "9dd9212ce170a257b093258d5c749629cf152539",
         "steps": [
           {
             "id": "runtime",
             "title": "Runtime / backend router",
             "subtitle": "MCP / CLI / native",
-            "description": "Discover verified Blender or GroomLab capabilities; enforce compute policy and required capabilities.",
+            "description": "Discover verified runtime capabilities, compute policy, and required scope.",
             "kind": "security",
             "line": 8,
             "endLine": 14
           },
           {
             "id": "scalp",
-            "title": "Reference and scalp",
-            "subtitle": "G1 / primary guides",
-            "description": "Decompose blueprint, establish scalp UV and directional regions, compare opaque silhouettes.",
+            "title": "Vision evidence + HairIR",
+            "subtitle": "Single / multiview",
+            "description": "Review masks, axial fields, calibrated landmarks and unknowns; preserve reference evidence, scalp and guide design in HairIR.",
             "kind": "external",
             "line": 16,
-            "endLine": 20
+            "endLine": 24
           },
           {
             "id": "groom",
             "title": "Editable groom",
-            "subtitle": "G2 / strand flow",
-            "description": "Build native groom via verified backend; preserve region flow, tie, taper and collision.",
+            "subtitle": "G2 / guide flow",
+            "description": "Use actual scalp and HairIR guide data; preserve regions, tie, root binding, strand flow and verified native interchange.",
             "kind": "backend",
-            "line": 22,
-            "endLine": 27
+            "line": 26,
+            "endLine": 32
           },
           {
             "id": "cards",
-            "title": "Card and atlas",
-            "subtitle": "G3 / LOD",
-            "description": "Convert approved guides into curved ribbons, build strand atlases, verify UV, alpha and budgets.",
+            "title": "Cards and atlas",
+            "subtitle": "G3 / loss report",
+            "description": "Convert validated authored guides using loss-aware card handoff; verify UV, alpha and budgets.",
             "kind": "backend",
-            "line": 29,
-            "endLine": 32
+            "line": 34,
+            "endLine": 37
           },
           {
             "id": "export",
             "title": "Export and review",
             "subtitle": "G4 / exact file",
-            "description": "Save native master, verify interchange and exact exported cards; review target renderer.",
+            "description": "Save native master when verified; validate exact export, reference masks, materials and target viewer.",
             "kind": "messagebus",
-            "line": 34,
-            "endLine": 38
+            "line": 39,
+            "endLine": 43
           },
           {
             "id": "deliver",
             "title": "Evidence delivery",
-            "subtitle": "Showcase / package",
-            "description": "Deliver actual geometry, renders and QA; distinguish diagnostic from full production.",
+            "subtitle": "Diagnostics / package",
+            "description": "Retain actual geometry, image evidence, comparison and QA; distinguish diagnostic from full production.",
             "kind": "frontend",
-            "line": 40,
-            "endLine": 44
+            "line": 45,
+            "endLine": 49
           }
         ],
         "branches": [
@@ -3228,7 +3470,7 @@
             "id": "fallback",
             "title": "Fallback / blocked",
             "subtitle": "Verified fallback / stop",
-            "description": "If no allowed backend meets all required capabilities, report blocked. Only offer a separately labeled diagnostic or plan; never silently downgrade.",
+            "description": "If no allowed backend meets all required capabilities, report blocked; offer a separately labeled diagnostic or plan only.",
             "kind": "security",
             "line": 8,
             "endLine": 14,
@@ -3237,13 +3479,25 @@
             "from": "runtime"
           },
           {
+            "id": "vision-repair",
+            "title": "Repair evidence",
+            "subtitle": "Mask / camera / unknowns",
+            "description": "Correct reviewed masks or camera/landmark correspondence; retain unobservable regions and low coverage, never certify 3D match from 2D alone.",
+            "kind": "security",
+            "line": 16,
+            "endLine": 24,
+            "condition": "Evidence insufficient",
+            "returnTo": "scalp",
+            "from": "scalp"
+          },
+          {
             "id": "shape-repair",
             "title": "Repair guides",
             "subtitle": "G1/G2 fail",
-            "description": "Correct region flow, shape and collision before detail.",
+            "description": "Correct root binding, region flow, shape and collision; revalidate HairIR and visual evidence before detail.",
             "kind": "security",
-            "line": 16,
-            "endLine": 27,
+            "line": 26,
+            "endLine": 32,
             "condition": "Visual gate fails",
             "returnTo": "scalp",
             "from": "groom"
@@ -3254,8 +3508,8 @@
             "subtitle": "G3 fail",
             "description": "Refit ribbon and correct bake/alpha/UV before export.",
             "kind": "security",
-            "line": 29,
-            "endLine": 32,
+            "line": 34,
+            "endLine": 37,
             "condition": "Card gate fails",
             "returnTo": "cards",
             "from": "cards"
@@ -3264,24 +3518,24 @@
             "id": "export-repair",
             "title": "Repair export",
             "subtitle": "G4 fail",
-            "description": "Fix evaluated representation and material or export settings; reimport.",
+            "description": "Fix evaluated representation, materials or export settings; reimport and verify.",
             "kind": "security",
-            "line": 34,
-            "endLine": 38,
+            "line": 39,
+            "endLine": 43,
             "condition": "Export gate fails",
             "returnTo": "cards",
             "from": "export"
           }
         ],
         "notes": [
-          "Source is the exact v0.2.0 skill commit; this workflow documents procedure, not live execution.",
-          "35/35 automated tests pass for the synthetic guide-to-ribbon, router and mock MCP fixture; complete hair production not certified.",
-          "Live Blender and GroomLab, atlas baking, hair dynamics and independent AI Agent comparison NOT TESTED.",
-          "Concept overview is not actual geometry. Version regression uses an identical synthetic fixture."
+          "Source is the exact v0.3.0 skill commit after integration; procedure, not live execution.",
+          "77/77 tests passed. Single and multiview synthetic 2D evidence, sparse calibrated correspondence and exact legacy HairIR/card round-trip verified.",
+          "No automatic learned segmentation, dense depth or full image-to-guide; low orientation coverage and unknowns are preserved.",
+          "Native Blender/GroomLab, PBR/dynamics, independent Agent and performance parity NOT TESTED. Concept overview is illustrative only."
         ]
       },
       "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom.webp",
-      "overviewImageNote": "AI-generated expected target concept, not actual geometry or game-ready evidence",
+      "overviewImageNote": "Retained v0.2 AI-generated concept overview; target illustration only, not actual geometry.",
       "installCommand": {
         "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.gemini\\config\\skills\\\" -Recurse",
         "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.gemini/config/skills/",
