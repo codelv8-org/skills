@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asian Fantasy Hair Groom"
+  short_description: "Multi-backend hair grooming, scalp flow and game cards"
+  default_prompt: "Build an editable fantasy hairstyle from reference using verified Blender MCP/CLI or GroomLab fallback, with measured QA."

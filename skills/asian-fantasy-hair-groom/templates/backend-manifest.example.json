@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.2",
+  "evidence_scope": "EXAMPLE ONLY; replace with observed smoke evidence, never mark PASS from docs",
+  "backends": [
+    {"id":"blender_mcp","location":"unknown","available":false,"approved":false,"version":null,"capabilities":{}},
+    {"id":"blender_cli","location":"unknown","available":false,"approved":false,"version":null,"capabilities":{}},
+    {"id":"groomlab_mcp","location":"unknown","available":false,"approved":false,"version":null,"capabilities":{}},
+    {"id":"groomlab_cli","location":"unknown","available":false,"approved":false,"version":null,"capabilities":{}},
+    {"id":"native_python","location":"unknown","available":false,"approved":false,"version":null,"capabilities":{}}
+  ]
+}

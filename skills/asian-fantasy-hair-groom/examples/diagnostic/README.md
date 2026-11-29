@@ -1,0 +1,3 @@
+# AI Chat hosted diagnostic (actual geometry)
+
+Synthetic partial back-curtain guide-to-ribbon test with 14 authored paths, seed 37. The PNG is a CPU projection of the exact mesh, with an approximate dashed head silhouette for orientation. It is not a Blender render, complete hairstyle, texture bake, or visual benchmark against the user reference. GLB is untextured geometry only. `qa_evidence.json` records the observed scope and untested gates. Independent Agent mode is NOT TESTED; no side-by-side or before/after is fabricated. Reproduce via `python scripts/fixture.py OUTPUT_DIR` with optional dependencies listed in README.

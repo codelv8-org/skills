@@ -1,0 +1,36 @@
+{
+  "scope": "same-input synthetic opaque guide-to-ribbon fixture, not full groom",
+  "baseline_version": "0.1.0",
+  "current_version": "0.2.0",
+  "seed": 37,
+  "guide_sha256_previous": "2faf43b4f2a2d39d4d7519a2a43ac4cbd9c8c187c47f74c1c8a7b5c3055c18b2",
+  "guide_sha256_current": "2faf43b4f2a2d39d4d7519a2a43ac4cbd9c8c187c47f74c1c8a7b5c3055c18b2",
+  "mesh_sha256_previous": "a21787ce9f3d4e5ae0e050df3c75f36debfd5a443f103a69ef72d9eaedf39536",
+  "mesh_sha256_current": "a21787ce9f3d4e5ae0e050df3c75f36debfd5a443f103a69ef72d9eaedf39536",
+  "preview_pixels_identical": true,
+  "dimensions": [
+    [
+      1541,
+      721
+    ],
+    [
+      1541,
+      721
+    ]
+  ],
+  "counts_previous": {
+    "guides": 14,
+    "vertices": 798,
+    "triangles": 1008
+  },
+  "counts_current": {
+    "guides": 14,
+    "vertices": 798,
+    "triangles": 1008
+  },
+  "independent_agent": "NOT_TESTED",
+  "live_blender": "BLOCKED",
+  "live_groomlab": "BLOCKED",
+  "performance_parity": "NOT_TESTED",
+  "status": "PASS"
+}
