@@ -1,0 +1,107 @@
+{
+  "schema_version": "0.3.0",
+  "unobserved": [
+    "occluded internal roots and dense strand structure",
+    "physical strand properties"
+  ],
+  "mode": "multiview",
+  "views": [
+    {
+      "id": "front",
+      "label": "front",
+      "image": "front.png",
+      "mask": "front-mask.png",
+      "mask_method": "synthetic_ground_truth",
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic known meter-space projection",
+        "matrix": [
+          [
+            750,
+            0,
+            0,
+            160
+          ],
+          [
+            0,
+            0,
+            -750,
+            135
+          ]
+        ]
+      },
+      "landmarks": [
+        {
+          "id": "guide_sample",
+          "status": "observed",
+          "xy_px": [
+            93.94387466035954,
+            210.0886403877529
+          ],
+          "basis": "known correspondence from synthetic geometry projection"
+        },
+        {
+          "id": "hidden_inner_root",
+          "status": "unknown",
+          "xy_px": null,
+          "basis": "not visible in this diagnostic"
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "label": "left",
+      "image": "left.png",
+      "mask": "left-mask.png",
+      "mask_method": "synthetic_ground_truth",
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic known meter-space projection",
+        "matrix": [
+          [
+            0,
+            750,
+            0,
+            100
+          ],
+          [
+            0,
+            0,
+            -750,
+            135
+          ]
+        ]
+      },
+      "landmarks": [
+        {
+          "id": "guide_sample",
+          "status": "observed",
+          "xy_px": [
+            168.99218168269837,
+            210.0886403877529
+          ],
+          "basis": "known correspondence from synthetic geometry projection"
+        },
+        {
+          "id": "hidden_inner_root",
+          "status": "unknown",
+          "xy_px": null,
+          "basis": "not visible in this diagnostic"
+        }
+      ]
+    }
+  ],
+  "correspondences": [
+    {
+      "id": "guide_sample",
+      "view_ids": [
+        "front",
+        "left"
+      ],
+      "confirmed": true,
+      "basis": "known same sampled 3D point in synthetic source"
+    }
+  ]
+}

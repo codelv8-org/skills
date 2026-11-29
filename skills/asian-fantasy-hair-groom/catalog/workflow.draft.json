@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "0.2.0 Alpha | staged draft",
+    "subtitle": "v0.3.0 Alpha / Vision and HairIR",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -13,6 +13,26 @@
       "url": "https://github.com/codelv8-org/skills",
       "revision": null,
       "provider": "github"
+    },
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "external": {
+          "label": "Reference / intake"
+        },
+        "backend": {
+          "label": "Groom / card work"
+        },
+        "security": {
+          "label": "Gate / alternative"
+        },
+        "frontend": {
+          "label": "Delivery"
+        },
+        "messagebus": {
+          "label": "Export"
+        }
+      }
     }
   },
   "lanes": [
@@ -42,7 +62,7 @@
       "type": "security",
       "label": "Runtime / backend router",
       "sublabel": "MCP / CLI / native",
-      "explanation": "Discover verified Blender or GroomLab capabilities; enforce compute policy and required capabilities.",
+      "explanation": "Discover verified runtime capabilities, compute policy, and required scope.",
       "width": 168,
       "sources": [
         {
@@ -58,15 +78,15 @@
       "lane": "main",
       "col": 1,
       "type": "external",
-      "label": "Reference and scalp",
-      "sublabel": "G1 / primary guides",
-      "explanation": "Decompose blueprint, establish scalp UV and directional regions, compare opaque silhouettes.",
+      "label": "Vision evidence + HairIR",
+      "sublabel": "Single / multiview",
+      "explanation": "Review masks, axial fields, calibrated landmarks and unknowns; preserve reference evidence, scalp and guide design in HairIR.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 16,
-          "end_line": 20,
+          "end_line": 24,
           "label": "SKILL.md"
         }
       ]
@@ -77,14 +97,14 @@
       "col": 2,
       "type": "backend",
       "label": "Editable groom",
-      "sublabel": "G2 / strand flow",
-      "explanation": "Build native groom via verified backend; preserve region flow, tie, taper and collision.",
+      "sublabel": "G2 / guide flow",
+      "explanation": "Use actual scalp and HairIR guide data; preserve regions, tie, root binding, strand flow and verified native interchange.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 22,
-          "end_line": 27,
+          "line": 26,
+          "end_line": 32,
           "label": "SKILL.md"
         }
       ]
@@ -94,15 +114,15 @@
       "lane": "main",
       "col": 3,
       "type": "backend",
-      "label": "Card and atlas",
-      "sublabel": "G3 / LOD",
-      "explanation": "Convert approved guides into curved ribbons, build strand atlases, verify UV, alpha and budgets.",
+      "label": "Cards and atlas",
+      "sublabel": "G3 / loss report",
+      "explanation": "Convert validated authored guides using loss-aware card handoff; verify UV, alpha and budgets.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 29,
-          "end_line": 32,
+          "line": 34,
+          "end_line": 37,
           "label": "SKILL.md"
         }
       ]
@@ -114,13 +134,13 @@
       "type": "messagebus",
       "label": "Export and review",
       "sublabel": "G4 / exact file",
-      "explanation": "Save native master, verify interchange and exact exported cards; review target renderer.",
+      "explanation": "Save native master when verified; validate exact export, reference masks, materials and target viewer.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 34,
-          "end_line": 38,
+          "line": 39,
+          "end_line": 43,
           "label": "SKILL.md"
         }
       ]
@@ -131,14 +151,14 @@
       "col": 5,
       "type": "frontend",
       "label": "Evidence delivery",
-      "sublabel": "Showcase / package",
-      "explanation": "Deliver actual geometry, renders and QA; distinguish diagnostic from full production.",
+      "sublabel": "Diagnostics / package",
+      "explanation": "Retain actual geometry, image evidence, comparison and QA; distinguish diagnostic from full production.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 40,
-          "end_line": 44,
+          "line": 45,
+          "end_line": 49,
           "label": "SKILL.md"
         }
       ]
@@ -149,14 +169,34 @@
       "col": 0,
       "type": "security",
       "label": "Fallback / blocked",
-      "sublabel": "GroomLab or diagnostic",
-      "explanation": "Use verified GroomLab if Blender unavailable; if no backend satisfies scope, report blocked and optional card diagnostic or plan.",
+      "sublabel": "Verified fallback / stop",
+      "explanation": "If no allowed backend meets all required capabilities, report blocked; offer a separately labeled diagnostic or plan only.",
       "width": 168,
+      "icon": "stop",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 8,
           "end_line": 14,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "vision-repair",
+      "lane": "exceptions",
+      "col": 1,
+      "type": "security",
+      "label": "Repair evidence",
+      "sublabel": "Mask / camera / unknowns",
+      "explanation": "Correct reviewed masks or camera/landmark correspondence; retain unobservable regions and low coverage, never certify 3D match from 2D alone.",
+      "width": 168,
+      "icon": "decision",
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 16,
+          "end_line": 24,
           "label": "SKILL.md"
         }
       ]
@@ -168,13 +208,14 @@
       "type": "security",
       "label": "Repair guides",
       "sublabel": "G1/G2 fail",
-      "explanation": "Correct region flow, shape and collision before detail.",
+      "explanation": "Correct root binding, region flow, shape and collision; revalidate HairIR and visual evidence before detail.",
       "width": 168,
+      "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 16,
-          "end_line": 27,
+          "line": 26,
+          "end_line": 32,
           "label": "SKILL.md"
         }
       ]
@@ -188,11 +229,12 @@
       "sublabel": "G3 fail",
       "explanation": "Refit ribbon and correct bake/alpha/UV before export.",
       "width": 168,
+      "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 29,
-          "end_line": 32,
+          "line": 34,
+          "end_line": 37,
           "label": "SKILL.md"
         }
       ]
@@ -204,13 +246,14 @@
       "type": "security",
       "label": "Repair export",
       "sublabel": "G4 fail",
-      "explanation": "Fix evaluated representation and material or export settings; reimport.",
+      "explanation": "Fix evaluated representation, materials or export settings; reimport and verify.",
       "width": 168,
+      "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 34,
-          "end_line": 38,
+          "line": 39,
+          "end_line": 43,
           "label": "SKILL.md"
         }
       ]
@@ -218,95 +261,118 @@
   ],
   "edges": [
     {
-      "id": "main-0",
+      "id": "main-1",
       "from": "runtime",
       "to": "scalp",
-      "role": "main"
-    },
-    {
-      "id": "main-1",
-      "from": "scalp",
-      "to": "groom",
-      "role": "main"
+      "role": "main",
+      "variant": "emphasis"
     },
     {
       "id": "main-2",
-      "from": "groom",
-      "to": "cards",
-      "role": "main"
+      "from": "scalp",
+      "to": "groom",
+      "role": "main",
+      "variant": "emphasis"
     },
     {
       "id": "main-3",
-      "from": "cards",
-      "to": "export",
-      "role": "main"
+      "from": "groom",
+      "to": "cards",
+      "role": "main",
+      "variant": "emphasis"
     },
     {
       "id": "main-4",
-      "from": "export",
-      "to": "deliver",
-      "role": "main"
+      "from": "cards",
+      "to": "export",
+      "role": "main",
+      "variant": "emphasis"
     },
     {
-      "id": "fallback-branch",
+      "id": "main-5",
+      "from": "export",
+      "to": "deliver",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "branch-1",
       "from": "runtime",
       "to": "fallback",
       "role": "branch",
-      "label": "Required capability unavailable"
+      "variant": "security",
+      "label": "No eligible backend"
     },
     {
-      "id": "fallback-return",
-      "from": "fallback",
-      "to": "deliver",
-      "role": "return"
+      "id": "branch-2",
+      "from": "scalp",
+      "to": "vision-repair",
+      "role": "branch",
+      "variant": "security",
+      "label": "Evidence insufficient"
     },
     {
-      "id": "shape-repair-branch",
+      "id": "return-2",
+      "from": "vision-repair",
+      "to": "scalp",
+      "role": "return",
+      "variant": "dashed"
+    },
+    {
+      "id": "branch-3",
       "from": "groom",
       "to": "shape-repair",
       "role": "branch",
+      "variant": "security",
       "label": "Visual gate fails"
     },
     {
-      "id": "shape-repair-return",
+      "id": "return-3",
       "from": "shape-repair",
       "to": "scalp",
-      "role": "return"
+      "role": "return",
+      "variant": "dashed"
     },
     {
-      "id": "atlas-repair-branch",
+      "id": "branch-4",
       "from": "cards",
       "to": "atlas-repair",
       "role": "branch",
+      "variant": "security",
       "label": "Card gate fails"
     },
     {
-      "id": "atlas-repair-return",
+      "id": "return-4",
       "from": "atlas-repair",
       "to": "cards",
-      "role": "return"
+      "role": "return",
+      "variant": "dashed"
     },
     {
-      "id": "export-repair-branch",
+      "id": "branch-5",
       "from": "export",
       "to": "export-repair",
       "role": "branch",
+      "variant": "security",
       "label": "Export gate fails"
     },
     {
-      "id": "export-repair-return",
+      "id": "return-5",
       "from": "export-repair",
       "to": "cards",
-      "role": "return"
+      "role": "return",
+      "variant": "dashed"
     }
   ],
   "cards": [
     {
+      "dot": "cyan",
       "title": "Evidence and limitations",
       "items": [
-        "Draft source lines refer to packaged SKILL.md; bind revision to actual repository commit.",
-        "Live Blender/GroomLab, atlas and matched reference benchmark not tested.",
-        "Synthetic geometry fixture is not a full hairstyle."
+        "Source is the exact v0.3.0 skill commit after integration; procedure, not live execution.",
+        "77/77 tests passed. Single and multiview synthetic 2D evidence, sparse calibrated correspondence and exact legacy HairIR/card round-trip verified.",
+        "No automatic learned segmentation, dense depth or full image-to-guide; low orientation coverage and unknowns are preserved.",
+        "Native Blender/GroomLab, PBR/dynamics, independent Agent and performance parity NOT TESTED. Concept overview is illustrative only."
       ]
     }
   ]

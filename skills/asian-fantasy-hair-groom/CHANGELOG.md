@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.3.0 — 2026-11-30 — Alpha
+
+### Added
+- Single-view and multiview reviewed-mask intake, coarse polygon include/exclude, observed/inferred/unknown landmarks, source/crop hashes, unsigned structure-tensor orientation with low-coverage reporting and optional provided depth provenance.
+- Calibrated orthographic sparse landmark fitting with rank/condition/reprojection checks; matched-mask IoU and normalized symmetric contour metrics.
+- Unified HairIR 0.3.0 schema, structural/semantic validator, reference-only and legacy migration, scalp barycentric rest-pose root checks, tie/parent graph and material/physics intent, loss-aware legacy card handoff.
+- Actual synthetic image and geometry regression showcase, single and multiview evidence, matched v0.2/v0.3 comparison, 42 additional tests.
+
+### Changed / fixed
+- G1 now requires explicit uncertainty and reviewed masks, separate analysis-only vs geometry outputs, and camera evidence before calibrated metrics. Prevent unknown landmarks from carrying coordinates, duplicate crops from claiming independent evidence, and unverified roots from claiming attachment.
+- Preserve previous 0.2 compiler/router, original fixtures and frontmatter. No breaking change to legacy guide data; HairIR migration is new and requires confirmed coordinate frame. No features removed.
+
+### QA and known limitations
+- 77/77 tests pass (35 retained + 42 new). Exact legacy guide JSON, mesh SHA-256 and preview pixels match v0.2.0; OBJ/GLB geometry reimport passes. Synthetic sparse point and mask metrics measured, not independent likeness metrics.
+- No learned segmentation/depth, no full automatic image-to-guide engine, no live Blender/GroomLab native round-trip, PBR baking, dynamics, engine verification or independent Agent benchmark. Narrow synthetic side view has very low orientation coverage; this is explicitly reported. Release remains Alpha.
+- Retain earlier concept overview (illustrative only), and publish synthetic actual showcase, not user reference derivatives. Native Archify and Pages verification require successful repository CI.
+
 ## 0.2.0 — 2026-11-30 — Alpha (packaged candidate)
 
 ### Added

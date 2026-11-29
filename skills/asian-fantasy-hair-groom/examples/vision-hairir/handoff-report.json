@@ -1,0 +1,23 @@
+{
+  "status": "PARTIAL",
+  "scope": "legacy guide-to-card input only",
+  "guide_count": 14,
+  "carried": [
+    "guide ID",
+    "region label",
+    "root-to-tip point array",
+    "card width/UV/profile",
+    "legacy extension fields",
+    "clump_parent label if supplied"
+  ],
+  "not_executed_or_not_represented": [
+    "scalp bindings and root verification",
+    "reference images/masks/direction/depth",
+    "region flow fields and masks",
+    "tie constraints",
+    "material intent and texture baking",
+    "physics intent and simulation",
+    "native Blender/GroomLab graph round-trip"
+  ],
+  "preserve_hairir_master": true
+}
