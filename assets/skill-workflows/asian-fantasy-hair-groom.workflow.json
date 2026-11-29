@@ -1,0 +1,345 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Asian Fantasy Hair Groom - Workflow",
+    "subtitle": "v0.2.0 Alpha / documented multi-backend procedure",
+    "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
+    "visual_preset": "signal-flow",
+    "quality_profile": "showcase",
+    "animation": "trace",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/codelv8-org/skills",
+      "revision": "1e36b44e3cb37b04dbf804d95adade3b327ae864",
+      "provider": "github"
+    },
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "external": {
+          "label": "Reference / intake"
+        },
+        "backend": {
+          "label": "Groom / card work"
+        },
+        "security": {
+          "label": "Gate / alternative"
+        },
+        "frontend": {
+          "label": "Delivery"
+        },
+        "messagebus": {
+          "label": "Export"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "main",
+      "label": "Main workflow"
+    },
+    {
+      "id": "exceptions",
+      "label": "Repair / alternative",
+      "variant": "exception"
+    }
+  ],
+  "mainPath": [
+    "runtime",
+    "scalp",
+    "groom",
+    "cards",
+    "export",
+    "deliver"
+  ],
+  "nodes": [
+    {
+      "id": "runtime",
+      "lane": "main",
+      "col": 0,
+      "type": "security",
+      "label": "Runtime / backend router",
+      "sublabel": "MCP / CLI / native",
+      "explanation": "Discover verified Blender or GroomLab capabilities; enforce compute policy and required capabilities.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 8,
+          "end_line": 14,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "scalp",
+      "lane": "main",
+      "col": 1,
+      "type": "external",
+      "label": "Reference and scalp",
+      "sublabel": "G1 / primary guides",
+      "explanation": "Decompose blueprint, establish scalp UV and directional regions, compare opaque silhouettes.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 16,
+          "end_line": 20,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "groom",
+      "lane": "main",
+      "col": 2,
+      "type": "backend",
+      "label": "Editable groom",
+      "sublabel": "G2 / strand flow",
+      "explanation": "Build native groom via verified backend; preserve region flow, tie, taper and collision.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 22,
+          "end_line": 27,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "lane": "main",
+      "col": 3,
+      "type": "backend",
+      "label": "Card and atlas",
+      "sublabel": "G3 / LOD",
+      "explanation": "Convert approved guides into curved ribbons, build strand atlases, verify UV, alpha and budgets.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 29,
+          "end_line": 32,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "lane": "main",
+      "col": 4,
+      "type": "messagebus",
+      "label": "Export and review",
+      "sublabel": "G4 / exact file",
+      "explanation": "Save native master, verify interchange and exact exported cards; review target renderer.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 34,
+          "end_line": 38,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "deliver",
+      "lane": "main",
+      "col": 5,
+      "type": "frontend",
+      "label": "Evidence delivery",
+      "sublabel": "Showcase / package",
+      "explanation": "Deliver actual geometry, renders and QA; distinguish diagnostic from full production.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 40,
+          "end_line": 44,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "fallback",
+      "lane": "exceptions",
+      "col": 0,
+      "type": "security",
+      "label": "Fallback / blocked",
+      "sublabel": "Verified fallback / stop",
+      "explanation": "If no allowed backend meets all required capabilities, report blocked. Only offer a separately labeled diagnostic or plan; never silently downgrade.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 8,
+          "end_line": 14,
+          "label": "SKILL.md"
+        }
+      ],
+      "icon": "stop"
+    },
+    {
+      "id": "shape-repair",
+      "lane": "exceptions",
+      "col": 2,
+      "type": "security",
+      "label": "Repair guides",
+      "sublabel": "G1/G2 fail",
+      "explanation": "Correct region flow, shape and collision before detail.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 16,
+          "end_line": 27,
+          "label": "SKILL.md"
+        }
+      ],
+      "icon": "decision"
+    },
+    {
+      "id": "atlas-repair",
+      "lane": "exceptions",
+      "col": 3,
+      "type": "security",
+      "label": "Repair cards/atlas",
+      "sublabel": "G3 fail",
+      "explanation": "Refit ribbon and correct bake/alpha/UV before export.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 29,
+          "end_line": 32,
+          "label": "SKILL.md"
+        }
+      ],
+      "icon": "decision"
+    },
+    {
+      "id": "export-repair",
+      "lane": "exceptions",
+      "col": 4,
+      "type": "security",
+      "label": "Repair export",
+      "sublabel": "G4 fail",
+      "explanation": "Fix evaluated representation and material or export settings; reimport.",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md",
+          "line": 34,
+          "end_line": 38,
+          "label": "SKILL.md"
+        }
+      ],
+      "icon": "decision"
+    }
+  ],
+  "edges": [
+    {
+      "id": "main-0",
+      "from": "runtime",
+      "to": "scalp",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "main-1",
+      "from": "scalp",
+      "to": "groom",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "main-2",
+      "from": "groom",
+      "to": "cards",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "main-3",
+      "from": "cards",
+      "to": "export",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "main-4",
+      "from": "export",
+      "to": "deliver",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "fallback-branch",
+      "from": "runtime",
+      "to": "fallback",
+      "role": "branch",
+      "label": "No eligible backend",
+      "variant": "security"
+    },
+    {
+      "id": "shape-repair-branch",
+      "from": "groom",
+      "to": "shape-repair",
+      "role": "branch",
+      "label": "Visual gate fails",
+      "variant": "security"
+    },
+    {
+      "id": "shape-repair-return",
+      "from": "shape-repair",
+      "to": "scalp",
+      "role": "return",
+      "variant": "dashed"
+    },
+    {
+      "id": "atlas-repair-branch",
+      "from": "cards",
+      "to": "atlas-repair",
+      "role": "branch",
+      "label": "Card gate fails",
+      "variant": "security"
+    },
+    {
+      "id": "atlas-repair-return",
+      "from": "atlas-repair",
+      "to": "cards",
+      "role": "return",
+      "variant": "dashed"
+    },
+    {
+      "id": "export-repair-branch",
+      "from": "export",
+      "to": "export-repair",
+      "role": "branch",
+      "label": "Export gate fails",
+      "variant": "security"
+    },
+    {
+      "id": "export-repair-return",
+      "from": "export-repair",
+      "to": "cards",
+      "role": "return",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Evidence and limitations",
+      "items": [
+        "Source is the exact v0.2.0 skill commit; this workflow documents procedure, not live execution.",
+        "35/35 automated tests pass for the synthetic guide-to-ribbon, router and mock MCP fixture; complete hair production not certified.",
+        "Live Blender and GroomLab, atlas baking, hair dynamics and independent AI Agent comparison NOT TESTED.",
+        "Concept overview is not actual geometry. Version regression uses an identical synthetic fixture."
+      ]
+    }
+  ]
+}

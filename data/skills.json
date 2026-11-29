@@ -2841,6 +2841,466 @@
           "AI Agent independent execution and matched v1/v2 character/mode visual benchmarks NOT TESTED. Existing v1 concept overview is retained; refreshed overview pending."
         ]
       }
+    },
+    {
+      "id": "asian-fantasy-hair-groom",
+      "name": "Asian Fantasy Hair Groom",
+      "nameTh": "สร้างและจัดแต่งทรงผมแฟนตาซีเอเชียใน Blender",
+      "category": "UIUX",
+      "version": "0.2.0",
+      "status": "Alpha",
+      "phase": "Phase 1",
+      "author": "CODELV8",
+      "summary": "Blender-first Asian fantasy hair grooming: MCP/CLI fallback, scalp flow, guide curves, portable hair cards and evidence-driven QA.",
+      "description": "Reference-driven Asian fantasy hair grooming with Blender or verified GroomLab fallback. Includes scalp-flow and hairdressing knowledge, MCP/CLI recipes, fail-closed capability router, static add-on inspection and deterministic guide-to-ribbon compiler. 35 synthetic tests passed; live Blender/GroomLab, complete reference hairstyle, atlas baking, simulation, independent Agent and backend performance parity NOT TESTED. Overview is an AI-generated concept, not a geometry render.",
+      "tags": [
+        "Blender",
+        "Hair Curves",
+        "Groom",
+        "Hair Cards",
+        "Xianxia",
+        "Wuxia",
+        "Geometry Nodes",
+        "Technical Art",
+        "MCP",
+        "GroomLab",
+        "Backend Router"
+      ],
+      "supportedAgents": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "agentCompatibility": {
+        "antigravity": {
+          "supported": true,
+          "version": ">=1.0.0",
+          "tested": false
+        },
+        "claudeCode": {
+          "supported": true,
+          "version": ">=1.0.0",
+          "tested": false
+        },
+        "codex": {
+          "supported": true,
+          "version": ">=1.0.0",
+          "tested": false
+        }
+      },
+      "triggers": [
+        "สร้างผม 3D",
+        "ผมเซียนกระบี่",
+        "hair curves",
+        "hair cards",
+        "particle groom",
+        "scalp flow",
+        "hair atlas",
+        "xianxia hair",
+        "groomlab",
+        "blender mcp",
+        "fallback hair groom"
+      ],
+      "path": "skills/asian-fantasy-hair-groom",
+      "entryFile": "skills/asian-fantasy-hair-groom/SKILL.md",
+      "assets": [
+        {
+          "name": "CHANGELOG.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/CHANGELOG.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/README.md"
+        },
+        {
+          "name": "ROADMAP.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/ROADMAP.md"
+        },
+        {
+          "name": "SKILL.md",
+          "type": "skill",
+          "path": "skills/asian-fantasy-hair-groom/SKILL.md"
+        },
+        {
+          "name": "agents/openai.yaml",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/agents/openai.yaml"
+        },
+        {
+          "name": "examples/diagnostic/README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
+        },
+        {
+          "name": "examples/diagnostic/card_mesh.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/card_mesh.json"
+        },
+        {
+          "name": "examples/diagnostic/geometry_report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/geometry_report.json"
+        },
+        {
+          "name": "examples/diagnostic/guides.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/guides.json"
+        },
+        {
+          "name": "examples/diagnostic/qa_evidence.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/qa_evidence.json"
+        },
+        {
+          "name": "references/benchmark.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/benchmark.md"
+        },
+        {
+          "name": "references/cards-and-export.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/cards-and-export.md"
+        },
+        {
+          "name": "references/physics-and-cutting.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/physics-and-cutting.md"
+        },
+        {
+          "name": "references/pipeline.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/pipeline.md"
+        },
+        {
+          "name": "references/quality-gates.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/quality-gates.md"
+        },
+        {
+          "name": "references/scalp-and-style.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/scalp-and-style.md"
+        },
+        {
+          "name": "references/tool-stack.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/tool-stack.md"
+        },
+        {
+          "name": "scripts/blender_import.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/blender_import.py"
+        },
+        {
+          "name": "scripts/blender_probe.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/blender_probe.py"
+        },
+        {
+          "name": "scripts/card_core.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/card_core.py"
+        },
+        {
+          "name": "scripts/fixture.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/fixture.py"
+        },
+        {
+          "name": "scripts/inspect_addon.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/inspect_addon.py"
+        },
+        {
+          "name": "templates/atlas-manifest.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/atlas-manifest.example.json"
+        },
+        {
+          "name": "templates/example-guides.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/example-guides.json"
+        },
+        {
+          "name": "templates/groom-contract.schema.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/groom-contract.schema.json"
+        },
+        {
+          "name": "templates/qa-evidence.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/qa-evidence.example.json"
+        },
+        {
+          "name": "tests/test_core.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/tests/test_core.py"
+        },
+        {
+          "name": "scripts/backend_router.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/backend_router.py"
+        },
+        {
+          "name": "scripts/mcp_inventory.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/mcp_inventory.py"
+        },
+        {
+          "name": "templates/backend-manifest.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/backend-manifest.example.json"
+        },
+        {
+          "name": "tests/test_router.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/tests/test_router.py"
+        },
+        {
+          "name": "references/api_reference.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/api_reference.md"
+        },
+        {
+          "name": "references/mcp-backends.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/mcp-backends.md"
+        },
+        {
+          "name": "assets/overview-concept.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/assets/overview-concept.webp"
+        },
+        {
+          "name": "examples/diagnostic/cards.obj",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.obj"
+        },
+        {
+          "name": "examples/diagnostic/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/test-log.txt"
+        },
+        {
+          "name": "examples/diagnostic/preview.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/preview.png"
+        },
+        {
+          "name": "examples/diagnostic/cards.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/cards.glb"
+        },
+        {
+          "name": "examples/backend-router/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/test-log.txt"
+        },
+        {
+          "name": "examples/backend-router/runtime.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/runtime.json"
+        },
+        {
+          "name": "examples/backend-router/cards-route.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/cards-route.json"
+        },
+        {
+          "name": "examples/backend-router/version-comparison.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.png"
+        },
+        {
+          "name": "examples/backend-router/full-groom-route.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/full-groom-route.json"
+        },
+        {
+          "name": "examples/backend-router/README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/README.md"
+        },
+        {
+          "name": "examples/backend-router/baseline-preview-v0.1.0.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-preview-v0.1.0.png"
+        },
+        {
+          "name": "examples/backend-router/version-comparison.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/version-comparison.json"
+        },
+        {
+          "name": "examples/backend-router/baseline-qa-v0.1.0.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/backend-router/baseline-qa-v0.1.0.json"
+        }
+      ],
+      "highlights": [
+        "Research-based anatomy and scalp flow rules",
+        "Deterministic curved ribbon mesh compiler and UV",
+        "Static addon package inspector",
+        "Actual synthetic geometry fixture and QA evidence",
+        "Capability-based fail-closed router with hosted-only default",
+        "Read-only MCP stdio inventory helper (mock tested)",
+        "Same-input regression and backend-specific evidence recipes"
+      ],
+      "examples": [
+        {
+          "title": "AI Chat hosted diagnostic — actual geometry",
+          "description": "14 guides, 798 vertices, 1,008 triangles. CPU-projected actual mesh; OBJ/GLB reimport passed. Not a full hairstyle; texture and Blender likeness untested.",
+          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html",
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
+        },
+        {
+          "title": "v0.1.0 vs v0.2.0 — matched fixture",
+          "description": "35 tests passed; identical synthetic card geometry and preview pixels. Independent AI Agent output and live backend parity NOT TESTED.",
+          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#version",
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/backend-router/README.md"
+        }
+      ],
+      "workflow": {
+        "sourcePath": "assets/skill-workflows/asian-fantasy-hair-groom.workflow.json",
+        "htmlPath": "assets/skill-workflows/asian-fantasy-hair-groom.html",
+        "revision": "1e36b44e3cb37b04dbf804d95adade3b327ae864",
+        "steps": [
+          {
+            "id": "runtime",
+            "title": "Runtime / backend router",
+            "subtitle": "MCP / CLI / native",
+            "description": "Discover verified Blender or GroomLab capabilities; enforce compute policy and required capabilities.",
+            "kind": "security",
+            "line": 8,
+            "endLine": 14
+          },
+          {
+            "id": "scalp",
+            "title": "Reference and scalp",
+            "subtitle": "G1 / primary guides",
+            "description": "Decompose blueprint, establish scalp UV and directional regions, compare opaque silhouettes.",
+            "kind": "external",
+            "line": 16,
+            "endLine": 20
+          },
+          {
+            "id": "groom",
+            "title": "Editable groom",
+            "subtitle": "G2 / strand flow",
+            "description": "Build native groom via verified backend; preserve region flow, tie, taper and collision.",
+            "kind": "backend",
+            "line": 22,
+            "endLine": 27
+          },
+          {
+            "id": "cards",
+            "title": "Card and atlas",
+            "subtitle": "G3 / LOD",
+            "description": "Convert approved guides into curved ribbons, build strand atlases, verify UV, alpha and budgets.",
+            "kind": "backend",
+            "line": 29,
+            "endLine": 32
+          },
+          {
+            "id": "export",
+            "title": "Export and review",
+            "subtitle": "G4 / exact file",
+            "description": "Save native master, verify interchange and exact exported cards; review target renderer.",
+            "kind": "messagebus",
+            "line": 34,
+            "endLine": 38
+          },
+          {
+            "id": "deliver",
+            "title": "Evidence delivery",
+            "subtitle": "Showcase / package",
+            "description": "Deliver actual geometry, renders and QA; distinguish diagnostic from full production.",
+            "kind": "frontend",
+            "line": 40,
+            "endLine": 44
+          }
+        ],
+        "branches": [
+          {
+            "id": "fallback",
+            "title": "Fallback / blocked",
+            "subtitle": "Verified fallback / stop",
+            "description": "If no allowed backend meets all required capabilities, report blocked. Only offer a separately labeled diagnostic or plan; never silently downgrade.",
+            "kind": "security",
+            "line": 8,
+            "endLine": 14,
+            "condition": "No eligible backend",
+            "returnTo": null,
+            "from": "runtime"
+          },
+          {
+            "id": "shape-repair",
+            "title": "Repair guides",
+            "subtitle": "G1/G2 fail",
+            "description": "Correct region flow, shape and collision before detail.",
+            "kind": "security",
+            "line": 16,
+            "endLine": 27,
+            "condition": "Visual gate fails",
+            "returnTo": "scalp",
+            "from": "groom"
+          },
+          {
+            "id": "atlas-repair",
+            "title": "Repair cards/atlas",
+            "subtitle": "G3 fail",
+            "description": "Refit ribbon and correct bake/alpha/UV before export.",
+            "kind": "security",
+            "line": 29,
+            "endLine": 32,
+            "condition": "Card gate fails",
+            "returnTo": "cards",
+            "from": "cards"
+          },
+          {
+            "id": "export-repair",
+            "title": "Repair export",
+            "subtitle": "G4 fail",
+            "description": "Fix evaluated representation and material or export settings; reimport.",
+            "kind": "security",
+            "line": 34,
+            "endLine": 38,
+            "condition": "Export gate fails",
+            "returnTo": "cards",
+            "from": "export"
+          }
+        ],
+        "notes": [
+          "Source is the exact v0.2.0 skill commit; this workflow documents procedure, not live execution.",
+          "35/35 automated tests pass for the synthetic guide-to-ribbon, router and mock MCP fixture; complete hair production not certified.",
+          "Live Blender and GroomLab, atlas baking, hair dynamics and independent AI Agent comparison NOT TESTED.",
+          "Concept overview is not actual geometry. Version regression uses an identical synthetic fixture."
+        ]
+      },
+      "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom.webp",
+      "overviewImageNote": "AI-generated expected target concept, not actual geometry or game-ready evidence",
+      "installCommand": {
+        "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.gemini\\config\\skills\\\" -Recurse",
+        "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.gemini/config/skills/",
+        "antigravity": {
+          "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.gemini\\config\\skills\\\" -Recurse",
+          "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.gemini/config/skills/",
+          "workspace": "powershell -File .\\scripts\\install-skill.ps1 -Skill asian-fantasy-hair-groom -Agent antigravity -Scope workspace"
+        },
+        "claudeCode": {
+          "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.claude\\skills\\\" -Recurse",
+          "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.claude/skills/",
+          "workspace": "powershell -File .\\scripts\\install-skill.ps1 -Skill asian-fantasy-hair-groom -Agent claude -Scope workspace"
+        },
+        "codex": {
+          "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.codex\\skills\\\" -Recurse",
+          "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.codex/skills/",
+          "workspace": "powershell -File .\\scripts\\install-skill.ps1 -Skill asian-fantasy-hair-groom -Agent codex -Scope workspace"
+        }
+      }
     }
   ]
 }

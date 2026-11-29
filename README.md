@@ -303,3 +303,9 @@ compatibility:
 The catalog supports versioned community reviews via public GitHub Issues and approved ratings generated at Pages build time. See [moderator setup and review documentation](docs/skill-reviews.md).
 
 Phase 2 adds helpful reactions, approved GitHub attachments, comparison, quality analytics, static repository benchmarks and opt-in AI review summaries. See [the review documentation](docs/skill-reviews.md#community-edition--phase-2).
+
+## Asian Fantasy Hair Groom — v0.2.0 Alpha
+
+[Asian Fantasy Hair Groom](skills/asian-fantasy-hair-groom/SKILL.md) — Blender-first Xianxia/Wuxia grooming, scalp flow regions, hairdressing and strand mechanics, Blender/GroomLab MCP/CLI adapter recipes, a fail-closed hosted-only capability router, and deterministic guide-to-ribbon card geometry. [Usage](skills/asian-fantasy-hair-groom/README.md) · [Changelog](skills/asian-fantasy-hair-groom/CHANGELOG.md) · [Roadmap](skills/asian-fantasy-hair-groom/ROADMAP.md) · [Actual QA showcase](assets/examples/asian-fantasy-hair-groom/index.html).
+
+The retained same-input synthetic fixture passes 35/35 automated tests; 14 guides, 798 vertices, 1,008 triangles; OBJ and GLB geometry reimport passed. Native Blender/GroomLab, reference likeness, PBR atlas, dynamics, target engine performance and independent AI Agent execution are NOT TESTED/BLOCKED. Overview image is a concept illustration, not a geometry render or game-ready certification. Install using the existing Universal Installer with `--skill asian-fantasy-hair-groom` (POSIX) or `-Skill asian-fantasy-hair-groom` (PowerShell).
