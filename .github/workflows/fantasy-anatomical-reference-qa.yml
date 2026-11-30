@@ -1,0 +1,38 @@
+name: Fantasy anatomical reference QA
+on:
+  pull_request:
+    paths:
+      - 'skills/aaa-fantasy-character-studio/**'
+      - '.github/workflows/fantasy-anatomical-reference-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Acquire pinned CC0 reference data only
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          mkdir -p "$D"
+          BASE=https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482
+          curl --fail --silent --show-error --location --max-time 60 "$BASE/makehuman/data/3dobjs/base.obj" -o "$D/base.obj"
+          curl --fail --silent --show-error --location --max-time 60 "$BASE/LICENSE.ASSETS.md" -o "$D/LICENSE.ASSETS.md"
+          test "$(git hash-object "$D/base.obj")" = d26635e9326e3cca30778fd7b9c00062b03cce09
+          grep -q 'explicitly released as CC0' "$D/base.obj"
+          grep -q 'Creative Commons CC0 1.0 Universal' "$D/LICENSE.ASSETS.md"
+          sha256sum "$D/base.obj" "$D/LICENSE.ASSETS.md" > "$D/source.sha256"
+          git archive --format=zip --prefix=aaa-fantasy-character-studio/ -o "$D/skill.zip" HEAD:skills/aaa-fantasy-character-studio
+          git rev-parse HEAD > "$D/commit.txt"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: fantasy-anatomical-reference
+          path: ${{ runner.temp }}/anatomical-reference
+          retention-days: 14
+          if-no-files-found: error
