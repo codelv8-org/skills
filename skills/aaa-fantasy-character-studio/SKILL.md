@@ -89,3 +89,6 @@ python scripts/visual_gap_qa.py RUNTIME NEW_QA_DIR --previous OLD_RUNTIME --rend
 python -m unittest discover -s scripts -p 'test_*.py'
 ```
 Use Python 3.10+ standard library for the v3.0 compiler/adapter; continuous prototype requires optional tested CPU dependencies (see anatomy reference). Optional companion validator requires actual Asian Fantasy Hair Groom installation. Use `body_fixture.py` only for synthetic diagnostics; never as a production body or exact likeness. For scoped production tasks author actual project geometry, not the fixture. See [README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [ROADMAP.md](ROADMAP.md). Respond in Thai when requested.
+
+## Unreleased head ROI maintenance experiment
+For explicit backlog/head-anatomy diagnostic requests, consult [face ROI maintenance](references/face-roi-maintenance.md). Use the bounded optional CPU diagnostic only as an isolated candidate; preserve existing body/scalp/HairIR, reject visual defects even when topology passes, and require authorized reference-driven anatomy before integration. This experiment is not an accepted production capability or a release.
