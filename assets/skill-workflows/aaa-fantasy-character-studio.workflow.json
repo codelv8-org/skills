@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.2.0 Alpha / Protected surface + deformation diagnostics",
+    "subtitle": "v3.3.0 Alpha / Cross-skill assembly + sampled collision",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "4ebe9c57041be8de60ea012af6b66bb43e61fd14",
+      "revision": "e97170e2babfba8877aaf0c0723c3d24ffa3180f",
       "provider": "github"
     },
     "legend": {
@@ -132,15 +132,15 @@
       "lane": "main",
       "col": 4,
       "type": "messagebus",
-      "label": "G9–G10 · Export",
-      "sublabel": "Rig / pose / handoff",
-      "explanation": "20-joint diagnostic rig; compare graph vs continuous weights ด้วย exact GLB poses, scalp residual/seam QA และ companion bindings; engine ยังต้องทดสอบ",
+      "label": "G9–G10 · Rig & assembly",
+      "sublabel": "Shared skin / hair swap",
+      "explanation": "20-joint diagnostic rig; explicit companion assembly only; preserve master, reject stale bindings, evaluate exact GLB roots/ties and sampled body collision, A→B→A hash; no dynamics claim",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 47,
-          "end_line": 51,
+          "end_line": 53,
           "label": "SKILL.md"
         }
       ]
@@ -151,14 +151,14 @@
       "col": 5,
       "type": "frontend",
       "label": "G11 · Evidence",
-      "sublabel": "Body + QA ZIP",
-      "explanation": "ส่ง editable master/runtime, exact GLB, scalp handoff, actual render, QA และ cost/license; แยก prototype จาก production",
+      "sublabel": "Body + assembly QA ZIP",
+      "explanation": "ส่ง editable master/runtime, exact GLB, companion HairIR, actual renders, QA และ cost/license; แยก diagnostic จาก production",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 53,
-          "end_line": 54,
+          "line": 55,
+          "end_line": 56,
           "label": "SKILL.md"
         }
       ]
@@ -252,8 +252,27 @@
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
+          "line": 55,
+          "end_line": 56,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "assembly-repair",
+      "lane": "exceptions",
+      "col": 4,
+      "type": "security",
+      "label": "Reject / rebind",
+      "sublabel": "Stale or collision",
+      "explanation": "ปฏิเสธ stale scalp revision/hash หรือ penetration เกินเกณฑ์ sample; เก็บ candidate ที่ไม่ผ่านและแก้เฉพาะผม; ไม่แก้ body master",
+      "icon": "decision",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 53,
-          "end_line": 54,
+          "end_line": 53,
           "label": "SKILL.md"
         }
       ]
@@ -355,6 +374,21 @@
       "label": "QA incomplete",
       "variant": "security",
       "role": "branch"
+    },
+    {
+      "id": "branch-6",
+      "from": "runtime",
+      "to": "assembly-repair",
+      "label": "Binding / collision failed",
+      "variant": "security",
+      "role": "branch"
+    },
+    {
+      "id": "return-6",
+      "from": "assembly-repair",
+      "to": "runtime",
+      "variant": "dashed",
+      "role": "return"
     }
   ],
   "cards": [
@@ -362,10 +396,10 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "FREE_ONLY and STRICT_AGENT_CLOUD; optional CPU libraries only in verified free runtime. Provider free entitlement unverified.",
-        "v3.2 protected surface diagnostic: exact crown/scalp hash, 73.21% triangle reduction, 0 float32 UV overlaps; sampled maps, not dense bake or artist unwrap.",
-        "98/98 hosted tests; 13/13 companion probes; 20 joints/4 authored test clips, 204→3 sum of per-clip worst extreme faces; 3 remaining require review.",
-        "Same v3.1 input and fixed camera technical comparison. Production anatomy, quad retopo, actual hair assembly, independent Agent, collision and engine NOT_TESTED. Previous concept overview retained pending refresh."
+        "FREE_ONLY and STRICT_AGENT_CLOUD; verified free runtime only. Provider free entitlement unverified.",
+        "Preserve exact crown, body binary/descriptors and all 27 master files. Default bald body; explicit assembly delegates card generation to actual compatible Hair Groom modules.",
+        "125/125 hosted tests, two opaque card styles, 13 poses/style and 1,169,922 sampled distances; no >1 mm penetration in selected candidates. Byte-exact A→B→A.",
+        "Conservative crown only; no full hairline, natural strand/atlas, dynamics, continuous collision or production anatomy claim. Independent Agent and engine NOT_TESTED. Previous concept overview retained pending refresh."
       ]
     }
   ]

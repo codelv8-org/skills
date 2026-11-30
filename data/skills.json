@@ -2521,12 +2521,12 @@
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Free-only protected body surface, sampled PBR maps, 20-joint rig and exact GLB deformation QA; 98 passing tests.",
-      "description": "Free-only hosted CPU diagnostic: ลด body 132,850 → 35,586 triangles (73.21%), preserve exact crown/scalp SHA + HairIR 0.3.0; float32 UV overlap 0, sampled high-normal/AO and original procedural skin, 20 joints/4 clips. Exact GLB pose QA: worst-per-clip extreme faces sum 204→3, no collapse or seam gap; 13/13 companion root probes. 98/98 tests PASS. ไม่ใช่ production anatomy, quad retopo, artist unwrap, dense bake, collision or game-ready certification. Actual hair assembly, independent Agent, engine and free-tier entitlement NOT_TESTED/UNVERIFIED. Previous concept overview retained pending refresh.",
+      "summary": "Free-only body/hair GLB assembly, exact hair swap, animated root binding and sampled collision QA; 125 passing tests.",
+      "description": "Free-only hosted CPU cross-skill diagnostic: default bald body, explicit assembly with actual compatible Asian Fantasy Hair Groom hair_ir.py/card_core.py (HairIR 0.3.0). Preserve 35,586-triangle body master, crown revision and 20-joint skin/4 clips. Two opaque card styles, 13 sampled poses each, 1,169,922 distance samples; 0 samples penetrating >1 mm, max root/tie error 0.080 µm. A→B→A byte-exact swap; stale bindings rejected. 125/125 tests PASS. Full scalp/hairline, production anatomy, natural strand material, hair dynamics, continuous collision, independent Agent, engine and provider entitlement NOT_TESTED/REVIEW_REQUIRED/UNVERIFIED. Previous concept overview retained pending refresh.",
       "tags": [
         "3D",
         "Fantasy",
@@ -2555,7 +2555,12 @@
         "Sampled PBR",
         "Skin weights",
         "Deformation QA",
-        "VTK"
+        "VTK",
+        "Cross-skill assembly",
+        "Hair swap",
+        "Animated root binding",
+        "Sampled collision",
+        "Companion card compiler"
       ],
       "supportedAgents": [
         "antigravity",
@@ -2617,7 +2622,15 @@
         "skin weight refinement",
         "body deformation QA",
         "v3.2 surface",
-        "ตรวจ rig GLB"
+        "ตรวจ rig GLB",
+        "ประกอบ body กับผม",
+        "สลับทรงผม",
+        "assemble-character",
+        "hair-swap",
+        "groom binding",
+        "stale scalp revision",
+        "sampled hair collision",
+        "v3.3 assembly"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -3001,9 +3014,90 @@
           "name": "map-sheet.jpg",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/map-sheet.jpg"
+        },
+        {
+          "name": "character-assembly.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/character-assembly.md"
+        },
+        {
+          "name": "assemble_character.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assemble_character.py"
+        },
+        {
+          "name": "assembly_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assembly_fixture.py"
+        },
+        {
+          "name": "assembly_benchmark.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assembly_benchmark.py"
+        },
+        {
+          "name": "test_assembly.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_assembly.py"
+        },
+        {
+          "name": "groom-binding.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/groom-binding.schema.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/README.md"
+        },
+        {
+          "name": "animated-binding.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/animated-binding.jpg"
+        },
+        {
+          "name": "benchmark.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/benchmark.json"
+        },
+        {
+          "name": "collision-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/collision-comparison.jpg"
+        },
+        {
+          "name": "hair-swap.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/hair-swap.jpg"
+        },
+        {
+          "name": "intermediate-rejections.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/intermediate-rejections.json"
+        },
+        {
+          "name": "runtime-license.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/runtime-license.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/version-comparison.jpg"
         }
       ],
       "examples": [
+        {
+          "title": "v3.3 Character Assembly — actual companion cards, hair swap and sampled collision QA",
+          "description": "Chat-hosted CPU; same v3.2 body and camera. Two actual compiled styles, exact A→B→A hash, 13 poses/style and 1,169,922 distance samples; zero >1 mm penetrations in selected candidates. 125/125 tests. Crown-only opaque ribbon diagnostic; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/assembly-v33/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/assembly-v33/README.md"
+        },
         {
           "title": "v3.2 Surface & Deformation — actual GLB reduction, sampled maps and skin QA",
           "description": "Chat-hosted CPU; same v3.1 master/camera, 73.21% triangle reduction, exact scalp hash, 0 float32 UV overlaps, 20 joints/4 clips, 204→3 extreme faces and 98/98 tests. Real rendered technical comparison, not production fidelity. Independent Agent NOT_TESTED.",
@@ -3036,16 +3130,16 @@
         }
       ],
       "highlights": [
-        "Free-only / STRICT_AGENT_CLOUD; optional verified CPU NumPy/SciPy/scikit-image/VTK/Pillow; no paid external API or local user generation by default",
-        "Protected head/crown reduction: 132,850→35,586 triangles; closed welded body, sampled distance QA, identical canonical scalp hash",
-        "2048 atlas, 835 charts, zero float32 UV overlaps; sampled normal/AO/ORM, original procedural skin and explicit tangents",
-        "20 joints, four clips, 20 exact GLB pose samples; continuous vs graph weights 204→3 worst-per-clip extreme faces; no collapse or seam gap",
-        "98/98 tests PASS; 13/13 companion probes; production anatomy/artist UV/dense bake/hair assembly/independent Agent/engine remain unverified"
+        "Free-only / STRICT_AGENT_CLOUD; default bald body, explicit assembly delegates hair cards to actual compatible companion; no paid external API",
+        "Preserve exact original body binary/descriptors, all 27 master files, crown hash/revision and shared 20-joint skin/4 clips",
+        "Two authored HairIR card styles: compact 11,008 and flowing 14,336 hair triangles; exact GLB root/tie attachment",
+        "13 poses/style, 1,169,922 distance samples; zero >1 mm penetrations after repair; reject adverse and stale candidates; not continuous collision or physics",
+        "A→B→A byte-exact rebuild; 125/125 tests PASS. Production anatomy, full hairline, material/dynamics, independent Agent and target engine remain unverified"
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "4ebe9c57041be8de60ea012af6b66bb43e61fd14",
+        "revision": "e97170e2babfba8877aaf0c0723c3d24ffa3180f",
         "steps": [
           {
             "id": "capability",
@@ -3085,21 +3179,21 @@
           },
           {
             "id": "runtime",
-            "title": "G9–G10 · Export",
-            "subtitle": "Rig / pose / handoff",
-            "description": "20-joint diagnostic rig; compare graph vs continuous weights ด้วย exact GLB poses, scalp residual/seam QA และ companion bindings; engine ยังต้องทดสอบ",
+            "title": "G9–G10 · Rig & assembly",
+            "subtitle": "Shared skin / hair swap",
+            "description": "20-joint diagnostic rig; explicit companion assembly only; preserve master, reject stale bindings, evaluate exact GLB roots/ties and sampled body collision, A→B→A hash; no dynamics claim",
             "kind": "messagebus",
             "line": 47,
-            "endLine": 51
+            "endLine": 53
           },
           {
             "id": "release",
             "title": "G11 · Evidence",
-            "subtitle": "Body + QA ZIP",
-            "description": "ส่ง editable master/runtime, exact GLB, scalp handoff, actual render, QA และ cost/license; แยก prototype จาก production",
+            "subtitle": "Body + assembly QA ZIP",
+            "description": "ส่ง editable master/runtime, exact GLB, companion HairIR, actual renders, QA และ cost/license; แยก diagnostic จาก production",
             "kind": "frontend",
-            "line": 53,
-            "endLine": 54
+            "line": 55,
+            "endLine": 56
           }
         ],
         "branches": [
@@ -3155,15 +3249,26 @@
             "description": "ถ้าหลักฐานไม่ครบ รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
             "condition": "QA incomplete",
             "returnTo": null,
+            "line": 55,
+            "endLine": 56
+          },
+          {
+            "from": "runtime",
+            "id": "assembly-repair",
+            "title": "Reject / rebind",
+            "subtitle": "Stale or collision",
+            "description": "ปฏิเสธ stale scalp revision/hash หรือ penetration เกินเกณฑ์ sample; เก็บ candidate ที่ไม่ผ่านและแก้เฉพาะผม; ไม่แก้ body master",
+            "condition": "Binding / collision failed",
+            "returnTo": "runtime",
             "line": 53,
-            "endLine": 54
+            "endLine": 53
           }
         ],
         "notes": [
-          "FREE_ONLY and STRICT_AGENT_CLOUD; optional CPU libraries only in verified free runtime. Provider free entitlement unverified.",
-          "v3.2 protected surface diagnostic: exact crown/scalp hash, 73.21% triangle reduction, 0 float32 UV overlaps; sampled maps, not dense bake or artist unwrap.",
-          "98/98 hosted tests; 13/13 companion probes; 20 joints/4 authored test clips, 204→3 sum of per-clip worst extreme faces; 3 remaining require review.",
-          "Same v3.1 input and fixed camera technical comparison. Production anatomy, quad retopo, actual hair assembly, independent Agent, collision and engine NOT_TESTED. Previous concept overview retained pending refresh."
+          "FREE_ONLY and STRICT_AGENT_CLOUD; verified free runtime only. Provider free entitlement unverified.",
+          "Preserve exact crown, body binary/descriptors and all 27 master files. Default bald body; explicit assembly delegates card generation to actual compatible Hair Groom modules.",
+          "125/125 hosted tests, two opaque card styles, 13 poses/style and 1,169,922 sampled distances; no >1 mm penetration in selected candidates. Byte-exact A→B→A.",
+          "Conservative crown only; no full hairline, natural strand/atlas, dynamics, continuous collision or production anatomy claim. Independent Agent and engine NOT_TESTED. Previous concept overview retained pending refresh."
         ]
       }
     },

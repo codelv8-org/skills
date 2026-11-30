@@ -110,7 +110,7 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.2.0 Alpha) — Free-only hosted protected body surface, sampled PBR and exact GLB pose QA. 132,850 → 35,586 triangles, 98/98 tests, 13/13 companion probes, unchanged scalp SHA; independent Agent and production certification pending. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/surface-v32/index.html).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.3.0 Alpha) — Free-only body/hair-ready studio with actual compatible companion assembly, immutable master, exact hair swap and sampled collision QA. 125/125 tests; two styles, 13 poses/style, 1,169,922 samples, zero >1 mm penetrations in selected candidates. Diagnostic only; production fidelity, independent Agent and engine unverified. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/assembly-v33/index.html).
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

@@ -5,6 +5,7 @@ on:
     paths:
       - 'skills/aaa-fantasy-character-studio/**'
       - 'skills/asian-fantasy-hair-groom/scripts/hair_ir.py'
+      - 'skills/asian-fantasy-hair-groom/scripts/card_core.py'
       - 'skills/asian-fantasy-hair-groom/templates/hairir.schema.json'
       - '.github/workflows/fantasy-body-qa.yml'
   workflow_dispatch:
@@ -15,7 +16,7 @@ permissions:
 jobs:
   validate-and-package:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     env:
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -64,10 +65,16 @@ jobs:
           python scripts/surface_pipeline.py "$D/v31-repair" "$D/v32-selected" --hair-skill ../asian-fantasy-hair-groom
           python scripts/compare_deformation.py "$D/v32-graph" "$D/v32-selected" "$D/selection-v32.json"
           python -c 'import json,sys; q=json.load(open(sys.argv[1])); r=json.load(open(sys.argv[2])); assert q["scalp_hash_unchanged"] and q["companion"]["status"]=="PASS" and r["decision"]=="ACCEPT_DIAGNOSTIC_TRIAL"' "$D/v32-selected/qa.json" "$D/selection-v32.json"
+      - name: Reproduce actual cross-skill assembly and sampled collision QA
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/assembly_benchmark.py "$D/v32-selected" "$D/v33-assembly" --hair-skill ../asian-fantasy-hair-groom
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="DIAGNOSTIC_PASS" and r["master_unchanged"] and r["swap_exact_sha_match"] and r["stale_rejections"] and all(x["collision"]["penetrating_samples"]==0 and x["collision"]["sampled_poses"]==13 for x in r["selected"].values())' "$D/v33-assembly/benchmark.json"
       - name: Upload exact skill and generated QA evidence
         uses: actions/upload-artifact@v7
         with:
-          name: fantasy-body-v32-skill-and-evidence
+          name: fantasy-body-v33-skill-and-evidence
           retention-days: 14
           if-no-files-found: error
           path: ${{ runner.temp }}/fantasy-body-delivery/
