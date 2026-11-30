@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.2 Alpha / Synthetic coverage closure — roadmap frozen",
+    "subtitle": "v3.4.2 Alpha / Unreleased landmark diagnostic — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "d4c0ee1fda409ab1267068ffad2ec3fc6ff43208",
+      "revision": "7eea0bb5bc8a932d8d524c36f166477a08054378",
       "provider": "github"
     },
     "legend": {
@@ -97,8 +97,8 @@
       "col": 2,
       "type": "backend",
       "label": "G2–G4 · Body & scalp",
-      "sublabel": "Revisioned scalp disk",
-      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion",
+      "sublabel": "Revisioned scalp / ROI review",
+      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.",
       "width": 168,
       "sources": [
         {
@@ -106,6 +106,12 @@
           "line": 22,
           "end_line": 34,
           "label": "SKILL.md"
+        },
+        {
+          "path": "skills/aaa-fantasy-character-studio/references/landmark-refinement.md",
+          "line": 1,
+          "end_line": 12,
+          "label": "Landmark diagnostic"
         }
       ]
     },
@@ -397,9 +403,10 @@
       "title": "Workflow notes",
       "items": [
         "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
-        "v3.4.1 exact GLBs passed Khronos and software WebGL CI; v3.4.2 new exact output requires re-validation.",
+        "Exact v3.4.2 CI PASS on 40f56208; experimental PR #15 full-body rerun failed stale repair source. Do not waive source hash validation.",
         "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
-        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only."
+        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
+        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate."
       ]
     }
   ]
