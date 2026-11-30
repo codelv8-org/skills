@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.1 Alpha / Maintenance closure — roadmap frozen",
+    "subtitle": "v3.4.2 Alpha / Synthetic coverage closure — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "0111e453cae68da912a3802277eec99f125d0181",
+      "revision": "d4c0ee1fda409ab1267068ffad2ec3fc6ff43208",
       "provider": "github"
     },
     "legend": {
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Rig & assembly",
-      "sublabel": "Weight / LOD repair",
-      "explanation": "ตรวจ exact elbow weights, shared skin, actual companion MASK cards, adaptive knots และ 3 LOD sampled collisions; preserve master",
+      "sublabel": "Weight / LOD / coverage",
+      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 49,
-          "end_line": 59,
+          "end_line": 61,
           "label": "SKILL.md"
         }
       ]
@@ -152,13 +152,13 @@
       "type": "frontend",
       "label": "G11 · Evidence",
       "sublabel": "Closure ledger / QA ZIP",
-      "explanation": "ส่ง editable master/runtime, exact GLB, actual renders, accepted/rejected evidence; ไม่เริ่ม milestone ถัดไปจนกว่า release-critical gaps ปิด",
+      "explanation": "ส่ง editable master, exact GLB, actual renders, accepted/rejected evidence; synthetic coverage ไม่ใช่ production acceptance; roadmap frozen",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 61,
-          "end_line": 64,
+          "line": 63,
+          "end_line": 66,
           "label": "SKILL.md"
         }
       ]
@@ -246,14 +246,14 @@
       "type": "security",
       "label": "Review required",
       "sublabel": "Roadmap frozen",
-      "explanation": "visual coverage ไม่ใช่ likeness; anatomy/topology/dense bake/motion/continuous collision/independent Agent/device ยังไม่ผ่าน ให้คง Alpha PARTIAL",
+      "explanation": "anatomy/natural groom/artist topology/dense bake/continuous motion/independent Agent/device ยังไม่ผ่าน; คง Alpha PARTIAL",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 59,
-          "end_line": 64,
+          "line": 63,
+          "end_line": 66,
           "label": "SKILL.md"
         }
       ]
@@ -264,15 +264,15 @@
       "col": 4,
       "type": "security",
       "label": "Reject / repair",
-      "sublabel": "Binding / adaptive LOD",
-      "explanation": "ปฏิเสธ stale bindings, extreme weight faces และ collision; bounded repair แล้วตรวจ exact GLB ซ้ำ",
+      "sublabel": "Binding / coverage / LOD",
+      "explanation": "ปฏิเสธ stale hash, ROI regression หรือ collision; repair short guides และตรวจ all-view >=90% กับ exact GLB ทุก LOD",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 55,
-          "end_line": 59,
+          "end_line": 61,
           "label": "SKILL.md"
         }
       ]
@@ -397,9 +397,9 @@
       "title": "Workflow notes",
       "items": [
         "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
-        "Exact elbow repair 3→0 extreme faces; rest geometry/scalp preserved.",
-        "153 body + 159 companion tests; 39 selected LOD poses, 3,610,880 samples, zero >1 mm. Proxy guide motion only.",
-        "Visual and production gates remain open; independent Agent and target device NOT_TESTED. Roadmap frozen; ImageGen overview concept only."
+        "v3.4.1 exact GLBs passed Khronos and software WebGL CI; v3.4.2 new exact output requires re-validation.",
+        "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
+        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only."
       ]
     }
   ]

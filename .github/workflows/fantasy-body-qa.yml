@@ -19,7 +19,7 @@ permissions:
 jobs:
   validate-and-package:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 90
     env:
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -37,7 +37,7 @@ jobs:
           git archive --format=zip --prefix=aaa-fantasy-character-studio/ HEAD:skills/aaa-fantasy-character-studio > "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
           python -m zipfile -t "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
       - name: Install pinned free CPU test dependencies
-        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-visual.txt
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt
       - name: Run body-specific regression suite
         working-directory: skills/aaa-fantasy-character-studio
         run: |
@@ -105,11 +105,36 @@ jobs:
         run: npm install --no-save --package-lock=false --ignore-scripts playwright-core@1.56.1 gltf-validator@2.0.0-dev.3.10
       - name: Validate exact GLBs and exercise software Three.js renderer
         run: node scripts/fantasy-browser-smoke.mjs "$RUNNER_TEMP/fantasy-body-delivery/v341-maintenance" "$RUNNER_TEMP/fantasy-body-delivery/v341-engine"
+      - name: Reproduce synthetic coverage repair and all three exact LODs
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          H="../asian-fantasy-hair-groom"
+          B="$D/v341-maintenance/body"
+          G="$D/v341-maintenance/groom-adaptive"
+          A="$D/v341-maintenance/lod0/character.glb"
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-radius" --hair-skill "$H" --variant radius
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-sweep" --hair-skill "$H" --variant sweep
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-fixed" --hair-skill "$H" --variant fixed --rejected "$D/v342-sweep"
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-refined" --hair-skill "$H" --variant fixed --rejected "$D/v342-sweep" --fixed-radius .00086
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-central" --hair-skill "$H" --variant central --rejected "$D/v342-refined" --validate-lods
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert not a["score"]["sampled_collision_pass"] and b["score"]["passed_synthetic_coverage_gate"] and b["lower_lods"]["status"]=="PASS_SAMPLED" and b["master_unchanged"]' "$D/v342-sweep/coverage-selection.json" "$D/v342-central/coverage-selection.json"
+          python "$H/scripts/guide_physics.py" "$D/v342-central/groom/groom.hairir.json" "$B/scalp/scalp.json" examples/maintenance-v341/motion-refined-settings.json "$D/v342-motion"
+          python -c 'import json,sys; q=json.load(open(sys.argv[1])); assert q["status"]=="PASS_PROXY_ONLY" and q["guide_count"]==227 and q["max_pin_error_m"]==0' "$D/v342-motion/physics-report.json"
+          python scripts/render_masked.py "$D/v342-central/lod0/character.glb" "$D/v342-reference-render"
+          python -c 'from PIL import Image; import numpy as np,sys,pathlib; a,b=map(pathlib.Path,sys.argv[1:]); assert all(np.array_equal(np.asarray(Image.open(a/f)),np.asarray(Image.open(b/f))) for v in ("front","three_quarter","side","back") for f in (v+".png",v+"-labels.png"))' "$D/v342-reference-render" "$D/v342-central/render"
+          mkdir -p "$D/v342-engine-input"
+          cp -r "$B" "$D/v342-engine-input/body"
+          cp -r "$D/v342-central/lod0" "$D/v342-engine-input/lod0"
+          cp -r "$D/v342-central/lower-lods/lod1" "$D/v342-engine-input/lod1"
+          cp -r "$D/v342-central/lower-lods/lod2" "$D/v342-engine-input/lod2-adaptive12"
+      - name: Validate exact new v3.4.2 GLBs and software Three.js
+        run: node scripts/fantasy-browser-smoke.mjs "$RUNNER_TEMP/fantasy-body-delivery/v342-engine-input" "$RUNNER_TEMP/fantasy-body-delivery/v342-engine" --coverage
       - name: Upload exact skill and generated QA evidence
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: fantasy-body-v341-skill-and-evidence
+          name: fantasy-body-v342-skill-and-evidence
           retention-days: 14
           if-no-files-found: error
           path: ${{ runner.temp }}/fantasy-body-delivery/

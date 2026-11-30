@@ -9,7 +9,8 @@ import {chromium} from 'playwright-core';
 const validator=createRequire(import.meta.url)('gltf-validator');
 const [input,out]=process.argv.slice(2);assert(input&&out,'input and output required');
 await fs.mkdir(out,{recursive:true});
-const cases=[['body','body.glb',35586],['lod0','character.glb',91138],['lod1','character.glb',52610],['lod2-adaptive12','character.glb',40514]];
+const coverage=process.argv[4]==='--coverage';
+const cases=[['body','body.glb',35586],['lod0','character.glb',coverage?91882:91138],['lod1','character.glb',coverage?52838:52610],['lod2-adaptive12','character.glb',coverage?40580:40514]];
 const results={};let errors=0;const files=new Map();
 for(const [name,file,triangles] of cases){
  const f=path.join(input,name,file),bytes=await fs.readFile(f),q=JSON.parse(await fs.readFile(path.join(input,name,'qa.json'),'utf8'));

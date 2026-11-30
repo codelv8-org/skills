@@ -2521,12 +2521,12 @@
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Alpha maintenance: exact elbow repair, all three sampled LODs, proxy motion, companion regression fix; roadmap frozen.",
-      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. 153 body + 159 companion tests. Elbow weight repair 3→0 extreme faces, unchanged rest geometry/UV/maps/scalp/clip data. All 3 LODs assembled: 39 sampled poses / 3,610,880 distances / zero >1 mm. Adaptive LOD2 4,928 hair triangles. Guide proxy stretch 31.18→3.48%, zero pin displacement; no anatomical collider or dense motion. Production visual coverage, approved anatomy/hairline, artist topology, dense PBR, facial/finger rig, continuous collision, dense dynamics, independent Agent, target device and free entitlement remain OPEN. Roadmap frozen. Overview CONCEPT ONLY; actual renders separately labeled.",
+      "summary": "Alpha maintenance: all-view synthetic coverage 70.72→93.78%, 165 tests, three sampled LODs; production gaps remain open, roadmap frozen.",
+      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; new exact candidate CI pending. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY.",
       "tags": [
         "3D",
         "Fantasy",
@@ -2569,7 +2569,11 @@
         "Maintenance",
         "Adaptive LOD",
         "Elbow weight repair",
-        "Guide proxy"
+        "Guide proxy",
+        "Coverage repair",
+        "Numba",
+        "Scalp ROI",
+        "Synthetic visual gate"
       ],
       "supportedAgents": [
         "antigravity",
@@ -2650,7 +2654,11 @@
         "ตรวจ hairline",
         "แก้งานค้าง",
         "repair elbow weights",
-        "adaptive LOD2"
+        "adaptive LOD2",
+        "แก้ scalp coverage",
+        "short guide repair",
+        "posterior coverage",
+        "v3.4.2 maintenance"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -3339,9 +3347,105 @@
           "name": "test_maintenance.py",
           "type": "script",
           "path": "skills/aaa-fantasy-character-studio/scripts/test_maintenance.py"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/README.md"
+        },
+        {
+          "name": "card-lod-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/card-lod-report.json"
+        },
+        {
+          "name": "central-repair.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/central-repair.json"
+        },
+        {
+          "name": "coverage-summary.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/coverage-summary.json"
+        },
+        {
+          "name": "lift-repair.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lift-repair.json"
+        },
+        {
+          "name": "lod0-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lod0-qa.json"
+        },
+        {
+          "name": "lower-lod-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lower-lod-qa.json"
+        },
+        {
+          "name": "proxy-motion.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/proxy-motion.json"
+        },
+        {
+          "name": "raster-parity.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/raster-parity.json"
+        },
+        {
+          "name": "repair-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/repair-comparison.jpg"
+        },
+        {
+          "name": "runtime.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/runtime.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/version-comparison.jpg"
+        },
+        {
+          "name": "coverage-maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/coverage-maintenance.md"
+        },
+        {
+          "name": "coverage_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/coverage_repair.py"
+        },
+        {
+          "name": "fast_masked.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/fast_masked.py"
+        },
+        {
+          "name": "requirements-coverage.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt"
+        },
+        {
+          "name": "test_coverage_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_coverage_repair.py"
         }
       ],
       "examples": [
+        {
+          "title": "v3.4.2 Coverage Repair — actual all-view synthetic coverage and LOD regression",
+          "description": "Same body, scalp and four cameras. 70.72→93.78% mean; all views >=90%, exact raster parity. 165 tests; 39 sampled poses, 3,659,240 distance samples, zero >1 mm. 227-guide proxy only. Production visual review required; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/coverage-v342/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/coverage-v342/README.md"
+        },
         {
           "title": "v3.4.1 Maintenance — actual elbow and adaptive LOD QA",
           "description": "Actual same-body/groom technical comparison. 153+159 tests, 20 body samples, 39 LOD poses, zero penetration samples >1 mm; proxy motion only. Production visual gates OPEN, roadmap frozen. Independent Agent NOT_TESTED.",
@@ -3392,16 +3496,16 @@
         }
       ],
       "highlights": [
-        "Free-only / STRICT_AGENT_CLOUD; immutable body and groom, unchanged HairIR 0.3.0",
-        "153 body + 159 companion tests locally; numeric assertion fix preserves root validator",
-        "Exact GLB elbow repair: 1,505 weight rows, 3→0 extreme faces; 20 poses, rest geometry/UV/maps/scalp/clips unchanged",
-        "Three assembled LODs: 39 poses, 3,610,880 samples, zero >1 mm; adaptive LOD2 within 5,000 triangle budget",
-        "Proxy motion 31.18→3.48% stretch; 224 pinned roots; no dense dynamics. Visual/production acceptance OPEN; roadmap frozen"
+        "FREE_ONLY / STRICT_AGENT_CLOUD; preserve exact v3.4.1 body, scalp revision 3, prior evidence and HairIR 0.3.0",
+        "Actual companion 227 guides, 7,264 fibers, 681 swatches; fixed MASK cutoff, mean synthetic scalp coverage 70.72→93.78%, all four views >=90%; exact raster parity",
+        "165/165 regression tests; all three new LODs assembled; 39 sampled poses, 3,659,240 distances, zero >1 mm; adaptive LOD2 4,994 triangles",
+        "Selected guide proxy revalidated, 227 pins, 1.02% stretch; no dense dynamics or anatomical collider",
+        "Prior v3.4.1 three CI suites PASS incl Khronos and software WebGL. New exact output CI pending. Production visual and anatomy gates open; roadmap frozen."
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "0111e453cae68da912a3802277eec99f125d0181",
+        "revision": "d4c0ee1fda409ab1267068ffad2ec3fc6ff43208",
         "steps": [
           {
             "id": "capability",
@@ -3442,20 +3546,20 @@
           {
             "id": "runtime",
             "title": "G9–G10 · Rig & assembly",
-            "subtitle": "Weight / LOD repair",
-            "description": "ตรวจ exact elbow weights, shared skin, actual companion MASK cards, adaptive knots และ 3 LOD sampled collisions; preserve master",
+            "subtitle": "Weight / LOD / coverage",
+            "description": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision",
             "kind": "messagebus",
             "line": 49,
-            "endLine": 59
+            "endLine": 61
           },
           {
             "id": "release",
             "title": "G11 · Evidence",
             "subtitle": "Closure ledger / QA ZIP",
-            "description": "ส่ง editable master/runtime, exact GLB, actual renders, accepted/rejected evidence; ไม่เริ่ม milestone ถัดไปจนกว่า release-critical gaps ปิด",
+            "description": "ส่ง editable master, exact GLB, actual renders, accepted/rejected evidence; synthetic coverage ไม่ใช่ production acceptance; roadmap frozen",
             "kind": "frontend",
-            "line": 61,
-            "endLine": 64
+            "line": 63,
+            "endLine": 66
           }
         ],
         "branches": [
@@ -3508,29 +3612,29 @@
             "id": "review-required",
             "title": "Review required",
             "subtitle": "Roadmap frozen",
-            "description": "visual coverage ไม่ใช่ likeness; anatomy/topology/dense bake/motion/continuous collision/independent Agent/device ยังไม่ผ่าน ให้คง Alpha PARTIAL",
+            "description": "anatomy/natural groom/artist topology/dense bake/continuous motion/independent Agent/device ยังไม่ผ่าน; คง Alpha PARTIAL",
             "condition": "QA incomplete",
             "returnTo": null,
-            "line": 59,
-            "endLine": 64
+            "line": 63,
+            "endLine": 66
           },
           {
             "from": "runtime",
             "id": "assembly-repair",
             "title": "Reject / repair",
-            "subtitle": "Binding / adaptive LOD",
-            "description": "ปฏิเสธ stale bindings, extreme weight faces และ collision; bounded repair แล้วตรวจ exact GLB ซ้ำ",
+            "subtitle": "Binding / coverage / LOD",
+            "description": "ปฏิเสธ stale hash, ROI regression หรือ collision; repair short guides และตรวจ all-view >=90% กับ exact GLB ทุก LOD",
             "condition": "Binding / collision failed",
             "returnTo": "runtime",
             "line": 55,
-            "endLine": 59
+            "endLine": 61
           }
         ],
         "notes": [
           "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
-          "Exact elbow repair 3→0 extreme faces; rest geometry/scalp preserved.",
-          "153 body + 159 companion tests; 39 selected LOD poses, 3,610,880 samples, zero >1 mm. Proxy guide motion only.",
-          "Visual and production gates remain open; independent Agent and target device NOT_TESTED. Roadmap frozen; ImageGen overview concept only."
+          "v3.4.1 exact GLBs passed Khronos and software WebGL CI; v3.4.2 new exact output requires re-validation.",
+          "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
+          "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only."
         ]
       }
     },

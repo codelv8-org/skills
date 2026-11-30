@@ -104,9 +104,9 @@ skills/<skill-name>/
 - **Dynamic Catalog Search API**: เพิ่ม REST/JSON Endpoint สำหรับการดึงข้อมูล Skill แบบอัตโนมัติ
 
 
-## AAA Fantasy Character Studio — v3.4.1 Alpha
+## AAA Fantasy Character Studio — v3.4.2 Alpha
 
-Portable two-field Agent Skills frontmatter and Python 3.10+ compiler/adapter; optional hosted Python 3.13 CPU route with pinned NumPy/SciPy/scikit-image/VTK/Pillow/trimesh. FREE_ONLY / STRICT_AGENT_CLOUD; provider free entitlement unverified. Companion modules (including adaptive_lod.py) verified by Git blob hash. Chat-hosted 153 body and 159 companion tests; exact elbow repair, three assembled sampled LODs and guide proxy tested. Antigravity, Claude Code and Codex compatible by design; independent Agent NOT_TESTED. Production anatomy/hairline, visual coverage, artist topology, dense bake/dynamics, continuous collision, legal audit and target device OPEN. Independent export and software browser smoke CI pending. [Maintenance](skills/aaa-fantasy-character-studio/references/maintenance.md).
+Portable two-field Agent Skills frontmatter and Python 3.10+ compiler/adapter; optional verified hosted Python 3.13 CPU route with pinned NumPy/SciPy/scikit-image/VTK/Pillow/trimesh/Numba/llvmlite. FREE_ONLY / STRICT_AGENT_CLOUD; provider free entitlement unverified. Actual compatible companion pinned by Git blob hash. Chat-hosted 165 body tests; all-view synthetic coverage and three assembled LODs pass sampled diagnostics. Previous v3.4.1 exact GLBs passed Khronos and software WebGL in CI; new exact candidate requires re-validation. Antigravity, Claude Code and Codex compatible by design; independent Agent NOT_TESTED. Production anatomy/hairline, natural groom, artist topology, dense PBR/dynamics, continuous collision, legal and target-device QA OPEN. [Coverage maintenance](skills/aaa-fantasy-character-studio/references/coverage-maintenance.md).
 
 ## Asian Fantasy Hair Groom — v0.6.0 Alpha
 
