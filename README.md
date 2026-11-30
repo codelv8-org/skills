@@ -110,7 +110,7 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v2.0.0 Beta) — Agent-native cloud-first generation of original Xianxia / Wuxia characters. STRICT_AGENT_CLOUD defaults to verified hosted Python execution without external 3D SaaS or local user generation. Includes MeshIR, a native GLB compiler, CPU bind-clay renderer, 12 retained evidence gates and 26 passing synthetic tests. No AAA-quality character certification. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.0.0 Alpha) — Free-only, cloud-first Xianxia/Donghua body and bald scalp handoff. MeshIR v1 → HairIR 0.3.0, native GLB check, 46 passing unit tests. Synthetic integration fixture only; independent agent and production benchmarks pending. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/hair-ready-v3/index.html).
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

@@ -4102,27 +4102,27 @@
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "2.0.0",
-      "status": "Beta",
+      "version": "3.0.0",
+      "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Agent-native Cloud Edition: MeshIR, native GLB compiler, rig/clip authoring, CPU clay preview และ 12 Quality Gates; ไม่ต้องใช้ Meshy/Tripo หรือ GPU เครื่องผู้ใช้ในการสร้าง",
-      "description": "สร้างและซ่อมตัวละครแฟนตาซี original แนวเซียนกระบี่ เทพสงคราม จอมยุทธ์จาก text/A-pose/mesh โดย STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น; Python 3.10+ standard library สำหรับ native GLB export และ CPU clay render. G0–G11 คงไว้ทั้งหมด. 26 synthetic tests ผ่าน; fixture ไม่ใช่ตัวละคร AAA. Codex, Claude Code, Antigravity compatible by design เมื่อมี hosted execution; independent Agent benchmark และ matched visual comparison NOT TESTED. ภาพ overview เดิมเป็น concept เท่านั้น.",
+      "summary": "Free-only Body & Hair-Ready: native MeshIR/GLB, verified scalp handoff to Asian Fantasy Hair Groom, 46 passing tests; no scalp hair generation.",
+      "description": "สร้างตัวละครเทพเซียน/Donghua แบบ body-only และ hair-ready ด้วย verified hosted Python 3.10+ standard library โดยไม่ต้องซื้อเครดิตหรือเรียก paid 3D API; อนุญาต free cloud DCC แบบ opt-in. Adapter แปลง scalp ของ MeshIR v1 เป็น HairIR 0.3.0 พร้อม source mapping, hashes, attachment UV และ head bind. 46/46 tests PASS; synthetic mannequin 5,040 triangles ไม่ใช่ production anatomy. Companion root check ผ่าน แต่ full groom, animation, independent Agent, matched version visual benchmark และ free-tier entitlement ยัง NOT_TESTED/UNVERIFIED. ภาพ overview รุ่นเดิมเป็น concept เท่านั้น; refresh pending.",
       "tags": [
         "3D",
-        "AAA",
         "Fantasy",
         "Xianxia",
-        "Wuxia",
-        "Blender",
-        "PBR",
-        "Rigging",
-        "FBX",
-        "GLB",
-        "Cloud-native",
+        "Donghua",
+        "Body-only",
+        "Hair-ready",
+        "Free-only",
         "MeshIR",
-        "Agent-native",
+        "HairIR",
+        "GLB",
         "Python",
+        "Cloud-native",
+        "Rigging",
+        "Scalp",
         "No 3D SaaS"
       ],
       "supportedAgents": [
@@ -4161,7 +4161,17 @@
         "Agent-native 3D",
         "ไม่ใช้ Meshy",
         "ไม่ใช้ Tripo",
-        "สร้างโมเดลบน Cloud"
+        "สร้างโมเดลบน Cloud",
+        "body-only",
+        "hair-ready",
+        "head-only",
+        "เทพเซียน",
+        "สร้างบอดี้",
+        "สร้างตัวละครไม่มีผม",
+        "Asian Fantasy Hair Groom",
+        "HairIR",
+        "scalp attachment",
+        "free-only"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -4275,9 +4285,65 @@
           "name": "test_native.py",
           "type": "script",
           "path": "skills/aaa-fantasy-character-studio/scripts/test_native.py"
+        },
+        {
+          "name": "free-only.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/free-only.md"
+        },
+        {
+          "name": "body-hair.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/body-hair.md"
+        },
+        {
+          "name": "hair_ready.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/hair_ready.py"
+        },
+        {
+          "name": "verify_export.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/verify_export.py"
+        },
+        {
+          "name": "body_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/body_fixture.py"
+        },
+        {
+          "name": "test_hair_ready.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_hair_ready.py"
+        },
+        {
+          "name": "scalp-selection.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/scalp-selection.schema.json"
+        },
+        {
+          "name": "qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/qa.json"
+        },
+        {
+          "name": "export-surface-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/export-surface-check.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/README.md"
         }
       ],
       "examples": [
+        {
+          "title": "v3 Hair-Ready Body — actual synthetic integration diagnostic",
+          "description": "Chat-hosted CPU: 5,040 body triangles, 360 scalp triangles; 46 tests, 12 root probes PASS, 0 UV overlaps. Actual clay renders. Independent Agent, matched previous version and production anatomy/groom NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/hair-ready-v3/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/hair-ready/README.md"
+        },
         {
           "title": "v2 Native GLB Compiler — actual synthetic fixture",
           "description": "Chat-side cloud fixture: 18 triangles, 19 vertices, 2 joints, 1 clip; 26/26 tests and deterministic GLB SHA-256. Five real bind-clay renders, not AAA anatomy. Agent and matched v1/v2 benchmarks NOT TESTED.",
@@ -4292,67 +4358,67 @@
         }
       ],
       "highlights": [
-        "STRICT_AGENT_CLOUD default: no external 3D SaaS / no local generation; optional cloud DCC",
-        "MeshIR + native GLB compiler: explicit topology, UV, materials, skeleton, weights, clips",
-        "5-view CPU diagnostic renderer; stable camera and part-local edit contract",
-        "26/26 synthetic tests PASS; 12 quality gates retained; no AAA certification",
-        "Model targets Gemini 4 Hydrogen+, GPT-6 Sol+, Claude Opus 5.5+; actual model/runtime must be verified"
+        "Mandatory free-only hosted execution; no paid API, purchased credits, required subscription or paid GPU",
+        "Native body-only / hair-ready scope; scalp hair delegated to Asian Fantasy Hair Groom",
+        "MeshIR v1 to HairIR 0.3.0 scalp adapter with hash, rigid head weights, region mapping and UV validation",
+        "Actual GLB surface check and root-binding verification; 46/46 unit tests",
+        "Synthetic fixture only; independent Agent, native deformation, full hair assembly and engine performance NOT_TESTED"
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "18dde57e4c0d3ed328c2577ad127dc111977ed24",
+        "revision": "4dc3ae058265d9e9850d70c5626200cf69f71585",
         "steps": [
           {
             "id": "capability",
-            "title": "Runtime · Preflight",
-            "subtitle": "Verified cloud only",
-            "description": "ตรวจ model และ platform-hosted runtime; STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น ไม่ใช้บริการ 3D ภายนอกหรือเครื่องผู้ใช้; CLOUD_DCC ต้อง opt-in",
+            "title": "Runtime · Free-only",
+            "subtitle": "Capability + cost",
+            "description": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; ไม่ใช้ paid API/credit หรือ local generation โดยปริยาย",
             "kind": "security",
-            "line": 11,
-            "endLine": 12
+            "line": 8,
+            "endLine": 14
           },
           {
             "id": "intake",
             "title": "G0–G1 · Design",
             "subtitle": "Reference / blockout",
-            "description": "ตรวจภาพ ทิศทาง สัดส่วน ลิขสิทธิ์ และล็อก silhouette กับกล้อง clay views",
+            "description": "ตรวจ pose, scale, reference และสิทธิ์; lock silhouette และกล้อง clay ก่อนสร้าง anatomy",
             "kind": "external",
-            "line": 17,
-            "endLine": 21
+            "line": 16,
+            "endLine": 20
           },
           {
             "id": "anatomy",
-            "title": "G2–G4 · Character",
-            "subtitle": "Anatomy / outfit",
-            "description": "สร้าง anatomy แบบ topology-aware จาก landmarks และ surface patches; ตรวจ clay ทีละส่วน ก่อนสร้างชุดผ้า ผม เกราะ และเครื่องประดับแยกชิ้น พร้อมตรวจความซ้อนทับและท่าทาง",
+            "title": "G2–G4 · Body / scalp",
+            "subtitle": "No scalp hair",
+            "description": "สร้าง bald head/body; reviewed scalp faces, attachment UV, hash และ HairIR handoff; optional outfit แยกชิ้น",
             "kind": "backend",
-            "line": 23,
+            "line": 22,
             "endLine": 30
           },
           {
             "id": "surface",
             "title": "G5–G8 · Surface",
             "subtitle": "Retopo / UV / PBR",
-            "description": "ตรวจ topology, UV, normal/AO bake และ PBR จากผลจริง; native compiler ไม่ทำแทนขั้นที่ยังไม่ implement",
+            "description": "ตรวจ topology, UV, bake และ PBR จริง; ห้ามอ้างว่า native compiler ทำขั้นที่ยังไม่มีหลักฐาน",
             "kind": "backend",
             "line": 32,
             "endLine": 42
           },
           {
             "id": "runtime",
-            "title": "G9–G10 · Runtime",
-            "subtitle": "Rig / MeshIR / GLB",
-            "description": "สร้าง skeleton และ weights ตรวจ deformation และส่งออก GLB/IR; BLEND/FBX เฉพาะ cloud backend ที่ตรวจสอบแล้ว",
+            "title": "G9–G10 · Export",
+            "subtitle": "Rig / GLB / handoff",
+            "description": "ตรวจ head weights, exact GLB surface และ companion binding; BLEND/FBX เฉพาะ verified free DCC",
             "kind": "messagebus",
             "line": 44,
             "endLine": 48
           },
           {
             "id": "release",
-            "title": "G11 · Release",
-            "subtitle": "Exact candidate ZIP",
-            "description": "ตรวจ render ของ geometry จริง ทดสอบ exact candidate และ seal G0–G11 พร้อม independent review",
+            "title": "G11 · Evidence",
+            "subtitle": "Body + QA ZIP",
+            "description": "ส่ง editable geometry, scalp handoff, actual renders, QA และ license/cost evidence; แยก diagnostic จาก production",
             "kind": "frontend",
             "line": 50,
             "endLine": 51
@@ -4363,44 +4429,44 @@
             "from": "capability",
             "id": "plan-only",
             "title": "PLAN_ONLY / BLOCKED",
-            "subtitle": "No hosted execution",
-            "description": "หากไม่สามารถยืนยัน cloud execution ส่ง source และแผนเท่านั้น; ห้ามอ้างว่าได้โมเดล",
-            "condition": "Runtime unavailable",
+            "subtitle": "Runtime or cost",
+            "description": "ไม่มี free verified hosted runtime ให้หยุด ไม่อัปเกรดเป็น paid service",
+            "condition": "Free runtime unavailable",
             "returnTo": null,
             "line": 11,
-            "endLine": 12
+            "endLine": 11
           },
           {
             "from": "intake",
             "id": "ref-repair",
             "title": "Resolve reference",
-            "subtitle": "แก้ภาพขัดแย้ง",
-            "description": "แก้ความขัดแย้งหรือบันทึกการตีความ ก่อนเริ่ม production",
-            "condition": "Ref ขัดแย้ง",
+            "subtitle": "Fix ambiguity",
+            "description": "แก้ reference ที่ขัดแย้งหรือบันทึกข้อสมมติ",
+            "condition": "Reference conflict",
             "returnTo": "intake",
             "line": 17,
-            "endLine": 18
+            "endLine": 17
           },
           {
             "from": "anatomy",
             "id": "shape-repair",
-            "title": "Fix anatomy",
-            "subtitle": "Geometry first",
-            "description": "แก้ anatomy จาก clay views ด้วยกล้องเดิมก่อนใช้ material",
-            "condition": "Anatomy ไม่ผ่าน",
+            "title": "Repair body / scalp",
+            "subtitle": "Stable source",
+            "description": "แก้ anatomy หรือ scalp selection, UV และ binding mapping; ถ้า scalp เปลี่ยนต้อง rebind",
+            "condition": "Anatomy / handoff failed",
             "returnTo": "anatomy",
-            "line": 23,
-            "endLine": 24
+            "line": 22,
+            "endLine": 30
           },
           {
             "from": "surface",
             "id": "surface-repair",
             "title": "Fix UV / bake",
             "subtitle": "Checker / bake QA",
-            "description": "แก้ UV และ bake artifacts ก่อนดำเนินการ PBR; ระบุ NOT RUN เมื่อไม่มีเครื่องมือ",
-            "condition": "UV/Bake ไม่ผ่าน",
+            "description": "แก้ topology, UV, bake; ถ้าไม่มี capability ให้ NOT_TESTED",
+            "condition": "Surface QA failed",
             "returnTo": "surface",
-            "line": 35,
+            "line": 32,
             "endLine": 42
           },
           {
@@ -4408,18 +4474,18 @@
             "id": "review-required",
             "title": "Review required",
             "subtitle": "No AAA certification",
-            "description": "ถ้าเครื่องมือ หลักฐาน engine หรือ independent review ไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED",
-            "condition": "QA ไม่ครบ",
+            "description": "ถ้าหลักฐานไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
+            "condition": "QA incomplete",
             "returnTo": null,
             "line": 50,
             "endLine": 51
           }
         ],
         "notes": [
-          "Agent-native STRICT_AGENT_CLOUD by default; cloud compute is required, but no external 3D generation SaaS or local user generation.",
-          "Native MeshIR compiler and 5-view bind-clay renderer; 26/26 synthetic tests PASS, not an AAA character benchmark.",
-          "CLOUD_DCC optional with explicit opt-in; PLAN_ONLY if cloud execution cannot be verified.",
-          "AI Agent independent execution and matched v1/v2 character/mode visual benchmarks NOT TESTED. Existing v1 concept overview is retained; refreshed overview pending."
+          "FREE_ONLY and STRICT_AGENT_CLOUD defaults; no paid service or local generation required. Provider free entitlement remains unverified.",
+          "Native MeshIR to HairIR 0.3.0 scalp extraction and exact GLB bind surface verification; hair construction belongs to the separate Asian Fantasy Hair Groom skill.",
+          "46/46 unit tests and synthetic 5,040-triangle body diagnostic; actual root probe pass does not imply full groom or production quality.",
+          "Independent Agent, matched version visual benchmark, native animation, collision, and engine performance NOT_TESTED. Previous overview concept retained, refresh pending."
         ]
       }
     },

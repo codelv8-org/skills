@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v2.0.0 Beta / cloud-native documented procedure",
+    "subtitle": "v3.0.0 Alpha / Free-only Body + Hair-ready",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "18dde57e4c0d3ed328c2577ad127dc111977ed24",
+      "revision": "4dc3ae058265d9e9850d70c5626200cf69f71585",
       "provider": "github"
     },
     "legend": {
@@ -60,15 +60,15 @@
       "lane": "main",
       "col": 0,
       "type": "security",
-      "label": "Runtime · Preflight",
-      "sublabel": "Verified cloud only",
-      "explanation": "ตรวจ model และ platform-hosted runtime; STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น ไม่ใช้บริการ 3D ภายนอกหรือเครื่องผู้ใช้; CLOUD_DCC ต้อง opt-in",
+      "label": "Runtime · Free-only",
+      "sublabel": "Capability + cost",
+      "explanation": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; ไม่ใช้ paid API/credit หรือ local generation โดยปริยาย",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 11,
-          "end_line": 12,
+          "line": 8,
+          "end_line": 14,
           "label": "SKILL.md"
         }
       ]
@@ -80,13 +80,13 @@
       "type": "external",
       "label": "G0–G1 · Design",
       "sublabel": "Reference / blockout",
-      "explanation": "ตรวจภาพ ทิศทาง สัดส่วน ลิขสิทธิ์ และล็อก silhouette กับกล้อง clay views",
+      "explanation": "ตรวจ pose, scale, reference และสิทธิ์; lock silhouette และกล้อง clay ก่อนสร้าง anatomy",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 17,
-          "end_line": 21,
+          "line": 16,
+          "end_line": 20,
           "label": "SKILL.md"
         }
       ]
@@ -96,14 +96,14 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "G2–G4 · Character",
-      "sublabel": "Anatomy / outfit",
-      "explanation": "สร้าง anatomy แบบ topology-aware จาก landmarks และ surface patches; ตรวจ clay ทีละส่วน ก่อนสร้างชุดผ้า ผม เกราะ และเครื่องประดับแยกชิ้น พร้อมตรวจความซ้อนทับและท่าทาง",
+      "label": "G2–G4 · Body / scalp",
+      "sublabel": "No scalp hair",
+      "explanation": "สร้าง bald head/body; reviewed scalp faces, attachment UV, hash และ HairIR handoff; optional outfit แยกชิ้น",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 23,
+          "line": 22,
           "end_line": 30,
           "label": "SKILL.md"
         }
@@ -116,7 +116,7 @@
       "type": "backend",
       "label": "G5–G8 · Surface",
       "sublabel": "Retopo / UV / PBR",
-      "explanation": "ตรวจ topology, UV, normal/AO bake และ PBR จากผลจริง; native compiler ไม่ทำแทนขั้นที่ยังไม่ implement",
+      "explanation": "ตรวจ topology, UV, bake และ PBR จริง; ห้ามอ้างว่า native compiler ทำขั้นที่ยังไม่มีหลักฐาน",
       "width": 168,
       "sources": [
         {
@@ -132,9 +132,9 @@
       "lane": "main",
       "col": 4,
       "type": "messagebus",
-      "label": "G9–G10 · Runtime",
-      "sublabel": "Rig / MeshIR / GLB",
-      "explanation": "สร้าง skeleton และ weights ตรวจ deformation และส่งออก GLB/IR; BLEND/FBX เฉพาะ cloud backend ที่ตรวจสอบแล้ว",
+      "label": "G9–G10 · Export",
+      "sublabel": "Rig / GLB / handoff",
+      "explanation": "ตรวจ head weights, exact GLB surface และ companion binding; BLEND/FBX เฉพาะ verified free DCC",
       "width": 168,
       "sources": [
         {
@@ -150,9 +150,9 @@
       "lane": "main",
       "col": 5,
       "type": "frontend",
-      "label": "G11 · Release",
-      "sublabel": "Exact candidate ZIP",
-      "explanation": "ตรวจ render ของ geometry จริง ทดสอบ exact candidate และ seal G0–G11 พร้อม independent review",
+      "label": "G11 · Evidence",
+      "sublabel": "Body + QA ZIP",
+      "explanation": "ส่ง editable geometry, scalp handoff, actual renders, QA และ license/cost evidence; แยก diagnostic จาก production",
       "width": 168,
       "sources": [
         {
@@ -169,15 +169,15 @@
       "col": 0,
       "type": "security",
       "label": "PLAN_ONLY / BLOCKED",
-      "sublabel": "No hosted execution",
-      "explanation": "หากไม่สามารถยืนยัน cloud execution ส่ง source และแผนเท่านั้น; ห้ามอ้างว่าได้โมเดล",
+      "sublabel": "Runtime or cost",
+      "explanation": "ไม่มี free verified hosted runtime ให้หยุด ไม่อัปเกรดเป็น paid service",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 11,
-          "end_line": 12,
+          "end_line": 11,
           "label": "SKILL.md"
         }
       ]
@@ -188,15 +188,15 @@
       "col": 1,
       "type": "security",
       "label": "Resolve reference",
-      "sublabel": "แก้ภาพขัดแย้ง",
-      "explanation": "แก้ความขัดแย้งหรือบันทึกการตีความ ก่อนเริ่ม production",
+      "sublabel": "Fix ambiguity",
+      "explanation": "แก้ reference ที่ขัดแย้งหรือบันทึกข้อสมมติ",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 17,
-          "end_line": 18,
+          "end_line": 17,
           "label": "SKILL.md"
         }
       ]
@@ -206,16 +206,16 @@
       "lane": "exceptions",
       "col": 2,
       "type": "security",
-      "label": "Fix anatomy",
-      "sublabel": "Geometry first",
-      "explanation": "แก้ anatomy จาก clay views ด้วยกล้องเดิมก่อนใช้ material",
+      "label": "Repair body / scalp",
+      "sublabel": "Stable source",
+      "explanation": "แก้ anatomy หรือ scalp selection, UV และ binding mapping; ถ้า scalp เปลี่ยนต้อง rebind",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 23,
-          "end_line": 24,
+          "line": 22,
+          "end_line": 30,
           "label": "SKILL.md"
         }
       ]
@@ -227,13 +227,13 @@
       "type": "security",
       "label": "Fix UV / bake",
       "sublabel": "Checker / bake QA",
-      "explanation": "แก้ UV และ bake artifacts ก่อนดำเนินการ PBR; ระบุ NOT RUN เมื่อไม่มีเครื่องมือ",
+      "explanation": "แก้ topology, UV, bake; ถ้าไม่มี capability ให้ NOT_TESTED",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 35,
+          "line": 32,
           "end_line": 42,
           "label": "SKILL.md"
         }
@@ -246,7 +246,7 @@
       "type": "security",
       "label": "Review required",
       "sublabel": "No AAA certification",
-      "explanation": "ถ้าเครื่องมือ หลักฐาน engine หรือ independent review ไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED",
+      "explanation": "ถ้าหลักฐานไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
       "icon": "stop",
       "width": 168,
       "sources": [
@@ -299,7 +299,7 @@
       "id": "branch-1",
       "from": "capability",
       "to": "plan-only",
-      "label": "Runtime unavailable",
+      "label": "Free runtime unavailable",
       "variant": "security",
       "role": "branch"
     },
@@ -307,7 +307,7 @@
       "id": "branch-2",
       "from": "intake",
       "to": "ref-repair",
-      "label": "Ref ขัดแย้ง",
+      "label": "Reference conflict",
       "variant": "security",
       "role": "branch"
     },
@@ -322,7 +322,7 @@
       "id": "branch-3",
       "from": "anatomy",
       "to": "shape-repair",
-      "label": "Anatomy ไม่ผ่าน",
+      "label": "Anatomy / handoff failed",
       "variant": "security",
       "role": "branch"
     },
@@ -337,7 +337,7 @@
       "id": "branch-4",
       "from": "surface",
       "to": "surface-repair",
-      "label": "UV/Bake ไม่ผ่าน",
+      "label": "Surface QA failed",
       "variant": "security",
       "role": "branch"
     },
@@ -352,7 +352,7 @@
       "id": "branch-5",
       "from": "release",
       "to": "review-required",
-      "label": "QA ไม่ครบ",
+      "label": "QA incomplete",
       "variant": "security",
       "role": "branch"
     }
@@ -362,10 +362,10 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "Agent-native STRICT_AGENT_CLOUD by default; cloud compute is required, but no external 3D generation SaaS or local user generation.",
-        "Native MeshIR compiler and 5-view bind-clay renderer; 26/26 synthetic tests PASS, not an AAA character benchmark.",
-        "CLOUD_DCC optional with explicit opt-in; PLAN_ONLY if cloud execution cannot be verified.",
-        "AI Agent independent execution and matched v1/v2 character/mode visual benchmarks NOT TESTED. Existing v1 concept overview is retained; refreshed overview pending."
+        "FREE_ONLY and STRICT_AGENT_CLOUD defaults; no paid service or local generation required. Provider free entitlement remains unverified.",
+        "Native MeshIR to HairIR 0.3.0 scalp extraction and exact GLB bind surface verification; hair construction belongs to the separate Asian Fantasy Hair Groom skill.",
+        "46/46 unit tests and synthetic 5,040-triangle body diagnostic; actual root probe pass does not imply full groom or production quality.",
+        "Independent Agent, matched version visual benchmark, native animation, collision, and engine performance NOT_TESTED. Previous overview concept retained, refresh pending."
       ]
     }
   ]
