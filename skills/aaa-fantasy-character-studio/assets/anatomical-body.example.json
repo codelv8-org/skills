@@ -1,0 +1,16 @@
+{
+  "basis": "Authored symmetric adult Xianxia A-pose proportions; no calibrated image reference. Synthetic anatomical blockout.",
+  "character_id": "original-donghua-body-study",
+  "parameters": {
+    "chest_relief": 1.0,
+    "face_relief": 1.0,
+    "head_scale": 1.0,
+    "height_m": 1.833,
+    "hip_scale": 1.0,
+    "shoulder_scale": 1.0,
+    "waist_scale": 1.0
+  },
+  "scalp_revision": 1,
+  "schema_version": "1.0.0",
+  "step_m": 0.0061
+}

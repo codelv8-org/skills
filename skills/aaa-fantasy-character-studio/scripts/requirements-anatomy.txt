@@ -1,0 +1,5 @@
+# Optional tested CPU backend; verify hosted runtime, licenses, and no-cost entitlement first.
+# Versions tested on Python 3.13.5. Standard-library MeshIR adapter does not need these.
+numpy==2.3.5
+scipy==1.17.0
+scikit-image==0.26.0

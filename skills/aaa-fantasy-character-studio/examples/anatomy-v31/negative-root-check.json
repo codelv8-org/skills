@@ -1,0 +1,62 @@
+{
+  "status": "FAIL",
+  "scope": "rest-pose scalp barycentric root distances only",
+  "tolerance_m": 0.0005,
+  "distances": [
+    {
+      "guide_id": "probe-0",
+      "distance_m": 0.000999999999999987
+    },
+    {
+      "guide_id": "probe-177",
+      "distance_m": 2.8609792490763984e-17
+    },
+    {
+      "guide_id": "probe-354",
+      "distance_m": 2.8662335771926895e-17
+    },
+    {
+      "guide_id": "probe-531",
+      "distance_m": 2.7755575615628914e-17
+    },
+    {
+      "guide_id": "probe-708",
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "guide_id": "probe-885",
+      "distance_m": 7.152448122690996e-18
+    },
+    {
+      "guide_id": "probe-1062",
+      "distance_m": 2.168404344971009e-19
+    },
+    {
+      "guide_id": "probe-1239",
+      "distance_m": 0.0
+    },
+    {
+      "guide_id": "probe-1416",
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "guide_id": "probe-1593",
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "guide_id": "probe-1770",
+      "distance_m": 0.0
+    },
+    {
+      "guide_id": "probe-1947",
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "guide_id": "probe-2124",
+      "distance_m": 1.3878211317825933e-17
+    }
+  ],
+  "unverified_guides": [],
+  "collision": "NOT_TESTED",
+  "deformation": "NOT_TESTED"
+}

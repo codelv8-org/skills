@@ -1,9 +1,9 @@
 ---
 name: aaa-fantasy-character-studio
-description: Build, repair and validate original stylized or semi-realistic Xianxia/Donghua humanoid BODY meshes with an editable bald head, face, scalp, skin, retopology, UV, PBR, rig, animation and GLB; for เซียนกระบี่, เทพเซียน, ถังซาน-inspired visual direction, ปั้นตัวละคร 3D, body-only, head-only, hair-ready, A-pose, concept art and authorized existing meshes. Free-only, cloud-first, no mandatory paid platform, API, credits or local generation. Default hair-ready body without scalp hair or outfit; delegate hair to Asian Fantasy Hair Groom using its unchanged HairIR 0.3.0 contract. Produce actual geometry and measured QA, not a concept image or primitive mannequin called AAA. Do not trigger for hair-only, image-only, tactical or low-poly tasks.
+description: Build, repair and validate original stylized or semi-realistic Xianxia/Donghua humanoid BODY meshes with an editable bald head, face, scalp, skin, retopology, UV, PBR, rig, animation and GLB; for เซียนกระบี่, เทพเซียน, ถังซาน-inspired visual direction, ปั้นตัวละคร 3D, body-only, head-only, hair-ready, A-pose, concept art and authorized existing meshes. Includes a bounded optional CPU continuous anatomical blockout and reviewed mask-based candidate selection. Free-only, cloud-first, no mandatory paid platform, API, credits or local generation. Default hair-ready body without scalp hair or outfit; delegate hair to Asian Fantasy Hair Groom using its unchanged HairIR 0.3.0 contract. Produce actual geometry and measured QA, not a concept image or primitive mannequin called AAA. Do not trigger for hair-only, image-only, tactical or low-poly tasks.
 ---
 
-# AAA Fantasy Character Studio v3.0.0 — Alpha
+# AAA Fantasy Character Studio v3.1.0 — Alpha
 
 ## Operating contract
 - Read [free-only.md](references/free-only.md), [agent-native.md](references/agent-native.md) and [body-hair.md](references/body-hair.md) first. Recover existing project, accepted snapshots and earliest failed gate on short follow-ups. Do not re-ask known requirements. Record assumptions and only ask for indispensable missing information.
@@ -21,6 +21,8 @@ description: Build, repair and validate original stylized or semi-realistic Xian
 
 ## G2 - Body and head
 - Author continuous anatomical surfaces or use a reviewed, authorized, anatomically credible base. Fit explicit landmarks and surface patches, keep coherent cranial volume, jaw, eyes/eyelids, nose, lips, ears, neck and clavicle. Preserve joint flow, shoulder, elbow, wrist, hands/fingers, hips, knees, ankles and feet. Do not model body as a final assembly of disconnected primitives. Use clay closeups and wireframe; compare actual reference silhouette and landmarks; correct shape before adding skin or texture. Separate face features where rig/export requires; preserve complete scalp below future hair. For head-only, scope other body parts out explicitly.
+
+- For the optional continuous implicit body prototype, read [anatomical-body.md](references/anatomical-body.md). Verify free hosted CPU, NumPy/SciPy/scikit-image and explicit bounded parameters; run `scripts/anatomical_body.py SPEC NEW_CANDIDATE_DIR`. Validate one connected closed oriented surface, Euler=2, micro-edge repair limits and exact GLB, then inspect actual clay and face crops. This is not production topology or automatic image reconstruction. Use `scripts/body_feedback.py` only with approved hash-pinned calibrated masks and bounded trials, preserve failures and roll back on per-view regression. Synthetic masks certify only their ROI, not likeness. No silent primitive fallback.
 
 ## G3 - Optional separate outfit
 - Default skip geometry creation for outfits, armor and ornaments. For explicit body-with-outfit scope, preserve complete body master and separate clothing layers; author fit, seam/thickness, cloth folds and clearance under pose battery. Do not delete body surfaces or hide intersections with texture. Keep scoped evidence separate.
@@ -59,6 +61,9 @@ python scripts/hair_ready.py verify SOURCE.json SELECTION.json SCALP_DIR
 python scripts/verify_export.py SOURCE.json SELECTION.json SCALP_DIR BODY.glb --report SURFACE.json
 python scripts/render_clay.py BODY.glb NEW_RENDER_DIR --size 384
 python scripts/body_fixture.py NEW_DIAGNOSTIC_DIR --hair-skill PATH_TO_HAIR_SKILL
+python scripts/anatomical_body.py assets/anatomical-body.example.json NEW_BODY_DIR
+python scripts/anatomy_target.py NEW_SYNTHETIC_TARGET_DIR
+python scripts/body_feedback.py MANIFEST BASELINE NEW_REPORT CANDIDATE [CANDIDATE ...]
 python -m unittest discover -s scripts -p 'test_*.py'
 ```
-Use Python 3.10+ standard library. Optional companion validator requires actual Asian Fantasy Hair Groom installation. Use `body_fixture.py` only for synthetic diagnostics; never as a production body or exact likeness. For scoped production tasks author actual project geometry, not the fixture. See [README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [ROADMAP.md](ROADMAP.md). Respond in Thai when requested.
+Use Python 3.10+ standard library for the v3.0 compiler/adapter; continuous prototype requires optional tested CPU dependencies (see anatomy reference). Optional companion validator requires actual Asian Fantasy Hair Groom installation. Use `body_fixture.py` only for synthetic diagnostics; never as a production body or exact likeness. For scoped production tasks author actual project geometry, not the fixture. See [README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [ROADMAP.md](ROADMAP.md). Respond in Thai when requested.

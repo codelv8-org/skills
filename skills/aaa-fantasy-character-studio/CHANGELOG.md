@@ -1,5 +1,25 @@
 # Changelog
 
+## 3.1.0 — 2026-11-30 — Alpha (candidate)
+
+### Added
+- Optional free CPU continuous implicit body prototype: bounded anatomical parameters, 14M voxel budget, marching cubes, short-edge repair, closed oriented edge and Euler gates, actual GLB bind geometry, crown extraction.
+- Approved, hash-pinned fixed-camera ROI visual feedback, per-view rejection and selection report, synthetic target generator and three trial specs.
+- 28 regression tests; 74/74 PASS, no skips in tested hosted environment.
+- Actual v3.0/v3.1 technical render comparison and v3.1 initial/refined/adverse evidence. Selected mesh: 132,850 triangles, 66,427 vertices, 1 connected component, 0 boundary/nonmanifold/duplicate/degenerate faces, 2,127 crown triangles, 13/13 actual companion root probes; 1 mm negative root rejected. Synthetic mean ROI IoU 0.900131 -> 0.975797; adverse candidate rejected.
+
+### Changed
+- G2 can route to a bounded continuous prototype before anatomy review. Existing standard-library compiler, MeshIR v1 and HairIR 0.3.0 remain unchanged.
+
+### Fixed
+- Near-degenerate marching-cubes triangles handled by bounded micro-edge contraction; reject Euler/edge regressions. Reject unapproved parameter deltas, changed identity/grid, stale scalp revisions and per-view metric regressions.
+
+### Removed / breaking changes
+- None for v3.0 compiler or handoff contract. New anatomy spec and optional dependency pins are separate.
+
+### Known limitations
+- Selected prototype is an original symmetric authored study, not reconstruction of a real reference or certified production anatomy. Eye recesses, fingers and foot envelopes are coarse; no independent anatomical approval, eyelid/eyeball rig, individual toes, full hairline, general UV/retopology, bake/PBR, deformation, real hair assembly/collision, engine performance, independent Agent, or verified provider free entitlement. Prior/current camera comparison uses a related synthetic A-pose brief, not a matched real image reference. New overview illustration and live CI/Archify rendering pending.
+
 ## 3.0.0 — 2026-11-30 — Alpha (candidate)
 
 ### Added
