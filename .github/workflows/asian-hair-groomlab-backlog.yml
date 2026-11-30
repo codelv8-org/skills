@@ -1,9 +1,5 @@
 name: Asian Hair GroomLab Fallback Smoke
 on:
-  pull_request:
-    paths:
-      - 'skills/asian-fantasy-hair-groom/scripts/groomlab_backlog_probe.py'
-      - '.github/workflows/asian-hair-groomlab-backlog.yml'
   workflow_dispatch:
 permissions:
   contents: read

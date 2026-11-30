@@ -87,15 +87,15 @@
     },
     {
       "id": "draft-catalog",
-      "state": "PENDING_QA",
-      "scope": "Prepared draft schema, source workflow and actual showcase; native Archify and source validation must be checked.",
-      "evidence": "catalog/workflow.draft.json"
+      "state": "PASS_SCOPED",
+      "scope": "Native Archify 3.3.0 validate/deliver/check/browser-check PASS, 11 source references verified at 86aa3b7; 331 tracked skill files and showcase links checked. Draft only, public catalog unchanged.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402977224"
     },
     {
       "id": "groomlab",
-      "state": "PENDING_QA",
-      "scope": "Unmodified pinned 0.52.1 Linux build failed (missing <stdexcept> in clone.cpp); single include-only compatibility patch being verified, no capability PASS yet.",
-      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402153340"
+      "state": "BLOCKED_UNVERIFIED_RUNTIME",
+      "scope": "Unmodified pinned 0.52.1 build failed on missing <stdexcept> in clone.cpp. Include-only patched hosted run 46402977324 had not completed at this audit; no CLI/MCP capability asserted.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402977324"
     },
     {
       "id": "real-reference",
