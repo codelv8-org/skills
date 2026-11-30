@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.2 Alpha / Unreleased replay recovery — roadmap frozen",
+    "subtitle": "v3.4.2 Alpha / Optional anatomical template — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "05e99ddbda74439f213c598eb13cd43a37d10d27",
+      "revision": "7145743c772b59d4b9e7e9bbac864c63bea3b5fb",
       "provider": "github"
     },
     "legend": {
@@ -97,8 +97,8 @@
       "col": 2,
       "type": "backend",
       "label": "G2–G4 · Body & scalp",
-      "sublabel": "Revisioned scalp / ROI review",
-      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.",
+      "sublabel": "Revisioned scalp / template",
+      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion",
       "width": 168,
       "sources": [
         {
@@ -397,11 +397,12 @@
       "title": "Workflow notes",
       "items": [
         "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
-        "Exact v3.4.2 CI PASS on 40f56208; experimental PR #15 full-body rerun failed stale repair source. Do not waive source hash validation.",
+        "v3.4.2 replay recovery four CI suites PASS on 58b0331, including coverage and exact Khronos/software WebGL. Keep strict source validation.",
         "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
         "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
-        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate.",
-        "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full v3.4.2 replay CI pending."
+        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. Historical stale repair source recovered and full CI passed.",
+        "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full replay CI passed at 58b0331.",
+        "Unreleased optional pinned CC0 anatomical template head: 239 local tests; 17,246 skin quads, 38,972 total triangles, L1/L2 P95 0.128 mm; same-reference proximity only. Preserve master; new reference CI and character-specific visual review required."
       ]
     }
   ]

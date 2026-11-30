@@ -110,7 +110,11 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.4.2 Alpha, maintenance partial) — Same v3.4.1 body and scalp, 165 tests, actual synthetic coverage 70.72→93.78%, all four views >=90%, all three LODs sampled (3,659,240 samples, zero >1 mm). Previous CI including Khronos/software WebGL passed; exact new candidate pending. Production gates OPEN; roadmap frozen. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual evidence](assets/examples/fantasy-character/coverage-v342/index.html).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.4.2 Alpha, maintenance partial) — Same v3.4.1 body and scalp, 165 tests, actual synthetic coverage 70.72→93.78%, all four views >=90%, all three LODs sampled (3,659,240 samples, zero >1 mm). Exact v3.4.2 replay CI 4/4 PASS at 58b0331, including Khronos/software WebGL. Production gates OPEN; roadmap frozen. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual evidence](assets/examples/fantasy-character/coverage-v342/index.html).
+
+### Unreleased anatomical-template head
+
+[Actual head template showcase](assets/examples/fantasy-character/anatomical-template/index.html) — Optional licensed CC0 data route, 239 local tests, 17,246 skin quads, 38,972 total triangles and same-style L1/L2 P95 0.128 mm. No approved likeness, body/scalp replacement or roadmap promotion. New exact benchmark CI pending.
 
 ### v2 native compiler fixture — COMPILED_ONLY
 
