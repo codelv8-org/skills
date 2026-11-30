@@ -110,7 +110,7 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.1.0 Alpha) — Free-only hosted continuous Xianxia/Donghua body prototype, bounded fixed-camera ROI feedback, MeshIR v1 → HairIR 0.3.0. 74/74 unit tests, 132,850 triangles in one connected body, 13/13 companion root probes. Synthetic prototype only; independent Agent and production benchmarks pending. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/anatomy-v31/index.html).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.2.0 Alpha) — Free-only hosted protected body surface, sampled PBR and exact GLB pose QA. 132,850 → 35,586 triangles, 98/98 tests, 13/13 companion probes, unchanged scalp SHA; independent Agent and production certification pending. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/surface-v32/index.html).
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

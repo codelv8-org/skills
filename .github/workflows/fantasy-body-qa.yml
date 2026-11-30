@@ -15,7 +15,7 @@ permissions:
 jobs:
   validate-and-package:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     env:
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -33,7 +33,7 @@ jobs:
           git archive --format=zip --prefix=aaa-fantasy-character-studio/ HEAD:skills/aaa-fantasy-character-studio > "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
           python -m zipfile -t "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
       - name: Install pinned free CPU test dependencies
-        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-anatomy.txt
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-surface.txt
       - name: Run body-specific regression suite
         working-directory: skills/aaa-fantasy-character-studio
         run: |
@@ -56,10 +56,18 @@ jobs:
           D="$RUNNER_TEMP/fantasy-body-delivery/v31-repair"
           python ../asian-fantasy-hair-groom/scripts/hair_ir.py verify-bindings "$D/binding-probe.hairir.json" "$D/scalp/scalp.json" --output "$D/companion-root-check.json"
           python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="PASS"' "$D/companion-root-check.json"
+      - name: Reproduce protected surface and compare exact GLB deformation
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/surface_pipeline.py "$D/v31-repair" "$D/v32-graph" --weight-method graph
+          python scripts/surface_pipeline.py "$D/v31-repair" "$D/v32-selected" --hair-skill ../asian-fantasy-hair-groom
+          python scripts/compare_deformation.py "$D/v32-graph" "$D/v32-selected" "$D/selection-v32.json"
+          python -c 'import json,sys; q=json.load(open(sys.argv[1])); r=json.load(open(sys.argv[2])); assert q["scalp_hash_unchanged"] and q["companion"]["status"]=="PASS" and r["decision"]=="ACCEPT_DIAGNOSTIC_TRIAL"' "$D/v32-selected/qa.json" "$D/selection-v32.json"
       - name: Upload exact skill and generated QA evidence
         uses: actions/upload-artifact@v7
         with:
-          name: fantasy-body-v31-skill-and-evidence
+          name: fantasy-body-v32-skill-and-evidence
           retention-days: 14
           if-no-files-found: error
           path: ${{ runner.temp }}/fantasy-body-delivery/

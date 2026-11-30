@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.1.0 Alpha / Continuous body + bounded feedback",
+    "subtitle": "v3.2.0 Alpha / Protected surface + deformation diagnostics",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "f6d19d610686fde3ea2912993600911f6a80df71",
+      "revision": "4ebe9c57041be8de60ea012af6b66bb43e61fd14",
       "provider": "github"
     },
     "legend": {
@@ -62,7 +62,7 @@
       "type": "security",
       "label": "Runtime · Free-only",
       "sublabel": "Capability + cost",
-      "explanation": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; optional NumPy/SciPy/scikit-image; ไม่มี paid API หรือ local generation โดยปริยาย",
+      "explanation": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; optional CPU libraries; ไม่ใช้ paid API หรือ local generation โดยปริยาย",
       "width": 168,
       "sources": [
         {
@@ -98,7 +98,7 @@
       "type": "backend",
       "label": "G2–G4 · Continuous body",
       "sublabel": "Implicit mesh / scalp",
-      "explanation": "สร้าง continuous skin prototype, ตรวจ closed oriented edges, Euler และ micro-edge repair; fixed-camera ROI feedback, preserve scalp handoff; ไม่สร้าง scalp hair",
+      "explanation": "สร้าง continuous prototype; fixed-camera ROI feedback; preserve immutable master/crown และ HairIR handoff; ไม่สร้าง scalp hair",
       "width": 168,
       "sources": [
         {
@@ -115,14 +115,14 @@
       "col": 3,
       "type": "backend",
       "label": "G5–G8 · Surface",
-      "sublabel": "Retopo / UV / PBR",
-      "explanation": "ตรวจ topology, UV, bake และ PBR จริง; ห้ามอ้างว่า prototype หรือ native compiler ทำขั้นที่ยังไม่มีหลักฐาน",
+      "sublabel": "Reduce / atlas / maps",
+      "explanation": "รักษา exact crown; ลด body triangles, ตรวจ sampled distance และ welded topology, float32 UV repair, sampled high normals/AO, explicit tangents; ไม่อ้าง quad retopo หรือ dense bake",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 34,
-          "end_line": 44,
+          "end_line": 45,
           "label": "SKILL.md"
         }
       ]
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Export",
-      "sublabel": "Rig / GLB / handoff",
-      "explanation": "ตรวจ head weights, exact GLB surface และ companion binding; full humanoid rig และ native DCC ต้องมีหลักฐานจริง",
+      "sublabel": "Rig / pose / handoff",
+      "explanation": "20-joint diagnostic rig; compare graph vs continuous weights ด้วย exact GLB poses, scalp residual/seam QA และ companion bindings; engine ยังต้องทดสอบ",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 46,
-          "end_line": 50,
+          "line": 47,
+          "end_line": 51,
           "label": "SKILL.md"
         }
       ]
@@ -152,13 +152,13 @@
       "type": "frontend",
       "label": "G11 · Evidence",
       "sublabel": "Body + QA ZIP",
-      "explanation": "ส่ง editable geometry, scalp handoff, actual renders, QA และ license/cost evidence; แยก prototype จาก production",
+      "explanation": "ส่ง editable master/runtime, exact GLB, scalp handoff, actual render, QA และ cost/license; แยก prototype จาก production",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 52,
-          "end_line": 53,
+          "line": 53,
+          "end_line": 54,
           "label": "SKILL.md"
         }
       ]
@@ -208,7 +208,7 @@
       "type": "security",
       "label": "Repair / rollback",
       "sublabel": "Bounded feedback",
-      "explanation": "ตรวจ actual clay, topology และ mask metrics; ปฏิเสธ per-view regression หรือ scalp revision เก่า; เก็บ baseline",
+      "explanation": "ตรวจ actual clay, topology, ROI metrics; ปฏิเสธ regression หรือ scalp revision เก่า; เก็บ master",
       "icon": "decision",
       "width": 168,
       "sources": [
@@ -225,16 +225,16 @@
       "lane": "exceptions",
       "col": 3,
       "type": "security",
-      "label": "Fix UV / bake",
-      "sublabel": "Checker / bake QA",
-      "explanation": "แก้ topology, UV, bake; ถ้าไม่มี capability ให้ NOT_TESTED",
+      "label": "Fix / reject candidate",
+      "sublabel": "Surface and pose QA",
+      "explanation": "แก้ reduction, UV overlap, bake หรือ weight regression; เก็บ baseline และรายงาน extreme faces; ไม่มี capability ให้ NOT_TESTED",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 34,
-          "end_line": 44,
+          "end_line": 48,
           "label": "SKILL.md"
         }
       ]
@@ -246,14 +246,14 @@
       "type": "security",
       "label": "Review required",
       "sublabel": "No AAA certification",
-      "explanation": "ถ้าหลักฐานไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
+      "explanation": "ถ้าหลักฐานไม่ครบ รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 52,
-          "end_line": 53,
+          "line": 53,
+          "end_line": 54,
           "label": "SKILL.md"
         }
       ]
@@ -362,10 +362,10 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "FREE_ONLY and STRICT_AGENT_CLOUD; optional CPU dependencies only in verified free runtime. Provider free entitlement unverified.",
-        "Continuous implicit prototype: one connected body, exact GLB and crown validation; no general self-intersection, anatomical acceptance or automatic real image reconstruction claim.",
-        "74/74 hosted tests; synthetic two-ROI mean IoU 0.9001→0.9758, adverse candidate rejected; 13/13 companion root probes. Face relief unscored.",
-        "Matched-camera related synthetic v3.0/v3.1 comparison is technical, not matched real-reference fidelity. Independent Agent, full hairline/groom, UV/PBR/rig/engine NOT_TESTED. Previous concept overview retained, refresh pending."
+        "FREE_ONLY and STRICT_AGENT_CLOUD; optional CPU libraries only in verified free runtime. Provider free entitlement unverified.",
+        "v3.2 protected surface diagnostic: exact crown/scalp hash, 73.21% triangle reduction, 0 float32 UV overlaps; sampled maps, not dense bake or artist unwrap.",
+        "98/98 hosted tests; 13/13 companion probes; 20 joints/4 authored test clips, 204→3 sum of per-clip worst extreme faces; 3 remaining require review.",
+        "Same v3.1 input and fixed camera technical comparison. Production anatomy, quad retopo, actual hair assembly, independent Agent, collision and engine NOT_TESTED. Previous concept overview retained pending refresh."
       ]
     }
   ]
