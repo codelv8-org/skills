@@ -5,10 +5,13 @@ Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a determini
 v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-derived MASK atlas/LOD integration, bounded guide repair and matched-camera scalp coverage. Default stays bald. Visual quality remains REVIEW_REQUIRED; see [actual evidence](examples/visual-v34/README.md) and [reproduction](references/visual-fidelity.md).
 
 ## Maintenance v3.4.2
-- [Coverage repair](references/coverage-maintenance.md) and [actual results](examples/coverage-v342/README.md): synthetic all-view scalp coverage 70.72% to 93.78%; 165 tests, three reassembled LODs and 39 sampled poses pass. Prior v3.4.1 CI verified Khronos and software Three.js. New exact candidate independent browser QA pending. Production visual and other open gates remain frozen.
+- [Coverage repair](references/coverage-maintenance.md) and [actual results](examples/coverage-v342/README.md): synthetic all-view scalp coverage 70.72% to 93.78%; 165 tests, three reassembled LODs and 39 sampled poses pass. Prior v3.4.1 CI verified Khronos and software Three.js. Exact v3.4.2 Khronos and Three.js software WebGL CI passed at `40f56208` (run 46412471083); independent Agent and target-device QA remain open. Production visual and other open gates remain frozen.
 
 ## Maintenance v3.4.1
 - See [closure evidence](examples/maintenance-v341/README.md) and [maintenance workflow](references/maintenance.md). Residual elbow area distortion and adaptive LOD2 sampled collision repaired; all three LODs assembled and sampled. Full production visual acceptance, independent Agent and target-device QA remain open. Roadmap advancement frozen.
+
+## Unreleased experiment — head ROI
+- [Diagnostic workflow](references/face-roi-maintenance.md) and [actual trial ledger](examples/face-roi-maintenance/README.md). Optional isolated synthetic head study; 10 local targeted tests and exact native GLB re-read topology pass. Visual acceptance remains REVIEW_REQUIRED; exact branch CI pending. Never replace the accepted body/scalp with this experiment.
 
 ## Install and activate
 Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. The v3.0 compiler/adapter requires Python 3.10+ standard library; v3.1 continuous surface backend uses optional NumPy/SciPy/scikit-image tested on Python 3.13.5 in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.
