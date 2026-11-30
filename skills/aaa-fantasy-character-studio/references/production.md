@@ -1,34 +1,18 @@
-# Modeling, surfaces and bake playbook
+# Body surface and bake playbook
 
-## Tool routing
-Use the agent-native route first: author actual vertices, edge-loop patches, garment panels, rig and UVs as MeshIR plus a geometry program; compile and inspect in the platform cloud. Use cloud DCC only in CLOUD_DCC mode or explicit authorization. Never require a local workstation, external 3D SaaS or learned 3D weights in STRICT_AGENT_CLOUD. Preserve editable IR and scripts (or .blend if supported). Inspect provenance and topology of any supplied asset. See agent-native.md and mesh-ir.md for capability boundaries.
+Use free verified native/hosted authoring, actual vertices and coherent patches; optional cloud DCC after capability and license checks. No mandatory local workstation, paid software or learned weights. Preserve source. Shape coherent body/head and full skull, eyes/eyelids, nose, lips, ears, neck, clavicles, fingers, feet and anatomy appropriate to Donghua or semi-realistic style. Use authorized credible base or real sculpt, not primitive assembly. Maintain stable seam/part IDs. Separate body, eyes, teeth, brows/lashes and optional outfit. Preserve hidden skin under future clothing/hair. Use reviewed cap extraction rather than invent hair or replace skull. See body-hair.md.
 
-## Anatomy and parts
-Collections: HEAD, BODY, EYES, HAIR, CLOTH, ARMOR, ORNAMENTS, HIGH, RUNTIME, RIG. Stable IDs per component and _high/_low pair names. Stage gray clay with broad studio light and flat material. Use licensed base mesh or real sculpt, not sphere-and-cylinder anatomy. Shape eyes as cornea/iris with correct placement, not painted-on eyes; preserve skull under hair. Maintain regional seam anchors. Add corrective shapes where necessary; don't erase hidden skin unless garment motion cannot expose it.
+For explicit outfit only, construct fitted patterns and separate layers with seams, thickness, pin anchors, large gravity folds, medium compression folds and fine normal-map weave. Preserve modular garments and rigid ornament sockets. Hair production belongs to companion skill. Test clearance under pose battery.
 
-## Garments, hair and armor
-Construct layers from patterns or fitted meshes with sew lines, pin anchors and plausible fold hierarchy: large gravity folds, medium compression folds, fine weave in normal. Separate rigid ornaments from deforming fabric. Reserve geometric embroidery/filigree for outline and near-camera relief; bake shallow motifs with clean UVs. Use beveled thickness and attachment sockets for jewelry. Hair groom master can be curves/strands; make cards for web or target-supported hair system for desktop. Use scalp cap and overlapping tapered cards with root-to-tip UVs and opacity; check transparency sorting, specular direction, anisotropy and aliasing. Avoid floating hair clumps and plates.
+Retopology: preserve high-poly, build facial eye/mouth loops, shoulders/elbows/hips/knees/wrists; keep quads where useful; freeze deterministic runtime triangulation for bake. Check normals, degenerates, intended/open edges, nonmanifold geometry, actual triangle counts and deformation. UV: unique bake islands for asymmetry, explicit intentional overlap; checker, island area/density, padding based on actual target/mip (8-16 px at 2K is provisional). Body UV and scalp attachment UV distinct. No automatic body UV certification from adapter.
 
-## Retopology and UV
-Preserve high-poly sculpt. Build joint loops for shoulders/elbows/hips/knees and facial loops for eyes/mouth; keep quads where useful, triangulate a runtime copy consistently before bake. Report actual triangles, materials, intentional boundaries, nonmanifold issues and degenerate faces. UV0: unique bake islands for asymmetric details, mirrored or tiled only if explicitly compatible. Start at 8-16 px padding for 2K and scale for mip chain; derive final padding from target. Measure density by island area and real surface size; checker should not stretch along sleeve or skirt. Use UDIM in source only when engine/runtime supports it or bake to separate texture sets.
+Baking: actual high/low projection, match object names, exact low triangulation, compatible tangent space (typically MikkTSpace), measured cage/rays and padding, isolate bake layers. Check skew, seams and normal orientation. BaseColor sRGB, Normal/AO/Roughness/Metallic linear; glTF ORM R/G/B. Check target DirectX/OpenGL normal-Y. Skin dielectric, region-specific pigmentation, roughness, subtle micro-normal and SSS where supported; eyes and lips separate as needed. No fake baked shadows or single generic noise. Inspect albedo, normal-only, neutral and rim light. PBR factors are not texture/bake certification.
 
-## Baking and look development
-Match high/low by object, freeze low triangulation, use compatible tangent space (typically MikkTSpace), explicit cages/ray distances, isolated bake sets and padding. Inspect normal/AO at seams and around thin metallic or overlapping panels. Generate BaseColor (sRGB); Normal, AO, Roughness, Metallic, Opacity and optional curvature/ID/thickness (linear data; emissive color generally sRGB). glTF ORM: R=occlusion, G=roughness, B=metallic. Use separate maps for engine routes that expect different packing; document DirectX/OpenGL normal-Y conversion and check with a test light. No baked studio shadows in albedo. Inspect normal-only, flat albedo and multi-light lookdev.
+| Profile | Starting whole-character LOD0 budget (not a body target or certification) | Texture sets |
+|---|---:|---|
+| CINEMATIC | scope dependent | 4K-8K if justified |
+| DESKTOP_HERO | 80k-150k | 2K-4K |
+| WEB_HERO | 30k-80k | 1K-2K |
+| WEB_NPC | 8k-20k | 512-1K |
 
-Skin: dielectric, region-specific pigmentation and roughness, subtle micro-normal/SSS if supported. Silk: directionally coherent weave and specular, smooth broad folds; brocade uses fine patterned relief. Gold/silver: metallic response on actual metal with varying roughness, oxide or paint regions dielectric. Jade/gems: thickness and controlled transmission/reflection, use engine-specific fallbacks. Hair: root-to-tip gradients and alpha cards, restrained shine. Do not use one noisy procedural shader for all materials. Bake unsupported node graphs to portable maps and retain editable material sources.
-
-## Planning budgets (starting points, not guarantees)
-| Profile | Triangles for LOD0 | Texture sets | Hair/cloth |
-|---|---:|---|---|
-| CINEMATIC | as needed, potentially millions | 4K-8K if justified | strands, simulation |
-| DESKTOP_HERO | 80k-150k | 2K-4K per set | engine groom or cards, cloth sim/bones |
-| WEB_HERO | 30k-80k | 1K-2K per set | cards, bones, limited materials |
-| WEB_NPC | 8k-20k | 512-1K | simplified hair and garments |
-Measure actual scene load, material draws, alpha overdraw, texture memory, skinned vertices and frame time on target. Choose LOD using projected silhouette and device tests; never decimate before fidelity passes. Use texture compression (e.g. KTX2/Basis where supported) and mesh compression only after validating decoder and appearance.
-
-## Primary references (consult installed-version docs)
-- Blender Studio realistic human research: https://studio.blender.org/training/realistic-human-research/
-- Blender Manual: https://docs.blender.org/manual/en/latest/
-- Adobe Painter baking: https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/how-to-bake-mesh-maps
-- glTF specification: https://github.com/KhronosGroup/glTF
-- Marvelous Designer: https://www.marvelousdesigner.com/
+Allocate a separate body/hair budget based on camera, intended device and actual results, not fixed claims. Measure triangles, draw calls, skinned vertices, texture memory and p50/p95 frame times. Optimize after shape approval. Compression requires decoder/appearance test. References: Blender Manual https://docs.blender.org/manual/en/latest/ ; Blender Studio human research https://studio.blender.org/training/realistic-human-research/ ; glTF specification https://github.com/KhronosGroup/glTF . Commercial products are research references only.

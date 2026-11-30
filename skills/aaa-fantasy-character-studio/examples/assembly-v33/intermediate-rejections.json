@@ -1,0 +1,358 @@
+{
+  "flowing-edge-rejected": {
+    "status": "REJECT_COLLISION",
+    "hairir_sha256": "d2403d59ef70027cb51e88806205538fbcd1939fe47f6994ff687f017763fc77",
+    "glb_sha256": "337c4e2e4c13bd022e274d37419db5f8045f2036a38f45bdf68de4d464fcb137",
+    "collision": {
+      "approximate_hit_regions": {
+        "head": 13
+      },
+      "limitations": "Rigid head-only hair, exact CPU LBS poses; signed distance to welded deformed body, all hair vertices, triangle centroids and unique edge midpoints. 1 mm threshold includes small root contact; no continuous triangle/time, hair-hair, self-intersection or dynamics certificate. Regional labels approximate.",
+      "max_root_error_m": 7.962792876871445e-08,
+      "max_sample_penetration_m": 0.0011152861097562803,
+      "penetrating_samples": 13,
+      "penetration_threshold_m": 0.001,
+      "poses": [
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "rest",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876848874e-08,
+          "max_sample_penetration_m": 0.00111528610975628,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "head_turn@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876818332e-08,
+          "max_sample_penetration_m": 0.0011152861097562803,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "head_turn@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876771229e-08,
+          "max_sample_penetration_m": 0.00111528610975628,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "head_turn@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "arm_flex@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "arm_flex@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "arm_flex@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "leg_step@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "leg_step@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011152861097562796,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "leg_step@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876784931e-08,
+          "max_sample_penetration_m": 0.00111528610975628,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "torso_turn@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876839087e-08,
+          "max_sample_penetration_m": 0.0011152861097562803,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "torso_turn@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 1
+          },
+          "max_root_or_tie_error_m": 7.962792876871445e-08,
+          "max_sample_penetration_m": 0.00111528610975628,
+          "penetrating_samples_over_1mm": 1,
+          "pose": "torso_turn@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        }
+      ],
+      "root_count": 128,
+      "root_tolerance_m": 1e-06,
+      "sampled_poses": 13,
+      "status": "FAIL_SAMPLED",
+      "total_samples": 660608
+    }
+  },
+  "flowing-root-rejected": {
+    "status": "REJECT_COLLISION",
+    "hairir_sha256": "f901af5a3c460086f679c8bc3b8474b02ea6645f78ff865652a135029c29aa91",
+    "glb_sha256": "e45df40d05f7ccc13da44f3fa3cfa4e0d4e22acc03b730b2893bf46cc3e7e020",
+    "collision": {
+      "approximate_hit_regions": {
+        "head": 130
+      },
+      "limitations": "Rigid head-only hair, exact CPU LBS poses; signed distance to welded deformed body, all hair vertices, triangle centroids and unique edge midpoints. 1 mm threshold includes small root contact; no continuous triangle/time, hair-hair, self-intersection or dynamics certificate. Regional labels approximate.",
+      "max_root_error_m": 7.962792876871445e-08,
+      "max_sample_penetration_m": 0.001103428196440885,
+      "penetrating_samples": 130,
+      "penetration_threshold_m": 0.001,
+      "poses": [
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "rest",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876848874e-08,
+          "max_sample_penetration_m": 0.0011034281964408727,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "head_turn@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876818332e-08,
+          "max_sample_penetration_m": 0.0011034281964408732,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "head_turn@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876771229e-08,
+          "max_sample_penetration_m": 0.001103428196440885,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "head_turn@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "arm_flex@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "arm_flex@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "arm_flex@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "leg_step@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "leg_step@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876835247e-08,
+          "max_sample_penetration_m": 0.0011034281964408747,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "leg_step@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876784931e-08,
+          "max_sample_penetration_m": 0.0011034281964408695,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "torso_turn@0.25",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876839087e-08,
+          "max_sample_penetration_m": 0.0011034281964408701,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "torso_turn@0.50",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        },
+        {
+          "approximate_regions": {
+            "head": 10
+          },
+          "max_root_or_tie_error_m": 7.962792876871445e-08,
+          "max_sample_penetration_m": 0.0011034281964408814,
+          "penetrating_samples_over_1mm": 10,
+          "pose": "torso_turn@0.75",
+          "samples": 50816,
+          "scalp_roots": 128,
+          "ties": 0
+        }
+      ],
+      "root_count": 128,
+      "root_tolerance_m": 1e-06,
+      "sampled_poses": 13,
+      "status": "FAIL_SAMPLED",
+      "total_samples": 660608
+    }
+  }
+}

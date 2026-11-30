@@ -1,0 +1,234 @@
+{
+  "additional_cost_usd": 0,
+  "companion": {
+    "collision": "NOT_TESTED",
+    "deformation": "NOT_TESTED",
+    "distances": [
+      {
+        "distance_m": 3.469446951953614e-18,
+        "guide_id": "probe-0"
+      },
+      {
+        "distance_m": 3.469446951953614e-18,
+        "guide_id": "probe-30"
+      },
+      {
+        "distance_m": 6.992893892674703e-18,
+        "guide_id": "probe-60"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-90"
+      },
+      {
+        "distance_m": 1.734723475976807e-18,
+        "guide_id": "probe-120"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-150"
+      },
+      {
+        "distance_m": 0.0,
+        "guide_id": "probe-180"
+      },
+      {
+        "distance_m": 3.179800655392251e-17,
+        "guide_id": "probe-210"
+      },
+      {
+        "distance_m": 3.1031676915590914e-17,
+        "guide_id": "probe-240"
+      },
+      {
+        "distance_m": 2.7755575615628914e-17,
+        "guide_id": "probe-270"
+      },
+      {
+        "distance_m": 1.734723475976807e-18,
+        "guide_id": "probe-300"
+      },
+      {
+        "distance_m": 0.0,
+        "guide_id": "probe-330"
+      }
+    ],
+    "one_mm_shift_rejected": true,
+    "schema_sha256": "cd6bb8926868e65c362e47d15b06ffa89c5c549b9bfbf28d2d59b1535d751f7e",
+    "scope": "rest-pose scalp barycentric root distances only",
+    "status": "PASS",
+    "tolerance_m": 0.0005,
+    "unverified_guides": [],
+    "validator_sha256": "7d0a1d4ecc193033969df9ef0b275e1380b019500c7e6ec48489d875f14a1db6"
+  },
+  "compiler": {
+    "bytes": 209264,
+    "clips": [],
+    "embedded_images": 0,
+    "joints": 2,
+    "not_verified": [
+      "visual fidelity",
+      "general UV overlap",
+      "geometric self-intersection",
+      "normal/AO bake",
+      "deformation",
+      "full glTF validation",
+      "engine performance",
+      "independent review"
+    ],
+    "parts": [
+      {
+        "id": "head",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 880,
+        "vertices": 442
+      },
+      {
+        "id": "torso",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 960,
+        "vertices": 482
+      },
+      {
+        "id": "arm_L",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 720,
+        "vertices": 362
+      },
+      {
+        "id": "leg_L",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 880,
+        "vertices": 442
+      },
+      {
+        "id": "arm_R",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 720,
+        "vertices": 362
+      },
+      {
+        "id": "leg_R",
+        "indexed_boundary_edges": 0,
+        "skinned": true,
+        "source_quads": 0,
+        "triangles": 880,
+        "vertices": 442
+      }
+    ],
+    "sha256": "ad7d5610c4c13dd2b953ec22ed52228b7ec80e50a7a8fe1a89234a0b522d970c",
+    "skinned_parts": 6,
+    "status": "COMPILED_ONLY",
+    "triangles": 5040,
+    "vertices": 2532
+  },
+  "dependencies": "Python standard library; optional companion HairIR validator",
+  "duration_s": 2.394,
+  "export_surface": {
+    "animation_deformation": "NOT_TESTED",
+    "export_mesh_part_ids_match": true,
+    "full_gltf_validator": "NOT_TESTED",
+    "glb_sha256": "ad7d5610c4c13dd2b953ec22ed52228b7ec80e50a7a8fe1a89234a0b522d970c",
+    "max_surface_error_m": 5.7270934116629365e-08,
+    "rigid_head_weights": "PASS",
+    "scalp_sha256": "782980975bc55a9ae9169a4ba5bb06b6944f85d1b4075811bf22d72182efdbe3",
+    "scope": "native GLB exact bind-pose scalp surface only",
+    "status": "PASS",
+    "tolerance_m": 1e-06,
+    "triangle_topology_match": true
+  },
+  "external_paid_tool_calls": 0,
+  "general_body_uv": "NOT_TESTED",
+  "independent_agent": "NOT_TESTED",
+  "limitations": [
+    "Analytic mesh modules intersect at joints; diagnostic head lacks detailed ears, eyes, mouth, hands and feet.",
+    "Head only rigid attachment; no full deformation validation.",
+    "No PBR bake, full hairline, hair groom, Blender or FBX.",
+    "Cost refers to no additional billed tool/API used by this run; existing platform access not included."
+  ],
+  "matched_version_comparison": "NOT_TESTED",
+  "motion_collision": "NOT_TESTED",
+  "production_anatomy": "NOT_TESTED",
+  "provider_free_entitlement": "UNVERIFIED",
+  "python": "3.13.5",
+  "render": {
+    "center_m": [
+      0,
+      0.93,
+      0
+    ],
+    "pixels_per_meter": 230,
+    "resolution": 512
+  },
+  "runtime_assertion": "ChatGPT hosted development CPU",
+  "runtime_attested": false,
+  "scalp": {
+    "format": "triangulated_head_local_json",
+    "sha256": "782980975bc55a9ae9169a4ba5bb06b6944f85d1b4075811bf22d72182efdbe3",
+    "source": "scalp.json",
+    "triangle_count": 360
+  },
+  "scalp_qa": {
+    "anatomical_review": "NOT_TESTED",
+    "animated_attachment": "NOT_TESTED",
+    "attachment_uv_overlap_pairs": 0,
+    "boundary_edges": 40,
+    "collision": "NOT_TESTED",
+    "connected_components": 1,
+    "hair_swap": "NOT_TESTED",
+    "nonmanifold_edges": 0,
+    "outward_normals_review": "NOT_TESTED",
+    "production_quality": "NOT_TESTED",
+    "rigid_head_weights": "PASS",
+    "scalp_triangles": 360,
+    "scalp_vertices": 201,
+    "uv_candidate_comparisons": 3314
+  },
+  "scope": "synthetic body plus crown cap; not human anatomical or hair-quality benchmark",
+  "skill_version": "3.0.0-alpha",
+  "status": "DIAGNOSTIC_ONLY",
+  "views": {
+    "back": {
+      "covered_pixels": 28244,
+      "direction": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "front": {
+      "covered_pixels": 28244,
+      "direction": [
+        0,
+        0,
+        1
+      ]
+    },
+    "side": {
+      "covered_pixels": 14301,
+      "direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    "three_quarter": {
+      "covered_pixels": 26128,
+      "direction": [
+        1,
+        0.12,
+        1
+      ]
+    }
+  }
+}

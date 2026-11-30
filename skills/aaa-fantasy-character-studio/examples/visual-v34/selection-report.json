@@ -1,0 +1,210 @@
+{
+  "all_views_target_met": false,
+  "body_parity": {
+    "max_pose_error_m": 0.0,
+    "new_body_sha256": "d9a1d50df703acd653f1fc18d503ca9eacd32fc038b9a9e85b79ed1aadb39a0b",
+    "old_body_sha256": "3f6d5ceddf60aba6ce7fda70588cfe18d06a4a33bd4dea82f87399261472c949",
+    "pose_samples": 20,
+    "status": "PASS",
+    "triangles": 35586,
+    "welded_rest_exact": true,
+    "welded_vertices": 17795
+  },
+  "candidates": {
+    "dense": {
+      "glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+      "hair_triangles": 55552,
+      "max_penetration_m": 0.002618702031412558,
+      "max_root_error_m": 8.862108047796282e-08,
+      "penetrating_samples": 13,
+      "sample_count": 2556736,
+      "status": "REVIEW_REQUIRED",
+      "strand_count": 7168
+    },
+    "dense-fixed": {
+      "glb_sha256": "5d62f86f628c7e6ade4199961fc302b50948b83e1aab13d79c2abbd942827225",
+      "hair_triangles": 55552,
+      "max_penetration_m": 0.00062203051456756,
+      "max_root_error_m": 8.862108047796282e-08,
+      "penetrating_samples": 0,
+      "sample_count": 2556736,
+      "status": "DIAGNOSTIC_PASS",
+      "strand_count": 7168
+    },
+    "first": {
+      "glb_sha256": "7392c7bb1cf38d17cfbf4e2b5c09ec1897942ceca7b57c34b8bf9a0f6be0bf21",
+      "hair_triangles": 35712,
+      "max_penetration_m": 0.0028510839375716973,
+      "max_root_error_m": 8.857559169111015e-08,
+      "penetrating_samples": 975,
+      "sample_count": 1643616,
+      "status": "REVIEW_REQUIRED",
+      "strand_count": 3456
+    },
+    "refined": {
+      "glb_sha256": "986972296db791c8af3c4bae95d922df7131f34f6f3279aa6f671fd66bc34481",
+      "hair_triangles": 35712,
+      "max_penetration_m": 0.00023850880019008424,
+      "max_root_error_m": 8.843015392150433e-08,
+      "penetrating_samples": 0,
+      "sample_count": 1643616,
+      "status": "DIAGNOSTIC_PASS",
+      "strand_count": 3456
+    }
+  },
+  "coverage": {
+    "dense": {
+      "glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+      "mean_coverage": 0.7069962503046465,
+      "scope": "Visible authored scalp coverage by hair pixels with actual MASK discard; not a likeness or hair density certificate.",
+      "views": {
+        "back": {
+          "coverage": 0.8772254110322015,
+          "covered_pixels": 9017,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.46471600688468157,
+          "covered_pixels": 2160,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.8412348401323043,
+          "covered_pixels": 6104,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.644808743169399,
+          "covered_pixels": 3776,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "dense-fixed": {
+      "glb_sha256": "5d62f86f628c7e6ade4199961fc302b50948b83e1aab13d79c2abbd942827225",
+      "mean_coverage": 0.707245541631211,
+      "scope": "Visible authored scalp coverage by hair pixels with actual MASK discard; not a likeness or hair density certificate.",
+      "views": {
+        "back": {
+          "coverage": 0.8778091254013036,
+          "covered_pixels": 9023,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.46471600688468157,
+          "covered_pixels": 2160,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.8416482910694597,
+          "covered_pixels": 6107,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.644808743169399,
+          "covered_pixels": 3776,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "first": {
+      "glb_sha256": "7392c7bb1cf38d17cfbf4e2b5c09ec1897942ceca7b57c34b8bf9a0f6be0bf21",
+      "mean_coverage": 0.5304600107020327,
+      "scope": "Visible authored scalp coverage by hair pixels with actual MASK discard; not a likeness or hair density certificate.",
+      "views": {
+        "back": {
+          "coverage": 0.7871388267341181,
+          "covered_pixels": 8091,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.2921686746987952,
+          "covered_pixels": 1358,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.6263781697905182,
+          "covered_pixels": 4545,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.4161543715846995,
+          "covered_pixels": 2437,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "refined": {
+      "glb_sha256": "986972296db791c8af3c4bae95d922df7131f34f6f3279aa6f671fd66bc34481",
+      "mean_coverage": 0.4728071347289821,
+      "scope": "Visible authored scalp coverage by hair pixels with actual MASK discard; not a likeness or hair density certificate.",
+      "views": {
+        "back": {
+          "coverage": 0.7707948243992606,
+          "covered_pixels": 7923,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.18029259896729777,
+          "covered_pixels": 838,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.5989525909592062,
+          "covered_pixels": 4346,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.3411885245901639,
+          "covered_pixels": 1998,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "v33": {
+      "glb_sha256": "aae677c87e3062c1ef15c475e036d9a63f5778547dd82d266ccab12bafb60bb3",
+      "mean_coverage": 0.37146714378240375,
+      "scope": "Visible authored scalp coverage by hair pixels with actual MASK discard; not a likeness or hair density certificate.",
+      "views": {
+        "back": {
+          "coverage": 1.0,
+          "covered_pixels": 10279,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.24806368330464715,
+          "covered_pixels": 1153,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.023153252480705624,
+          "covered_pixels": 168,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.2146516393442623,
+          "covered_pixels": 1257,
+          "roi_pixels": 5856
+        }
+      }
+    }
+  },
+  "production_gap_closure": "PARTIAL",
+  "provisional_coverage_target_per_view": 0.9,
+  "selected": "dense-fixed",
+  "selection_basis": "Highest mean measured coverage among collision-passing trials, budgeted LOD0 <=60000 hair triangles. Not production acceptance; back regresses vs v3.3.",
+  "stale_v33_binding": {
+    "output_written": false,
+    "reason": "stale groom binding manifest; review and explicitly rebind",
+    "status": "PASS_REJECTED"
+  },
+  "status": "DIAGNOSTIC_PASS_VISUAL_REVIEW_REQUIRED",
+  "unclosed_gates": [
+    "independent reference-driven anatomy and hairline",
+    "artist quad topology/UV and dense bake",
+    "three residual arm-flex faces and facial/finger motion",
+    "hair dynamics and continuous/self/hair-hair collision",
+    "engine material/mip/LOD/performance",
+    "independent AI Agent and free-tier entitlement"
+  ]
+}

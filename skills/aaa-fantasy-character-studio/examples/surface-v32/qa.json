@@ -1,0 +1,722 @@
+{
+  "additional_paid_api_calls": 0,
+  "ao": {
+    "method": "bounded ray visibility on exact high geometry; vertex samples interpolated in UV, not full hemispherical AO",
+    "min_mean_max": [
+      0.0,
+      0.9897068464924605,
+      1.0
+    ],
+    "occluded_rays": 1099,
+    "origin_bias_m": 0.001,
+    "radius_m": 0.06,
+    "rays": 106770,
+    "rays_per_retained_vertex": 6
+  },
+  "atlas_padding_px": 4,
+  "atlas_resolution": 2048,
+  "bake": {
+    "basecolor": "original procedural sRGB skin tint, no photographs",
+    "coverage_fraction": 0.44658756256103516,
+    "maps": {
+      "basecolor_srgb": {
+        "bytes": 256928,
+        "resolution": 2048,
+        "sha256": "74411f07163e2d1a00d45d1a625462ead53bd4d8cc5175c7c7d43bab489c1044"
+      },
+      "coverage": {
+        "bytes": 118545,
+        "resolution": 2048,
+        "sha256": "f4632870a022dd3e7c8654e3b5ee6e4eefd9e488bf1c8751da94b9d7c986adef"
+      },
+      "normal_linear": {
+        "bytes": 1244866,
+        "resolution": 2048,
+        "sha256": "70bb7705f3d0adc2b438fa92d2622522909a4457cce9fed60a8397bd0cdb2d0c"
+      },
+      "orm_linear": {
+        "bytes": 232495,
+        "resolution": 2048,
+        "sha256": "d669e4adaa437dd410e7351b38473ffde23070c2dc229bb4a3307c38fcafa76d"
+      }
+    },
+    "normal_map": "explicit tangent basis, transferred high vertex normals; interpolated samples",
+    "orm": "R=sampled AO; G=authored roughness; B=0 metallic",
+    "padded_pixels": 3815075,
+    "pixel_centers_covered": 1873124,
+    "subpixel_chart_fallback_count": 63,
+    "subpixel_chart_ids": [
+      22,
+      56,
+      66,
+      69,
+      94,
+      110,
+      156,
+      171,
+      178,
+      191,
+      194,
+      234,
+      261,
+      272,
+      274,
+      302,
+      305,
+      306,
+      322,
+      325,
+      326,
+      343,
+      345,
+      353,
+      358,
+      363,
+      365,
+      370,
+      377,
+      378,
+      379,
+      380,
+      383,
+      384,
+      405,
+      432,
+      444,
+      450,
+      455,
+      456,
+      461,
+      506,
+      507,
+      573,
+      591,
+      601,
+      621,
+      622,
+      649,
+      659,
+      670,
+      675,
+      686,
+      690,
+      721,
+      726,
+      734,
+      735,
+      737,
+      750,
+      757,
+      759,
+      760
+    ],
+    "texture_bake_status": "DIAGNOSTIC_SAMPLED_ONLY",
+    "triangles_with_pixel_centers": 34608,
+    "triangles_without_pixel_centers": 978
+  },
+  "bind_error_m": 8.895400344159612e-08,
+  "companion": {
+    "collision": "NOT_TESTED",
+    "deformation": "NOT_TESTED",
+    "distances": [
+      {
+        "distance_m": 1.5515838457795457e-17,
+        "guide_id": "probe-0"
+      },
+      {
+        "distance_m": 2.8609792490763984e-17,
+        "guide_id": "probe-177"
+      },
+      {
+        "distance_m": 2.8662335771926895e-17,
+        "guide_id": "probe-354"
+      },
+      {
+        "distance_m": 2.7755575615628914e-17,
+        "guide_id": "probe-531"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-708"
+      },
+      {
+        "distance_m": 7.152448122690996e-18,
+        "guide_id": "probe-885"
+      },
+      {
+        "distance_m": 2.168404344971009e-19,
+        "guide_id": "probe-1062"
+      },
+      {
+        "distance_m": 0.0,
+        "guide_id": "probe-1239"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-1416"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-1593"
+      },
+      {
+        "distance_m": 0.0,
+        "guide_id": "probe-1770"
+      },
+      {
+        "distance_m": 6.938893903907228e-18,
+        "guide_id": "probe-1947"
+      },
+      {
+        "distance_m": 1.3878211317825933e-17,
+        "guide_id": "probe-2124"
+      }
+    ],
+    "scope": "rest-pose scalp barycentric root distances only",
+    "status": "PASS",
+    "tolerance_m": 0.0005,
+    "unverified_guides": []
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pillow": "12.3.0",
+    "scikit-image": "0.26.0",
+    "scipy": "1.17.0",
+    "vtk": "9.6.2"
+  },
+  "duration_s": 37.667,
+  "limitations": [
+    "No independent anatomy approval, facial/finger bones or deformation-aware quad retopology. Reduced triangle mesh only.",
+    "UV atlas is projected technical atlas with many charts; no artist-quality layout or full mip test.",
+    "High normal transfer and AO sampled at retained vertices, not dense ray bake; original procedural tint, no photographic skin.",
+    "Exact native GLB CPU linear blend skinning of authored discrete test clips; no collision, volume preservation, full glTF validator, independent Agent or game engine.",
+    "Crown only, no actual hair groom/assembly."
+  ],
+  "master_glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+  "master_source_sha256": "1702b7a079b31b89656eb3a9b8401812c8456dc5fd6d689543adabe367aa4444",
+  "normal_transfer": {
+    "max_correspondence_error_m": 0.0,
+    "method": "exact retained high-vertex area-weighted normals; interpolated per UV pixel, not dense cage ray bake",
+    "samples": 17795
+  },
+  "poses": {
+    "arm_flex": [
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.8479263651719104,
+          1.0,
+          1.1922284113577692
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9175825102312349,
+          1.0,
+          1.114491004551448
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 2.613990357331145,
+        "max_displacement_m": 0.256597321896065,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.6011993679915757,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.25
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.6868255817828147,
+          1.0,
+          1.3742760572908355
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.8395601285196475,
+          1.0,
+          1.228687939953359
+        ],
+        "extreme_area_faces": 3,
+        "max_area_ratio": 4.1515714222959454,
+        "max_displacement_m": 0.510457355704532,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.21034020601492281,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.5
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.8479263651719042,
+          1.0,
+          1.1922284113577697
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9175825102312402,
+          1.0,
+          1.1144910045514564
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 2.6139903573313292,
+        "max_displacement_m": 0.256597321896065,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.6011993679915612,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.75
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293708,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 1
+      }
+    ],
+    "head_turn": [
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9732923021227615,
+          1.0,
+          1.0212875771720324
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9362252820014234,
+          1.0,
+          1.102945912270997
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.4630867316545897,
+        "max_displacement_m": 0.03836086866901838,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.8212996917257521,
+        "scalp_max_animated_error_m": 7.992045326971989e-08,
+        "time_s": 0.25
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9284491595367348,
+          1.0,
+          1.0484115883203367
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9265549520496522,
+          1.0,
+          1.2462216388047773
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.9707080105685701,
+        "max_displacement_m": 0.07555616167839484,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.6550589844726279,
+        "scalp_max_animated_error_m": 7.992045326982844e-08,
+        "time_s": 0.5
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9732923021227615,
+          1.0,
+          1.0212875771720327
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9362252820014234,
+          1.0,
+          1.102945912270997
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.4630867316545901,
+        "max_displacement_m": 0.03836086866901841,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.8212996917257517,
+        "scalp_max_animated_error_m": 7.992045326971989e-08,
+        "time_s": 0.75
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.001685863584435,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 1
+      }
+    ],
+    "leg_step": [
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.8952923357926637,
+          1.0,
+          1.1740852984582528
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9382545604022016,
+          1.0,
+          1.1116755341553468
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 2.3720071928982014,
+        "max_displacement_m": 0.1387708292466826,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.41484933293341125,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.25
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.7996812998902147,
+          1.0,
+          1.3351897021645485
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.8878151161349533,
+          1.0,
+          1.236974955434529
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 3.6251868642035703,
+        "max_displacement_m": 0.276854238444036,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.25815323250333894,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.5
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.8952923357926634,
+          1.0,
+          1.1740852984582522
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9382545604022016,
+          1.0,
+          1.1116755341553524
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 2.3720071928981317,
+        "max_displacement_m": 0.13877082924668258,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.41484933293340115,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0.75
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 1
+      }
+    ],
+    "torso_turn": [
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293707,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.0016858635843606,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 0
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9684634281804458,
+          1.0,
+          1.0323652495104905
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9428170403267235,
+          1.0,
+          1.0666024010825048
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.378808315313074,
+        "max_displacement_m": 0.11482315090257993,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.2838053093012628,
+        "scalp_max_animated_error_m": 7.992045326973131e-08,
+        "time_s": 0.25
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9368765648076055,
+          1.0,
+          1.0652689405790072
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.8946235564020453,
+          1.0,
+          1.1401727821486474
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.754939545376085,
+        "max_displacement_m": 0.22838827550481391,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.2948412089544717,
+        "scalp_max_animated_error_m": 7.992045326971266e-08,
+        "time_s": 0.5
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9684634281804493,
+          1.0,
+          1.03236524951049
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9428170403267235,
+          1.0,
+          1.0666024010825053
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.378808315313076,
+        "max_displacement_m": 0.11482315090257988,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.28380530930126247,
+        "scalp_max_animated_error_m": 7.992045326976492e-08,
+        "time_s": 0.75
+      },
+      {
+        "area_ratio_p01_p50_p99": [
+          0.9999893403293708,
+          1.0,
+          1.0000109925479574
+        ],
+        "collapsed_faces": 0,
+        "edge_ratio_p01_p50_p99": [
+          0.9999949567806528,
+          1.0,
+          1.0000060039249723
+        ],
+        "extreme_area_faces": 0,
+        "max_area_ratio": 1.001685863584435,
+        "max_displacement_m": 8.895400344159612e-08,
+        "max_uv_seam_gap_m": 0.0,
+        "min_area_ratio": 0.9968582135957129,
+        "scalp_max_animated_error_m": 7.992045326978727e-08,
+        "time_s": 1
+      }
+    ]
+  },
+  "provider_free_entitlement": "UNVERIFIED",
+  "python": "3.13.5",
+  "reduction": {
+    "actual_total_reduction": 0.7321339856981558,
+    "body_target_reduction": 0.8,
+    "input_triangles": 132850,
+    "master_to_runtime": {
+      "max_sampled_m": 0.004388322532843087,
+      "method": "exact nearest triangle distance for deterministic sampled vertices and face centroids; not a Hausdorff bound",
+      "p95_m": 0.0007074403135723954,
+      "rms_m": 0.00034775154495538977,
+      "samples": 10000
+    },
+    "output_triangles": 35586,
+    "protected_triangles": 11272,
+    "runtime_to_master": {
+      "max_sampled_m": 0.003907897559097885,
+      "method": "exact nearest triangle distance for deterministic sampled vertices and face centroids; not a Hausdorff bound",
+      "p95_m": 0.0003842503330776818,
+      "rms_m": 0.0001808425553276202,
+      "samples": 10000
+    },
+    "welded_topology": {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "degenerate_faces": 0,
+      "depth_m": 0.282546403,
+      "duplicate_faces": 0,
+      "euler_characteristic": 2,
+      "height_m": 1.833,
+      "limits": "Edge manifold/connectivity/winding only; self intersection, vertex-link manifoldness, anatomy, deformation and UV not certified.",
+      "nonmanifold_edges": 0,
+      "signed_volume_m3": 0.06844816128061926,
+      "status": "PASS",
+      "triangles": 35586,
+      "unused_vertices": 0,
+      "vertices": 17795,
+      "width_m": 1.097665182,
+      "winding_imbalanced_edges": 0
+    }
+  },
+  "rig": {
+    "joints": 20,
+    "max_discarded_weight": 0.02082441834925486,
+    "max_influences": 4,
+    "max_weight_sum_error": 2.220446049250313e-16,
+    "method": "continuous smoothstep landmark zones, bounded four-influence blend; no individual finger/facial bones",
+    "rigid_head_vertices": 4572,
+    "scalp_rigid_vertices": 1117,
+    "vertices": 17795
+  },
+  "runtime_glb_sha256": "3f6d5ceddf60aba6ce7fda70588cfe18d06a4a33bd4dea82f87399261472c949",
+  "runtime_vertices": 23856,
+  "scalp_hash_unchanged": true,
+  "scalp_revision": 2,
+  "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+  "skill_version": "3.2.0-alpha",
+  "status": "PROTOTYPE",
+  "surface_check": {
+    "animation_deformation": "NOT_TESTED",
+    "export_mesh_part_ids_match": true,
+    "full_gltf_validator": "NOT_TESTED",
+    "glb_sha256": "3f6d5ceddf60aba6ce7fda70588cfe18d06a4a33bd4dea82f87399261472c949",
+    "max_surface_error_m": 5.954276086614855e-08,
+    "rigid_head_weights": "PASS",
+    "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+    "scope": "native GLB exact bind-pose scalp surface only",
+    "status": "PASS",
+    "tolerance_m": 1e-06,
+    "triangle_topology_match": true
+  },
+  "uv": {
+    "bad_pairs": [],
+    "candidate_checks": 423585,
+    "chart_count": 835,
+    "flipped_or_zero_uv_faces": 0,
+    "limitations": "Exact dyadic-integer positive-area SAT on packed float32 UV; chart projection atlas, not semantic artist unwrap.",
+    "overlap_pairs": 0,
+    "status": "PASS",
+    "texels_per_meter_percentiles": {
+      "p01": 818.9555037914555,
+      "p50": 1024.332926599951,
+      "p99": 1103.208430770232
+    },
+    "triangles": 35586,
+    "uv_triangle_area_fraction": 0.44609612842655416
+  },
+  "uv_repair_history": [
+    {
+      "charts": 776,
+      "density": 1111.6395175457,
+      "overlap_pairs": 67,
+      "pass": 0
+    },
+    {
+      "charts": 829,
+      "density": 1103.7466130256653,
+      "overlap_pairs": 10,
+      "pass": 1
+    },
+    {
+      "charts": 835,
+      "density": 1103.7466130256653,
+      "overlap_pairs": 0,
+      "pass": 2
+    }
+  ],
+  "uv_seam_groups": 4879,
+  "weight_method": "continuous",
+  "welded_vertices": 17795
+}

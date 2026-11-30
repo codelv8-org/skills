@@ -1,0 +1,76 @@
+{
+  "baseline_glb_sha256": "d9a1d50df703acd653f1fc18d503ca9eacd32fc038b9a9e85b79ed1aadb39a0b",
+  "candidate_glb_sha256": "990d6c1dc4b997f30ebc02d4fb8b550256828f6c5ff7ce9bf5794e0f1b1f03b1",
+  "changed_weight_rows": 1505,
+  "decision": "ACCEPT_DIAGNOSTIC_TRIAL",
+  "limitations": "Area-ratio metric only; no collision or production pose acceptance. Extreme faces remain review-required.",
+  "master_unchanged": true,
+  "per_clip": {
+    "arm_flex": {
+      "baseline": {
+        "max_area_ratio": 4.1515714222959454,
+        "min_area_ratio": 0.21034020601492281,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 3
+      },
+      "candidate": {
+        "max_area_ratio": 2.970775603155013,
+        "min_area_ratio": 0.3183934596355763,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "nonregression": true
+    },
+    "head_turn": {
+      "baseline": {
+        "max_area_ratio": 1.9707080105685701,
+        "min_area_ratio": 0.6550589844726279,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "candidate": {
+        "max_area_ratio": 1.9707080105685701,
+        "min_area_ratio": 0.6550589844726279,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "nonregression": true
+    },
+    "leg_step": {
+      "baseline": {
+        "max_area_ratio": 3.6251868642035703,
+        "min_area_ratio": 0.25815323250333894,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "candidate": {
+        "max_area_ratio": 3.6251868642035703,
+        "min_area_ratio": 0.25815323250333894,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "nonregression": true
+    },
+    "torso_turn": {
+      "baseline": {
+        "max_area_ratio": 1.754939545376085,
+        "min_area_ratio": 0.28380530930126247,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "candidate": {
+        "max_area_ratio": 1.754939545376085,
+        "min_area_ratio": 0.28380530930126247,
+        "worst_collapsed_faces": 0,
+        "worst_extreme_faces": 0
+      },
+      "nonregression": true
+    }
+  },
+  "same_rest_geometry_uv_tangent_material_maps_and_motion": true,
+  "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+  "sum_worst_extreme_faces": [
+    3,
+    0
+  ]
+}

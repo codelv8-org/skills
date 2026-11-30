@@ -1,0 +1,13 @@
+{
+  "animation_deformation": "NOT_TESTED",
+  "export_mesh_part_ids_match": true,
+  "full_gltf_validator": "NOT_TESTED",
+  "glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+  "max_surface_error_m": 5.954276086614855e-08,
+  "rigid_head_weights": "PASS",
+  "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+  "scope": "native GLB exact bind-pose scalp surface only",
+  "status": "PASS",
+  "tolerance_m": 1e-06,
+  "triangle_topology_match": true
+}

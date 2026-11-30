@@ -1,0 +1,14 @@
+{
+  "candidate_hairir_sha256": "15deceaa2aae0d57342aa397a611214c47e3211cbcf09f253464ad4935416260",
+  "changes": [
+    {
+      "guide_id": "wrap-004",
+      "max_displacement_m": 0.011909051912231183,
+      "root_unchanged": true,
+      "tip_unchanged": true
+    }
+  ],
+  "requires_recompile_and_collision_qa": true,
+  "source_hairir_sha256": "9385f2ba8e62d0f65acc97ccc48d7b9e3409895259b9b2e5dbccaef110b8d3ca",
+  "status": "CANDIDATE_ONLY"
+}

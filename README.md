@@ -110,7 +110,23 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v2.0.0 Beta) — Agent-native cloud-first generation of original Xianxia / Wuxia characters. STRICT_AGENT_CLOUD defaults to verified hosted Python execution without external 3D SaaS or local user generation. Includes MeshIR, a native GLB compiler, CPU bind-clay renderer, 12 retained evidence gates and 26 passing synthetic tests. No AAA-quality character certification. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.4.2 Alpha, maintenance partial) — Same v3.4.1 body and scalp, 165 tests, actual synthetic coverage 70.72→93.78%, all four views >=90%, all three LODs sampled (3,659,240 samples, zero >1 mm). Exact v3.4.2 replay CI 4/4 PASS at 58b0331, including Khronos/software WebGL. Production gates OPEN; roadmap frozen. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual evidence](assets/examples/fantasy-character/coverage-v342/index.html).
+
+### Unreleased anatomical-template head
+
+[Actual head template showcase](assets/examples/fantasy-character/anatomical-template/index.html) — Optional licensed CC0 data route, 239 local tests, 17,246 skin quads, 38,972 total triangles and same-style L1/L2 P95 0.128 mm. No approved likeness, body/scalp replacement or roadmap promotion. Exact anatomical-reference CI and Khronos validator passed at 6664785.
+
+### Unreleased ocular refinement
+
+[Actual ocular showcase](assets/examples/fantasy-character/ocular-refinement/index.html) — 261 local tests, retained quad connectivity, 80,130 anterior samples over ten eye/pose cases zero inside; painted iris and opaque corneal-shaped proxy. Exact isolated ocular CI passed at 0b2f9d1; no character-specific acceptance or integration.
+
+### Unreleased layered ocular diagnostic
+
+[Actual layered ocular showcase](assets/examples/fantasy-character/ocular-layers/index.html) — 289 local tests, 40,636 triangles, closed cornea and separate iris/pupil backing, 0.584 mm sampled internal gap, exact prior 80,130 samples. Required optical glTF extensions authored; exact Khronos/Three.js CI passed at b5b2700. No approved visual optics or master replacement.
+
+### Unreleased anchored eyelid-margin diagnostic
+
+[Actual eyelid margin showcase](assets/examples/fantasy-character/eyelid-margin/index.html) — 313 local tests, 43,708 total triangles, four surface-anchored overlays, 10,020 skin/50,100 margin-eye samples, exact old GLB data. New engine CI pending. No real tear film or master replacement.
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

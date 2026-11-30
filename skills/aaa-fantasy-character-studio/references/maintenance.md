@@ -1,0 +1,10 @@
+# v3.4.1 maintenance (no next milestone)
+
+Retain accepted v3.4 body and groom, prior revisions and rejected candidates. Use verified hosted CPU and pinned companion modules. Do not change the 1 mm collision threshold, 1 µm root threshold, area-ratio range [0.25, 4], or the provisional visual targets to manufacture a pass.
+
+- `python scripts/repair_elbow_weights.py MASTER NEW_BODY --hair-skill HAIR`: bundled synthetic A-pose family only. Rebalance existing upperarm/forearm weights within a bounded local elbow window. Reject any changed scalp, rest geometry, UV, maps, bind or clips, any new extreme face or seam gap. Verify exact exported GLB; preserve both bodies.
+- `python scripts/maintenance_lods.py V34_BODY V34_SELECTED_GROOM NEW_DIR --hair-skill HAIR`: reproduce the elbow repair and all three exact assembled LODs, including uniform LOD2 negative trials. Preserve existing uniform LOD0/1; choose adaptive LOD2 at 4,928 hair triangles (5,000 budget). Adaptive allocator hash pinned and variable knots validated; unchanged HairIR/strand master and actual swatches. This is discrete sampled collision only.
+- Run `python -m unittest discover -s scripts -p 'test_*.py' -v`; separate companion suite at its root `python -m unittest discover -s tests -v`. Do not change HairIR validator tolerances for flaky exact-zero floating-point assertions.
+- Reproduce proxy motion using companion `guide_physics.py` with `examples/maintenance-v341/motion-settings.json` and `motion-refined-settings.json`. Retain failed and passed results; pin roots, compare same duration and threshold. No anatomical collider, hair-hair, dense motion or continuous collision claim.
+- Validate actual target-engine load and frames independently (CI browser smoke if available); distinguish software headless renderer from real target device. Keep full Khronos validator status separate. Do not relabel GitHub Actions as independent Agent.
+- Use `examples/maintenance-v341/maintenance-summary.json` and the closure ledger; visual acceptance stays REVIEW_REQUIRED. No roadmap advance until the previously open release-critical gates are actually closed or scope is explicitly revised.

@@ -1,0 +1,16 @@
+{
+  "basis": "Synthetic visual repair trial: broader waist, reduced anterior chest and face relief; no calibrated real reference.",
+  "character_id": "original-donghua-body-study",
+  "parameters": {
+    "chest_relief": 0.74,
+    "face_relief": 0.77,
+    "head_scale": 1.0,
+    "height_m": 1.833,
+    "hip_scale": 1.0,
+    "shoulder_scale": 1.0,
+    "waist_scale": 1.12
+  },
+  "scalp_revision": 2,
+  "schema_version": "1.0.0",
+  "step_m": 0.0061
+}

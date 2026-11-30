@@ -1,0 +1,144 @@
+{
+  "baseline": {
+    "candidate": "v31-baseline",
+    "glb_sha256": "c5ae7ac8c0b5b81e9dfb4657de4f511adc4581d54cec2027dafb785ee6f0fbe4",
+    "mean_iou": 0.9001314495998922,
+    "scalp": "PASS",
+    "scalp_revision": 1,
+    "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+    "scores": {
+      "front": {
+        "iou": 0.897307451471509,
+        "normalized_contour_error": 0.012632767968922843,
+        "render_pixels": 2866,
+        "symmetric_contour_error_px": 1.3108893730448543,
+        "target_pixels": 3194
+      },
+      "side": {
+        "iou": 0.9029554477282753,
+        "normalized_contour_error": 0.011990368742172547,
+        "render_pixels": 2267,
+        "symmetric_contour_error_px": 1.201193201639654,
+        "target_pixels": 2047
+      }
+    },
+    "spec": {
+      "basis": "Authored symmetric adult Xianxia A-pose proportions; no calibrated image reference. Synthetic anatomical blockout.",
+      "character_id": "original-donghua-body-study",
+      "parameters": {
+        "chest_relief": 1.0,
+        "face_relief": 1.0,
+        "head_scale": 1.0,
+        "height_m": 1.833,
+        "hip_scale": 1.0,
+        "shoulder_scale": 1.0,
+        "waist_scale": 1.0
+      },
+      "scalp_revision": 1,
+      "schema_version": "1.0.0",
+      "step_m": 0.0061
+    },
+    "topology": "PASS"
+  },
+  "decision": "ACCEPT_TRIAL",
+  "failed_candidates": [],
+  "manifest_sha256": "5daa47fd33461d93b8aee1bc3b7a5f8ade4897cdab8dc5e8bbae566672459a36",
+  "reference_class": "SYNTHETIC_AUTHORED_TARGET",
+  "scope": "Fixed-camera ROI mask score only; no independent anatomical acceptance. All other regions and face relief require visual review.",
+  "selected": "v31-repair",
+  "selected_glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+  "trials": [
+    {
+      "candidate": "v31-repair",
+      "eligible": true,
+      "glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+      "mean_iou": 0.9757967319676775,
+      "reasons": [],
+      "scalp": "PASS",
+      "scalp_revision": 2,
+      "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+      "scores": {
+        "front": {
+          "iou": 0.9768315591734502,
+          "normalized_contour_error": 0.0028199225243968062,
+          "render_pixels": 3120,
+          "symmetric_contour_error_px": 0.2926204675915369,
+          "target_pixels": 3194
+        },
+        "side": {
+          "iou": 0.9747619047619047,
+          "normalized_contour_error": 0.0031490986196241826,
+          "render_pixels": 2100,
+          "symmetric_contour_error_px": 0.31547619047619047,
+          "target_pixels": 2047
+        }
+      },
+      "spec": {
+        "basis": "Synthetic visual repair trial: broader waist, reduced anterior chest and face relief; no calibrated real reference.",
+        "character_id": "original-donghua-body-study",
+        "parameters": {
+          "chest_relief": 0.74,
+          "face_relief": 0.77,
+          "head_scale": 1.0,
+          "height_m": 1.833,
+          "hip_scale": 1.0,
+          "shoulder_scale": 1.0,
+          "waist_scale": 1.12
+        },
+        "scalp_revision": 2,
+        "schema_version": "1.0.0",
+        "step_m": 0.0061
+      },
+      "topology": "PASS"
+    },
+    {
+      "candidate": "v31-adverse",
+      "eligible": false,
+      "glb_sha256": "7dcdeabdcb1005561b9b5e37bb8f419dccebee8c328a9b469b5bfe0a1ac83ac0",
+      "mean_iou": 0.8556761470675973,
+      "reasons": [
+        "insufficient mean IoU gain",
+        "IoU regression: front",
+        "contour regression: front",
+        "IoU regression: side",
+        "contour regression: side"
+      ],
+      "scalp": "PASS",
+      "scalp_revision": 2,
+      "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+      "scores": {
+        "front": {
+          "iou": 0.8328115216030056,
+          "normalized_contour_error": 0.020363277420694596,
+          "render_pixels": 2660,
+          "symmetric_contour_error_px": 2.1130764086557425,
+          "target_pixels": 3194
+        },
+        "side": {
+          "iou": 0.8785407725321889,
+          "normalized_contour_error": 0.015306604093901284,
+          "render_pixels": 2330,
+          "symmetric_contour_error_px": 1.5334131229105559,
+          "target_pixels": 2047
+        }
+      },
+      "spec": {
+        "basis": "Synthetic adverse trial: narrower waist, more anterior chest. Expected to fail approved ROI shape target; evaluate rather than assume.",
+        "character_id": "original-donghua-body-study",
+        "parameters": {
+          "chest_relief": 1.07,
+          "face_relief": 1.0,
+          "head_scale": 1.0,
+          "height_m": 1.833,
+          "hip_scale": 1.0,
+          "shoulder_scale": 1.0,
+          "waist_scale": 0.89
+        },
+        "scalp_revision": 2,
+        "schema_version": "1.0.0",
+        "step_m": 0.0061
+      },
+      "topology": "PASS"
+    }
+  ]
+}

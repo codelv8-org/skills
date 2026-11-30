@@ -1,0 +1,23 @@
+# v3.4.2 synthetic scalp coverage closure (PARTIAL production gate)
+
+## Scope and runtime
+Use only on the retained v3.4.1 synthetic body/scalp revision 3 and 224-guide fixture. The body is still default bald; explicit assembly delegates actual strand, projected atlas and LOD production to the pinned Asian Fantasy Hair Groom v0.6.0 modules. No new HairIR or MeshIR schema. Keep all masters and old accepted/rejected candidates immutable. No paid API, no local user compute, no external model weights. Optional verified hosted CPU with `requirements-coverage.txt` (Numba and llvmlite added to existing pinned dependencies); no bundled third-party wheels. Free provider entitlement and legal review remain unverified.
+
+## Reproduce the bounded repair
+Start with `BODY` = v3.4.1 repaired body, `GROOM` = v3.4.1 adaptive groom (same HairIR as original uniform LOD0), `BASE` = v3.4.1 assembled uniform LOD0, and `HAIR` = exact compatible companion. Use fresh directories. `coverage_repair.py` runs actual companion compilers and exact GLB assembly, not placeholder cards. Retain every output and report, including rejected candidates. The ROI is visible authored scalp only, with locked 512px camera/scale and unchanged alpha cutoff 0.35. `fast_masked.py` is optional Numba implementation of the same CPU raster algorithm; compare labels with `render_masked.py` on actual input. Baseline and final labels matched exactly across all four views (final RGB also exact); no PBR or device rendering claim.
+
+```sh
+python scripts/coverage_repair.py "$BODY" "$GROOM" "$BASE" radius --hair-skill "$HAIR" --variant radius
+python scripts/coverage_repair.py "$BODY" "$GROOM" "$BASE" sweep --hair-skill "$HAIR" --variant sweep
+python scripts/coverage_repair.py "$BODY" "$GROOM" "$BASE" fixed --hair-skill "$HAIR" --variant fixed --rejected sweep
+python scripts/coverage_repair.py "$BODY" "$GROOM" "$BASE" refined --hair-skill "$HAIR" --variant fixed --rejected sweep --fixed-radius .00086
+python scripts/coverage_repair.py "$BODY" "$GROOM" "$BASE" central --hair-skill "$HAIR" --variant central --rejected refined --validate-lods
+```
+
+- Radius trial changes fiber radius/spread/tip clump within supported companion ranges. Sweep uses uncovered visible scalp centroid heuristic and farthest-point roots for the 112 short base guides, keeping 112 long guides. Not calibrated reference inference. Actual body surface rays author short scalp-following paths; fail on ray miss instead of inventing geometry.
+- Sweep fails collision. Trace exact rest samples back to their source cards, lift only failing short guides radially (max displacement <=14 mm, exact original root; tips may move in this new diagnostic layer). Add at most three posterior fills, within existing 60k/20k/5k hair triangle budgets. Refinement changes radius only. Central repair repositions only those three newly authored fills based on fixed pixel targets in measured missing back ROI; reject absent ROI/invalid surface ray/incorrect source. No claim of arbitrary head or hairstyle support.
+- Gate: verify exact trial GLB hash, matching ROI pixel counts, valid coverage counts and mean, all 13 sampled collision poses, zero samples deeper than 1 mm and root residual <=1 um. Require no view regression relative to original baseline, >=1 percentage-point mean gain, and >=90% coverage in each view for synthetic coverage PASS. Root-only runs cannot pass. All three LODs must be reassembled and sampled; use uniform LOD0/1 and actual companion adaptive LOD2. Preserve rejected outputs and explicit scope.
+- Re-test guide proxy with the existing refined motion settings and exact new HairIR/scalp. Proxy with no anatomical collider is not dense motion/continuous collision. Re-run Khronos and target engine on new exact output; previous v3.4.1 CI passes apply only to its exact GLBs.
+
+## Evidence and remaining gates
+Actual baseline mean 70.7246%; final 93.7850% (front 90.8348%, three-quarter 96.1236%, side 94.8456%, back 93.3359%). 227 guides, 7,264 actual fibers, 681 swatches, 2048-square MASK atlas. LOD0/1/2 = 56,296/17,252/4,994 hair triangles; 39 sampled poses, 3,659,240 samples, zero over threshold. LOD0 max penetration 0.9794 mm, close to limit. Exact geometry and texture QA plus 165 unit tests. Guide proxy: 227 roots pinned, 1.0177% segment stretch, no anatomical collider. See `examples/coverage-v342/` for measured reports and actual renders. Synthetic coverage passes but natural hairline/shape, face/hands/feet anatomy, artist topology/UV, dense PBR, facial/finger rig, dense dynamics, continuous/hair-hair collision, independent Agent, target-device performance and provider/legal gates remain open. Keep roadmap frozen; do not claim production or Stable.

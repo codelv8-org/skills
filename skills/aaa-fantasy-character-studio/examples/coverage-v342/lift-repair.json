@@ -1,0 +1,64 @@
+{
+  "added_guides": 3,
+  "changes": [
+    {
+      "guide_id": "base-003",
+      "max_displacement_m": 0.003925935523690941,
+      "penetration_m": 0.0014259355236909297,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-010",
+      "max_displacement_m": 0.0058574291883729925,
+      "penetration_m": 0.003357429188372983,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-049",
+      "max_displacement_m": 0.00606626272128768,
+      "penetration_m": 0.003566262721287671,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-055",
+      "max_displacement_m": 0.0049905276504780835,
+      "penetration_m": 0.00249052765047807,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-068",
+      "max_displacement_m": 0.008228563717482935,
+      "penetration_m": 0.005728563717482926,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-073",
+      "max_displacement_m": 0.004867898263829671,
+      "penetration_m": 0.0023678982638296576,
+      "root_exact": true
+    },
+    {
+      "guide_id": "base-081",
+      "max_displacement_m": 0.004504380111779051,
+      "penetration_m": 0.0020043801117790435,
+      "root_exact": true
+    }
+  ],
+  "scope": "synthetic posterior/short guide repair",
+  "source": {
+    "depth_by_guide_m": {
+      "base-003": 0.0014259355236909297,
+      "base-010": 0.003357429188372983,
+      "base-049": 0.003566262721287671,
+      "base-055": 0.00249052765047807,
+      "base-068": 0.005728563717482926,
+      "base-073": 0.0023678982638296576,
+      "base-081": 0.0020043801117790435
+    },
+    "glb_sha256": "a499cf18384a9d9ebd09f4d94f15f28d3905a3e87b3e90759645647907fcab13",
+    "hairir_sha256": "653aa0b4c605995d44012627998f28df66d9bd2feede61b85ebbfaa23e06feb6",
+    "max_penetration_m": 0.005728563717482926,
+    "penetrating_samples": 192,
+    "samples": 196672
+  }
+}

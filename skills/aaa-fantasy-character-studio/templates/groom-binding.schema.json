@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Explicit immutable groom-to-character binding manifest v1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "character_id", "scalp_revision", "scalp_sha256", "head_joint", "hairir_sha256"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "character_id": {"type": "string", "minLength": 1},
+    "scalp_revision": {"type": "integer", "minimum": 1},
+    "scalp_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "head_joint": {"type": "string", "minLength": 1},
+    "hairir_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

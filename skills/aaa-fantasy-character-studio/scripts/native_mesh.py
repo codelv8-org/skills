@@ -34,12 +34,12 @@ def mesh_part(part):
     kind=part.get('kind','mesh')
     if kind=='mesh':
         pos=[vec(x,3) for x in part['positions']]; faces=part['faces']; uv=[vec(x,2) for x in part['uv']]
-        weights=part.get('weights'); seams=part.get('smooth_seams',[])
+        weights=part.get('weights'); seams=part.get('smooth_seams',[]); groups=part.get('smooth_seam_groups',[])
     elif kind=='loft':
         rings=part['rings']; require(len(rings)>=2,'need 2+ rings')
         n=len(rings[0]); require(n>=3 and (n+1)*len(rings)<=MAX_VERTICES,'invalid loft size')
         require(all(len(r)==n for r in rings),'unequal rings')
-        pos=[]; uv=[]; faces=[]; seams=[]
+        pos=[]; uv=[]; faces=[]; seams=[]; groups=[]
         ring_weights=part.get('ring_weights'); weights=[] if ring_weights is not None else None
         if weights is not None: require(len(ring_weights)==len(rings),'ring weight count')
         for j,r in enumerate(rings):
@@ -74,6 +74,12 @@ def mesh_part(part):
         require(len(pair)==2 and all(type(i) is int and 0<=i<len(pos) and i not in seen for i in pair) and pair[0]!=pair[1],'invalid or reused seam pair')
         a,b=pair; require(norm(sub(pos[a],pos[b]))<1e-7,'seam positions differ'); seen.update(pair)
         avg=add(nrm[a],nrm[b]); nrm[a]=nrm[b]=avg
+    for group in groups:
+        require(isinstance(group,list) and 2<=len(group)<=64 and len(set(group))==len(group) and all(type(i) is int and 0<=i<len(pos) and i not in seen for i in group),'invalid or reused smooth seam group')
+        require(all(norm(sub(pos[group[0]],pos[i]))<1e-7 for i in group),'seam group positions differ')
+        avg=tuple(sum(nrm[i][j] for i in group) for j in range(3))
+        for i in group:nrm[i]=avg
+        seen.update(group)
     if weights is not None: require(len(weights)==len(pos),'weight count mismatch')
     return {'positions':pos,'normals':[unit(x) for x in nrm],'uv':uv,'triangles':tris,'weights':weights,
             'quads':sum(len(f)==4 for f in faces),'indexed_boundary_edges':sum(v==1 for v in edges.values())}
@@ -144,6 +150,10 @@ def compile_ir(ir,base):
         require(part['material'] in material_ids,'unknown material')
         p=mesh_part(part); nv=len(p['positions']); nt=len(p['triangles']); totalv+=nv; totalt+=nt; require(totalv<=MAX_VERTICES and totalt<=MAX_TRIANGLES,'aggregate geometry budget exceeded')
         attr={'POSITION':g.accessor(p['positions'],'VEC3',target=34962,bounds=True),'NORMAL':g.accessor(p['normals'],'VEC3',target=34962),'TEXCOORD_0':g.accessor(p['uv'],'VEC2',target=34962)}
+        if 'tangents' in part:
+            tangents=[vec(x,4) for x in part['tangents']]; require(len(tangents)==nv,'tangent count mismatch')
+            require(all(abs(norm(t[:3])-1)<1e-5 and abs(dot(t[:3],n))<1e-5 and t[3] in (-1,1) for t,n in zip(tangents,p['normals'])),'invalid tangent basis')
+            attr['TANGENT']=g.accessor(tangents,'VEC4',target=34962)
         ws=p['weights']; joint_rows=[]; weight_rows=[]
         if ws is not None:
             require(bool(bones),'weights supplied without skeleton')

@@ -1,0 +1,137 @@
+name: Fantasy anatomical reference QA
+on:
+  pull_request:
+    paths:
+      - 'skills/aaa-fantasy-character-studio/**'
+      - '.github/workflows/fantasy-anatomical-reference-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Acquire pinned CC0 reference data only
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          mkdir -p "$D"
+          BASE=https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482
+          curl --fail --silent --show-error --location --max-time 60 "$BASE/makehuman/data/3dobjs/base.obj" -o "$D/base.obj"
+          curl --fail --silent --show-error --location --max-time 60 "$BASE/LICENSE.ASSETS.md" -o "$D/LICENSE.ASSETS.md"
+          test "$(git hash-object "$D/base.obj")" = d26635e9326e3cca30778fd7b9c00062b03cce09
+          grep -q 'explicitly released as CC0' "$D/base.obj"
+          grep -q 'Creative Commons CC0 1.0 Universal' "$D/LICENSE.ASSETS.md"
+          sha256sum "$D/base.obj" "$D/LICENSE.ASSETS.md" > "$D/source.sha256"
+          git archive --format=zip --prefix=aaa-fantasy-character-studio/ -o "$D/skill.zip" HEAD:skills/aaa-fantasy-character-studio
+          git rev-parse HEAD > "$D/commit.txt"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install pinned optional CPU geometry dependencies
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt
+      - name: Reproduce exact prior landmark diagnostic
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python scripts/face_roi.py "$D/prior-roi"
+          python scripts/landmark_refine.py fixture "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-landmarks.json"
+          python scripts/landmark_refine.py fit "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-landmarks.json" "$D/prior-fit"
+      - name: Test and build actual licensed template candidate
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_reference_head.py' -v 2>&1 | tee "$D/reference-tests.txt"
+          ! grep -q 'skipped=' "$D/reference-tests.txt"
+          SEL="$(python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="DIAGNOSTIC_PASS" and r["selected"] in ("full","reduced","half"); print(r["selected"])' "$D/prior-fit/report.json")"
+          python scripts/reference_head.py "$D/base.obj" "$D/LICENSE.ASSETS.md" "$D/prior-fit/$SEL/head.glb" "$D/prior-fit/report.json" "$D/output"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="TEMPLATE_DIAGNOSTIC_PASS" and r["selected"]=="stylized_l1" and r["selected_triangles"]==38972 and r["same_style_l1_to_l2_reduction"]["pass"] and r["selected_reference_distance"]["p95_mm"]<=5 and r["input_unchanged"] and not r["trials"]["adverse"]["eligible"] and r["production_visual"]=="REVIEW_REQUIRED"' "$D/output/report.json"
+          python -m pip freeze > "$D/dependencies.txt"
+      - name: Reproduce bounded ocular refinement on exact licensed template
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_ocular_refine.py' -v 2>&1 | tee "$D/ocular-tests.txt"
+          ! grep -q 'skipped=' "$D/ocular-tests.txt"
+          python scripts/ocular_refine.py "$D/output/stylized_l1/head.glb" "$D/output/stylized_l1/head.meshir.json" "$D/output/report.json" "$D/output/selected-quad-cage.obj" "$D/output/ocular"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="OCULAR_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="fit_a" and r["selected_triangles"]==38972 and r["selected_skin_quads"]==17246 and r["skin_deformation"]["protected_vertices"]==14390 and r["skin_deformation"]["protected_exact"] and r["baseline_unchanged"] and r["exact_total_samples"]==80130 and len(r["exact_pose_rows"])==10 and all(x["pass"] and x["inside_samples"]==0 and .10<=x["min_mm"]<=.80 and .90<=x["visible_ratio"]<=1.12 for x in r["exact_pose_rows"]) and all(not r["trials"][x]["eligible"] for x in ("oversized","too_shallow","near_contact","deep_gap"))' "$D/output/ocular/report.json"
+      - name: Reproduce exact layered ocular shell and internal clearance
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_ocular_layers.py' -v 2>&1 | tee "$D/layered-ocular-tests.txt"
+          ! grep -q 'skipped=' "$D/layered-ocular-tests.txt"
+          python scripts/ocular_layers.py "$D/output" "$D/output/ocular" "$D/output/layered"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="LAYERED_OCULAR_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="balanced_plane" and r["selected_triangles"]==40636 and r["skin_quads"]==17246 and r["skin_attributes_exact"] and r["baseline_unchanged"] and r["exact_pose_rows_equal_baseline"] and r["exact_total_samples"]==80130 and len(r["part_counts"])==9 and len(r["exact_pose_rows"])==10 and all(x["pass"] and x["inside_samples"]==0 for x in r["exact_pose_rows"]) and all(x["pass"] and x["exterior_exact"] and x["cornea_topology"]["status"]=="PASS" and x["opaque_backing_topology"]["status"]=="PASS" and x["iris_pupil_shell_min_mm"]>=.30 and x["outside_envelope_over_0p002mm"]==0 and x["backing_shell_inside_over_0p002mm"]==0 for x in r["exact_layer_gates"]) and all(not r["depth_trials"][k]["eligible"] for k in ("close_plane","intersecting_plane")) and all(x["pass"] for rows in r["optical_visibility_diagnostic"].values() for x in rows)' "$D/output/layered/report.json"
+      - name: Reproduce skin-anchored eyelid margin overlays and exact prior geometry
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_eyelid_margin.py' -v 2>&1 | tee "$D/eyelid-margin-tests.txt"
+          ! grep -q 'skipped=' "$D/eyelid-margin-tests.txt"
+          python scripts/eyelid_margin.py "$D/output/layered" "$D/output/ocular" "$D/output/margin"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="EYELID_MARGIN_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="balanced" and r["selected_triangles"]==43708 and r["added_triangles"]==3072 and r["added_vertices"]==1940 and r["skin_quads"]==17246 and r["prior_attributes_and_bin_exact"] and r["baseline_unchanged"] and r["prior_pose_samples_unchanged_by_geometry"]==80130 and r["sampled_margin_skin_points"]==10020 and r["sampled_margin_eye_pose_points"]==50100 and len(r["exact_rows"])==4 and all(x["pass"] and x["topology"]["pass"] and .015<=x["skin_min_mm"]<=x["skin_max_mm"]<=.20 and x["anchor_error_mm"]<=.001 and x["rest_occluded_pixels"]==0 and len(x["gaze"])==5 and all(y["inside"]==0 and y["min_mm"]>=.10 for y in x["gaze"]) for x in r["exact_rows"]) and all(not r["trials"][k]["eligible"] for k in ("buried","near","raised","wide")) and len(r["relative_layered_visibility"])==8 and all(x["pass"] for x in r["relative_layered_visibility"])' "$D/output/margin/report.json"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Khronos validator on exact new head GLBs
+        run: |
+          set -euo pipefail
+          npm install --no-save --package-lock=false --ignore-scripts gltf-validator@2.0.0-dev.3.10 playwright-core@1.56.1
+          node --input-type=module - "$RUNNER_TEMP/anatomical-reference/output" <<'JS'
+          import fs from 'node:fs/promises';
+          import path from 'node:path';
+          import {createHash} from 'node:crypto';
+          import {createRequire} from 'node:module';
+          const validator=createRequire(import.meta.url)('gltf-validator');
+          const root=process.argv[2];const records={};
+          for(const name of ['reference','stylized_l1','stylized_l2','ocular/fit_a','layered/selected','margin/selected']){
+            const f=path.join(root,name,'head.glb'),bytes=await fs.readFile(f);
+            const report=await validator.validateBytes(new Uint8Array(bytes),{uri:name+'/head.glb'});
+            records[name]={sha256:createHash('sha256').update(bytes).digest('hex'),report};
+          }
+          await fs.writeFile(path.join(root,'khronos.json'),JSON.stringify(records,null,2)+'\n');
+          if(Object.values(records).some(r=>r.report.issues.numErrors!==0))process.exit(1);
+          JS
+      - name: Exercise exact layered transmission materials in software Three.js
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          node skills/aaa-fantasy-character-studio/scripts/ocular_browser_smoke.mjs "$D/output/ocular/fit_a/head.glb" "$D/output/layered/selected/head.glb" "$D/output/layered/report.json" assets/examples/photoreal-head/vendor "$D/output/layered-engine"
+      - name: Exercise exact eyelid margin and hidden-overlay parity in software Three.js
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          node skills/aaa-fantasy-character-studio/scripts/eyelid_browser_smoke.mjs "$D/output/layered/selected/head.glb" "$D/output/margin/selected/head.glb" "$D/output/margin/report.json" assets/examples/photoreal-head/vendor "$D/output/margin-engine"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: fantasy-anatomical-reference
+          path: ${{ runner.temp }}/anatomical-reference
+          retention-days: 14
+          if-no-files-found: error

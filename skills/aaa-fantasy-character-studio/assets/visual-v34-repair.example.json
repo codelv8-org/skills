@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "source_hairir_sha256": "9385f2ba8e62d0f65acc97ccc48d7b9e3409895259b9b2e5dbccaef110b8d3ca",
+  "basis": "Exact LOD0 rest signed-distance sample at edge midpoint of card 113, guide wrap-004; 2.619 mm penetration near positive-X ear. Author local outward displacement, preserve endpoints.",
+  "changes": [
+    {
+      "guide_id": "wrap-004",
+      "offset_m": [
+        0.012,
+        0,
+        0
+      ],
+      "center": 0.28,
+      "halfwidth": 0.19
+    }
+  ]
+}

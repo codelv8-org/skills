@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PROXY_ONLY",
+  "scope": "guide sampled centerlines, PBD stretch constraints, rest-position force, analytic radial ellipsoid; no bending/twist physics, friction, self collision, anatomical or swept-segment collision",
+  "guide_count": 224,
+  "samples": 24,
+  "frames": 121,
+  "dt_s": 0.004166666666666667,
+  "pinned_points": 224,
+  "max_pin_error_m": 0.0,
+  "max_segment_relative_error": 0.03483352360935976,
+  "segment_error_limit": 0.12,
+  "max_unpinned_radial_penetration_ratio": null,
+  "collider": "NONE",
+  "max_displacement_m": 0.05354846599629723,
+  "dense_strands": "NOT_SIMULATED",
+  "engine_animation": "NOT_TESTED",
+  "elapsed_seconds": 6.817
+}

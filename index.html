@@ -4098,32 +4098,63 @@
     },
     {
       "id": "aaa-fantasy-character-studio",
-      "overviewImage": "assets/skill-overviews/aaa-fantasy-character-studio.svg",
+      "overviewImage": "assets/skill-overviews/aaa-fantasy-character-studio-v341-concept.webp",
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "2.0.0",
-      "status": "Beta",
+      "version": "3.4.2",
+      "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Agent-native Cloud Edition: MeshIR, native GLB compiler, rig/clip authoring, CPU clay preview และ 12 Quality Gates; ไม่ต้องใช้ Meshy/Tripo หรือ GPU เครื่องผู้ใช้ในการสร้าง",
-      "description": "สร้างและซ่อมตัวละครแฟนตาซี original แนวเซียนกระบี่ เทพสงคราม จอมยุทธ์จาก text/A-pose/mesh โดย STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น; Python 3.10+ standard library สำหรับ native GLB export และ CPU clay render. G0–G11 คงไว้ทั้งหมด. 26 synthetic tests ผ่าน; fixture ไม่ใช่ตัวละคร AAA. Codex, Claude Code, Antigravity compatible by design เมื่อมี hosted execution; independent Agent benchmark และ matched visual comparison NOT TESTED. ภาพ overview เดิมเป็น concept เท่านั้น.",
+      "summary": "v3.4.2 Alpha; prior layered CI 5/5 PASS. Unreleased anchored eyelid diagnostic, 313 local tests, 60,120 new finite samples; production gates open.",
+      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; exact v3.4.2 CI passed on 40f56208; PR #15 stale repair source recovered; all four CI suites PASS at 58b0331. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY. Unreleased head ROI landmark experiment; not a version upgrade or production acceptance. Numerical replay recovery implemented and locally validated: exact historical v3.4 selected GLB and all card/texture hashes, 218 tests, 39 maintenance LOD poses. Full v3.4.2 replay coverage and exact software engine CI passed on 58b0331. Unreleased authorized CC0 hm08 template route: 239/239 local tests, 17,246 skin quads, 38,972 total head triangles, 0.128 mm same-style L1/L2 P95 and 0.944 mm sampled anterior reference RMS. Optional pinned input only; not personal likeness, production acceptance or body/scalp replacement. Exact isolated anatomical reference CI passed at 6664785 (all three GLBs Khronos zero errors). Unreleased ocular route: preserved 17,246 skin quads, 38,972 total triangles, 14,390 protected vertices; bounded lid tilt, opaque corneal-shaped globe and painted iris/pupil, 261 local tests. Ten sampled eye/pose cases (80,130 samples), zero inside, sampled minimum gaps 0.305-0.401 mm. Exact prior ocular CI passed at 0b2f9d1; no physical optics or production approval. Unreleased layered eye: four distinct nodes per eye, closed cornea and opaque backing, exact old exterior and all skin attributes, 40,636 total triangles, 289 local tests. Sampled internal gap 0.584 mm, prior 80,130 samples identical. Required transmission/IOR/volume authored; exact layered Khronos/software Three.js CI passed at b5b2700; no physical optics or character acceptance. Unreleased eyelid-margin overlay: four skin-normal/barycentric anchored open strips, 43,708 total triangles; original GLB binary prefix and attributes/materials exact. 313 local tests, 10,020 skin and 50,100 margin/eye-pose samples; no sampled penetration, 0.029-0.194 mm skin gap, prior frontal iris/pupil counts unchanged. New margin engine CI pending. Not an anatomical tear film/contact, canthi, closure or production approval.",
       "tags": [
         "3D",
-        "AAA",
         "Fantasy",
         "Xianxia",
-        "Wuxia",
-        "Blender",
-        "PBR",
-        "Rigging",
-        "FBX",
-        "GLB",
-        "Cloud-native",
+        "Donghua",
+        "Body-only",
+        "Hair-ready",
+        "Free-only",
         "MeshIR",
-        "Agent-native",
+        "HairIR",
+        "GLB",
         "Python",
-        "No 3D SaaS"
+        "Cloud-native",
+        "Rigging",
+        "Scalp",
+        "No 3D SaaS",
+        "Continuous mesh",
+        "Anatomy",
+        "Implicit surface",
+        "Marching cubes",
+        "Visual feedback",
+        "Silhouette IoU",
+        "CPU",
+        "Surface reduction",
+        "UV atlas",
+        "Sampled PBR",
+        "Skin weights",
+        "Deformation QA",
+        "VTK",
+        "Cross-skill assembly",
+        "Hair swap",
+        "Animated root binding",
+        "Sampled collision",
+        "Companion card compiler",
+        "Scalp revision",
+        "Harmonic UV",
+        "Strand atlas",
+        "Alpha MASK",
+        "Hair LOD",
+        "Maintenance",
+        "Adaptive LOD",
+        "Elbow weight repair",
+        "Guide proxy",
+        "Coverage repair",
+        "Numba",
+        "Scalp ROI",
+        "Synthetic visual gate"
       ],
       "supportedAgents": [
         "antigravity",
@@ -4161,7 +4192,72 @@
         "Agent-native 3D",
         "ไม่ใช้ Meshy",
         "ไม่ใช้ Tripo",
-        "สร้างโมเดลบน Cloud"
+        "สร้างโมเดลบน Cloud",
+        "body-only",
+        "hair-ready",
+        "head-only",
+        "เทพเซียน",
+        "สร้างบอดี้",
+        "สร้างตัวละครไม่มีผม",
+        "Asian Fantasy Hair Groom",
+        "HairIR",
+        "scalp attachment",
+        "free-only",
+        "สร้าง body ต่อเนื่อง",
+        "anatomical body",
+        "continuous anatomical surface",
+        "ปรับสัดส่วน",
+        "silhouette feedback",
+        "closed mesh",
+        "body prototype",
+        "ลด polygon โดยรักษา scalp",
+        "UV atlas",
+        "retopology diagnostic",
+        "skin weight refinement",
+        "body deformation QA",
+        "v3.2 surface",
+        "ตรวจ rig GLB",
+        "ประกอบ body กับผม",
+        "สลับทรงผม",
+        "assemble-character",
+        "hair-swap",
+        "groom binding",
+        "stale scalp revision",
+        "sampled hair collision",
+        "v3.3 assembly",
+        "scalp expansion",
+        "hairline revision",
+        "strand atlas integration",
+        "alpha hair cards",
+        "matched scalp coverage",
+        "v3.4 visual fidelity",
+        "ปรับ scalp",
+        "ตรวจ hairline",
+        "แก้งานค้าง",
+        "repair elbow weights",
+        "adaptive LOD2",
+        "แก้ scalp coverage",
+        "short guide repair",
+        "posterior coverage",
+        "v3.4.2 maintenance",
+        "head ROI landmark repair",
+        "แก้รูปทรงใบหน้าด้วย landmark",
+        "groom replay recovery",
+        "stale repair source",
+        "แก้ floating-point HairIR",
+        "licensed anatomical template",
+        "CC0 head control cage",
+        "ปรับกายวิภาคใบหน้าจาก template",
+        "quad head cage",
+        "ocular refinement",
+        "eye lid clearance",
+        "ปรับรูปทรงตาและเปลือกตา 3D",
+        "layered ocular anatomy",
+        "cornea iris mesh",
+        "แยกชิ้นส่วนดวงตา 3D",
+        "eyelid margin overlay",
+        "anchored eyelid margin",
+        "ปรับแนวขอบเปลือกตา 3D"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -4275,9 +4371,1037 @@
           "name": "test_native.py",
           "type": "script",
           "path": "skills/aaa-fantasy-character-studio/scripts/test_native.py"
+        },
+        {
+          "name": "free-only.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/free-only.md"
+        },
+        {
+          "name": "body-hair.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/body-hair.md"
+        },
+        {
+          "name": "hair_ready.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/hair_ready.py"
+        },
+        {
+          "name": "verify_export.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/verify_export.py"
+        },
+        {
+          "name": "body_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/body_fixture.py"
+        },
+        {
+          "name": "test_hair_ready.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_hair_ready.py"
+        },
+        {
+          "name": "scalp-selection.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/scalp-selection.schema.json"
+        },
+        {
+          "name": "qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/qa.json"
+        },
+        {
+          "name": "export-surface-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/export-surface-check.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/README.md"
+        },
+        {
+          "name": "anatomical-body.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/anatomical-body.md"
+        },
+        {
+          "name": "anatomical_body.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/anatomical_body.py"
+        },
+        {
+          "name": "body_feedback.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/body_feedback.py"
+        },
+        {
+          "name": "anatomy_target.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/anatomy_target.py"
+        },
+        {
+          "name": "test_anatomical.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_anatomical.py"
+        },
+        {
+          "name": "requirements-anatomy.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-anatomy.txt"
+        },
+        {
+          "name": "anatomy-spec.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/anatomy-spec.schema.json"
+        },
+        {
+          "name": "anatomical-body.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-body.example.json"
+        },
+        {
+          "name": "anatomical-refined.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-refined.example.json"
+        },
+        {
+          "name": "anatomical-adverse.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-adverse.example.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/README.md"
+        },
+        {
+          "name": "qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/qa.json"
+        },
+        {
+          "name": "selection-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/selection-report.json"
+        },
+        {
+          "name": "version-comparison.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/version-comparison.json"
+        },
+        {
+          "name": "target-manifest.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/target-manifest.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/tests.txt"
+        },
+        {
+          "name": "export-surface-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/export-surface-check.json"
+        },
+        {
+          "name": "companion-root-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/companion-root-check.json"
+        },
+        {
+          "name": "negative-root-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/negative-root-check.json"
+        },
+        {
+          "name": "version-comparison.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/version-comparison.png"
+        },
+        {
+          "name": "refinement-comparison.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/refinement-comparison.png"
+        },
+        {
+          "name": "front.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/front.png"
+        },
+        {
+          "name": "three_quarter.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/three_quarter.png"
+        },
+        {
+          "name": "face_front.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/face_front.png"
+        },
+        {
+          "name": "surface-deformation.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/surface-deformation.md"
+        },
+        {
+          "name": "surface_atlas.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/surface_atlas.py"
+        },
+        {
+          "name": "body_rig.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/body_rig.py"
+        },
+        {
+          "name": "surface_bake.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/surface_bake.py"
+        },
+        {
+          "name": "surface_pipeline.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/surface_pipeline.py"
+        },
+        {
+          "name": "compare_deformation.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/compare_deformation.py"
+        },
+        {
+          "name": "test_surface.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_surface.py"
+        },
+        {
+          "name": "requirements-surface.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-surface.txt"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/README.md"
+        },
+        {
+          "name": "qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/qa.json"
+        },
+        {
+          "name": "graph-baseline-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/graph-baseline-qa.json"
+        },
+        {
+          "name": "rig-selection.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/rig-selection.json"
+        },
+        {
+          "name": "export-surface-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/export-surface-check.json"
+        },
+        {
+          "name": "companion-root-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/companion-root-check.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/tests.txt"
+        },
+        {
+          "name": "version-comparison.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/version-comparison.json"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/version-comparison.jpg"
+        },
+        {
+          "name": "rig-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/rig-comparison.jpg"
+        },
+        {
+          "name": "pose-sheet.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/pose-sheet.jpg"
+        },
+        {
+          "name": "map-sheet.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/surface-v32/map-sheet.jpg"
+        },
+        {
+          "name": "character-assembly.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/character-assembly.md"
+        },
+        {
+          "name": "assemble_character.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assemble_character.py"
+        },
+        {
+          "name": "assembly_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assembly_fixture.py"
+        },
+        {
+          "name": "assembly_benchmark.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/assembly_benchmark.py"
+        },
+        {
+          "name": "test_assembly.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_assembly.py"
+        },
+        {
+          "name": "groom-binding.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/groom-binding.schema.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/README.md"
+        },
+        {
+          "name": "animated-binding.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/animated-binding.jpg"
+        },
+        {
+          "name": "benchmark.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/benchmark.json"
+        },
+        {
+          "name": "collision-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/collision-comparison.jpg"
+        },
+        {
+          "name": "hair-swap.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/hair-swap.jpg"
+        },
+        {
+          "name": "intermediate-rejections.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/intermediate-rejections.json"
+        },
+        {
+          "name": "runtime-license.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/runtime-license.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/version-comparison.jpg"
+        },
+        {
+          "name": "visual-fidelity.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/visual-fidelity.md"
+        },
+        {
+          "name": "visual-v34-repair.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/visual-v34-repair.example.json"
+        },
+        {
+          "name": "scalp_refinement.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/scalp_refinement.py"
+        },
+        {
+          "name": "strand_assembly_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/strand_assembly_fixture.py"
+        },
+        {
+          "name": "textured_assembly.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/textured_assembly.py"
+        },
+        {
+          "name": "groom_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/groom_repair.py"
+        },
+        {
+          "name": "render_masked.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/render_masked.py"
+        },
+        {
+          "name": "visual_gap_qa.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/visual_gap_qa.py"
+        },
+        {
+          "name": "test_visual_v34.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_visual_v34.py"
+        },
+        {
+          "name": "requirements-visual.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-visual.txt"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/README.md"
+        },
+        {
+          "name": "atlas-sheet.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/atlas-sheet.jpg"
+        },
+        {
+          "name": "body-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/body-qa.json"
+        },
+        {
+          "name": "card-lod-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/card-lod-report.json"
+        },
+        {
+          "name": "repair-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/repair-comparison.jpg"
+        },
+        {
+          "name": "repair-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/repair-report.json"
+        },
+        {
+          "name": "runtime-license.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/runtime-license.json"
+        },
+        {
+          "name": "scalp-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/scalp-comparison.jpg"
+        },
+        {
+          "name": "scalp-refinement.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/scalp-refinement.json"
+        },
+        {
+          "name": "selected-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/selected-qa.json"
+        },
+        {
+          "name": "selection-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/selection-report.json"
+        },
+        {
+          "name": "strand-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/strand-report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/version-comparison.jpg"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/README.md"
+        },
+        {
+          "name": "adaptive-card-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/adaptive-card-report.json"
+        },
+        {
+          "name": "body-tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/body-tests.txt"
+        },
+        {
+          "name": "dependency-inventory.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/dependency-inventory.json"
+        },
+        {
+          "name": "elbow-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/elbow-comparison.jpg"
+        },
+        {
+          "name": "hair-tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/hair-tests.txt"
+        },
+        {
+          "name": "lod0-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod0-qa.json"
+        },
+        {
+          "name": "lod1-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod1-qa.json"
+        },
+        {
+          "name": "lod2-adaptive12-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-adaptive12-qa.json"
+        },
+        {
+          "name": "lod2-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-comparison.jpg"
+        },
+        {
+          "name": "lod2-uniform10-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-uniform10-qa.json"
+        },
+        {
+          "name": "lod2-uniform12-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-uniform12-qa.json"
+        },
+        {
+          "name": "maintenance-summary.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/maintenance-summary.json"
+        },
+        {
+          "name": "motion-initial.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-initial.json"
+        },
+        {
+          "name": "motion-refined-settings.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-refined-settings.json"
+        },
+        {
+          "name": "motion-refined.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-refined.json"
+        },
+        {
+          "name": "motion-settings.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-settings.json"
+        },
+        {
+          "name": "weight-repair-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/weight-repair-report.json"
+        },
+        {
+          "name": "maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/maintenance.md"
+        },
+        {
+          "name": "maintenance_lods.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/maintenance_lods.py"
+        },
+        {
+          "name": "repair_elbow_weights.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/repair_elbow_weights.py"
+        },
+        {
+          "name": "test_maintenance.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_maintenance.py"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/README.md"
+        },
+        {
+          "name": "card-lod-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/card-lod-report.json"
+        },
+        {
+          "name": "central-repair.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/central-repair.json"
+        },
+        {
+          "name": "coverage-summary.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/coverage-summary.json"
+        },
+        {
+          "name": "lift-repair.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lift-repair.json"
+        },
+        {
+          "name": "lod0-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lod0-qa.json"
+        },
+        {
+          "name": "lower-lod-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/lower-lod-qa.json"
+        },
+        {
+          "name": "proxy-motion.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/proxy-motion.json"
+        },
+        {
+          "name": "raster-parity.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/raster-parity.json"
+        },
+        {
+          "name": "repair-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/repair-comparison.jpg"
+        },
+        {
+          "name": "runtime.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/runtime.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/coverage-v342/version-comparison.jpg"
+        },
+        {
+          "name": "coverage-maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/coverage-maintenance.md"
+        },
+        {
+          "name": "coverage_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/coverage_repair.py"
+        },
+        {
+          "name": "fast_masked.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/fast_masked.py"
+        },
+        {
+          "name": "requirements-coverage.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt"
+        },
+        {
+          "name": "test_coverage_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_coverage_repair.py"
+        },
+        {
+          "name": "landmark_refine.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/landmark_refine.py"
+        },
+        {
+          "name": "test_landmark_refine.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_landmark_refine.py"
+        },
+        {
+          "name": "landmark-refinement.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/landmark-refinement.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/README.md"
+        },
+        {
+          "name": "manifest.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/manifest.json"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/comparison.jpg"
+        },
+        {
+          "name": "face_roi.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/face_roi.py"
+        },
+        {
+          "name": "test_face_roi.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_face_roi.py"
+        },
+        {
+          "name": "face-roi-maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/face-roi-maintenance.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/face-roi-maintenance/README.md"
+        },
+        {
+          "name": "groom_repro.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/groom_repro.py"
+        },
+        {
+          "name": "test_groom_repro.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_groom_repro.py"
+        },
+        {
+          "name": "groom-reproducibility.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/groom-reproducibility.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/comparison.jpg"
+        },
+        {
+          "name": "reference_head.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/reference_head.py"
+        },
+        {
+          "name": "reference_wireframe.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/reference_wireframe.py"
+        },
+        {
+          "name": "test_reference_head.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_reference_head.py"
+        },
+        {
+          "name": "anatomical-template.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/anatomical-template.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/comparison.jpg"
+        },
+        {
+          "name": "wireframe.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/wireframe.jpg"
+        },
+        {
+          "name": "UPSTREAM-LICENSE.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomical-template/UPSTREAM-LICENSE.md"
+        },
+        {
+          "name": "ocular_refine.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/ocular_refine.py"
+        },
+        {
+          "name": "test_ocular_refine.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_ocular_refine.py"
+        },
+        {
+          "name": "ocular-refinement.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/ocular-refinement.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/comparison.jpg"
+        },
+        {
+          "name": "eye-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/eye-comparison.jpg"
+        },
+        {
+          "name": "ocular_layers.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/ocular_layers.py"
+        },
+        {
+          "name": "test_ocular_layers.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_ocular_layers.py"
+        },
+        {
+          "name": "ocular_browser_smoke.mjs",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/ocular_browser_smoke.mjs"
+        },
+        {
+          "name": "ocular-layers.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/ocular-layers.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/comparison.jpg"
+        },
+        {
+          "name": "parts.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/parts.jpg"
+        },
+        {
+          "name": "section.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/section.png"
+        },
+        {
+          "name": "eyelid_margin.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/eyelid_margin.py"
+        },
+        {
+          "name": "test_eyelid_margin.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_eyelid_margin.py"
+        },
+        {
+          "name": "eyelid_browser_smoke.mjs",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/eyelid_browser_smoke.mjs"
+        },
+        {
+          "name": "eyelid-margin.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/eyelid-margin.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/comparison.jpg"
+        },
+        {
+          "name": "detail.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/detail.jpg"
+        },
+        {
+          "name": "prior-engine-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/prior-engine-report.json"
         }
       ],
       "examples": [
+        {
+          "title": "Unreleased — anchored eyelid margin",
+          "description": "Actual matched GLB comparison, magnified eye and false-color location evidence. 43,708 total triangles, 313 local tests; 10,020 skin and 50,100 margin/eye-pose samples, 0.029–0.194 mm skin gap; exact prior geometry/materials. No real tear meniscus, blink or independent Agent approval.",
+          "htmlPath": "assets/examples/fantasy-character/eyelid-margin/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/eyelid-margin/README.md"
+        },
+        {
+          "title": "Unreleased — layered ocular anatomy",
+          "description": "Actual exact GLB comparison, isolated sclera/iris/pupil/cornea and cross-section. 40,636 triangles, 289 local tests, 0.584 mm minimum sampled internal gap, 80,130 prior pose samples exact. No optical/production or independent Agent approval. Exact Khronos/Three.js CI passed at b5b2700.",
+          "htmlPath": "assets/examples/fantasy-character/ocular-layers/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/ocular-layers/README.md"
+        },
+        {
+          "title": "Unreleased — bounded ocular refinement",
+          "description": "Actual exact CI L1 baseline vs selected eye candidate: same 38,972 triangles, 80,130 anterior samples zero inside, 10 eye/pose cases, 261 local tests, opaque painted iris. No physical cornea, blink rig or independent Agent approval. Exact isolated ocular CI passed at 0b2f9d1.",
+          "htmlPath": "assets/examples/fantasy-character/ocular-refinement/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/README.md"
+        },
+        {
+          "title": "Unreleased — licensed anatomical template head",
+          "description": "Actual locked-camera GLB comparison, licensed CC0 hm08 template, protected deformation, selected 17,246 skin quads / 38,972 total triangles, 24,000 samples per comparison. Same-style L1/L2 P95 0.128 mm; 239 local tests. Not scan likeness, approved production or independent AI Agent.",
+          "htmlPath": "assets/examples/fantasy-character/anatomical-template/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/anatomical-template/README.md"
+        },
+        {
+          "title": "Unreleased — numerical groom replay recovery",
+          "description": "Actual failed-CI source repaired to byte-identical historical v3.4 GLB and all card/texture hashes. 218 tests, 39 selected maintenance poses, 3,610,880 collision samples, zero >1 mm. Full v3.4.2 replay CI pending; no anatomy or production promotion.",
+          "htmlPath": "assets/examples/fantasy-character/groom-replay/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/groom-replay/README.md"
+        },
+        {
+          "title": "Unreleased — exact-baseline multi-view landmark ROI",
+          "description": "Actual four-view GLB comparison, 16 authored synthetic landmarks, 22 targeted tests, 59,107 protected vertices, rejected raw/excessive candidates, no production approval or independent AI Agent.",
+          "htmlPath": "assets/examples/fantasy-character/landmark-roi/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/landmark-roi/README.md"
+        },
+        {
+          "title": "v3.4.2 Coverage Repair — actual all-view synthetic coverage and LOD regression",
+          "description": "Same body, scalp and four cameras. 70.72→93.78% mean; all views >=90%, exact raster parity. 165 tests; 39 sampled poses, 3,659,240 distance samples, zero >1 mm. 227-guide proxy only. Production visual review required; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/coverage-v342/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/coverage-v342/README.md"
+        },
+        {
+          "title": "v3.4.1 Maintenance — actual elbow and adaptive LOD QA",
+          "description": "Actual same-body/groom technical comparison. 153+159 tests, 20 body samples, 39 LOD poses, zero penetration samples >1 mm; proxy motion only. Production visual gates OPEN, roadmap frozen. Independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/maintenance-v341/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/README.md"
+        },
+        {
+          "title": "v3.4 Visual Fidelity — actual revisioned scalp, strand atlas, collision repair and coverage",
+          "description": "Chat-hosted CPU, same actual body, fixed cameras. 4,733 scalp faces, 7,168 fibers, 3 hair LODs, exact MASK GLB. 13 poses / 2,556,736 sampled distances / zero >1 mm. 143/143 tests; mean scalp coverage 37.15→70.72%, front insufficient and back regresses. Alpha PARTIAL, independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/visual-v34/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/visual-v34/README.md"
+        },
+        {
+          "title": "v3.3 Character Assembly — actual companion cards, hair swap and sampled collision QA",
+          "description": "Chat-hosted CPU; same v3.2 body and camera. Two actual compiled styles, exact A→B→A hash, 13 poses/style and 1,169,922 distance samples; zero >1 mm penetrations in selected candidates. 125/125 tests. Crown-only opaque ribbon diagnostic; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/assembly-v33/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/assembly-v33/README.md"
+        },
+        {
+          "title": "v3.2 Surface & Deformation — actual GLB reduction, sampled maps and skin QA",
+          "description": "Chat-hosted CPU; same v3.1 master/camera, 73.21% triangle reduction, exact scalp hash, 0 float32 UV overlaps, 20 joints/4 clips, 204→3 extreme faces and 98/98 tests. Real rendered technical comparison, not production fidelity. Independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/surface-v32/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/surface-v32/README.md"
+        },
+        {
+          "title": "v3.1 Continuous Body — actual geometry and bounded visual feedback",
+          "description": "Chat-hosted CPU: 132,850 triangles, 1 connected body, 2,127 scalp triangles, 13/13 root probes, 74 tests. Synthetic two-ROI mean IoU 0.9001→0.9758; adverse candidate rejected. Matched-camera v3.0/v3.1 technical comparison, not real-reference fidelity; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/anatomy-v31/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/README.md"
+        },
+        {
+          "title": "v3 Hair-Ready Body — actual synthetic integration diagnostic",
+          "description": "Chat-hosted CPU: 5,040 body triangles, 360 scalp triangles; 46 tests, 12 root probes PASS, 0 UV overlaps. Actual clay renders. Independent Agent, matched previous version and production anatomy/groom NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/hair-ready-v3/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/hair-ready/README.md"
+        },
         {
           "title": "v2 Native GLB Compiler — actual synthetic fixture",
           "description": "Chat-side cloud fixture: 18 triangles, 19 vertices, 2 joints, 1 clip; 26/26 tests and deterministic GLB SHA-256. Five real bind-clay renders, not AAA anatomy. Agent and matched v1/v2 benchmarks NOT TESTED.",
@@ -4292,70 +5416,76 @@
         }
       ],
       "highlights": [
-        "STRICT_AGENT_CLOUD default: no external 3D SaaS / no local generation; optional cloud DCC",
-        "MeshIR + native GLB compiler: explicit topology, UV, materials, skeleton, weights, clips",
-        "5-view CPU diagnostic renderer; stable camera and part-local edit contract",
-        "26/26 synthetic tests PASS; 12 quality gates retained; no AAA certification",
-        "Model targets Gemini 4 Hydrogen+, GPT-6 Sol+, Claude Opus 5.5+; actual model/runtime must be verified"
+        "FREE_ONLY / STRICT_AGENT_CLOUD; preserve exact v3.4.1 body, scalp revision 3, prior evidence and HairIR 0.3.0",
+        "Actual companion 227 guides, 7,264 fibers, 681 swatches; fixed MASK cutoff, mean synthetic scalp coverage 70.72→93.78%, all four views >=90%; exact raster parity",
+        "165/165 regression tests; all three new LODs assembled; 39 sampled poses, 3,659,240 distances, zero >1 mm; adaptive LOD2 4,994 triangles",
+        "Selected guide proxy revalidated, 227 pins, 1.02% stretch; no dense dynamics or anatomical collider",
+        "Full v3.4.2 replay and 4 CI suites PASS at 58b0331, including Khronos/software WebGL. Production visual/anatomy gates open; roadmap frozen.",
+        "Unreleased diagnostic: bounded landmark fit, protected ROI, exact GLB reread and near-collinear repair; real-reference anatomy remains unapproved.",
+        "Unreleased maintenance: synthetic-only numerical replay fingerprint and fresh exact-source collision repair; 218/218 tests, byte-identical recovered v3.4 GLB, 39 selected maintenance poses pass.",
+        "Unreleased optional CC0 head-template route: source/rights pins, quad control cage, bounded stylization, reference/reduction gates, actual exact GLB and quad evidence; 239/239 local tests, no likeness or production approval.",
+        "Unreleased ocular refinement: actual closed globe fit, bounded protected lid deformation, embedded procedural iris/pupil, exact quad/triangle parity and ten sampled gaze cases; 261 local tests, no physical optics or production approval.",
+        "Unreleased layered ocular diagnostic: exact Fit A exterior/skin, closed cornea, separate iris/pupil, internal clearance trials, required glTF optical extensions and actual section. 289/289 local tests; no physical optics/production approval.",
+        "Unreleased eyelid margin diagnostic: neutral aperture trace, barycentric skin-normal anchors, four tapered overlays, exact previous GLB data, 313/313 local tests, no sampled penetration or frontal eye occlusion; not a real tear meniscus or lid rig."
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "18dde57e4c0d3ed328c2577ad127dc111977ed24",
+        "revision": "cea0f78887a61152b021a7d82a3db6dbe2d38dff",
         "steps": [
           {
             "id": "capability",
-            "title": "Runtime · Preflight",
-            "subtitle": "Verified cloud only",
-            "description": "ตรวจ model และ platform-hosted runtime; STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น ไม่ใช้บริการ 3D ภายนอกหรือเครื่องผู้ใช้; CLOUD_DCC ต้อง opt-in",
+            "title": "Runtime · Free-only",
+            "subtitle": "Capability + cost",
+            "description": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; optional CPU libraries; ไม่ใช้ paid API หรือ local generation โดยปริยาย",
             "kind": "security",
-            "line": 11,
-            "endLine": 12
+            "line": 8,
+            "endLine": 14
           },
           {
             "id": "intake",
             "title": "G0–G1 · Design",
             "subtitle": "Reference / blockout",
-            "description": "ตรวจภาพ ทิศทาง สัดส่วน ลิขสิทธิ์ และล็อก silhouette กับกล้อง clay views",
+            "description": "ตรวจ pose, scale, reference และสิทธิ์; lock silhouette และกล้อง clay ก่อนสร้าง anatomy",
             "kind": "external",
-            "line": 17,
-            "endLine": 21
+            "line": 16,
+            "endLine": 20
           },
           {
             "id": "anatomy",
-            "title": "G2–G4 · Character",
-            "subtitle": "Anatomy / outfit",
-            "description": "สร้าง anatomy แบบ topology-aware จาก landmarks และ surface patches; ตรวจ clay ทีละส่วน ก่อนสร้างชุดผ้า ผม เกราะ และเครื่องประดับแยกชิ้น พร้อมตรวจความซ้อนทับและท่าทาง",
+            "title": "G2–G4 · Body & scalp",
+            "subtitle": "Scalp / anatomy / eyelid margin",
+            "description": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion; optional bounded ocular fit, sampled clearance/exposure and protected topology; no master promotion.; optional exact-exterior layered eye, internal clearance and required transmission export; no master promotion.; optional skin-anchored margin overlay, exact data preservation, sampled clearance and eye visibility; not physical tear film.",
             "kind": "backend",
-            "line": 23,
-            "endLine": 30
+            "line": 22,
+            "endLine": 34
           },
           {
             "id": "surface",
             "title": "G5–G8 · Surface",
-            "subtitle": "Retopo / UV / PBR",
-            "description": "ตรวจ topology, UV, normal/AO bake และ PBR จากผลจริง; native compiler ไม่ทำแทนขั้นที่ยังไม่ implement",
+            "subtitle": "Reduce / atlas / maps",
+            "description": "รักษา exact head; ลด body triangles, ตรวจ sampled distance/welded topology, float32 UV, sampled maps, tangent; ไม่อ้าง quad retopo หรือ dense bake",
             "kind": "backend",
-            "line": 32,
-            "endLine": 42
+            "line": 36,
+            "endLine": 47
           },
           {
             "id": "runtime",
-            "title": "G9–G10 · Runtime",
-            "subtitle": "Rig / MeshIR / GLB",
-            "description": "สร้าง skeleton และ weights ตรวจ deformation และส่งออก GLB/IR; BLEND/FBX เฉพาะ cloud backend ที่ตรวจสอบแล้ว",
+            "title": "G9–G10 · Rig & assembly",
+            "subtitle": "Weight / LOD / replay",
+            "description": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision; exact synthetic numerical replay gate and fresh candidate, recompile before acceptance",
             "kind": "messagebus",
-            "line": 44,
-            "endLine": 48
+            "line": 49,
+            "endLine": 61
           },
           {
             "id": "release",
-            "title": "G11 · Release",
-            "subtitle": "Exact candidate ZIP",
-            "description": "ตรวจ render ของ geometry จริง ทดสอบ exact candidate และ seal G0–G11 พร้อม independent review",
+            "title": "G11 · Evidence",
+            "subtitle": "Closure ledger / QA ZIP",
+            "description": "ส่ง editable master, exact GLB, actual renders, accepted/rejected evidence; synthetic coverage ไม่ใช่ production acceptance; roadmap frozen",
             "kind": "frontend",
-            "line": 50,
-            "endLine": 51
+            "line": 63,
+            "endLine": 66
           }
         ],
         "branches": [
@@ -4363,63 +5493,80 @@
             "from": "capability",
             "id": "plan-only",
             "title": "PLAN_ONLY / BLOCKED",
-            "subtitle": "No hosted execution",
-            "description": "หากไม่สามารถยืนยัน cloud execution ส่ง source และแผนเท่านั้น; ห้ามอ้างว่าได้โมเดล",
-            "condition": "Runtime unavailable",
+            "subtitle": "Runtime or cost",
+            "description": "ไม่มี free verified hosted runtime ให้หยุด ไม่อัปเกรดเป็น paid service",
+            "condition": "Free runtime unavailable",
             "returnTo": null,
             "line": 11,
-            "endLine": 12
+            "endLine": 11
           },
           {
             "from": "intake",
             "id": "ref-repair",
             "title": "Resolve reference",
-            "subtitle": "แก้ภาพขัดแย้ง",
-            "description": "แก้ความขัดแย้งหรือบันทึกการตีความ ก่อนเริ่ม production",
-            "condition": "Ref ขัดแย้ง",
+            "subtitle": "Fix ambiguity",
+            "description": "แก้ reference ที่ขัดแย้งหรือบันทึกข้อสมมติ",
+            "condition": "Reference conflict",
             "returnTo": "intake",
             "line": 17,
-            "endLine": 18
+            "endLine": 17
           },
           {
             "from": "anatomy",
             "id": "shape-repair",
-            "title": "Fix anatomy",
-            "subtitle": "Geometry first",
-            "description": "แก้ anatomy จาก clay views ด้วยกล้องเดิมก่อนใช้ material",
-            "condition": "Anatomy ไม่ผ่าน",
+            "title": "Repair / rollback",
+            "subtitle": "Scalp revision + feedback",
+            "description": "ตรวจ geometry, topology, scalp disk และ ROI; เก็บ baseline; increment revision และ reject stale bindings; ไม่อ้าง anatomical hairline",
+            "condition": "Anatomy / feedback failed",
             "returnTo": "anatomy",
             "line": 23,
-            "endLine": 24
+            "endLine": 34
           },
           {
             "from": "surface",
             "id": "surface-repair",
-            "title": "Fix UV / bake",
-            "subtitle": "Checker / bake QA",
-            "description": "แก้ UV และ bake artifacts ก่อนดำเนินการ PBR; ระบุ NOT RUN เมื่อไม่มีเครื่องมือ",
-            "condition": "UV/Bake ไม่ผ่าน",
+            "title": "Fix / reject candidate",
+            "subtitle": "Surface and pose QA",
+            "description": "แก้ reduction, UV overlap, bake หรือ weight regression; เก็บ baseline และรายงาน extreme faces; ไม่มี capability ให้ NOT_TESTED",
+            "condition": "Surface QA failed",
             "returnTo": "surface",
-            "line": 35,
-            "endLine": 42
+            "line": 36,
+            "endLine": 50
           },
           {
             "from": "release",
             "id": "review-required",
             "title": "Review required",
-            "subtitle": "No AAA certification",
-            "description": "ถ้าเครื่องมือ หลักฐาน engine หรือ independent review ไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED",
-            "condition": "QA ไม่ครบ",
+            "subtitle": "Roadmap frozen",
+            "description": "anatomy/natural groom/artist topology/dense bake/continuous motion/independent Agent/device ยังไม่ผ่าน; คง Alpha PARTIAL",
+            "condition": "QA incomplete",
             "returnTo": null,
-            "line": 50,
-            "endLine": 51
+            "line": 63,
+            "endLine": 66
+          },
+          {
+            "from": "runtime",
+            "id": "assembly-repair",
+            "title": "Reject / repair",
+            "subtitle": "Binding / coverage / LOD",
+            "description": "ปฏิเสธ stale hash, ROI regression หรือ collision; repair short guides และตรวจ all-view >=90% กับ exact GLB ทุก LOD",
+            "condition": "Binding / collision failed",
+            "returnTo": "runtime",
+            "line": 55,
+            "endLine": 61
           }
         ],
         "notes": [
-          "Agent-native STRICT_AGENT_CLOUD by default; cloud compute is required, but no external 3D generation SaaS or local user generation.",
-          "Native MeshIR compiler and 5-view bind-clay renderer; 26/26 synthetic tests PASS, not an AAA character benchmark.",
-          "CLOUD_DCC optional with explicit opt-in; PLAN_ONLY if cloud execution cannot be verified.",
-          "AI Agent independent execution and matched v1/v2 character/mode visual benchmarks NOT TESTED. Existing v1 concept overview is retained; refreshed overview pending."
+          "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
+          "v3.4.2 replay recovery four CI suites PASS on 58b0331, including coverage and exact Khronos/software WebGL. Keep strict source validation.",
+          "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
+          "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
+          "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. Historical stale repair source recovered and full CI passed.",
+          "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full replay CI passed at 58b0331.",
+          "Unreleased optional pinned CC0 anatomical template head: 239 local tests; 17,246 skin quads, 38,972 total triangles, L1/L2 P95 0.128 mm; same-reference proximity only. Preserve master; exact reference CI passed at 6664785; character-specific visual review required.",
+          "Unreleased ocular diagnostic: 261 local tests; 14,390 protected vertices, unchanged 38,972 triangles, 80,130 anterior samples across 10 eye/pose cases zero inside. Opaque proxy, not physical iris/cornea or continuous collision. Exact prior ocular CI passed at 0b2f9d1.",
+          "Unreleased layered eye: exact skin and prior envelope, closed cornea shell and opaque backing, 289 local tests, 80,130 previous samples unchanged, 0.584 mm internal sampled gap. Required glTF optical extensions; exact layered Khronos/software engine CI passed at b5b2700; not physical optics or production approval.",
+          "Unreleased skin-anchored margin: four open tapered strips, 313 local tests, 10,020 skin/50,100 margin-eye samples, original BIN and attributes exact, 0.029–0.194 mm skin gap. New exact margin CI pending. Not true tear film, canthi or closure."
         ]
       }
     },

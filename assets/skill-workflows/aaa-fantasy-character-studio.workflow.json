@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v2.0.0 Beta / cloud-native documented procedure",
+    "subtitle": "v3.4.2 Alpha / Anchored eyelid diagnostic — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "18dde57e4c0d3ed328c2577ad127dc111977ed24",
+      "revision": "cea0f78887a61152b021a7d82a3db6dbe2d38dff",
       "provider": "github"
     },
     "legend": {
@@ -60,15 +60,15 @@
       "lane": "main",
       "col": 0,
       "type": "security",
-      "label": "Runtime · Preflight",
-      "sublabel": "Verified cloud only",
-      "explanation": "ตรวจ model และ platform-hosted runtime; STRICT_AGENT_CLOUD เป็นค่าเริ่มต้น ไม่ใช้บริการ 3D ภายนอกหรือเครื่องผู้ใช้; CLOUD_DCC ต้อง opt-in",
+      "label": "Runtime · Free-only",
+      "sublabel": "Capability + cost",
+      "explanation": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; optional CPU libraries; ไม่ใช้ paid API หรือ local generation โดยปริยาย",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 11,
-          "end_line": 12,
+          "line": 8,
+          "end_line": 14,
           "label": "SKILL.md"
         }
       ]
@@ -80,13 +80,13 @@
       "type": "external",
       "label": "G0–G1 · Design",
       "sublabel": "Reference / blockout",
-      "explanation": "ตรวจภาพ ทิศทาง สัดส่วน ลิขสิทธิ์ และล็อก silhouette กับกล้อง clay views",
+      "explanation": "ตรวจ pose, scale, reference และสิทธิ์; lock silhouette และกล้อง clay ก่อนสร้าง anatomy",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 17,
-          "end_line": 21,
+          "line": 16,
+          "end_line": 20,
           "label": "SKILL.md"
         }
       ]
@@ -96,15 +96,15 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "G2–G4 · Character",
-      "sublabel": "Anatomy / outfit",
-      "explanation": "สร้าง anatomy แบบ topology-aware จาก landmarks และ surface patches; ตรวจ clay ทีละส่วน ก่อนสร้างชุดผ้า ผม เกราะ และเครื่องประดับแยกชิ้น พร้อมตรวจความซ้อนทับและท่าทาง",
+      "label": "G2–G4 · Body & scalp",
+      "sublabel": "Scalp / anatomy / eyelid margin",
+      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion; optional bounded ocular fit, sampled clearance/exposure and protected topology; no master promotion.; optional exact-exterior layered eye, internal clearance and required transmission export; no master promotion.; optional skin-anchored margin overlay, exact data preservation, sampled clearance and eye visibility; not physical tear film.",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 23,
-          "end_line": 30,
+          "line": 22,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -115,14 +115,14 @@
       "col": 3,
       "type": "backend",
       "label": "G5–G8 · Surface",
-      "sublabel": "Retopo / UV / PBR",
-      "explanation": "ตรวจ topology, UV, normal/AO bake และ PBR จากผลจริง; native compiler ไม่ทำแทนขั้นที่ยังไม่ implement",
+      "sublabel": "Reduce / atlas / maps",
+      "explanation": "รักษา exact head; ลด body triangles, ตรวจ sampled distance/welded topology, float32 UV, sampled maps, tangent; ไม่อ้าง quad retopo หรือ dense bake",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 32,
-          "end_line": 42,
+          "line": 36,
+          "end_line": 47,
           "label": "SKILL.md"
         }
       ]
@@ -132,15 +132,15 @@
       "lane": "main",
       "col": 4,
       "type": "messagebus",
-      "label": "G9–G10 · Runtime",
-      "sublabel": "Rig / MeshIR / GLB",
-      "explanation": "สร้าง skeleton และ weights ตรวจ deformation และส่งออก GLB/IR; BLEND/FBX เฉพาะ cloud backend ที่ตรวจสอบแล้ว",
+      "label": "G9–G10 · Rig & assembly",
+      "sublabel": "Weight / LOD / replay",
+      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision; exact synthetic numerical replay gate and fresh candidate, recompile before acceptance",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 44,
-          "end_line": 48,
+          "line": 49,
+          "end_line": 61,
           "label": "SKILL.md"
         }
       ]
@@ -150,15 +150,15 @@
       "lane": "main",
       "col": 5,
       "type": "frontend",
-      "label": "G11 · Release",
-      "sublabel": "Exact candidate ZIP",
-      "explanation": "ตรวจ render ของ geometry จริง ทดสอบ exact candidate และ seal G0–G11 พร้อม independent review",
+      "label": "G11 · Evidence",
+      "sublabel": "Closure ledger / QA ZIP",
+      "explanation": "ส่ง editable master, exact GLB, actual renders, accepted/rejected evidence; synthetic coverage ไม่ใช่ production acceptance; roadmap frozen",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 50,
-          "end_line": 51,
+          "line": 63,
+          "end_line": 66,
           "label": "SKILL.md"
         }
       ]
@@ -169,15 +169,15 @@
       "col": 0,
       "type": "security",
       "label": "PLAN_ONLY / BLOCKED",
-      "sublabel": "No hosted execution",
-      "explanation": "หากไม่สามารถยืนยัน cloud execution ส่ง source และแผนเท่านั้น; ห้ามอ้างว่าได้โมเดล",
+      "sublabel": "Runtime or cost",
+      "explanation": "ไม่มี free verified hosted runtime ให้หยุด ไม่อัปเกรดเป็น paid service",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 11,
-          "end_line": 12,
+          "end_line": 11,
           "label": "SKILL.md"
         }
       ]
@@ -188,15 +188,15 @@
       "col": 1,
       "type": "security",
       "label": "Resolve reference",
-      "sublabel": "แก้ภาพขัดแย้ง",
-      "explanation": "แก้ความขัดแย้งหรือบันทึกการตีความ ก่อนเริ่ม production",
+      "sublabel": "Fix ambiguity",
+      "explanation": "แก้ reference ที่ขัดแย้งหรือบันทึกข้อสมมติ",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 17,
-          "end_line": 18,
+          "end_line": 17,
           "label": "SKILL.md"
         }
       ]
@@ -206,16 +206,16 @@
       "lane": "exceptions",
       "col": 2,
       "type": "security",
-      "label": "Fix anatomy",
-      "sublabel": "Geometry first",
-      "explanation": "แก้ anatomy จาก clay views ด้วยกล้องเดิมก่อนใช้ material",
+      "label": "Repair / rollback",
+      "sublabel": "Scalp revision + feedback",
+      "explanation": "ตรวจ geometry, topology, scalp disk และ ROI; เก็บ baseline; increment revision และ reject stale bindings; ไม่อ้าง anatomical hairline",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 23,
-          "end_line": 24,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -225,16 +225,16 @@
       "lane": "exceptions",
       "col": 3,
       "type": "security",
-      "label": "Fix UV / bake",
-      "sublabel": "Checker / bake QA",
-      "explanation": "แก้ UV และ bake artifacts ก่อนดำเนินการ PBR; ระบุ NOT RUN เมื่อไม่มีเครื่องมือ",
+      "label": "Fix / reject candidate",
+      "sublabel": "Surface and pose QA",
+      "explanation": "แก้ reduction, UV overlap, bake หรือ weight regression; เก็บ baseline และรายงาน extreme faces; ไม่มี capability ให้ NOT_TESTED",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 35,
-          "end_line": 42,
+          "line": 36,
+          "end_line": 50,
           "label": "SKILL.md"
         }
       ]
@@ -245,15 +245,34 @@
       "col": 5,
       "type": "security",
       "label": "Review required",
-      "sublabel": "No AAA certification",
-      "explanation": "ถ้าเครื่องมือ หลักฐาน engine หรือ independent review ไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED",
+      "sublabel": "Roadmap frozen",
+      "explanation": "anatomy/natural groom/artist topology/dense bake/continuous motion/independent Agent/device ยังไม่ผ่าน; คง Alpha PARTIAL",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 50,
-          "end_line": 51,
+          "line": 63,
+          "end_line": 66,
+          "label": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "assembly-repair",
+      "lane": "exceptions",
+      "col": 4,
+      "type": "security",
+      "label": "Reject / repair",
+      "sublabel": "Binding / coverage / LOD",
+      "explanation": "ปฏิเสธ stale hash, ROI regression หรือ collision; repair short guides และตรวจ all-view >=90% กับ exact GLB ทุก LOD",
+      "icon": "decision",
+      "width": 168,
+      "sources": [
+        {
+          "path": "skills/aaa-fantasy-character-studio/SKILL.md",
+          "line": 55,
+          "end_line": 61,
           "label": "SKILL.md"
         }
       ]
@@ -299,7 +318,7 @@
       "id": "branch-1",
       "from": "capability",
       "to": "plan-only",
-      "label": "Runtime unavailable",
+      "label": "Free runtime unavailable",
       "variant": "security",
       "role": "branch"
     },
@@ -307,7 +326,7 @@
       "id": "branch-2",
       "from": "intake",
       "to": "ref-repair",
-      "label": "Ref ขัดแย้ง",
+      "label": "Reference conflict",
       "variant": "security",
       "role": "branch"
     },
@@ -322,7 +341,7 @@
       "id": "branch-3",
       "from": "anatomy",
       "to": "shape-repair",
-      "label": "Anatomy ไม่ผ่าน",
+      "label": "Anatomy / feedback failed",
       "variant": "security",
       "role": "branch"
     },
@@ -337,7 +356,7 @@
       "id": "branch-4",
       "from": "surface",
       "to": "surface-repair",
-      "label": "UV/Bake ไม่ผ่าน",
+      "label": "Surface QA failed",
       "variant": "security",
       "role": "branch"
     },
@@ -352,9 +371,24 @@
       "id": "branch-5",
       "from": "release",
       "to": "review-required",
-      "label": "QA ไม่ครบ",
+      "label": "QA incomplete",
       "variant": "security",
       "role": "branch"
+    },
+    {
+      "id": "branch-6",
+      "from": "runtime",
+      "to": "assembly-repair",
+      "label": "Binding / collision failed",
+      "variant": "security",
+      "role": "branch"
+    },
+    {
+      "id": "return-6",
+      "from": "assembly-repair",
+      "to": "runtime",
+      "variant": "dashed",
+      "role": "return"
     }
   ],
   "cards": [
@@ -362,10 +396,16 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "Agent-native STRICT_AGENT_CLOUD by default; cloud compute is required, but no external 3D generation SaaS or local user generation.",
-        "Native MeshIR compiler and 5-view bind-clay renderer; 26/26 synthetic tests PASS, not an AAA character benchmark.",
-        "CLOUD_DCC optional with explicit opt-in; PLAN_ONLY if cloud execution cannot be verified.",
-        "AI Agent independent execution and matched v1/v2 character/mode visual benchmarks NOT TESTED. Existing v1 concept overview is retained; refreshed overview pending."
+        "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
+        "v3.4.2 replay recovery four CI suites PASS on 58b0331, including coverage and exact Khronos/software WebGL. Keep strict source validation.",
+        "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
+        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
+        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. Historical stale repair source recovered and full CI passed.",
+        "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full replay CI passed at 58b0331.",
+        "Unreleased optional pinned CC0 anatomical template head: 239 local tests; 17,246 skin quads, 38,972 total triangles, L1/L2 P95 0.128 mm; same-reference proximity only. Preserve master; exact reference CI passed at 6664785; character-specific visual review required.",
+        "Unreleased ocular diagnostic: 261 local tests; 14,390 protected vertices, unchanged 38,972 triangles, 80,130 anterior samples across 10 eye/pose cases zero inside. Opaque proxy, not physical iris/cornea or continuous collision. Exact prior ocular CI passed at 0b2f9d1.",
+        "Unreleased layered eye: exact skin and prior envelope, closed cornea shell and opaque backing, 289 local tests, 80,130 previous samples unchanged, 0.584 mm internal sampled gap. Required glTF optical extensions; exact layered Khronos/software engine CI passed at b5b2700; not physical optics or production approval.",
+        "Unreleased skin-anchored margin: four open tapered strips, 313 local tests, 10,020 skin/50,100 margin-eye samples, original BIN and attributes exact, 0.029–0.194 mm skin gap. New exact margin CI pending. Not true tear film, canthi or closure."
       ]
     }
   ]

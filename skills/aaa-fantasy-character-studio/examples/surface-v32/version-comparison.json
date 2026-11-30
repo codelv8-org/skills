@@ -1,0 +1,10 @@
+{
+  "baseline_glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+  "runtime_glb_sha256": "3f6d5ceddf60aba6ce7fda70588cfe18d06a4a33bd4dea82f87399261472c949",
+  "input_triangles": 132850,
+  "output_triangles": 35586,
+  "same_master_and_camera": true,
+  "protected_triangles": 11272,
+  "scalp_hash_unchanged": true,
+  "limits": "Technical reduction comparison, not anatomical improvement or real-reference likeness."
+}

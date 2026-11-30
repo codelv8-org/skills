@@ -1,0 +1,229 @@
+{
+  "additional_paid_api_calls": 0,
+  "alpha_cutoff": 0.35,
+  "alpha_mode": "MASK",
+  "atlas_size_px": [
+    2048,
+    2048
+  ],
+  "body_master_unchanged": true,
+  "body_prefix_exact": true,
+  "body_sha256": "990d6c1dc4b997f30ebc02d4fb8b550256828f6c5ff7ce9bf5794e0f1b1f03b1",
+  "body_triangles": 35586,
+  "companion_modules": {
+    "card_core.py": {
+      "git_blob": "a20a567f795b2de89ad76ae77a038c529b9e8664",
+      "sha256": "c981827e7b467efe601138e0f317bee7f3afc4e46d0a2d5789b292d21ac54a54"
+    },
+    "hair_ir.py": {
+      "git_blob": "8b4d5f83517f8e1e54c940d987c774abbafb4d8d",
+      "sha256": "7d0a1d4ecc193033969df9ef0b275e1380b019500c7e6ec48489d875f14a1db6"
+    },
+    "native_strands.py": {
+      "git_blob": "eb1b1dcdb8b322e382dba415a1dd4acdc8ee055d",
+      "sha256": "fe61da0ea8f7d99755fffa7ccb36fc1b069ede0367d6ebeeb34f23cacf595923"
+    },
+    "strand_cards.py": {
+      "git_blob": "360674708a5cf235972b24e99f6f8f8fc81b9006",
+      "sha256": "09e03aeda6b4bc68154b0a35deb12215437df42f24b9cb6e9ae227225cccb0a5"
+    }
+  },
+  "duration_s": 15.377,
+  "embedded_texture_sha256": [
+    "040ed941ecd53dbcd108f5b136ec509425f6c064d94a4c518dcb347bbeae2d5e",
+    "ebfb920d759eeedf3358ee58c555c79833dd7ec6b38c305ebc58eb289dc026f9",
+    "4585a54ef287171fc2d2effa823a71330f5bed0fe833c9b46fab5348b1505334"
+  ],
+  "glb_sha256": "58eeb659f1ac4b1d64313d928aac2548719c11f15339458af8a6705fcd722095",
+  "hair_triangles": 17024,
+  "limitations": [
+    "Authored synthetic scalp and guides; production anatomy and real reference likeness REVIEW_REQUIRED.",
+    "Companion swept fiber projection, not DCC/PBR or dense tangent-space bake; offline mip metrics only.",
+    "Rigid-head hair only; no hair dynamics, continuous collision, engine or independent Agent validation."
+  ],
+  "lods": [
+    {
+      "alpha_cutoff": 0.35,
+      "alpha_mode": "MASK",
+      "bytes": 5456132,
+      "cards": 448,
+      "degenerate_triangles": 0,
+      "embedded_normal_mr_exact": true,
+      "embedded_rgba_exact": true,
+      "glb_reimport": "PASS",
+      "glb_sha256": "78063c85edd9dd1ce22577459b48fbf9010bfecd371536e943d70bda34188594",
+      "guides_preserved": 224,
+      "id": "LOD0",
+      "max_card_center_root_error_m": 3.1080126089379415e-17,
+      "normal_map_embedded": true,
+      "projected_fiber_instances": 7168,
+      "regions_preserved": 7,
+      "source_fibers_covered": 7168,
+      "triangle_budget": 60000,
+      "triangles": 55552,
+      "uv_bounds": "PASS",
+      "vertices": 43008
+    },
+    {
+      "alpha_cutoff": 0.35,
+      "alpha_mode": "MASK",
+      "bytes": 4047616,
+      "cards": 224,
+      "degenerate_triangles": 0,
+      "embedded_normal_mr_exact": true,
+      "embedded_rgba_exact": true,
+      "glb_reimport": "PASS",
+      "glb_sha256": "dee5d9dbe41d950575effac1d9d1a9d48180282ac5c6fb6187d7112e281fdb43",
+      "guides_preserved": 224,
+      "id": "LOD1",
+      "max_card_center_root_error_m": 3.1031676915590914e-17,
+      "normal_map_embedded": true,
+      "projected_fiber_instances": 7168,
+      "regions_preserved": 7,
+      "source_fibers_covered": 7168,
+      "triangle_budget": 20000,
+      "triangles": 17024,
+      "uv_bounds": "PASS",
+      "vertices": 13440
+    },
+    {
+      "alpha_cutoff": 0.35,
+      "alpha_mode": "MASK",
+      "bytes": 3604980,
+      "cards": 224,
+      "degenerate_triangles": 0,
+      "embedded_normal_mr_exact": true,
+      "embedded_rgba_exact": true,
+      "glb_reimport": "PASS",
+      "glb_sha256": "5e19044d4375f531ac15a36b524dd878f443cd056548f043b28a2bea8cf6294c",
+      "guides_preserved": 224,
+      "id": "LOD2",
+      "max_card_center_root_error_m": 8.673617379884035e-19,
+      "normal_map_embedded": true,
+      "projected_fiber_instances": 7168,
+      "regions_preserved": 7,
+      "source_fibers_covered": 7168,
+      "triangle_budget": 5000,
+      "triangles": 4032,
+      "uv_bounds": "PASS",
+      "vertices": 4480
+    }
+  ],
+  "mean_swatch_coverage": 0.7372560046968006,
+  "offline_mip_max_raw_drift": 0.28580729166666663,
+  "offline_mip_max_scaled_drift": 0.12760416666666674,
+  "provider_free_entitlement": "UNVERIFIED",
+  "qa": {
+    "card_roots": 224,
+    "fiber_roots": 7168,
+    "max_penetration_m": 0.0004449453409936152,
+    "max_root_error_m": 8.870160528904497e-08,
+    "penetrating_samples": 0,
+    "penetration_threshold_m": 0.001,
+    "pose_count": 13,
+    "poses": [
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "rest",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.0004449453409935925,
+        "max_root_error_m": 8.870160528904497e-08,
+        "penetrating_samples": 0,
+        "pose": "head_turn@0.25",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099359174,
+        "max_root_error_m": 8.870160528888999e-08,
+        "penetrating_samples": 0,
+        "pose": "head_turn@0.50",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.0004449453409935925,
+        "max_root_error_m": 8.870160528892269e-08,
+        "penetrating_samples": 0,
+        "pose": "head_turn@0.75",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "arm_flex@0.25",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "arm_flex@0.50",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "arm_flex@0.75",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "leg_step@0.25",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "leg_step@0.50",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360025,
+        "max_root_error_m": 8.870160528899125e-08,
+        "penetrating_samples": 0,
+        "pose": "leg_step@0.75",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099360047,
+        "max_root_error_m": 8.870160528894572e-08,
+        "penetrating_samples": 0,
+        "pose": "torso_turn@0.25",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.00044494534099359174,
+        "max_root_error_m": 8.870160528893079e-08,
+        "penetrating_samples": 0,
+        "pose": "torso_turn@0.50",
+        "samples": 60704
+      },
+      {
+        "max_penetration_m": 0.0004449453409936152,
+        "max_root_error_m": 8.870160528897136e-08,
+        "penetrating_samples": 0,
+        "pose": "torso_turn@0.75",
+        "samples": 60704
+      }
+    ],
+    "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+    "status": "PASS_SAMPLED",
+    "total_samples": 789152
+  },
+  "scalp_revision": 3,
+  "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+  "selected_lod": "LOD1",
+  "skill_version": "3.4.0-alpha",
+  "source_card_glb_sha256": "dee5d9dbe41d950575effac1d9d1a9d48180282ac5c6fb6187d7112e281fdb43",
+  "source_card_position_error_m": 5.949695425222501e-08,
+  "status": "DIAGNOSTIC_PASS",
+  "strand_count": 7168
+}

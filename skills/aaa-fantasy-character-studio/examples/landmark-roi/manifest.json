@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_class": "SYNTHETIC_DESIGN",
+  "basis": "Author-selected design-space vertex anchors and desired deltas projected to locked cameras; hidden points may be projected; holdout is consistency only. No real-reference or independent review.",
+  "source_sha256": "e393c77efd3fff2c9648f9a06e78041ece881805e0e1838afd32888c11bf26f9",
+  "baseline_glb_sha256": "fe56feb441ed3e91952a3fe289df1fc8a737021a544c71710f2f3bc9db0e383f",
+  "cameras": {
+    "front": {
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "center_m": [
+        0,
+        1.715,
+        0.01
+      ],
+      "pixels_per_meter": 1500,
+      "resolution": 400
+    },
+    "three_quarter": {
+      "direction": [
+        1,
+        0.05,
+        1
+      ],
+      "center_m": [
+        0,
+        1.715,
+        0.01
+      ],
+      "pixels_per_meter": 1500,
+      "resolution": 400
+    },
+    "side": {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "center_m": [
+        0,
+        1.715,
+        0.01
+      ],
+      "pixels_per_meter": 1500,
+      "resolution": 400
+    },
+    "back": {
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "center_m": [
+        0,
+        1.715,
+        0.01
+      ],
+      "pixels_per_meter": 1500,
+      "resolution": 400
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bridge",
+      "vertex": 38737,
+      "source_m": [
+        0.000400000688387081,
+        1.6845742464065552,
+        0.0958000048995018
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            245.63863
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            75.799993,
+            245.63863
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            112.601597,
+            248.728185
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tip",
+      "vertex": 38704,
+      "source_m": [
+        0.000400000688387081,
+        1.6682000160217285,
+        0.10686159878969193
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            267.199976
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            63.707602,
+            267.199976
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            104.050986,
+            270.578188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subnasale",
+      "vertex": 38685,
+      "source_m": [
+        0.000400000688387081,
+        1.6591999530792236,
+        0.10242492705583572
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            282.20007
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            67.362609,
+            282.20007
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            106.635466,
+            285.477598
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upperlip",
+      "vertex": 38654,
+      "source_m": [
+        0.000400000688387081,
+        1.6447999477386475,
+        0.09288489073514938
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            305.300078
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            77.922664,
+            305.300078
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            114.102553,
+            308.299346
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lowerlip",
+      "vertex": 38631,
+      "source_m": [
+        0.000400000688387081,
+        1.6358000040054321,
+        0.091555155813694
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            318.799994
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            79.167266,
+            318.799994
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            114.982619,
+            321.759736
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chin",
+      "vertex": 38604,
+      "source_m": [
+        0.000400000688387081,
+        1.617799997329712,
+        0.08436409384012222
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            200.600001,
+            350.300004
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            86.203859,
+            350.300004
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            119.958242,
+            353.064272
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheek_-1",
+      "vertex": 9113,
+      "source_m": [
+        -0.06620000302791595,
+        1.6790000200271606,
+        0.07248740643262863
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            106.699995,
+            253.99997
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            110.76889,
+            253.99997
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            70.931011,
+            253.864593
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jaw_-1",
+      "vertex": 20116,
+      "source_m": [
+        -0.04280000180006027,
+        1.6304000616073608,
+        0.06613602489233017
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            140.299997,
+            328.399908
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            115.795963,
+            328.399908
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            98.244477,
+            328.931951
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mouth_-1",
+      "vertex": 29251,
+      "source_m": [
+        -0.023000000044703484,
+        1.6411999464035034,
+        0.08479177206754684
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            167.0,
+            310.70008
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            89.312342,
+            310.70008
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            98.397483,
+            312.571936
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alar_-1",
+      "vertex": 33027,
+      "source_m": [
+        -0.01399999763816595,
+        1.6646000146865845,
+        0.09665664285421371
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            181.250004,
+            274.099978
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            74.515036,
+            274.099978
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            98.010481,
+            276.720417
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brow_-1",
+      "vertex": 9901,
+      "source_m": [
+        -0.06440000236034393,
+        1.7258000373840332,
+        0.07124271243810654
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            104.899996,
+            185.299944
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            114.135931,
+            185.299944
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            72.039077,
+            185.078369
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheek_1",
+      "vertex": 67182,
+      "source_m": [
+        0.06519999355077744,
+        1.6790000200271606,
+        0.0729343369603157
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            291.79999,
+            253.99997
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            110.098495,
+            253.99997
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            201.342432,
+            258.505953
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jaw_1",
+      "vertex": 56957,
+      "source_m": [
+        0.04360000044107437,
+        1.6304000616073608,
+        0.06544534116983414
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            260.900001,
+            328.399908
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            116.831988,
+            328.399908
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            184.254138,
+            331.919184
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mouth_1",
+      "vertex": 47973,
+      "source_m": [
+        0.023799994960427284,
+        1.6411999464035034,
+        0.08445367962121964
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            234.199992,
+            310.70008
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            89.819481,
+            310.70008
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            146.273654,
+            314.238217
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alar_1",
+      "vertex": 44296,
+      "source_m": [
+        0.014800005592405796,
+        1.6646000146865845,
+        0.09587373584508896
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            219.950008,
+            274.099978
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            75.689396,
+            274.099978
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            126.205915,
+            277.657972
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brow_1",
+      "vertex": 66631,
+      "source_m": [
+        0.06339999288320541,
+        1.7258000373840332,
+        0.07153739780187607
+      ],
+      "observations": [
+        {
+          "view": "front",
+          "role": "fit",
+          "px": [
+            293.599989,
+            185.299944
+          ]
+        },
+        {
+          "view": "side",
+          "role": "fit",
+          "px": [
+            113.693903,
+            185.299944
+          ]
+        },
+        {
+          "view": "three_quarter",
+          "role": "holdout",
+          "px": [
+            205.157561,
+            189.803967
+          ]
+        }
+      ]
+    }
+  ]
+}
