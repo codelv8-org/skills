@@ -1,0 +1,1001 @@
+{
+  "after": {
+    "card_glb_hashes": {
+      "LOD0": "78063c85edd9dd1ce22577459b48fbf9010bfecd371536e943d70bda34188594",
+      "LOD1": "dee5d9dbe41d950575effac1d9d1a9d48180282ac5c6fb6187d7112e281fdb43",
+      "LOD2": "5e19044d4375f531ac15a36b524dd878f443cd056548f043b28a2bea8cf6294c"
+    },
+    "glb_sha256": "5d62f86f628c7e6ade4199961fc302b50948b83e1aab13d79c2abbd942827225",
+    "historical_card_glb_hashes_exact_match": true,
+    "historical_glb_exact_match": true,
+    "historical_texture_hashes_exact_match": true,
+    "qa": {
+      "card_roots": 448,
+      "fiber_roots": 7168,
+      "max_penetration_m": 0.00062203051456756,
+      "max_root_error_m": 8.862108047796282e-08,
+      "penetrating_samples": 0,
+      "penetration_threshold_m": 0.001,
+      "pose_count": 13,
+      "poses": [
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "rest",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.00062203051456756,
+          "max_root_error_m": 8.862108047794675e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675446,
+          "max_root_error_m": 8.862108047794732e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675472,
+          "max_root_error_m": 8.862108047794675e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675584,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675501,
+          "max_root_error_m": 8.862108047794587e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675405,
+          "max_root_error_m": 8.862108047795329e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0006220305145675501,
+          "max_root_error_m": 8.862108047794093e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.75",
+          "samples": 196672
+        }
+      ],
+      "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+      "status": "PASS_SAMPLED",
+      "total_samples": 2556736
+    },
+    "texture_hashes": [
+      "040ed941ecd53dbcd108f5b136ec509425f6c064d94a4c518dcb347bbeae2d5e",
+      "ebfb920d759eeedf3358ee58c555c79833dd7ec6b38c305ebc58eb289dc026f9",
+      "4585a54ef287171fc2d2effa823a71330f5bed0fe833c9b46fab5348b1505334"
+    ]
+  },
+  "before": {
+    "glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+    "qa": {
+      "card_roots": 448,
+      "fiber_roots": 7168,
+      "max_penetration_m": 0.002618702031412558,
+      "max_root_error_m": 8.862108047796282e-08,
+      "penetrating_samples": 13,
+      "penetration_threshold_m": 0.001,
+      "pose_count": 13,
+      "poses": [
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "rest",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412549,
+          "max_root_error_m": 8.862108047794675e-08,
+          "penetrating_samples": 1,
+          "pose": "head_turn@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0026187020314125493,
+          "max_root_error_m": 8.862108047794732e-08,
+          "penetrating_samples": 1,
+          "pose": "head_turn@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412549,
+          "max_root_error_m": 8.862108047794675e-08,
+          "penetrating_samples": 1,
+          "pose": "head_turn@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "arm_flex@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "arm_flex@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "arm_flex@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "leg_step@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "leg_step@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412554,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 1,
+          "pose": "leg_step@0.75",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0026187020314125476,
+          "max_root_error_m": 8.862108047794587e-08,
+          "penetrating_samples": 1,
+          "pose": "torso_turn@0.25",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.002618702031412558,
+          "max_root_error_m": 8.862108047795329e-08,
+          "penetrating_samples": 1,
+          "pose": "torso_turn@0.50",
+          "samples": 196672
+        },
+        {
+          "max_penetration_m": 0.0026187020314125476,
+          "max_root_error_m": 8.862108047794093e-08,
+          "penetrating_samples": 1,
+          "pose": "torso_turn@0.75",
+          "samples": 196672
+        }
+      ],
+      "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+      "status": "FAIL_SAMPLED",
+      "total_samples": 2556736
+    }
+  },
+  "limits": [
+    "Earlier v3.4/v3.4.1 benchmark only; full downstream v3.4.2 coverage/engine replay pending new CI.",
+    "No production anatomy/natural groom/continuous collision/independent agent/target device acceptance.",
+    "Specific floating-point runtime cause not isolated."
+  ],
+  "maintenance": {
+    "limitations": "No independent anatomical/visual acceptance, continuous collision, dense dynamics or device certification. LOD2 uses adaptive allocation; LOD0/1 use original uniform cards.",
+    "master_unchanged": true,
+    "qa": {
+      "lod0": {
+        "glb_sha256": "f80396a483e31b9b4de2d5dd8d0d589ff65ae471ee3491b173bfdbb6f5169612",
+        "qa": {
+          "card_roots": 448,
+          "fiber_roots": 7168,
+          "max_penetration_m": 0.00062203051456756,
+          "max_root_error_m": 8.862108047796282e-08,
+          "penetrating_samples": 0,
+          "penetration_threshold_m": 0.001,
+          "pose_count": 13,
+          "poses": [
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "rest",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.00062203051456756,
+              "max_root_error_m": 8.862108047794675e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.25",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675446,
+              "max_root_error_m": 8.862108047794732e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.50",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675472,
+              "max_root_error_m": 8.862108047794675e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.75",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.25",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.50",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.75",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.25",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.50",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675584,
+              "max_root_error_m": 8.862108047796282e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.75",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675501,
+              "max_root_error_m": 8.862108047794587e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.25",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675405,
+              "max_root_error_m": 8.862108047795329e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.50",
+              "samples": 196672
+            },
+            {
+              "max_penetration_m": 0.0006220305145675501,
+              "max_root_error_m": 8.862108047794093e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.75",
+              "samples": 196672
+            }
+          ],
+          "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+          "status": "PASS_SAMPLED",
+          "total_samples": 2556736
+        },
+        "status": "DIAGNOSTIC_PASS",
+        "triangles": 55552
+      },
+      "lod1": {
+        "glb_sha256": "6c63a3c863896e58dc3dcd67c047ce9ed752b256150d65ab4e483b25546011f4",
+        "qa": {
+          "card_roots": 224,
+          "fiber_roots": 7168,
+          "max_penetration_m": 0.0004449453409936152,
+          "max_root_error_m": 8.870160528904497e-08,
+          "penetrating_samples": 0,
+          "penetration_threshold_m": 0.001,
+          "pose_count": 13,
+          "poses": [
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "rest",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.0004449453409935925,
+              "max_root_error_m": 8.870160528904497e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.25",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099359174,
+              "max_root_error_m": 8.870160528888999e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.50",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.0004449453409935925,
+              "max_root_error_m": 8.870160528892269e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.75",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.25",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.50",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.75",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.25",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.50",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 8.870160528899125e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.75",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099360047,
+              "max_root_error_m": 8.870160528894572e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.25",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.00044494534099359174,
+              "max_root_error_m": 8.870160528893079e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.50",
+              "samples": 60704
+            },
+            {
+              "max_penetration_m": 0.0004449453409936152,
+              "max_root_error_m": 8.870160528897136e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.75",
+              "samples": 60704
+            }
+          ],
+          "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+          "status": "PASS_SAMPLED",
+          "total_samples": 789152
+        },
+        "status": "DIAGNOSTIC_PASS",
+        "triangles": 17024
+      },
+      "lod2-adaptive12": {
+        "glb_sha256": "f070cc812bb03ba9d9ef897c0ff1d40242a08587581e76acd3d8025526bb1842",
+        "qa": {
+          "card_roots": 224,
+          "fiber_roots": 7168,
+          "max_penetration_m": 0.0004449453409936152,
+          "max_root_error_m": 9.638970557635695e-08,
+          "penetrating_samples": 0,
+          "penetration_threshold_m": 0.001,
+          "pose_count": 13,
+          "poses": [
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "rest",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.0004449453409935925,
+              "max_root_error_m": 9.63897055754834e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099359174,
+              "max_root_error_m": 9.638970557487898e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.0004449453409935925,
+              "max_root_error_m": 9.638970557560821e-08,
+              "penetrating_samples": 0,
+              "pose": "head_turn@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "arm_flex@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360025,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 0,
+              "pose": "leg_step@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099360047,
+              "max_root_error_m": 9.638970557581402e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.00044494534099359174,
+              "max_root_error_m": 9.638970557562723e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.0004449453409936152,
+              "max_root_error_m": 9.638970557589019e-08,
+              "penetrating_samples": 0,
+              "pose": "torso_turn@0.75",
+              "samples": 20384
+            }
+          ],
+          "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+          "status": "PASS_SAMPLED",
+          "total_samples": 264992
+        },
+        "status": "DIAGNOSTIC_PASS",
+        "triangles": 4928
+      },
+      "lod2-uniform10": {
+        "glb_sha256": "398cf3d8f5dd785366208ab8e8d5e82e586e25cedd1d4675945160e25af79061",
+        "qa": {
+          "card_roots": 224,
+          "fiber_roots": 7168,
+          "max_penetration_m": 0.0031282502329078444,
+          "max_root_error_m": 9.638970557635695e-08,
+          "penetrating_samples": 117,
+          "penetration_threshold_m": 0.001,
+          "pose_count": 13,
+          "poses": [
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "rest",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.00312825023290783,
+              "max_root_error_m": 9.63897055754834e-08,
+              "penetrating_samples": 9,
+              "pose": "head_turn@0.25",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907826,
+              "max_root_error_m": 9.638970557487898e-08,
+              "penetrating_samples": 9,
+              "pose": "head_turn@0.50",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.0031282502329078444,
+              "max_root_error_m": 9.638970557560821e-08,
+              "penetrating_samples": 9,
+              "pose": "head_turn@0.75",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "arm_flex@0.25",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "arm_flex@0.50",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "arm_flex@0.75",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "leg_step@0.25",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "leg_step@0.50",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 9,
+              "pose": "leg_step@0.75",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557581402e-08,
+              "penetrating_samples": 9,
+              "pose": "torso_turn@0.25",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.0031282502329078405,
+              "max_root_error_m": 9.638970557562723e-08,
+              "penetrating_samples": 9,
+              "pose": "torso_turn@0.50",
+              "samples": 16800
+            },
+            {
+              "max_penetration_m": 0.003128250232907829,
+              "max_root_error_m": 9.638970557589019e-08,
+              "penetrating_samples": 9,
+              "pose": "torso_turn@0.75",
+              "samples": 16800
+            }
+          ],
+          "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+          "status": "FAIL_SAMPLED",
+          "total_samples": 218400
+        },
+        "status": "REVIEW_REQUIRED",
+        "triangles": 4032
+      },
+      "lod2-uniform12": {
+        "glb_sha256": "1b314757611c3e62c0a92c451966c6c95a286450669d1ea4c2bba0f9bbe410cf",
+        "qa": {
+          "card_roots": 224,
+          "fiber_roots": 7168,
+          "max_penetration_m": 0.005604415796176873,
+          "max_root_error_m": 9.638970557635695e-08,
+          "penetrating_samples": 39,
+          "penetration_threshold_m": 0.001,
+          "pose_count": 13,
+          "poses": [
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "rest",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176851,
+              "max_root_error_m": 9.63897055754834e-08,
+              "penetrating_samples": 3,
+              "pose": "head_turn@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.0056044157961768586,
+              "max_root_error_m": 9.638970557487898e-08,
+              "penetrating_samples": 3,
+              "pose": "head_turn@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176873,
+              "max_root_error_m": 9.638970557560821e-08,
+              "penetrating_samples": 3,
+              "pose": "head_turn@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "arm_flex@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "arm_flex@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "arm_flex@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "leg_step@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "leg_step@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176854,
+              "max_root_error_m": 9.638970557635695e-08,
+              "penetrating_samples": 3,
+              "pose": "leg_step@0.75",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176865,
+              "max_root_error_m": 9.638970557581402e-08,
+              "penetrating_samples": 3,
+              "pose": "torso_turn@0.25",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.005604415796176864,
+              "max_root_error_m": 9.638970557562723e-08,
+              "penetrating_samples": 3,
+              "pose": "torso_turn@0.50",
+              "samples": 20384
+            },
+            {
+              "max_penetration_m": 0.0056044157961768525,
+              "max_root_error_m": 9.638970557589019e-08,
+              "penetrating_samples": 3,
+              "pose": "torso_turn@0.75",
+              "samples": 20384
+            }
+          ],
+          "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+          "status": "FAIL_SAMPLED",
+          "total_samples": 264992
+        },
+        "status": "REVIEW_REQUIRED",
+        "triangles": 4928
+      }
+    },
+    "selected_lods": [
+      "lod0",
+      "lod1",
+      "lod2-adaptive12"
+    ],
+    "status": "PASS_SAMPLED_MAINTENANCE",
+    "weight_repair": {
+      "baseline_glb_sha256": "d9a1d50df703acd653f1fc18d503ca9eacd32fc038b9a9e85b79ed1aadb39a0b",
+      "candidate_glb_sha256": "964b73ff47be5e25f78d1ad65c1bc025645ea480daeda61debc7ae606b9331fa",
+      "changed_weight_rows": 1505,
+      "decision": "ACCEPT_DIAGNOSTIC_TRIAL",
+      "limitations": "Area-ratio metric only; no collision or production pose acceptance. Extreme faces remain review-required.",
+      "master_unchanged": true,
+      "per_clip": {
+        "arm_flex": {
+          "baseline": {
+            "max_area_ratio": 4.1515714222959454,
+            "min_area_ratio": 0.21034020601492281,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 3
+          },
+          "candidate": {
+            "max_area_ratio": 2.970775603155013,
+            "min_area_ratio": 0.3183934596355763,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "nonregression": true
+        },
+        "head_turn": {
+          "baseline": {
+            "max_area_ratio": 1.9707080105685701,
+            "min_area_ratio": 0.6550589844726279,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "candidate": {
+            "max_area_ratio": 1.9707080105685701,
+            "min_area_ratio": 0.6550589844726279,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "nonregression": true
+        },
+        "leg_step": {
+          "baseline": {
+            "max_area_ratio": 3.6251868642035703,
+            "min_area_ratio": 0.25815323250333894,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "candidate": {
+            "max_area_ratio": 3.6251868642035703,
+            "min_area_ratio": 0.25815323250333894,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "nonregression": true
+        },
+        "torso_turn": {
+          "baseline": {
+            "max_area_ratio": 1.754939545376085,
+            "min_area_ratio": 0.28380530930126247,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "candidate": {
+            "max_area_ratio": 1.754939545376085,
+            "min_area_ratio": 0.28380530930126247,
+            "worst_collapsed_faces": 0,
+            "worst_extreme_faces": 0
+          },
+          "nonregression": true
+        }
+      },
+      "same_rest_geometry_uv_tangent_material_maps_and_motion": true,
+      "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+      "sum_worst_extreme_faces": [
+        3,
+        0
+      ]
+    }
+  },
+  "release": "v3.4.2 Alpha, unreleased maintenance",
+  "render": {
+    "after": {
+      "glb_sha256": "5d62f86f628c7e6ade4199961fc302b50948b83e1aab13d79c2abbd942827225",
+      "mean_coverage": 0.707245541631211,
+      "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+      "views": {
+        "back": {
+          "coverage": 0.8778091254013036,
+          "covered_pixels": 9023,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.46471600688468157,
+          "covered_pixels": 2160,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.8416482910694597,
+          "covered_pixels": 6107,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.644808743169399,
+          "covered_pixels": 3776,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "before": {
+      "glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+      "mean_coverage": 0.7069962503046465,
+      "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+      "views": {
+        "back": {
+          "coverage": 0.8772254110322015,
+          "covered_pixels": 9017,
+          "roi_pixels": 10279
+        },
+        "front": {
+          "coverage": 0.46471600688468157,
+          "covered_pixels": 2160,
+          "roi_pixels": 4648
+        },
+        "side": {
+          "coverage": 0.8412348401323043,
+          "covered_pixels": 6104,
+          "roi_pixels": 7256
+        },
+        "three_quarter": {
+          "coverage": 0.644808743169399,
+          "covered_pixels": 3776,
+          "roi_pixels": 5856
+        }
+      }
+    },
+    "comparison_sha256": "9350ac31f59b3a082644928a981bf3d16c3998dbb4f3837b14250b9a015f1b1f"
+  },
+  "repair": {
+    "candidate_hairir_sha256": "1b8e941c715422aca62373d4d62b5563993ba677507c73ce069ee4c1eab1c936",
+    "changes": [
+      {
+        "guide_id": "wrap-004",
+        "max_displacement_m": 0.011909051912231183,
+        "root_unchanged": true,
+        "tip_unchanged": true
+      }
+    ],
+    "requires_recompile_and_collision_qa": true,
+    "source_hairir_sha256": "4da76159973a53cb6c5d9ba7cbab18ac1f55703612a03d3d8026f8b5e60702d4",
+    "status": "CANDIDATE_ONLY"
+  },
+  "runtime": {
+    "additional_paid_api_calls": 0,
+    "dependencies": {
+      "Pillow": "12.3.0",
+      "llvmlite": "0.47.0",
+      "numba": "0.65.1",
+      "numpy": "2.3.5",
+      "scikit-image": "0.26.0",
+      "scipy": "1.17.0",
+      "trimesh": "4.11.1",
+      "vtk": "9.6.2"
+    },
+    "free_entitlement": "UNVERIFIED",
+    "mode": "Chat-hosted CPU",
+    "python": "3.13.5"
+  },
+  "source": {
+    "body_sha256": "d9a1d50df703acd653f1fc18d503ca9eacd32fc038b9a9e85b79ed1aadb39a0b",
+    "canonical_fingerprint": "42b6316a983b1e44c348081c09be89dbedc30588eb9c25888bbf5071b3ef5d0d",
+    "current_hairir_sha256": "4da76159973a53cb6c5d9ba7cbab18ac1f55703612a03d3d8026f8b5e60702d4",
+    "new_recipe_sha256": "b43e7b442774cb10b4a57926fa0b34b13b44c87fe1e34f918ac66cb2559af34c",
+    "original_hairir_sha256": "9385f2ba8e62d0f65acc97ccc48d7b9e3409895259b9b2e5dbccaef110b8d3ca",
+    "original_recipe_sha256": "21e36c424c6f8ffb7dcc331b5207ae66d31c5e2ea24f2bf86f703cb82c4209e9",
+    "quantization_component_bound": 1e-12,
+    "rejected_glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+    "requires_recompile_and_all_gates": true,
+    "rest_evidence": {
+      "depth_by_guide_m": {
+        "wrap-004": 0.002618702031412554
+      },
+      "glb_sha256": "e536d6b2972253da131f0a39145bc32c83480ee5a72ec9ebf6c1c8600ef3b2c7",
+      "hairir_sha256": "4da76159973a53cb6c5d9ba7cbab18ac1f55703612a03d3d8026f8b5e60702d4",
+      "max_penetration_m": 0.002618702031412554,
+      "penetrating_samples": 1,
+      "samples": 196672
+    },
+    "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+    "source_class": "NUMERIC_REPLAY_VARIANT",
+    "source_qa_sha256": "5f958096b5b7785e0f2a202af66a51aefff54d9995ec260d7081a6d6d212efa1",
+    "source_unchanged": true,
+    "status": "CANDIDATE_ONLY"
+  },
+  "source_ci": {
+    "artifact": 15376508061,
+    "failed_run": 46416222742,
+    "previous_pass_commit": "40f56208e1e6372e174033762970cce9be471daa",
+    "repeated_failure_run": 46418684309
+  },
+  "status": "PASS_LOCAL_RECOVERY_PARTIAL",
+  "test_counts": {
+    "all": 218,
+    "failed": 0,
+    "new": 21,
+    "skipped": 0
+  }
+}

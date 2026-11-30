@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.2 Alpha / Unreleased landmark diagnostic — roadmap frozen",
+    "subtitle": "v3.4.2 Alpha / Unreleased replay recovery — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "7eea0bb5bc8a932d8d524c36f166477a08054378",
+      "revision": "05e99ddbda74439f213c598eb13cd43a37d10d27",
       "provider": "github"
     },
     "legend": {
@@ -106,12 +106,6 @@
           "line": 22,
           "end_line": 34,
           "label": "SKILL.md"
-        },
-        {
-          "path": "skills/aaa-fantasy-character-studio/references/landmark-refinement.md",
-          "line": 1,
-          "end_line": 12,
-          "label": "Landmark diagnostic"
         }
       ]
     },
@@ -139,8 +133,8 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Rig & assembly",
-      "sublabel": "Weight / LOD / coverage",
-      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision",
+      "sublabel": "Weight / LOD / replay",
+      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision; exact synthetic numerical replay gate and fresh candidate, recompile before acceptance",
       "width": 168,
       "sources": [
         {
@@ -406,7 +400,8 @@
         "Exact v3.4.2 CI PASS on 40f56208; experimental PR #15 full-body rerun failed stale repair source. Do not waive source hash validation.",
         "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
         "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
-        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate."
+        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate.",
+        "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full v3.4.2 replay CI pending."
       ]
     }
   ]

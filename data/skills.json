@@ -2526,7 +2526,7 @@
       "phase": "Phase 1",
       "author": "Personal Library",
       "summary": "Alpha maintenance: all-view synthetic coverage 70.72→93.78%, 165 tests, three sampled LODs; production gaps remain open, roadmap frozen.",
-      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; exact v3.4.2 CI passed on 40f56208; experimental PR #15 body CI later failed stale repair source. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY. Unreleased head ROI landmark experiment; not a version upgrade or production acceptance.",
+      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; exact v3.4.2 CI passed on 40f56208; experimental PR #15 body CI later failed stale repair source. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY. Unreleased head ROI landmark experiment; not a version upgrade or production acceptance. Numerical replay recovery implemented and locally validated: exact historical v3.4 selected GLB and all card/texture hashes, 218 tests, 39 maintenance LOD poses. New full v3.4.2 CI still required.",
       "tags": [
         "3D",
         "Fantasy",
@@ -2660,7 +2660,10 @@
         "posterior coverage",
         "v3.4.2 maintenance",
         "head ROI landmark repair",
-        "แก้รูปทรงใบหน้าด้วย landmark"
+        "แก้รูปทรงใบหน้าด้วย landmark",
+        "groom replay recovery",
+        "stale repair source",
+        "แก้ floating-point HairIR"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -3479,9 +3482,70 @@
           "name": "comparison.jpg",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/landmark-roi/comparison.jpg"
+        },
+        {
+          "name": "face_roi.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/face_roi.py"
+        },
+        {
+          "name": "test_face_roi.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_face_roi.py"
+        },
+        {
+          "name": "face-roi-maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/face-roi-maintenance.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/face-roi-maintenance/README.md"
+        },
+        {
+          "name": "groom_repro.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/groom_repro.py"
+        },
+        {
+          "name": "test_groom_repro.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_groom_repro.py"
+        },
+        {
+          "name": "groom-reproducibility.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/groom-reproducibility.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/groom-replay/comparison.jpg"
         }
       ],
       "examples": [
+        {
+          "title": "Unreleased — numerical groom replay recovery",
+          "description": "Actual failed-CI source repaired to byte-identical historical v3.4 GLB and all card/texture hashes. 218 tests, 39 selected maintenance poses, 3,610,880 collision samples, zero >1 mm. Full v3.4.2 replay CI pending; no anatomy or production promotion.",
+          "htmlPath": "assets/examples/fantasy-character/groom-replay/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/groom-replay/README.md"
+        },
         {
           "title": "Unreleased — exact-baseline multi-view landmark ROI",
           "description": "Actual four-view GLB comparison, 16 authored synthetic landmarks, 22 targeted tests, 59,107 protected vertices, rejected raw/excessive candidates, no production approval or independent AI Agent.",
@@ -3549,12 +3613,13 @@
         "165/165 regression tests; all three new LODs assembled; 39 sampled poses, 3,659,240 distances, zero >1 mm; adaptive LOD2 4,994 triangles",
         "Selected guide proxy revalidated, 227 pins, 1.02% stretch; no dense dynamics or anatomical collider",
         "Prior v3.4.1 three CI suites PASS incl Khronos and software WebGL. New exact output CI pending. Production visual and anatomy gates open; roadmap frozen.",
-        "Unreleased diagnostic: bounded landmark fit, protected ROI, exact GLB reread and near-collinear repair; real-reference anatomy remains unapproved."
+        "Unreleased diagnostic: bounded landmark fit, protected ROI, exact GLB reread and near-collinear repair; real-reference anatomy remains unapproved.",
+        "Unreleased maintenance: synthetic-only numerical replay fingerprint and fresh exact-source collision repair; 218/218 tests, byte-identical recovered v3.4 GLB, 39 selected maintenance poses pass."
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "7eea0bb5bc8a932d8d524c36f166477a08054378",
+        "revision": "05e99ddbda74439f213c598eb13cd43a37d10d27",
         "steps": [
           {
             "id": "capability",
@@ -3595,8 +3660,8 @@
           {
             "id": "runtime",
             "title": "G9–G10 · Rig & assembly",
-            "subtitle": "Weight / LOD / coverage",
-            "description": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision",
+            "subtitle": "Weight / LOD / replay",
+            "description": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision; exact synthetic numerical replay gate and fresh candidate, recompile before acceptance",
             "kind": "messagebus",
             "line": 49,
             "endLine": 61
@@ -3684,7 +3749,8 @@
           "Exact v3.4.2 CI PASS on 40f56208; experimental PR #15 full-body rerun failed stale repair source. Do not waive source hash validation.",
           "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
           "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
-          "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate."
+          "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. PR #15 body CI failed stale repair source; keep hash gate and investigate.",
+          "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full v3.4.2 replay CI pending."
         ]
       }
     },
