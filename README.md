@@ -114,7 +114,11 @@ python scripts/build-skill-zips.py
 
 ### Unreleased anatomical-template head
 
-[Actual head template showcase](assets/examples/fantasy-character/anatomical-template/index.html) — Optional licensed CC0 data route, 239 local tests, 17,246 skin quads, 38,972 total triangles and same-style L1/L2 P95 0.128 mm. No approved likeness, body/scalp replacement or roadmap promotion. New exact benchmark CI pending.
+[Actual head template showcase](assets/examples/fantasy-character/anatomical-template/index.html) — Optional licensed CC0 data route, 239 local tests, 17,246 skin quads, 38,972 total triangles and same-style L1/L2 P95 0.128 mm. No approved likeness, body/scalp replacement or roadmap promotion. Exact anatomical-reference CI and Khronos validator passed at 6664785.
+
+### Unreleased ocular refinement
+
+[Actual ocular showcase](assets/examples/fantasy-character/ocular-refinement/index.html) — 261 local tests, retained quad connectivity, 80,130 anterior samples over ten eye/pose cases zero inside; painted iris and opaque corneal-shaped proxy. New exact ocular CI pending; no character-specific acceptance or integration.
 
 ### v2 native compiler fixture — COMPILED_ONLY
 
