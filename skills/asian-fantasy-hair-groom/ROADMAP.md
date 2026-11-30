@@ -19,3 +19,7 @@ Added matched RGB axial-orientation and region diagnostics, a separate baseline/
 ## v0.7 development milestone 2 (unreleased)
 
 Integrated bounded actual-GLB appearance/mask search and reviewed single-root moves, all-view ROI/contour/orientation/coverage guard and cumulative geometry bounds. Synthetic rear-curtain recovery accepts two of six, with same-budget mask-only comparison; initial front-oblique scope blocked by low evidence. 184 local tests pass including numerical regression fix. See [refinement](references/refinement-development.md). Next: native backend/engine tests, real-reference calibration, anatomy-aware crown proposals and independent benchmark; release remains 0.6.0 until verified.
+
+## v0.7 development milestone 3 (unreleased)
+
+Implemented narrow exact GLB static audit, full-mip memory estimate, offline alpha drift and new Blender/Three.js runtime test harnesses. 189 local tests passed; Blender/browser hosted QA pending verification at initial commit. Physical GPU/VRAM, GroomLab, dense native grooming, real-reference visual gates remain open. See [runtime validation](references/runtime-validation.md).

@@ -122,3 +122,7 @@ MCP inventory has been tested against a synthetic stdio server only; live Blende
 ## Unreleased v0.7 development
 
 See [refinement contract](references/refinement-development.md) and [synthetic rear-curtain example](examples/appearance-refinement/README.md). The integrated optimizer uses exact regenerated GLB with mask/contour and appearance/ROI guards. The public catalog version remains 0.6.0 Alpha. Native DCC, engine and independent Agent tests remain pending.
+
+### Dev3 runtime gates (unreleased)
+
+See [runtime validation](references/runtime-validation.md). Static asset checks and optional hosted Blender/Three.js diagnostics do not replace real-reference, anatomical or hardware production QA.

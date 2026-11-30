@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.7 development (2026-11-30)
 
+### Dev3 runtime QA
+- Added strict fixture GLB audit, offline alpha mip drift and decoded allocation estimates, 5 new tests (189 total local PASS). Added isolated Blender native attachment/deformation/save-reopen and browser Three.js GLTFLoader QA harnesses, read-only hosted CI. Runtime outcomes must be independently verified. No claim of measured hardware VRAM/FPS or GroomLab parity.
+
 ### Added
 - Multi-scale intensity-orientation agreement, reviewed ROI score, orthographic calibration with held-out landmarks (dev1); integrated bounded appearance/mask objective and reviewed root moves with exact-GLB feedback and rollback (dev2).
 - Reproducible actual rear-curtain recovery and matched v0.6 mask-only comparison. 184/184 local unit tests; CI verification pending at commit.
