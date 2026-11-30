@@ -53,6 +53,7 @@ jobs:
           cp -r examples/visual-feedback/selected-lods "$RUNNER_TEMP/hair-textures/baseline"
           cp examples/visual-feedback/adaptive/LOD2-bindings.json "$RUNNER_TEMP/hair-textures/LOD2-bindings.json"
           python scripts/texture_lod.py "$RUNNER_TEMP/hair-textures/baseline" examples/game-lod/cards/atlas-manifest.json "$RUNNER_TEMP/hair-textures/candidate"
+          python scripts/mixed_texture_lod.py "$RUNNER_TEMP/hair-textures/baseline" "$RUNNER_TEMP/hair-textures/mixed"
       - name: Actual matched camera WebGL2 comparison and bounded card removal trials
         working-directory: skills/asian-fantasy-hair-groom
         env:
