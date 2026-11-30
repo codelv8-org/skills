@@ -1,0 +1,40 @@
+{
+  "runtime": "ChatGPT hosted CPU development container",
+  "python": "3.13.5",
+  "dependencies": {
+    "numpy": {
+      "version": "2.3.5",
+      "declared_license": "BSD-family declared by installed package metadata"
+    },
+    "scipy": {
+      "version": "1.17.0",
+      "declared_license": "BSD-family declared by installed package metadata"
+    },
+    "scikit-image": {
+      "version": "0.26.0",
+      "declared_license": "BSD-family declared by installed package metadata"
+    },
+    "vtk": {
+      "version": "9.6.2",
+      "declared_license": "BSD-family declared by installed package metadata"
+    },
+    "pillow": {
+      "version": "12.3.0",
+      "declared_license": "MIT-CMU"
+    }
+  },
+  "companion_modules": {
+    "card_core.py": {
+      "git_blob": "a20a567f795b2de89ad76ae77a038c529b9e8664",
+      "sha256": "c981827e7b467efe601138e0f317bee7f3afc4e46d0a2d5789b292d21ac54a54"
+    },
+    "hair_ir.py": {
+      "git_blob": "8b4d5f83517f8e1e54c940d987c774abbafb4d8d",
+      "sha256": "7d0a1d4ecc193033969df9ef0b275e1380b019500c7e6ec48489d875f14a1db6"
+    }
+  },
+  "source": "original authored synthetic study and repository tools; no third-party source character, paid API, weights, or uploaded private asset",
+  "additional_paid_api_calls": 0,
+  "provider_free_entitlement": "UNVERIFIED",
+  "license_scope": "Installed package metadata only; no vendored third-party dependency binaries in skill ZIP. Repository license/notice applies to source; consult each dependency license for distribution."
+}

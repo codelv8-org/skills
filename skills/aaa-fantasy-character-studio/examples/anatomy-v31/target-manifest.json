@@ -1,0 +1,50 @@
+{
+  "allowed_parameter_delta": {
+    "chest_relief": 0.3,
+    "face_relief": 0.3,
+    "waist_scale": 0.15
+  },
+  "approved": true,
+  "basis": "Synthetic contour target drawn for scoped visual repair after first candidate review; no real reference image, no hidden depth inference. Face relief is an authored unscored edit.",
+  "camera": {
+    "center_m": [
+      0,
+      0.93,
+      0
+    ],
+    "pixels_per_meter": 230,
+    "resolution": 512
+  },
+  "max_contour_increase_px": 0.0,
+  "max_per_view_iou_drop": 0.0,
+  "min_mean_iou_gain": 0.005,
+  "schema_version": "1.0.0",
+  "views": [
+    {
+      "basis": "Explicit manually drawn contour in fixed camera: waist breadth; synthetic and not independent reference likeness.",
+      "evidence": "authored_target",
+      "mask": "front.npy",
+      "roi_xyxy": [
+        210,
+        184,
+        302,
+        232
+      ],
+      "sha256": "8003991ce38a0f4a67773261bb429839ad293e45ab3fc21c15a5830f1bb03e53",
+      "view": "front"
+    },
+    {
+      "basis": "Explicit manually drawn contour in fixed camera: anterior chest relief; synthetic and not independent reference likeness.",
+      "evidence": "authored_target",
+      "mask": "side.npy",
+      "roi_xyxy": [
+        210,
+        132,
+        300,
+        176
+      ],
+      "sha256": "1494597290e84a00e7a41f3c3e1edd232d687cc51b4a1c7736beda8b19a06ea4",
+      "view": "side"
+    }
+  ]
+}

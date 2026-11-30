@@ -1,0 +1,30 @@
+{
+  "scope": "Related synthetic A-pose studies; camera/renderer matched, not same real reference or art fidelity benchmark.",
+  "camera": {
+    "center_m": [
+      0,
+      0.93,
+      0
+    ],
+    "pixels_per_meter": 230,
+    "resolution": 512
+  },
+  "previous": {
+    "version": "3.0.0-alpha",
+    "triangles": 5040,
+    "vertices": 2532,
+    "separate_mesh_parts": 6,
+    "sha256": "ad7d5610c4c13dd2b953ec22ed52228b7ec80e50a7a8fe1a89234a0b522d970c",
+    "scalp_triangles": 360
+  },
+  "current": {
+    "version": "3.1.0-alpha",
+    "triangles": 132850,
+    "vertices": 66427,
+    "connected_components": 1,
+    "sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+    "scalp_triangles": 2127
+  },
+  "independent_agent": "NOT_TESTED",
+  "matched_reference_fidelity": "NOT_TESTED"
+}

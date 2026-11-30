@@ -1,0 +1,142 @@
+name: Fantasy body QA and package
+
+on:
+  pull_request:
+    paths:
+      - 'skills/aaa-fantasy-character-studio/**'
+      - 'skills/asian-fantasy-hair-groom/scripts/hair_ir.py'
+      - 'skills/asian-fantasy-hair-groom/scripts/card_core.py'
+      - 'skills/asian-fantasy-hair-groom/scripts/native_strands.py'
+      - 'skills/asian-fantasy-hair-groom/scripts/strand_cards.py'
+      - 'skills/asian-fantasy-hair-groom/scripts/adaptive_lod.py'
+      - 'skills/asian-fantasy-hair-groom/templates/hairir.schema.json'
+      - '.github/workflows/fantasy-body-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Package exact tracked skill snapshot
+        run: |
+          mkdir -p "$RUNNER_TEMP/fantasy-body-delivery"
+          git archive --format=zip --prefix=aaa-fantasy-character-studio/ HEAD:skills/aaa-fantasy-character-studio > "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
+          python -m zipfile -t "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
+      - name: Install pinned free CPU test dependencies
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt
+      - name: Run body-specific regression suite
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          set -o pipefail
+          python -m unittest discover -s scripts -p 'test_*.py' -v 2>&1 | tee "$RUNNER_TEMP/fantasy-body-delivery/tests.txt"
+          if grep -q 'skipped=' "$RUNNER_TEMP/fantasy-body-delivery/tests.txt"; then exit 1; fi
+      - name: Reproduce three actual geometry candidates
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/anatomical_body.py assets/anatomical-body.example.json "$D/v31-baseline"
+          python scripts/anatomical_body.py assets/anatomical-refined.example.json "$D/v31-repair"
+          python scripts/anatomical_body.py assets/anatomical-adverse.example.json "$D/v31-adverse"
+          python scripts/anatomy_target.py "$D/feedback"
+          python scripts/body_feedback.py "$D/feedback/manifest.json" "$D/v31-baseline" "$D/feedback/selection-report.json" "$D/v31-repair" "$D/v31-adverse"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["decision"]=="ACCEPT_TRIAL" and r["selected"]=="v31-repair" and any(t["candidate"]=="v31-adverse" and not t["eligible"] for t in r["trials"])' "$D/feedback/selection-report.json"
+      - name: Verify exact companion root bindings
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery/v31-repair"
+          python ../asian-fantasy-hair-groom/scripts/hair_ir.py verify-bindings "$D/binding-probe.hairir.json" "$D/scalp/scalp.json" --output "$D/companion-root-check.json"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="PASS"' "$D/companion-root-check.json"
+      - name: Reproduce protected surface and compare exact GLB deformation
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/surface_pipeline.py "$D/v31-repair" "$D/v32-graph" --weight-method graph
+          python scripts/surface_pipeline.py "$D/v31-repair" "$D/v32-selected" --hair-skill ../asian-fantasy-hair-groom
+          python scripts/compare_deformation.py "$D/v32-graph" "$D/v32-selected" "$D/selection-v32.json"
+          python -c 'import json,sys; q=json.load(open(sys.argv[1])); r=json.load(open(sys.argv[2])); assert q["scalp_hash_unchanged"] and q["companion"]["status"]=="PASS" and r["decision"]=="ACCEPT_DIAGNOSTIC_TRIAL"' "$D/v32-selected/qa.json" "$D/selection-v32.json"
+      - name: Reproduce actual cross-skill assembly and sampled collision QA
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/assembly_benchmark.py "$D/v32-selected" "$D/v33-assembly" --hair-skill ../asian-fantasy-hair-groom
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="DIAGNOSTIC_PASS" and r["master_unchanged"] and r["swap_exact_sha_match"] and r["stale_rejections"] and all(x["collision"]["penetrating_samples"]==0 and x["collision"]["sampled_poses"]==13 for x in r["selected"].values())' "$D/v33-assembly/benchmark.json"
+      - name: Reproduce v3.4 expanded scalp and actual strand atlas integration
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          H="../asian-fantasy-hair-groom"
+          python scripts/scalp_refinement.py "$D/v31-repair" "$D/v34-expanded-high"
+          python scripts/surface_pipeline.py "$D/v34-expanded-high" "$D/v34-body" --hair-skill "$H"
+          python scripts/strand_assembly_fixture.py "$D/v34-body" "$D/v34-dense" --count 112 --base-count 112 --fibers 32 --lift .017 --tail-clearance .218 --root-lift .015 --root-spread .12 --bundle-spread .009 --radius .00045
+          python scripts/textured_assembly.py "$D/v34-body" "$D/v34-dense" "$D/v34-dense-assembly" --hair-skill "$H" --lod LOD0 --compile
+          python scripts/groom_repro.py "$D/v34-body" "$D/v34-dense" "$D/v34-dense-assembly" assets/visual-v34-repair.example.json "$D/v34-replay-evidence" "$D/v34-fixed" --hair-skill "$H"
+          python scripts/textured_assembly.py "$D/v34-body" "$D/v34-fixed" "$D/v34-fixed-assembly" --hair-skill "$H" --lod LOD0 --compile
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert a["status"]=="DIAGNOSTIC_PASS" and a["qa"]["penetrating_samples"]==0 and a["qa"]["pose_count"]==13 and a["qa"]["penetration_threshold_m"]==.001 and a["glb_sha256"]==b["glb_sha256"] and a["body_sha256"]==b["body_sha256"] and a["scalp_sha256"]==b["scalp_sha256"] and a["embedded_texture_sha256"]==b["embedded_texture_sha256"] and [(x["id"],x["glb_sha256"]) for x in a["lods"]]==[(x["id"],x["glb_sha256"]) for x in b["lods"]]' "$D/v34-fixed-assembly/qa.json" examples/visual-v34/selected-qa.json
+          python scripts/render_masked.py "$D/v34-dense-assembly/character.glb" "$D/render-v34-dense"
+          python scripts/render_masked.py "$D/v33-assembly/flowing/character.glb" "$D/render-v33"
+          python scripts/render_masked.py "$D/v34-fixed-assembly/character.glb" "$D/render-v34"
+          python scripts/visual_gap_qa.py "$D/v34-body" "$D/v34-visual-qa" --previous "$D/v32-selected" --renders "$D/render-v33" "$D/render-v34"
+          python -c 'import json,sys; q=json.load(open(sys.argv[1])); v=json.load(open(sys.argv[2])); assert q["status"]=="DIAGNOSTIC_PASS" and q["body_prefix_exact"] and q["qa"]["penetrating_samples"]==0 and q["qa"]["pose_count"]==13 and v["body_parity"]["status"]=="PASS" and v["coverage"]["render-v34"]["mean_coverage"]>v["coverage"]["render-v33"]["mean_coverage"]' "$D/v34-fixed-assembly/qa.json" "$D/v34-visual-qa/visual-gap-report.json"
+      - name: Reproduce maintenance elbow repair and all assembled LODs
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          H="../asian-fantasy-hair-groom"
+          python scripts/maintenance_lods.py "$D/v34-body" "$D/v34-fixed" "$D/v341-maintenance" --hair-skill "$H"
+          python "$H/scripts/guide_physics.py" "$D/v34-fixed/groom.hairir.json" "$D/v341-maintenance/body/scalp/scalp.json" examples/maintenance-v341/motion-settings.json "$D/v341-motion-initial"
+          python "$H/scripts/guide_physics.py" "$D/v34-fixed/groom.hairir.json" "$D/v341-maintenance/body/scalp/scalp.json" examples/maintenance-v341/motion-refined-settings.json "$D/v341-motion-refined"
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert a["status"]=="FAIL_PROXY" and b["status"]=="PASS_PROXY_ONLY" and b["max_pin_error_m"]==0' "$D/v341-motion-initial/physics-report.json" "$D/v341-motion-refined/physics-report.json"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install independent export and browser QA tools
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright-core@1.56.1 gltf-validator@2.0.0-dev.3.10
+      - name: Validate exact GLBs and exercise software Three.js renderer
+        run: node scripts/fantasy-browser-smoke.mjs "$RUNNER_TEMP/fantasy-body-delivery/v341-maintenance" "$RUNNER_TEMP/fantasy-body-delivery/v341-engine"
+      - name: Reproduce synthetic coverage repair and all three exact LODs
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          H="../asian-fantasy-hair-groom"
+          B="$D/v341-maintenance/body"
+          G="$D/v341-maintenance/groom-adaptive"
+          A="$D/v341-maintenance/lod0/character.glb"
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-radius" --hair-skill "$H" --variant radius
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-sweep" --hair-skill "$H" --variant sweep
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-fixed" --hair-skill "$H" --variant fixed --rejected "$D/v342-sweep"
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-refined" --hair-skill "$H" --variant fixed --rejected "$D/v342-sweep" --fixed-radius .00086
+          python scripts/coverage_repair.py "$B" "$G" "$A" "$D/v342-central" --hair-skill "$H" --variant central --rejected "$D/v342-refined" --validate-lods
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert not a["score"]["sampled_collision_pass"] and b["score"]["passed_synthetic_coverage_gate"] and b["lower_lods"]["status"]=="PASS_SAMPLED" and b["master_unchanged"]' "$D/v342-sweep/coverage-selection.json" "$D/v342-central/coverage-selection.json"
+          python "$H/scripts/guide_physics.py" "$D/v342-central/groom/groom.hairir.json" "$B/scalp/scalp.json" examples/maintenance-v341/motion-refined-settings.json "$D/v342-motion"
+          python -c 'import json,sys; q=json.load(open(sys.argv[1])); assert q["status"]=="PASS_PROXY_ONLY" and q["guide_count"]==227 and q["max_pin_error_m"]==0' "$D/v342-motion/physics-report.json"
+          python scripts/render_masked.py "$D/v342-central/lod0/character.glb" "$D/v342-reference-render"
+          python -c 'from PIL import Image; import numpy as np,sys,pathlib; a,b=map(pathlib.Path,sys.argv[1:]); assert all(np.array_equal(np.asarray(Image.open(a/f)),np.asarray(Image.open(b/f))) for v in ("front","three_quarter","side","back") for f in (v+".png",v+"-labels.png"))' "$D/v342-reference-render" "$D/v342-central/render"
+          mkdir -p "$D/v342-engine-input"
+          cp -r "$B" "$D/v342-engine-input/body"
+          cp -r "$D/v342-central/lod0" "$D/v342-engine-input/lod0"
+          cp -r "$D/v342-central/lower-lods/lod1" "$D/v342-engine-input/lod1"
+          cp -r "$D/v342-central/lower-lods/lod2" "$D/v342-engine-input/lod2-adaptive12"
+      - name: Validate exact new v3.4.2 GLBs and software Three.js
+        run: node scripts/fantasy-browser-smoke.mjs "$RUNNER_TEMP/fantasy-body-delivery/v342-engine-input" "$RUNNER_TEMP/fantasy-body-delivery/v342-engine" --coverage
+      - name: Upload exact skill and generated QA evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: fantasy-body-v342-skill-and-evidence
+          retention-days: 14
+          if-no-files-found: error
+          path: ${{ runner.temp }}/fantasy-body-delivery/

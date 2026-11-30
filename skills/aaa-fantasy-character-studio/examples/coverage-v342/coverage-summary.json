@@ -1,0 +1,742 @@
+{
+  "additional_paid_external_api_calls": 0,
+  "baseline": {
+    "glb_sha256": "39cb657f7061be4f334453b716a8a159132bc2051631f591b33ac62907bdf750",
+    "mean_coverage": 0.707245541631211,
+    "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+    "views": {
+      "back": {
+        "coverage": 0.8778091254013036,
+        "covered_pixels": 9023,
+        "roi_pixels": 10279
+      },
+      "front": {
+        "coverage": 0.46471600688468157,
+        "covered_pixels": 2160,
+        "roi_pixels": 4648
+      },
+      "side": {
+        "coverage": 0.8416482910694597,
+        "covered_pixels": 6107,
+        "roi_pixels": 7256
+      },
+      "three_quarter": {
+        "coverage": 0.644808743169399,
+        "covered_pixels": 3776,
+        "roi_pixels": 5856
+      }
+    }
+  },
+  "baseline_ci": {
+    "body": "https://github.com/codelv8-org/skills/actions/runs/46402404894",
+    "catalog": "https://github.com/codelv8-org/skills/actions/runs/46402404835",
+    "hair": "https://github.com/codelv8-org/skills/actions/runs/46402404729",
+    "khronos": "PASS exact v3.4.1 only",
+    "three_js": "PASS software WebGL exact v3.4.1 only"
+  },
+  "baseline_source_commit": "05146c49d69e1f98cb072454150e926ca202b4cc",
+  "body_sha256": "990d6c1dc4b997f30ebc02d4fb8b550256828f6c5ff7ce9bf5794e0f1b1f03b1",
+  "execution_mode": "AI Chat hosted CPU",
+  "guide_proxy": {
+    "collider": "NONE",
+    "dense_strands": "NOT_SIMULATED",
+    "dt_s": 0.004166666666666667,
+    "elapsed_seconds": 6.984,
+    "engine_animation": "NOT_TESTED",
+    "frames": 121,
+    "guide_count": 227,
+    "max_displacement_m": 0.05354846599629723,
+    "max_pin_error_m": 0.0,
+    "max_segment_relative_error": 0.010176957486580651,
+    "max_unpinned_radial_penetration_ratio": null,
+    "pinned_points": 227,
+    "samples": 24,
+    "scope": "guide sampled centerlines, PBD stretch constraints, rest-position force, analytic radial ellipsoid; no bending/twist physics, friction, self collision, anatomical or swept-segment collision",
+    "segment_error_limit": 0.12,
+    "status": "PASS_PROXY_ONLY"
+  },
+  "independent_ai_agent": "NOT_TESTED",
+  "lod0": {
+    "glb_sha256": "52facfe859ea68686ff8035b69f1c4cf704069bd724706cda5ae7ad0760e569e",
+    "hair_triangles": 56296,
+    "qa": {
+      "card_roots": 454,
+      "fiber_roots": 7264,
+      "max_penetration_m": 0.0009794365942362388,
+      "max_root_error_m": 8.93680360102064e-08,
+      "penetrating_samples": 0,
+      "penetration_threshold_m": 0.001,
+      "pose_count": 13,
+      "poses": [
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "rest",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362388,
+          "max_root_error_m": 8.936803601018063e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.25",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362338,
+          "max_root_error_m": 8.936803601016344e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.50",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.000979436594236238,
+          "max_root_error_m": 8.93680360101641e-08,
+          "penetrating_samples": 0,
+          "pose": "head_turn@0.75",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.25",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.50",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "arm_flex@0.75",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.25",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.50",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362383,
+          "max_root_error_m": 8.93680360102064e-08,
+          "penetrating_samples": 0,
+          "pose": "leg_step@0.75",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362362,
+          "max_root_error_m": 8.936803601012715e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.25",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362366,
+          "max_root_error_m": 8.936803601016357e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.50",
+          "samples": 199306
+        },
+        {
+          "max_penetration_m": 0.0009794365942362218,
+          "max_root_error_m": 8.93680360101631e-08,
+          "penetrating_samples": 0,
+          "pose": "torso_turn@0.75",
+          "samples": 199306
+        }
+      ],
+      "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+      "status": "PASS_SAMPLED",
+      "total_samples": 2590978
+    },
+    "status": "DIAGNOSTIC_PASS"
+  },
+  "lower_lods": {
+    "lod1": {
+      "glb_sha256": "a0c55f508d49747adb9fead06a0b945c49f6b1b576de20e7777fc7c8c808ad4d",
+      "hair_triangles": 17252,
+      "qa": {
+        "card_roots": 227,
+        "fiber_roots": 7264,
+        "max_penetration_m": 0.0006325365428033242,
+        "max_root_error_m": 8.582249185006315e-08,
+        "penetrating_samples": 0,
+        "penetration_threshold_m": 0.001,
+        "pose_count": 13,
+        "poses": [
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "rest",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033103,
+            "max_root_error_m": 8.582249185006315e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.25",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033129,
+            "max_root_error_m": 8.582249184989202e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.50",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033242,
+            "max_root_error_m": 8.582249185006315e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.75",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.25",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.50",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.75",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.25",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.50",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.582249184995636e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.75",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033055,
+            "max_root_error_m": 8.582249184958847e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.25",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033154,
+            "max_root_error_m": 8.582249184961202e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.50",
+            "samples": 61517
+          },
+          {
+            "max_penetration_m": 0.0006325365428033201,
+            "max_root_error_m": 8.582249184958882e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.75",
+            "samples": 61517
+          }
+        ],
+        "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+        "status": "PASS_SAMPLED",
+        "total_samples": 799721
+      },
+      "status": "DIAGNOSTIC_PASS"
+    },
+    "lod2": {
+      "glb_sha256": "e156553d033d81f80f224c526b4faf30907394ef44acca6cf2d8978b8a0ce7d7",
+      "hair_triangles": 4994,
+      "qa": {
+        "card_roots": 227,
+        "fiber_roots": 7264,
+        "max_penetration_m": 0.0006325365428033242,
+        "max_root_error_m": 8.642818619270285e-08,
+        "penetrating_samples": 0,
+        "penetration_threshold_m": 0.001,
+        "pose_count": 13,
+        "poses": [
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "rest",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033103,
+            "max_root_error_m": 8.642818619249308e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.25",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033129,
+            "max_root_error_m": 8.642818619238544e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.50",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033242,
+            "max_root_error_m": 8.642818619222903e-08,
+            "penetrating_samples": 0,
+            "pose": "head_turn@0.75",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.25",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.50",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "arm_flex@0.75",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.25",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.50",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033108,
+            "max_root_error_m": 8.642818619229724e-08,
+            "penetrating_samples": 0,
+            "pose": "leg_step@0.75",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033055,
+            "max_root_error_m": 8.642818619252104e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.25",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033154,
+            "max_root_error_m": 8.642818619268259e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.50",
+            "samples": 20657
+          },
+          {
+            "max_penetration_m": 0.0006325365428033201,
+            "max_root_error_m": 8.642818619270285e-08,
+            "penetrating_samples": 0,
+            "pose": "torso_turn@0.75",
+            "samples": 20657
+          }
+        ],
+        "scope": "Rigid-head, sampled card geometry incl transparent portions, no continuous triangle/time, dynamics, self or hair-hair collision certification.",
+        "status": "PASS_SAMPLED",
+        "total_samples": 268541
+      },
+      "status": "DIAGNOSTIC_PASS"
+    },
+    "status": "PASS_SAMPLED"
+  },
+  "master_unchanged": true,
+  "open_gates": [
+    "approved anatomy/hairline/natural groom",
+    "artist quad topology/UV",
+    "dense PBR",
+    "facial/finger rig",
+    "dense secondary motion",
+    "continuous and hair-hair collision",
+    "new exact Khronos/engine and target device",
+    "independent Agent",
+    "legal audit/free entitlement"
+  ],
+  "production_visual_acceptance": "REVIEW_REQUIRED",
+  "provider_free_entitlement": "UNVERIFIED",
+  "raster_parity": {
+    "back_scalp_reference": {
+      "difference_pixels": 0,
+      "seconds": 1.5231103897094727
+    },
+    "baseline": {
+      "back": {
+        "covered": 9023,
+        "label_diff": 0,
+        "old_mask_diff": null,
+        "roi": 10279,
+        "seconds": 0.09787607192993164
+      },
+      "front": {
+        "covered": 2160,
+        "label_diff": 0,
+        "old_mask_diff": 0,
+        "roi": 4648,
+        "seconds": 1.331007480621338
+      },
+      "side": {
+        "covered": 6107,
+        "label_diff": 0,
+        "old_mask_diff": 0,
+        "roi": 7256,
+        "seconds": 0.0765843391418457
+      },
+      "three_quarter": {
+        "covered": 3776,
+        "label_diff": 0,
+        "old_mask_diff": 0,
+        "roi": 5856,
+        "seconds": 0.08892416954040527
+      }
+    },
+    "selected": {
+      "back": {
+        "label_diff_pixels": 0,
+        "reference_seconds": 7.301790952682495,
+        "rgb_max_abs_diff": 0
+      },
+      "front": {
+        "label_diff_pixels": 0,
+        "reference_seconds": 7.291165113449097,
+        "rgb_max_abs_diff": 0
+      },
+      "side": {
+        "label_diff_pixels": 0,
+        "reference_seconds": 5.914703130722046,
+        "rgb_max_abs_diff": 0
+      },
+      "three_quarter": {
+        "label_diff_pixels": 0,
+        "reference_seconds": 6.831475257873535,
+        "rgb_max_abs_diff": 0
+      }
+    }
+  },
+  "regression_tests": 165,
+  "release_status": "Alpha PARTIAL ROADMAP_FROZEN",
+  "scalp_revision": 3,
+  "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+  "selected": "central",
+  "selected_engine": "NOT_TESTED",
+  "skill_version": "3.4.2",
+  "trials": [
+    {
+      "candidate": "radius",
+      "coverage": {
+        "glb_sha256": "234c83b3892511805b0fb23f68509d78f5e3c3d210f976736ae599b9f89ef25c",
+        "mean_coverage": 0.7879083313990785,
+        "views": {
+          "back": {
+            "coverage": 0.9140967020138145,
+            "covered_pixels": 9396,
+            "roi_pixels": 10279
+          },
+          "front": {
+            "coverage": 0.5761617900172117,
+            "covered_pixels": 2678,
+            "roi_pixels": 4648
+          },
+          "side": {
+            "coverage": 0.9142778390297684,
+            "covered_pixels": 6634,
+            "roi_pixels": 7256
+          },
+          "three_quarter": {
+            "coverage": 0.7470969945355191,
+            "covered_pixels": 4375,
+            "roi_pixels": 5856
+          }
+        }
+      },
+      "qa": {
+        "glb_sha256": "234c83b3892511805b0fb23f68509d78f5e3c3d210f976736ae599b9f89ef25c",
+        "hair_triangles": 55552,
+        "max_penetration_m": 0.0009818220114906173,
+        "penetrating_samples": 0,
+        "pose_count": 13,
+        "status": "DIAGNOSTIC_PASS",
+        "strand_count": 7168,
+        "total_samples": 2556736
+      },
+      "score": {
+        "delta_by_view": {
+          "back": 0.03628757661251092,
+          "front": 0.11144578313253012,
+          "side": 0.07262954796030874,
+          "three_quarter": 0.10228825136612019
+        },
+        "eligible_diagnostic": true,
+        "mean_gain": 0.08066278976786745,
+        "passed_synthetic_coverage_gate": false,
+        "production_visual_acceptance": "REVIEW_REQUIRED",
+        "provisional_all_view_90pct": false,
+        "sampled_collision_pass": true
+      }
+    },
+    {
+      "candidate": "sweep",
+      "coverage": {
+        "glb_sha256": "a499cf18384a9d9ebd09f4d94f15f28d3905a3e87b3e90759645647907fcab13",
+        "mean_coverage": 0.9239905281904641,
+        "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+        "views": {
+          "back": {
+            "coverage": 0.8912345558906508,
+            "covered_pixels": 9161,
+            "roi_pixels": 10279
+          },
+          "front": {
+            "coverage": 0.9044750430292599,
+            "covered_pixels": 4204,
+            "roi_pixels": 4648
+          },
+          "side": {
+            "coverage": 0.9429437706725469,
+            "covered_pixels": 6842,
+            "roi_pixels": 7256
+          },
+          "three_quarter": {
+            "coverage": 0.957308743169399,
+            "covered_pixels": 5606,
+            "roi_pixels": 5856
+          }
+        }
+      },
+      "qa": {
+        "glb_sha256": "a499cf18384a9d9ebd09f4d94f15f28d3905a3e87b3e90759645647907fcab13",
+        "hair_triangles": 55552,
+        "max_penetration_m": 0.00572856371748293,
+        "penetrating_samples": 2496,
+        "pose_count": 13,
+        "status": "REVIEW_REQUIRED",
+        "strand_count": 7168,
+        "total_samples": 2556736
+      },
+      "score": {
+        "delta_by_view": {
+          "back": 0.01342543048934719,
+          "front": 0.4397590361445783,
+          "side": 0.10129547960308716,
+          "three_quarter": 0.3125
+        },
+        "eligible_diagnostic": false,
+        "mean_gain": 0.21674498655925312,
+        "passed_synthetic_coverage_gate": false,
+        "production_visual_acceptance": "REVIEW_REQUIRED",
+        "provisional_all_view_90pct": false,
+        "sampled_collision_pass": false
+      }
+    },
+    {
+      "candidate": "fixed",
+      "coverage": {
+        "glb_sha256": "22e3e0ae497085e0373c885cf7702e254671cdc8ced22508cf3dead34e01615b",
+        "mean_coverage": 0.9255568679330193,
+        "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+        "views": {
+          "back": {
+            "coverage": 0.8940558420079774,
+            "covered_pixels": 9190,
+            "roi_pixels": 10279
+          },
+          "front": {
+            "coverage": 0.9038296041308089,
+            "covered_pixels": 4201,
+            "roi_pixels": 4648
+          },
+          "side": {
+            "coverage": 0.945837927232635,
+            "covered_pixels": 6863,
+            "roi_pixels": 7256
+          },
+          "three_quarter": {
+            "coverage": 0.9585040983606558,
+            "covered_pixels": 5613,
+            "roi_pixels": 5856
+          }
+        }
+      },
+      "qa": {
+        "glb_sha256": "22e3e0ae497085e0373c885cf7702e254671cdc8ced22508cf3dead34e01615b",
+        "hair_triangles": 56296,
+        "max_penetration_m": 0.000925223678444392,
+        "penetrating_samples": 0,
+        "pose_count": 13,
+        "status": "DIAGNOSTIC_PASS",
+        "strand_count": 7264,
+        "total_samples": 2590978
+      },
+      "score": {
+        "delta_by_view": {
+          "back": 0.01624671660667376,
+          "front": 0.43911359724612736,
+          "side": 0.10418963616317534,
+          "three_quarter": 0.3136953551912568
+        },
+        "eligible_diagnostic": true,
+        "mean_gain": 0.21831132630180827,
+        "passed_synthetic_coverage_gate": false,
+        "production_visual_acceptance": "REVIEW_REQUIRED",
+        "provisional_all_view_90pct": false,
+        "sampled_collision_pass": true
+      }
+    },
+    {
+      "candidate": "final",
+      "coverage": {
+        "glb_sha256": "694ef2ec320290e5b4ca2badfe51afefcee03108fd08e83ea8af725c3f2bf591",
+        "mean_coverage": 0.9285652252762097,
+        "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+        "views": {
+          "back": {
+            "coverage": 0.8958069851152836,
+            "covered_pixels": 9208,
+            "roi_pixels": 10279
+          },
+          "front": {
+            "coverage": 0.9083476764199656,
+            "covered_pixels": 4222,
+            "roi_pixels": 4648
+          },
+          "side": {
+            "coverage": 0.9488699007717751,
+            "covered_pixels": 6885,
+            "roi_pixels": 7256
+          },
+          "three_quarter": {
+            "coverage": 0.9612363387978142,
+            "covered_pixels": 5629,
+            "roi_pixels": 5856
+          }
+        }
+      },
+      "qa": {
+        "glb_sha256": "694ef2ec320290e5b4ca2badfe51afefcee03108fd08e83ea8af725c3f2bf591",
+        "hair_triangles": 56296,
+        "max_penetration_m": 0.0009794365942362388,
+        "penetrating_samples": 0,
+        "pose_count": 13,
+        "status": "DIAGNOSTIC_PASS",
+        "strand_count": 7264,
+        "total_samples": 2590978
+      },
+      "score": {
+        "delta_by_view": {
+          "back": 0.017997859713979936,
+          "front": 0.44363166953528405,
+          "side": 0.10722160970231542,
+          "three_quarter": 0.31642759562841527
+        },
+        "eligible_diagnostic": true,
+        "mean_gain": 0.22131968364499865,
+        "passed_synthetic_coverage_gate": false,
+        "production_visual_acceptance": "REVIEW_REQUIRED",
+        "provisional_all_view_90pct": false,
+        "sampled_collision_pass": true
+      }
+    },
+    {
+      "candidate": "central",
+      "coverage": {
+        "glb_sha256": "52facfe859ea68686ff8035b69f1c4cf704069bd724706cda5ae7ad0760e569e",
+        "mean_coverage": 0.9378499353116455,
+        "scope": "Fixed camera alpha MASK diagnostic, no likeness or PBR claim",
+        "views": {
+          "back": {
+            "coverage": 0.9333592761941824,
+            "covered_pixels": 9594,
+            "roi_pixels": 10279
+          },
+          "front": {
+            "coverage": 0.9083476764199656,
+            "covered_pixels": 4222,
+            "roi_pixels": 4648
+          },
+          "side": {
+            "coverage": 0.9484564498346196,
+            "covered_pixels": 6882,
+            "roi_pixels": 7256
+          },
+          "three_quarter": {
+            "coverage": 0.9612363387978142,
+            "covered_pixels": 5629,
+            "roi_pixels": 5856
+          }
+        }
+      },
+      "qa": {
+        "glb_sha256": "52facfe859ea68686ff8035b69f1c4cf704069bd724706cda5ae7ad0760e569e",
+        "hair_triangles": 56296,
+        "max_penetration_m": 0.0009794365942362388,
+        "penetrating_samples": 0,
+        "pose_count": 13,
+        "status": "DIAGNOSTIC_PASS",
+        "strand_count": 7264,
+        "total_samples": 2590978
+      },
+      "score": {
+        "delta_by_view": {
+          "back": 0.05555015079287873,
+          "front": 0.44363166953528405,
+          "side": 0.10680815876515992,
+          "three_quarter": 0.31642759562841527
+        },
+        "eligible_diagnostic": true,
+        "mean_gain": 0.2306043936804345,
+        "passed_synthetic_coverage_gate": true,
+        "production_visual_acceptance": "REVIEW_REQUIRED",
+        "provisional_all_view_90pct": true,
+        "sampled_collision_pass": true
+      }
+    }
+  ]
+}

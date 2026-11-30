@@ -1,0 +1,176 @@
+{
+  "additional_paid_api_calls": 0,
+  "body_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+  "camera": {
+    "center_m": [
+      0,
+      0.93,
+      0
+    ],
+    "pixels_per_meter": 230,
+    "resolution": 512
+  },
+  "companion": {
+    "max_root_error_m": 2.8662335771926895e-17,
+    "one_mm_shift_rejected": true,
+    "schema_git_blob": "7a1a5c5b34a9e4569f687e772a8a8f92c2941938",
+    "schema_sha256": "cd6bb8926868e65c362e47d15b06ffa89c5c549b9bfbf28d2d59b1535d751f7e",
+    "scope": "rest-pose diagnostic roots only; no grooming or deformation",
+    "status": "PASS",
+    "tested_roots": 13,
+    "tolerance_m": 0.0005,
+    "validator_git_blob": "8b4d5f83517f8e1e54c940d987c774abbafb4d8d",
+    "validator_sha256": "7d0a1d4ecc193033969df9ef0b275e1380b019500c7e6ec48489d875f14a1db6"
+  },
+  "deformation": "NOT_TESTED",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scikit-image": "0.26.0",
+    "scipy": "1.17.0"
+  },
+  "duration_s": 12.421,
+  "exact_glb_metrics": {
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "depth_m": 0.28255464136600494,
+    "duplicate_faces": 0,
+    "euler_characteristic": 2,
+    "height_m": 1.8329999446868896,
+    "limits": "Edge manifold/connectivity/winding only; self intersection, vertex-link manifoldness, anatomy, deformation and UV not certified.",
+    "nonmanifold_edges": 0,
+    "signed_volume_m3": 0.06859725620518989,
+    "status": "PASS",
+    "triangles": 132850,
+    "unused_vertices": 0,
+    "vertices": 66427,
+    "width_m": 1.0976651906967163,
+    "winding_imbalanced_edges": 0
+  },
+  "export_surface": {
+    "animation_deformation": "NOT_TESTED",
+    "export_mesh_part_ids_match": true,
+    "full_gltf_validator": "NOT_TESTED",
+    "glb_sha256": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+    "max_surface_error_m": 5.954276086614855e-08,
+    "rigid_head_weights": "PASS",
+    "scalp_sha256": "c39d768007ea68b3c947fa4f824de62cb1b9f4621f3576d21c94aa0f64157b1e",
+    "scope": "native GLB exact bind-pose scalp surface only",
+    "status": "PASS",
+    "tolerance_m": 1e-06,
+    "triangle_topology_match": true
+  },
+  "feedback": {
+    "baseline_mean_iou": 0.9001314495998922,
+    "decision": "ACCEPT_TRIAL",
+    "reference_class": "SYNTHETIC_AUTHORED_TARGET",
+    "scope": "front waist and side chest ROI only; face edit unscored",
+    "selected_hash": "c3e1447647b77c89b460734d61075388a9bece4f0353b2d27726278bedd7891a",
+    "selected_mean_iou": 0.9757967319676775
+  },
+  "full_anatomy": "REVIEW_REQUIRED",
+  "general_body_uv": "NOT_TESTED",
+  "independent_agent": "NOT_TESTED",
+  "limitations": [
+    "Implicit union of authored anatomical volumes; not learned reconstruction, production topology or exact anatomy.",
+    "Conservative upper crown only; no full hairline or scalp hair.",
+    "Head/root rigid diagnostic weights only, planar body UV overlaps; no production rig or texture."
+  ],
+  "pbr_bake": "NOT_TESTED",
+  "provider_free_entitlement": "UNVERIFIED",
+  "python": "3.13.5",
+  "reference_fidelity": "NOT_TESTED",
+  "retopology": "NOT_TESTED",
+  "scalp_qa": {
+    "anatomical_review": "NOT_TESTED",
+    "animated_attachment": "NOT_TESTED",
+    "attachment_uv_overlap_pairs": 0,
+    "boundary_edges": 105,
+    "collision": "NOT_TESTED",
+    "connected_components": 1,
+    "hair_swap": "NOT_TESTED",
+    "nonmanifold_edges": 0,
+    "outward_normals_review": "NOT_TESTED",
+    "production_quality": "NOT_TESTED",
+    "rigid_head_weights": "PASS",
+    "scalp_triangles": 2127,
+    "scalp_vertices": 1117,
+    "uv_candidate_comparisons": 22163
+  },
+  "skill_version": "3.1.0-alpha",
+  "source_metrics": {
+    "attachment_uv_overlap_pairs": 0,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "depth_m": 0.28255464399999997,
+    "duplicate_faces": 0,
+    "euler_characteristic": 2,
+    "grid_shape": [
+      224,
+      318,
+      90
+    ],
+    "grid_voxels": 6410880,
+    "height_m": 1.833,
+    "limits": "Edge manifold/connectivity/winding only; self intersection, vertex-link manifoldness, anatomy, deformation and UV not certified.",
+    "micro_edge_repair": {
+      "edges_below_limit": 89,
+      "limit_m": 1e-05,
+      "max_displacement_m": 1.0814252170136352e-05,
+      "vertices_removed": 71
+    },
+    "nonmanifold_edges": 0,
+    "pre_repair_euler": 2,
+    "scalp_triangles": 2127,
+    "scalp_vertices": 1117,
+    "signed_volume_m3": 0.06859725577464391,
+    "status": "PASS",
+    "triangles": 132850,
+    "unused_vertices": 0,
+    "vertices": 66427,
+    "width_m": 1.097665182,
+    "winding_imbalanced_edges": 0
+  },
+  "status": "PROTOTYPE",
+  "tests": {
+    "failed": 0,
+    "log": "tests.txt",
+    "passed": 74,
+    "skipped": 0
+  },
+  "views": {
+    "back": {
+      "camera_direction": [
+        0,
+        0,
+        -1
+      ],
+      "covered_pixels": 29856
+    },
+    "front": {
+      "camera_direction": [
+        0,
+        0,
+        1
+      ],
+      "covered_pixels": 29856
+    },
+    "side": {
+      "camera_direction": [
+        1,
+        0,
+        0
+      ],
+      "covered_pixels": 14922
+    },
+    "three_quarter": {
+      "camera_direction": [
+        1,
+        0.12,
+        1
+      ],
+      "covered_pixels": 27628
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Cross-skill native character assembly — 3.3 Alpha
+
+## Scope and ownership
+Use the existing body-only/hair-ready pipeline by default. Only execute `assemble-character` / `hair-swap` when explicitly requested with actual separate body and hair assets. Body Studio owns body, scalp, skeleton, skin and runtime assembly. Asian Fantasy Hair Groom owns hairstyle/guide authoring, HairIR, strand/card generation and any hair dynamics. The bundled `assembly_fixture.py` authors synthetic guide inputs for a cross-skill regression, not a production hair generator. It calls the actual companion converter and card compiler through `assemble_character.py`. No independent AI Agent run is implied.
+
+The implemented route is deliberately narrow: exact single-body v3.2 native GLB with matching editable MeshIR, selection, scalp, handoff and QA; HairIR 0.3.0 with explicit bound roots or validated downstream ties; 2/4/6/8 cross segments and zero bow so that the middle ribbon vertex is the authored guide center; actual companion `hair_ir.py` and `card_core.py`. Verify these two module Git blob hashes against Hair Groom 0.6.0 before subprocess execution (the identical modules are also present in installed 0.3.0). Reject unsupported schema, module versions, blended hair roots, generic external GLB, unknown body ownership, stale hair or malformed/budget-exceeding data. Do not silently convert native strands, arbitrary cards, Blender or GroomLab into the restricted adapter.
+
+## Exact source and explicit binding
+Keep the entire accepted body runtime directory immutable and separate from each groom/output. Master must contain `body.meshir.json`, `body.glb`, `scalp-selection.json`, `scalp/scalp.json`, `scalp/body-hair-handoff.json`, and `qa.json` with matching runtime GLB/scalp SHA-256. Preserve the high master separately too. Verify the exact scalp surface and rigid head weights before assembly. Review actual scalp coverage, hairline and nape in head-local coordinates; the example is only the previously verified conservative crown, not a full hairline. If reviewed face selection or scalp geometry changes, increment the revision, export a new handoff and rebind hair explicitly. Do not expand crown by guessing hidden anatomy or resample existing hair onto a changed hash.
+
+Prepare a new binding manifest **after** the user/reviewer approves the groom for the particular character and scalp revision. `--prepare-binding` executes the companion validator, verifies the master and freezes identity, revision, head joint, scalp hash, and exact HairIR bytes. It does not repair a stale or mismatched HairIR. No implicit restamping in assembly mode. The optional `--binding` flag selects an existing manifest; otherwise use `GROOM.with_suffix('.binding.json')` (e.g. `hair.hairir.binding.json`). See `templates/groom-binding.schema.json`.
+
+```sh
+python scripts/assemble_character.py BODY_MASTER GROOM.hairir.json NEW_BINDING.json --hair-skill PATH_TO_HAIR_SKILL --prepare-binding
+python scripts/assemble_character.py BODY_MASTER GROOM.hairir.json NEW_CHARACTER_DIR --hair-skill PATH_TO_HAIR_SKILL --binding NEW_BINDING.json
+```
+
+Body directory is read-only. New directories must not exist or be inside master. The adapter hashes every master file before/after (bounded 128 files/256 MiB total; symlink files blocked), preserves all original GLB buffer bytes as a prefix and all original nodes, materials, accessors, textures, skin, animation and mesh descriptors, appends exactly one named hair mesh/material using the same skin and 100% head influence. It uses the existing head-local/body affine transform (meters, right-handed) and verifies the exact decoded export against the companion card mesh. Body and hair remain distinct nodes. No body recomputation or duplicated skeleton. Hair material is a deliberately opaque two-sided diagnostic tint; no alpha atlas, tangents or shading fidelity claimed for hair. Body textures remain embedded unchanged. Keep editable HairIR, actual companion input/geometry, manifest, root report, output GLB and QA in the output directory.
+
+## Pose / collision gate
+- Reuse body clips from exact GLB. Verify root/tie residual against exact barycentrically interpolated deformed scalp / upstream guide endpoint at rest and at 0.25, 0.5, 0.75 of each authored 1-second test clip. Do not call this test a new animation or hair simulation. For other scoped clips, require matching valid time range; current implementation expects the 1-second rotation-only native body test clips.
+- Require rigid hair head weights and max root/tie residual <= 1e-6 m. Companion independent rest verifier uses 0.5 mm tolerance; native export pose check is separately stricter.
+- Weld the actual posed body by exact rest position equivalence; reject open edges or pose seam displacement > 1e-6 m. Use VTK signed point-to-surface distance against the welded deformed body at each fixed sample. Sample every exported hair vertex, each hair triangle centroid and each unique edge midpoint. Count penetration > 1 mm; any such point rejects the candidate. Record maximum penetration even when below threshold; small root contact can remain. Approximate hit regions from the nearest posed body vertex mapped to rest. Region labels are not a semantic segmentation claim.
+- Limit to 256 guides, 128 points per guide, 60k hair vertices/triangles and 2.5M collision samples per assembly. Record exact bytes and timings. Preserve rejected candidates with `REJECT_COLLISION` and CLI exit 2; unsupported/stale data blocks before accepted output (exit 1). `DIAGNOSTIC_PASS` means sampled rest/pose attachment and point-penetration gates only.
+- No continuous triangle intersection guarantee, between-sample motion, body self-intersection, hair-hair collision, cloth, volume preservation, secondary motion or physics. No visual quality certification; inspect all actual views. Improve actual guides only in the hair owner module, repeat same thresholds/poses and preserve every earlier failure. Do not move the body or loosen thresholds to make a groom pass.
+
+## Reproduce the actual benchmark
+Use optional `scripts/requirements-surface.txt` in a verified free hosted CPU runtime. Requires the exact compatible companion modules and the v3.2 master generated from the v3.1 accepted synthetic body. From the skill root:
+
+```sh
+python scripts/anatomical_body.py assets/anatomical-refined.example.json NEW_HIGH_MASTER
+python scripts/surface_pipeline.py NEW_HIGH_MASTER NEW_BODY_MASTER --hair-skill PATH_TO_HAIR_SKILL
+python scripts/assembly_benchmark.py NEW_BODY_MASTER NEW_BENCHMARK_DIR --hair-skill PATH_TO_HAIR_SKILL
+python -m unittest discover -s scripts -p 'test_*.py' -v
+```
+
+`assembly_benchmark.py` builds initial/selected compact and flowing guides plus adverse close-back guide inputs using the same crown; runs real companion validation/compilation, exact native assembly and sampled QA; compares like-for-like sample counts; reassembles A -> B -> A and verifies byte-identical restored GLB, rejects stale revision and stale scalp hash, renders actual exact geometry from fixed views. No independently approved production anatomy or realistic hairstyle is implied. `--finalize-existing` is a diagnostic evidence finalizer for the same five completed candidate directories; it verifies hashes and pass/fail before replaying A and rendering. Keep original candidate paths; output is immutable, no overwrite by design.
+
+## Release boundaries
+Read [actual evidence](../examples/assembly-v33/README.md). The v3.2 coarse body/face/hand/feet, residual 3 arm faces, fragmented technical UVs, sampled skin maps and conservative crown still require review. Opaque hair ribbons are planar and stiff, with unnatural crown/hairline and side coverage. Full hairline, true groom materials, native DCC save/reopen, hair dynamics, continuous collision, engine test, matched independent Agent and real-reference visual fidelity remain NOT_TESTED. Preserve Alpha and free-only constraints; do not claim AAA/game-ready from this test.

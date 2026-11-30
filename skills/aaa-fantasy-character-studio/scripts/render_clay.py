@@ -33,9 +33,9 @@ def png(path,w,h,rgb):
     path.write_bytes(b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',w,h,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(payload,6))+chunk(b'IEND',b''))
 
 
-def render(parts,view,center,scale,size=384):
+def render(parts,view,center,scale,size=384,palette=None):
     cam=unit(view); right=unit(cross((0,1,0),cam)); up=cross(cam,right); light=unit((.3,.55,1)); img=bytearray([238,240,242]*(size*size)); depth=[-math.inf]*(size*size); budget=35_000_000; covered=0
-    for pos,tris in parts:
+    for part_idx,(pos,tris) in enumerate(parts):
         pts=[]
         for p in pos:
             q=sub(p,center);pts.append((size/2+dot(q,right)*scale,size/2-dot(q,up)*scale,dot(q,cam)))
@@ -46,7 +46,7 @@ def render(parts,view,center,scale,size=384):
             budget-=max(0,xmax-xmin+1)*max(0,ymax-ymin+1); require(budget>=0,'raster budget exceeded; reduce resolution or use cloud renderer')
             n=unit(cross(sub(pos[ib],pos[ia]),sub(pos[ic],pos[ia]))); nl=(dot(n,right),dot(n,up),dot(n,cam)); shade=int(80+135*max(0,dot(nl,light)))
             if nl[2]<0: shade=max(38,shade//2)  # dark back faces expose winding defects; no culling
-            pixel=bytes((shade,shade,shade))
+            pixel=bytes((shade,shade,shade)) if palette is None else bytes(max(0,min(255,round(shade*c))) for c in palette[part_idx])
             for y in range(ymin,ymax+1):
                 py=y+.5-a[1]
                 for x in range(xmin,xmax+1):

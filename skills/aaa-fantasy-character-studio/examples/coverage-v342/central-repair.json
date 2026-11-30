@@ -1,0 +1,45 @@
+{
+  "changes": [
+    {
+      "guide": "back-fill-00",
+      "new_triangle": 2534,
+      "old_triangle": 2745,
+      "projected_root": [
+        251,
+        145
+      ],
+      "target_pixel": [
+        250,
+        144
+      ]
+    },
+    {
+      "guide": "back-fill-01",
+      "new_triangle": 2369,
+      "old_triangle": 1935,
+      "projected_root": [
+        255,
+        153
+      ],
+      "target_pixel": [
+        260,
+        152
+      ]
+    },
+    {
+      "guide": "back-fill-02",
+      "new_triangle": 2330,
+      "old_triangle": 1956,
+      "projected_root": [
+        255,
+        190
+      ],
+      "target_pixel": [
+        255,
+        190
+      ]
+    }
+  ],
+  "scope": "bounded synthetic central posterior correction",
+  "source_hairir_sha256": "5b69a31055afe5d6b34333e1da234b8d78e733a3f7f2d636bb601ce0fa8e175c"
+}

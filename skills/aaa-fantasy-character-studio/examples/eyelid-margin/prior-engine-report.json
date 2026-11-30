@@ -1,0 +1,81 @@
+{
+  "status": "PASS_SOFTWARE_WEBGL",
+  "scope": "Exact GLB loader/material and pixel-difference smoke only; no optical accuracy, target-device or visual approval",
+  "baseline_sha256": "d18108e65532460cb8f13eaa719034a3f330a2147d876769e364f16afd847e75",
+  "selected_sha256": "1977eb83c9fa1cc76663ff7d77d904f467791f6302bef3165f4722c5ea3f04f2",
+  "errors": [],
+  "threeRevision": "180",
+  "meshCount": 9,
+  "triangles": 40636,
+  "parts": [
+    {
+      "name": "skin",
+      "triangles": 34492
+    },
+    {
+      "name": "helper-l-eye-sclera",
+      "triangles": 2016
+    },
+    {
+      "name": "helper-l-eye-iris",
+      "triangles": 128
+    },
+    {
+      "name": "helper-l-eye-pupil",
+      "triangles": 32
+    },
+    {
+      "name": "helper-l-eye-cornea",
+      "triangles": 896
+    },
+    {
+      "name": "helper-r-eye-sclera",
+      "triangles": 2016
+    },
+    {
+      "name": "helper-r-eye-iris",
+      "triangles": 128
+    },
+    {
+      "name": "helper-r-eye-pupil",
+      "triangles": 32
+    },
+    {
+      "name": "helper-r-eye-cornea",
+      "triangles": 896
+    }
+  ],
+  "shellMaterials": [
+    {
+      "name": "helper-l-eye-cornea",
+      "physical": true,
+      "transmission": 1,
+      "ior": 1.376,
+      "thickness": 0.0004,
+      "roughness": 0.045,
+      "transparent": false
+    },
+    {
+      "name": "helper-r-eye-cornea",
+      "physical": true,
+      "transmission": 1,
+      "ior": 1.376,
+      "thickness": 0.0004,
+      "roughness": 0.045,
+      "transparent": false
+    }
+  ],
+  "irisTextureCount": 2,
+  "rows": [
+    {
+      "view": "front",
+      "layeredVsOpaquePixels": 4749,
+      "layeredVsHiddenPixels": 1816
+    },
+    {
+      "view": "three_quarter",
+      "layeredVsOpaquePixels": 3147,
+      "layeredVsHiddenPixels": 1702
+    }
+  ]
+}

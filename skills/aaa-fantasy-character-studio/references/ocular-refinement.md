@@ -1,0 +1,19 @@
+# Optional ocular refinement of the licensed head template (unreleased)
+
+Use only on the exact selected L1 output of `reference_head.py`, with the associated MeshIR, report and quad cage. Do not use the generic diagnostic fixture as a production base. Inspect actual character-specific references and obtain rights/review before claiming a match. This trial authors modest bilateral outer-canthus elevation and aperture changes, not a calibrated Donghua target. Maintain the separate body, scalp, HairIR and rig masters unchanged.
+
+1. Verify the pinned CC0 source and license identities in the prior template report, source/GLB hashes and actual position/index/UV parity, closed topology and exact quad-to-triangle correspondence. Reject stale or unsupported inputs. Keep source files immutable.
+2. Fit only the anterior orbital ROI: smooth bounded lid relief, preserve all other skin positions and connectivity, reject more than 1.5 mm skin displacement, area ratio outside 0.70-1.35 or face-normal dot below 0.95. These are diagnostic thresholds, not universal anatomy criteria.
+3. Derive centers, axes and directions from the existing eye helpers. Trial bounded lateral/depth scales and anterior relief. Keep each globe closed; use the same topology. Generate an original 1024x512 radial-angle iris/pupil/sclera color atlas. The corneal-shaped 0.45 mm design relief and painted iris form a SINGLE OPAQUE envelope, not a separate transparent cornea or iris plane. Do not claim optical simulation or full anatomical ocular reconstruction. The angular UV seam can interpolate across spokes; artist UV and eye materials remain unapproved.
+4. For each eye retain the same skin vertex IDs, unique edge midpoints and triangle centroids selected in the baseline anterior box (+/-19 mm lateral, +/-16 mm vertical, 5-28 mm anterior). Measure signed nearest-triangle distances to the closed, outward eye geometry in neutral and sampled yaw +/-12, pitch +/-8 degrees; no samples may be inside. Require each pose's minimum sampled gap in [0.10,0.80] mm and frontal depth-tested visible area 90-112% of the original eye. These gates only apply to this authored benchmark; sample gaps do not prove continuous or whole-socket clearance. Reject oversized, too-small, near-contact and excessive-gap trials. Select eligible fit closest to 0.35 mm per pose.
+5. Compile and re-read the actual neutral GLB. Verify identical indices, protected vertices, UV/texture hashes, manifold topology, and repeat all ten sampled eye/pose cases by rotating exported float32 vertices about the derived pivots. The output is static; no exported animation, blink, gaze rig or expression acceptance. Render the actual embedded RGB and normal attributes at the locked cameras; require visible bilateral pupil/iris in the frontal crop. Independently assess the visual lid margin and eye shape; keep `REVIEW_REQUIRED` even if metrics pass.
+6. Export edited MeshIR, exact GLB and quad cage with the same prior quad order. Keep all rejection metrics and exact-source hashes. Use Khronos validator in optional hosted CI. Do not use this isolated head as a full-body or new scalp handoff; neck joining, oral cavity/teeth, actual cornea/iris, tearline, blink/gaze rig, artist UV/PBR, real character acceptance, continuous collision, independent Agent and device QA remain open.
+
+Run in the same optional pinned hosted CPU environment as the licensed template benchmark:
+
+```sh
+python scripts/ocular_refine.py TEMPLATE/stylized_l1/head.glb TEMPLATE/stylized_l1/head.meshir.json TEMPLATE/report.json TEMPLATE/selected-quad-cage.obj NEW_OCULAR_DIR
+python -m unittest discover -s scripts -p 'test_ocular_refine.py' -v
+```
+
+See [actual evidence](../examples/ocular-refinement/README.md). No additional external 3D data or paid API; provider free entitlement remains unverified.

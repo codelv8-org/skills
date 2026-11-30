@@ -4,7 +4,7 @@ Unreleased development 0.9.0-alpha.3. Public v0.6.0 Alpha remains unchanged. Thi
 
 ## Reproduce
 
-Use original verified Dev2 ZIP from the [archive branch](https://github.com/codelv8-org/skills/tree/archive/asian-fantasy-hair-groom/assets/examples/asian-fantasy-hair-groom/retained-archives/dynamics-v09-dev2). Concatenate parts per manifest, verify SHA-256 and CRC before extraction. Use hosted Blender 4.5.3 LTS/bpy, requirements-game.txt, and the exact canonical scalp JSON. From skill root:
+Use original verified Dev2 ZIP from the [retained archives](https://github.com/codelv8-org/skills/tree/477e63e815eaf403ab106a6880e54c523378ffaa/assets/examples/asian-fantasy-hair-groom/retained-archives/dynamics-v09-dev2). Concatenate parts per manifest, verify SHA-256 and CRC before extraction. Use hosted Blender 4.5.3 LTS/bpy, requirements-game.txt, and the exact canonical scalp JSON. From skill root:
 
 ```sh
 python scripts/visual_refinement.py DYNAMICS/native/animated-half-up.blend examples/native-strands/inputs/scalp.json DYNAMICS/selected/dynamics.npz NEW_OUTPUT

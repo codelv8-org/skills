@@ -1,0 +1,5 @@
+# Optional CPU v3.2 route. Install only in verified free hosted environment.
+# Existing v3.1 optional dependencies plus free VTK and Pillow; no paid tools.
+-r requirements-anatomy.txt
+vtk==9.6.2
+Pillow==12.3.0

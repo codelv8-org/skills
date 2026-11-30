@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "title": "Reviewed MeshIR scalp selection v1.0.0", "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "source_sha256", "reviewed", "basis", "mode", "pose", "scope", "character_id", "scalp_revision", "anatomical_left_axis", "part_roles", "head_part", "head_joint", "scalp_faces", "face_regions", "attachment_uv_by_source_vertex"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "reviewed": {"const": true}, "basis": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["hair-ready", "head-only", "body-with-outfit"]}, "pose": {"const": "A_POSE"}, "scope": {"enum": ["diagnostic", "authored_candidate", "production_candidate"]},
+    "character_id": {"type": "string", "minLength": 1}, "scalp_revision": {"type": "integer", "minimum": 1}, "anatomical_left_axis": {"enum": ["positive_x", "negative_x"]},
+    "part_roles": {"type": "object", "minProperties": 1, "additionalProperties": {"enum": ["body", "head", "eyes", "teeth", "eyebrows", "eyelashes", "garment", "accessory", "collider"]}},
+    "head_part": {"type": "string", "minLength": 1}, "head_joint": {"type": "string", "minLength": 1},
+    "scalp_faces": {"type": "array", "minItems": 1, "maxItems": 12000, "uniqueItems": true, "items": {"type": "integer", "minimum": 0}},
+    "face_regions": {"type": "object", "patternProperties": {"^[0-9]+$": {"enum": ["frontal", "temporal_left", "temporal_right", "superior", "crown", "occipital", "nape"]}}, "additionalProperties": false},
+    "attachment_uv_by_source_vertex": {"type": "object", "patternProperties": {"^[0-9]+$": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0, "maximum": 1}}}, "additionalProperties": false}
+  }
+}

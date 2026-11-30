@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Authored anatomical body blockout contract v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "character_id", "parameters", "step_m", "basis", "scalp_revision"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "character_id": {"type": "string", "minLength": 1},
+    "basis": {"type": "string", "minLength": 1},
+    "scalp_revision": {"type": "integer", "minimum": 1, "maximum": 100000},
+    "step_m": {"type": "number", "minimum": 0.004, "maximum": 0.008},
+    "parameters": {
+      "type": "object", "additionalProperties": false,
+      "required": ["height_m", "shoulder_scale", "waist_scale", "hip_scale", "head_scale", "chest_relief", "face_relief"],
+      "properties": {
+        "height_m": {"type": "number", "minimum": 1.5, "maximum": 2.05},
+        "shoulder_scale": {"type": "number", "minimum": 0.85, "maximum": 1.15},
+        "waist_scale": {"type": "number", "minimum": 0.85, "maximum": 1.15},
+        "hip_scale": {"type": "number", "minimum": 0.85, "maximum": 1.15},
+        "head_scale": {"type": "number", "minimum": 0.9, "maximum": 1.1},
+        "chest_relief": {"type": "number", "minimum": 0.65, "maximum": 1.1},
+        "face_relief": {"type": "number", "minimum": 0.65, "maximum": 1.1}
+      }
+    }
+  }
+}
