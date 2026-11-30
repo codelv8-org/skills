@@ -67,3 +67,6 @@ See [workflow](references/groom-reproducibility.md) and [actual evidence](exampl
 
 ## Unreleased layered ocular diagnostic
 [Actual results](examples/ocular-layers/README.md) and [workflow](references/ocular-layers.md): exact prior Fit A CI passed. Separate sclera, iris annulus, pupil backing and closed cornea, 40,636 triangles, exact outer envelope and prior 80,130 sampled clearance rows; 289 local tests PASS. Required glTF optical material extensions authored; new engine CI pending, CPU images not physical optics. Preserve body/scalp/HairIR and keep visual REVIEW_REQUIRED.
+
+## Unreleased anchored eyelid-margin diagnostic
+[Actual results](examples/eyelid-margin/README.md) and [workflow](references/eyelid-margin.md): prior layered engine CI PASS. Four skin-normal/barycentric anchored open strips, exact original GLB data preserved, 43708 total triangles; 313 local tests, 10020 skin and 50100 margin/eye-pose samples, zero inside selected gates. New engine CI pending; separate proxy, no actual tear meniscus, closure or anatomy acceptance. Preserve master and keep visual REVIEW_REQUIRED.

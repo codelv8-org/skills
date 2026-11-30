@@ -84,6 +84,18 @@ jobs:
           ! grep -q 'skipped=' "$D/layered-ocular-tests.txt"
           python scripts/ocular_layers.py "$D/output" "$D/output/ocular" "$D/output/layered"
           python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="LAYERED_OCULAR_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="balanced_plane" and r["selected_triangles"]==40636 and r["skin_quads"]==17246 and r["skin_attributes_exact"] and r["baseline_unchanged"] and r["exact_pose_rows_equal_baseline"] and r["exact_total_samples"]==80130 and len(r["part_counts"])==9 and len(r["exact_pose_rows"])==10 and all(x["pass"] and x["inside_samples"]==0 for x in r["exact_pose_rows"]) and all(x["pass"] and x["exterior_exact"] and x["cornea_topology"]["status"]=="PASS" and x["opaque_backing_topology"]["status"]=="PASS" and x["iris_pupil_shell_min_mm"]>=.30 and x["outside_envelope_over_0p002mm"]==0 and x["backing_shell_inside_over_0p002mm"]==0 for x in r["exact_layer_gates"]) and all(not r["depth_trials"][k]["eligible"] for k in ("close_plane","intersecting_plane")) and all(x["pass"] for rows in r["optical_visibility_diagnostic"].values() for x in rows)' "$D/output/layered/report.json"
+      - name: Reproduce skin-anchored eyelid margin overlays and exact prior geometry
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_eyelid_margin.py' -v 2>&1 | tee "$D/eyelid-margin-tests.txt"
+          ! grep -q 'skipped=' "$D/eyelid-margin-tests.txt"
+          python scripts/eyelid_margin.py "$D/output/layered" "$D/output/ocular" "$D/output/margin"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="EYELID_MARGIN_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="balanced" and r["selected_triangles"]==43708 and r["added_triangles"]==3072 and r["added_vertices"]==1940 and r["skin_quads"]==17246 and r["prior_attributes_and_bin_exact"] and r["baseline_unchanged"] and r["prior_pose_samples_unchanged_by_geometry"]==80130 and r["sampled_margin_skin_points"]==10020 and r["sampled_margin_eye_pose_points"]==50100 and len(r["exact_rows"])==4 and all(x["pass"] and x["topology"]["pass"] and .015<=x["skin_min_mm"]<=x["skin_max_mm"]<=.20 and x["anchor_error_mm"]<=.001 and x["rest_occluded_pixels"]==0 and len(x["gaze"])==5 and all(y["inside"]==0 and y["min_mm"]>=.10 for y in x["gaze"]) for x in r["exact_rows"]) and all(not r["trials"][k]["eligible"] for k in ("buried","near","raised","wide")) and len(r["relative_layered_visibility"])==8 and all(x["pass"] for x in r["relative_layered_visibility"])' "$D/output/margin/report.json"
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -98,7 +110,7 @@ jobs:
           import {createRequire} from 'node:module';
           const validator=createRequire(import.meta.url)('gltf-validator');
           const root=process.argv[2];const records={};
-          for(const name of ['reference','stylized_l1','stylized_l2','ocular/fit_a','layered/selected']){
+          for(const name of ['reference','stylized_l1','stylized_l2','ocular/fit_a','layered/selected','margin/selected']){
             const f=path.join(root,name,'head.glb'),bytes=await fs.readFile(f);
             const report=await validator.validateBytes(new Uint8Array(bytes),{uri:name+'/head.glb'});
             records[name]={sha256:createHash('sha256').update(bytes).digest('hex'),report};
@@ -111,6 +123,11 @@ jobs:
           set -euo pipefail
           D="$RUNNER_TEMP/anatomical-reference"
           node skills/aaa-fantasy-character-studio/scripts/ocular_browser_smoke.mjs "$D/output/ocular/fit_a/head.glb" "$D/output/layered/selected/head.glb" "$D/output/layered/report.json" assets/examples/photoreal-head/vendor "$D/output/layered-engine"
+      - name: Exercise exact eyelid margin and hidden-overlay parity in software Three.js
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          node skills/aaa-fantasy-character-studio/scripts/eyelid_browser_smoke.mjs "$D/output/layered/selected/head.glb" "$D/output/margin/selected/head.glb" "$D/output/margin/report.json" assets/examples/photoreal-head/vendor "$D/output/margin-engine"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
