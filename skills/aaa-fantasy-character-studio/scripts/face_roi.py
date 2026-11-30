@@ -76,7 +76,7 @@ def collapse_micro_edges(v,t):
         i,j=root(i),root(j);parent[max(i,j)]=min(i,j)
     remap=np.array([root(i) for i in range(len(v))]); delta=np.linalg.norm(v-v[remap],axis=1).max()
     if delta>.00002:raise ValueError("micro edge repair displacement exceeds 20um")
-    tt=remap[t]; tt=tt[(tt[:,0]!=tt[:,1])&(tt[:,1]!=tt[:,2])&(tt[:,0]!=tt[:,2])]
+    tt=remap[t]; tt=tt[(tt[:,0]!=tt[:,1])&(tt[:,0]!=tt[:,2])&(tt[:,1]!=tt[:,2])]
     used=np.unique(tt); idx=np.full(len(v),-1);idx[used]=np.arange(len(used));return v[used],idx[tt]
 
 def signed_volume(v,t):
