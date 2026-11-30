@@ -97,3 +97,6 @@ For the unreleased exact-source head ROI landmark experiment, read [landmark-ref
 
 ## Unreleased synthetic groom replay maintenance
 For the exact v3.4 dense synthetic CI benchmark only, use [groom reproducibility](references/groom-reproducibility.md) when source bytes drift. Keep the historical recipe and generic strict hash validation; require canonical numerical fingerprint, exact assembly evidence, new hash-bound candidate and full recompile/pose/LOD validation. Reject any unrelated source; no production or roadmap promotion.
+
+## Unreleased licensed anatomical-template experiment
+For explicitly authorized template-based head diagnostics, consult [anatomical template](references/anatomical-template.md). Use the pinned CC0 mesh data only, preserve source/quad maps and exact prior GLB, reject excessive deformation, choose resolution by measured reference and same-style surface gates, re-read exact geometry and render actual flat/smooth/quad evidence. This is optional, not default external-asset use or likeness reconstruction. Do not replace the old body/scalp/groom without independent character-reference and integration acceptance.

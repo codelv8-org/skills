@@ -58,3 +58,6 @@ Hosted CPU diagnostic only: independent anatomical acceptance, full scalp/hairli
 
 ## Unreleased synthetic groom replay recovery
 See [workflow](references/groom-reproducibility.md) and [actual evidence](examples/groom-replay/README.md). Recovered the exact historical selected v3.4 GLB from the failed numeric replay; 218/218 local tests, all three selected maintenance LODs pass sampled collision. Full downstream v3.4.2 CI remains required. No anatomy acceptance or new release.
+
+## Unreleased licensed head-template route
+[Optional CC0 anatomical-template workflow](references/anatomical-template.md) and [actual evidence](examples/anatomical-template/README.md): 239/239 local tests, exact-source geometry, 17,246 selected skin quads and 38,972 total triangles including eyes. Same-style L1/L2 P95 0.128 mm, template proximity RMS 0.944 mm; not likeness or aesthetic certification. Prior replay recovery CI 4/4 PASS at `58b0331`, including full v3.4.2 coverage and Khronos/Three.js. New optional benchmark requires exact branch CI. No replacement of body/scalp/HairIR, no production acceptance or release advancement.

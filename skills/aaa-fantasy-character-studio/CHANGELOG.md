@@ -134,3 +134,8 @@ Fantasy character workflow with independent quality gates and G1 diagnostic prot
 ## Unreleased - synthetic groom replay recovery (maintenance only)
 - Added synthetic-fixture-only numerical replay fingerprint, exact collision evidence gate and new hash-bound repair candidate without modifying the historical recipe. Recovered exact historical selected v3.4 GLB and all three card GLBs/textures. 21 new tests; 218/218 body tests PASS; selected maintenance LODs pass 39 sampled poses. Full v3.4.2 CI still required; no promotion.
 - Corrected the Archify source-reference mismatch without changing the existing schema.
+
+## Unreleased - licensed anatomical-template head diagnostic
+- Verified all four replay recovery CI suites at `58b0331` PASS, including full v3.4.2 coverage, exact GLB validation/software WebGL and Catalog/Archify checks. Historical result only; new commit requires reproduction.
+- Added optional source/license-pinned CC0 hm08 head crop, explicit neck cap, vertex/face provenance, closed-manifold Catmull-Clark quad cage, bounded stylization, actual sampled nearest-triangle reference/reduction gates, exact GLB re-read and flat/smooth/quad evidence. 21 new tests, 239/239 body tests locally. Selected 38,972 triangles; same-style L1/L2 P95 0.128 mm, protected 10,422 skin vertices and eyes exact. Adverse trial rejected. No new required external asset, schema change, breaking change or release. Original default remains unchanged.
+- Known limitations: authored template is not a real-person reference; no production appearance, eye/skin clearance, artist UV, facial rig, PBR, self-intersection, hair/body integration, independent Agent or target device approval.

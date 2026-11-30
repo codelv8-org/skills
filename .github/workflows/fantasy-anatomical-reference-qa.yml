@@ -30,7 +30,60 @@ jobs:
           sha256sum "$D/base.obj" "$D/LICENSE.ASSETS.md" > "$D/source.sha256"
           git archive --format=zip --prefix=aaa-fantasy-character-studio/ -o "$D/skill.zip" HEAD:skills/aaa-fantasy-character-studio
           git rev-parse HEAD > "$D/commit.txt"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install pinned optional CPU geometry dependencies
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-coverage.txt
+      - name: Reproduce exact prior landmark diagnostic
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python scripts/face_roi.py "$D/prior-roi"
+          python scripts/landmark_refine.py fixture "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-landmarks.json"
+          python scripts/landmark_refine.py fit "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-fit"
+      - name: Test and build actual licensed template candidate
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_reference_head.py' -v 2>&1 | tee "$D/reference-tests.txt"
+          ! grep -q 'skipped=' "$D/reference-tests.txt"
+          SEL="$(python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="DIAGNOSTIC_PASS" and r["selected"] in ("full","reduced","half"); print(r["selected"])' "$D/prior-fit/report.json")"
+          python scripts/reference_head.py "$D/base.obj" "$D/LICENSE.ASSETS.md" "$D/prior-fit/$SEL/head.glb" "$D/prior-fit/report.json" "$D/output"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="TEMPLATE_DIAGNOSTIC_PASS" and r["selected"]=="stylized_l1" and r["selected_triangles"]==38972 and r["same_style_l1_to_l2_reduction"]["pass"] and r["selected_reference_distance"]["p95_mm"]<=5 and r["input_unchanged"] and not r["trials"]["adverse"]["eligible"] and r["production_visual"]=="REVIEW_REQUIRED"' "$D/output/report.json"
+          python -m pip freeze > "$D/dependencies.txt"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Khronos validator on exact new head GLBs
+        run: |
+          set -euo pipefail
+          npm install --no-save --package-lock=false --ignore-scripts gltf-validator@2.0.0-dev.3.10
+          node --input-type=module - "$RUNNER_TEMP/anatomical-reference/output" <<'JS'
+          import fs from 'node:fs/promises';
+          import path from 'node:path';
+          import {createHash} from 'node:crypto';
+          import {createRequire} from 'node:module';
+          const validator=createRequire(import.meta.url)('gltf-validator');
+          const root=process.argv[2];const records={};
+          for(const name of ['reference','stylized_l1','stylized_l2']){
+            const f=path.join(root,name,'head.glb'),bytes=await fs.readFile(f);
+            const report=await validator.validateBytes(new Uint8Array(bytes),{uri:name+'/head.glb'});
+            records[name]={sha256:createHash('sha256').update(bytes).digest('hex'),report};
+          }
+          await fs.writeFile(path.join(root,'khronos.json'),JSON.stringify(records,null,2)+'\n');
+          if(Object.values(records).some(r=>r.report.issues.numErrors!==0))process.exit(1);
+          JS
       - uses: actions/upload-artifact@v7
+        if: always()
         with:
           name: fantasy-anatomical-reference
           path: ${{ runner.temp }}/anatomical-reference

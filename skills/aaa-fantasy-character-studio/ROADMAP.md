@@ -56,3 +56,8 @@ Modular adult body, face, scalp and costume assets; interchangeable hair via ver
 ## Unreleased replay recovery - no roadmap advance
 - Actual failed-CI variant recovered to the byte-identical historical v3.4 selected GLB. 218/218 local tests; 39 selected maintenance LOD poses and 3,610,880 samples PASS. See [evidence](examples/groom-replay/README.md).
 - Keep v3.5/v4.0 frozen: full downstream v3.4.2 CI, real-reference face/body anatomy, natural hairline/groom, production topology/UV/PBR, facial/finger rig, continuous/dense motion, independent Agent and target-device acceptance remain required.
+
+## Unreleased anatomical-template experiment - no roadmap advance
+- Full prior replay recovery closed in CI: 58b0331 four suites PASS; exact v3.4.2 coverage and software browser QA reproduced.
+- Optional authorized CC0 geometry-template route [actual evidence](examples/anatomical-template/README.md) creates a more anatomically structured head candidate, retains quad control cage and maps, 239/239 local tests. Exact template distance and same-style reduction gates pass; visual anatomy remains REVIEW_REQUIRED. New exact branch CI pending at authoring.
+- Next: independently approved character-specific front/profile/three-quarter reference, assess explicit correspondences and contours, eyelid/globe and lip/teeth clearance, body neck integration; preserve prior body/scalp/HairIR and rebind only after accepted anatomy. Natural hair, UV/PBR, facial/finger rig, dense dynamics, independent Agent, device and entitlement gates remain open. v3.5/v4.0 FROZEN.
