@@ -11,7 +11,7 @@ SCALP='dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef'
 CACHE='dce5628438047ae7941db9cbd83d8cc6ab620cef46e8f898fd8b9dfb9c031429'
 FIT={'front':(1,0,0,False),'hero':(1,145,18,False)}
 AUDIT={'side-motion':(7,90,0,True),'front-motion':(19,0,0,True)}
-TRIALS={'soft-cap':(.55,'baseline'),'deep-cap':(.85,'baseline'),'strand-variation':(.85,'variation'),'melanin-control':(.85,'melanin')}
+TRIALS={'soft-cap':(.55,'baseline'),'deep-cap':(.85,'baseline'),'strand-variation':(.85,'variation'),'melanin-control':(.85,'melanin'),'ior125-variation':(.85,'ior125'),'stylized-shadow-lift':(.85,'lift')}
 
 
 def require(ok,msg):
@@ -75,10 +75,18 @@ def run(source,scalp,cache,out):
         if name=='baseline':return
         strength,mode=TRIALS[name];field_attr(skin);mt=skin.data.materials[0].copy();skin.data.materials[0]=mt;n=mt.node_tree.nodes;l=mt.node_tree.links;bs=next(x for x in n if x.bl_idname=='ShaderNodeBsdfPrincipled');col=tuple(bs.inputs['Base Color'].default_value);a=n.new('ShaderNodeAttribute');a.attribute_name='approved_root_pigment';mult=n.new('ShaderNodeMath');mult.operation='MULTIPLY';mult.inputs[1].default_value=strength;mix=n.new('ShaderNodeMixRGB');mix.blend_type='MIX';mix.inputs[1].default_value=col;mix.inputs[2].default_value=(.012,.009,.007,1);l.new(a.outputs['Fac'],mult.inputs[0]);l.new(mult.outputs[0],mix.inputs[0]);l.new(mix.outputs[0],bs.inputs['Base Color']);mt.name='Feathered approved scalp pigment'
         bs=next(x for x in h.data.materials[0].node_tree.nodes if x.bl_idname=='ShaderNodeBsdfHairPrincipled');tree=h.data.materials[0].node_tree
-        if mode=='variation':
-            bs.inputs['Random Color'].default_value=.10;bs.inputs['Random Roughness'].default_value=.12;info=tree.nodes.new('ShaderNodeHairInfo');ramp=tree.nodes.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=(.00024,.00012,.000064,1);ramp.color_ramp.elements[1].color=(.0006,.00032,.00016,1);tree.links.new(info.outputs['Intercept'],ramp.inputs['Fac']);tree.links.new(ramp.outputs['Color'],bs.inputs['Color'])
+        if mode in ('variation','ior125','lift'):
+            # Direct color does not expose Random Color in this pinned runtime.
+            # Drive explicit per-curve variance and longitudinal color using actual Hair Info sockets.
+            info=tree.nodes.new('ShaderNodeHairInfo');ramp=tree.nodes.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=(.00024,.00012,.000064,1);ramp.color_ramp.elements[1].color=(.0006,.00032,.00016,1);tree.links.new(info.outputs['Intercept'],ramp.inputs['Fac']);factor=tree.nodes.new('ShaderNodeMath');factor.operation='MULTIPLY_ADD';factor.inputs[1].default_value=.20;factor.inputs[2].default_value=.90;tree.links.new(info.outputs['Random'],factor.inputs[0]);tint=tree.nodes.new('ShaderNodeMixRGB');tint.blend_type='MULTIPLY';tint.inputs[0].default_value=1.;tree.links.new(ramp.outputs['Color'],tint.inputs[1]);tree.links.new(factor.outputs[0],tint.inputs[2]);tree.links.new(tint.outputs[0],bs.inputs['Color']);rough=tree.nodes.new('ShaderNodeMath');rough.operation='MULTIPLY_ADD';rough.inputs[1].default_value=.10;rough.inputs[2].default_value=.37;tree.links.new(info.outputs['Random'],rough.inputs[0]);tree.links.new(rough.outputs[0],bs.inputs['Roughness'])
+            if mode=='ior125':bs.inputs['IOR'].default_value=1.25
+            if mode=='lift':
+                # Explicitly nonphysical artistic shadow-floor control, not a measured BRDF.
+                em=tree.nodes.new('ShaderNodeEmission');em.inputs['Color'].default_value=(.018,.012,.008,1);em.inputs['Strength'].default_value=.12;add=tree.nodes.new('ShaderNodeAddShader');o=next(x for x in tree.nodes if x.bl_idname=='ShaderNodeOutputMaterial');tree.links.new(bs.outputs[0],add.inputs[0]);tree.links.new(em.outputs[0],add.inputs[1]);tree.links.new(add.outputs[0],o.inputs['Surface'])
         elif mode=='melanin':
-            bs.model='CHIANG';bs.parametrization='MELANIN';bs.inputs['Melanin'].default_value=.95;bs.inputs['Melanin Redness'].default_value=.05;bs.inputs['IOR'].default_value=1.55;bs.inputs['Roughness'].default_value=.45;bs.inputs['Radial Roughness'].default_value=.45;bs.inputs['Random Color'].default_value=.08;bs.inputs['Random Roughness'].default_value=.12
+            bs.model='CHIANG';bs.parametrization='MELANIN';bs.inputs['Melanin'].default_value=.95;bs.inputs['Melanin Redness'].default_value=.05;bs.inputs['IOR'].default_value=1.55;bs.inputs['Roughness'].default_value=.45;bs.inputs['Radial Roughness'].default_value=.45
+            for key,value in [('Random Color',.08),('Random Roughness',.12)]:
+                if key in bs.inputs:bs.inputs[key].default_value=value
     def setup(s,key,mask):
         frame,a,b,alt=key;s.frame_set(frame);a,b=np.radians([a,b]);cam=s.camera;center=Vector((0,.025,.04));cam.location=center+Vector((np.sin(a)*np.cos(b),-np.cos(a)*np.cos(b),np.sin(b)))*.7;cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler();s.render.resolution_x=512;s.render.resolution_y=512;s.render.resolution_percentage=100;s.render.image_settings.color_mode='RGB';s.render.image_settings.file_format='PNG';s.cycles.samples=16;s.cycles.use_denoising=not mask
         if alt:
