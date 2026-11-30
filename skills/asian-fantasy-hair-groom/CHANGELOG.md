@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.7 development (2026-11-30)
 
+### Dev6 regional half-up
+- Added five-region synthetic cap, adaptive root budget, authored crown swirl, continuous half-up and loose underlayer geometry, split HairIR tie anchors and three sampled kinematic poses. Added bounded concave-mesh segment diagnostic and optional native rest materialization with matched Cycles rendering. 217 local tests PASS, hosted results require verification. New fixture is not a previous-version comparison; public version and visual gate unchanged.
+
 ### Dev5 region distribution and collision QA
 - Added explicit region/flow contract, deterministic area-sampled roots, bounded same-region guide blending, exact convex scalp segment check/repair, conservative capsule overlap counts and explicit kinematic tie motion with junction and scalp guard. Matched actual equal-budget GLB comparison and optional native candidate render, 11 new tests (207 local PASS). Remaining collision/visual gates explicit; no release promotion.
 

@@ -31,3 +31,7 @@ Implemented exact geometry-preserving texture LOD, per-swatch coverage scaling, 
 ## v0.7 development milestone 5 (unreleased)
 
 Implemented reviewed region area root sampling and bounded same-region three-guide blending, local authored tangent flow, convex scalp segment repair/validation, capsule overlap diagnostic and explicit kinematic tie movement. Equal 448-curve actual GLB comparison; 207 local tests pass. Hosted matched native QA pending verification at initial commit. General nonconvex anatomy, crown whorl, dense tied groom, true fiber collision and real-reference approval still open.
+
+## v0.7 development milestone 6 (unreleased)
+
+New synthetic full hair-cap half-up fixture with five disjoint scalp regions, area-weighted adaptive density and authored crown swirl, continuous tube strands and split upstream/tail HairIR, 424 shared tie slots and three sampled kinematic poses, independent bounded nonconvex diagnostic coupon. Matched same-input control/candidate, 217 local tests passed. Optional native rest materialization and Cycles CI pending verification. No full nonconvex repair, reference-driven region inference or live tie rig. Next: calibrated real-reference benchmark, cohesive visual flow, independent agent and remaining release gates.

@@ -134,3 +134,7 @@ See [dev4 optimization](references/dev4-optimization.md). Candidate reduction do
 ### Dev5 region distribution (unreleased)
 
 See [anatomical development](references/anatomical-development.md). Scoped closed-convex scalp diagnostics and separate kinematic tie coupon only; use approved region maps and review actual rendered geometry. Not full anatomical or production approval.
+
+### Dev6 regional half-up (unreleased)
+
+See [regional development](references/regional-development.md). A new authored synthetic cap with five regions, half-up tie slots and separate loose underlayer. Exact template only, not automatic real-reference reconstruction. Reproduce control/candidate and native rest materialization; do not confuse sampled tie poses or concave coupon with full dynamic collision.
