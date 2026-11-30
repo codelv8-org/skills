@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.8 development (2026-11-30)
 
+### Dev3 calibrated multi-view guides
+- Added normalized metric pinhole calibration, disjoint calibration holdout, robust corresponding-knot triangulation with unknown/rejected/missing evidence, withheld guide-camera audit, exact matched-budget GLB and optional native materialization. 11 new tests (244 local PASS). Synthetic known prior only; no real-view, automatic correspondence, scalp binding or visual approval. No breaking HairIR changes. Hosted native verification pending.
+
 ### Dev2 photo-flow and appearance
 - Added exact-GLB visible tangent field, guarded same-photo training/holdout, bounded geometry and clump-wave trials and fixed-scene Cycles material fitting/rollback. Four local flow candidates rolled back for insufficient gain; original geometry preserved. 8 new tests (233 local PASS). Native results require CI verification. No material or visual approval claim.
 

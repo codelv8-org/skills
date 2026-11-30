@@ -146,3 +146,7 @@ See [photo-tail development](references/photo-tail-development.md). First public
 ### v0.8-dev2 photo-flow and appearance (unreleased)
 
 See [photo-flow development](references/photo-flow-development.md). Exact pinned photo crop, guarded within-photo orientation field and bounded actual geometry/material trials; preserve baseline when a gate fails. Single view and uncalibrated lighting; no real material or visual approval.
+
+### v0.8-dev3 calibrated multi-view (unreleased)
+
+See [multiview development](references/multiview-development.md). Metric pinhole calibration, robust corresponding-knot triangulation, withheld guide-camera audit and exact GLB comparison on a synthetic known prior. Optional native materialization is diagnostic only. Real multi-view matching and full scalp integration pending.

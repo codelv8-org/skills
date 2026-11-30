@@ -43,3 +43,7 @@ Added first public-photo visible-tail draft trace, fit/holdout isolation, bounde
 ## v0.8 development milestone 2 (unreleased)
 
 Added exact visible tube tangent map, guarded within-photo train/holdout split, bounded flow and clump-wave candidates, rollback and native fixed-scene appearance trials. All four local geometry proposals rolled back for insufficient training gain; Dev1 selected geometry retained. 233 local regression tests PASS. Native material results require verified hosted execution. Real-reference calibration, flyaways, physical material/dynamics and release gates remain pending.
+
+## v0.8 development milestone 3 (unreleased)
+
+Added metric perspective calibration, robust sparse guide correspondence triangulation, unknown-knot handling, independent synthetic guide-view audit and matched actual GLB/native diagnostic routes. 244 local tests PASS. Native hosted result requires verification. Real multi-view capture and reviewed matching, scalp binding, dense reconstruction and remaining release gates pending. Next: reference-to-scalp registration and complete hairstyle only with reviewed source evidence.
