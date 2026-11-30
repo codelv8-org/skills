@@ -1,0 +1,380 @@
+{
+  "status": "TEMPLATE_DIAGNOSTIC_PASS",
+  "production_visual": "REVIEW_REQUIRED",
+  "real_reference_photo_fidelity": "NOT_TESTED",
+  "evidence_class": "LICENSED_ANATOMICAL_TEMPLATE",
+  "source": {
+    "repository": "makehumancommunity/makehuman",
+    "commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha1": "d26635e9326e3cca30778fd7b9c00062b03cce09",
+    "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/3dobjs/base.obj",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.ASSETS.md",
+    "license_sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+  },
+  "camera": {
+    "center_m": [
+      0,
+      1.715,
+      0.01
+    ],
+    "pixels_per_meter": 1500,
+    "resolution": 400
+  },
+  "views": {
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "three_quarter": [
+      1,
+      0.05,
+      1
+    ],
+    "side": [
+      1,
+      0,
+      0
+    ],
+    "back": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "alignment": {
+    "scale_m_per_source_unit": 0.11,
+    "translation_m": [
+      0.0,
+      0.8989569999999999,
+      -0.059
+    ],
+    "cut_source_y": 5.91,
+    "assumption": "authored uniform fit to previous ROI crown/scale; no calibrated real person"
+  },
+  "cage": {
+    "vertices": 4324,
+    "polygons": 4301,
+    "original_body_polygons": 4300,
+    "quad_polygons": 4292,
+    "cap_vertices": 46,
+    "boundary_edges": 0
+  },
+  "previous_glb_sha256": "3d5d9c0116e97cdeedf46d34d44ec23082628026111ff280a5fe20ccfa52b8c4",
+  "previous_landmark_report_sha256": "a4a555068353a03c77ffef10482d1e20ead58cc58315fc7eca0024883ef03c97",
+  "previous_landmark_selection": "full",
+  "previous_triangles": 156180,
+  "previous_reference_distance": {
+    "samples": 24000,
+    "forward_rms_mm": 10.230282929304865,
+    "reverse_rms_mm": 14.45747627145694,
+    "rms_mm": 12.523524043841793,
+    "p95_mm": 22.996016628948688,
+    "max_mm": 48.13680927225663,
+    "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness"
+  },
+  "reference": {
+    "glb_sha256": "6d8b8aeecac9e04885ffd7b2928503d982af9796a3f9fc49c5b78680678c3994",
+    "source_sha256": "842fd0dfc3e68e9f61eebcc9e3753bda73ac19a7f60e5a1e178999010afe381d",
+    "topology": [
+      {
+        "vertices": 68986,
+        "triangles": 137968,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.0051294583757693695,
+        "status": "PASS"
+      },
+      {
+        "vertices": 1122,
+        "triangles": 2240,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 1.4234400799858869e-05,
+        "status": "PASS"
+      },
+      {
+        "vertices": 1122,
+        "triangles": 2240,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 1.4234400799858855e-05,
+        "status": "PASS"
+      }
+    ],
+    "triangles": 142448,
+    "vertices": 71230
+  },
+  "trials": {
+    "adverse": {
+      "amplitude": 8.0,
+      "subdivision_level": 1,
+      "deformation": {
+        "max_move_mm": 35.04279327392578,
+        "p95_move_mm": 13.539226531982422,
+        "protected_vertices": 10422,
+        "protected_exact": true,
+        "area_ratio_min": 0.1312801634561454,
+        "area_ratio_max": 2.3190307459098163,
+        "normal_dot_min": -0.371639986187113,
+        "pass": false
+      },
+      "skin_topology": {
+        "vertices": 17248,
+        "triangles": 34492,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005017876235013908,
+        "status": "PASS"
+      },
+      "reference_distance": {
+        "samples": 24000,
+        "forward_rms_mm": 4.800730636735775,
+        "reverse_rms_mm": 6.441017735292793,
+        "rms_mm": 5.680392773076954,
+        "p95_mm": 13.241121846892465,
+        "max_mm": 26.299552724663037,
+        "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness"
+      },
+      "eligible": false
+    },
+    "stylized_l1": {
+      "amplitude": 1.0,
+      "subdivision_level": 1,
+      "deformation": {
+        "max_move_mm": 4.380349636077881,
+        "p95_move_mm": 1.6924057006835938,
+        "protected_vertices": 10422,
+        "protected_exact": true,
+        "area_ratio_min": 0.8432645743079717,
+        "area_ratio_max": 1.1022241465843645,
+        "normal_dot_min": 0.9722443098004027,
+        "pass": true
+      },
+      "skin_topology": {
+        "vertices": 17248,
+        "triangles": 34492,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005126363768690768,
+        "status": "PASS"
+      },
+      "reference_distance": {
+        "samples": 24000,
+        "forward_rms_mm": 0.9468460334714763,
+        "reverse_rms_mm": 0.9412474071024997,
+        "rms_mm": 0.9440508705779173,
+        "p95_mm": 2.428166690857973,
+        "max_mm": 3.8870022114345284,
+        "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness"
+      },
+      "eligible": true,
+      "glb_sha256": "5a1aa008f3584e3cbde37adeaa7756bf93627df084344be7d06e3f1c2e227651",
+      "source_sha256": "a2ca133f3f272474e1167536b814759239f51e14b138da25f04214720221ad50",
+      "topology": [
+        {
+          "vertices": 17248,
+          "triangles": 34492,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 0.005126363768690768,
+          "status": "PASS"
+        },
+        {
+          "vertices": 1122,
+          "triangles": 2240,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 1.4234400799858869e-05,
+          "status": "PASS"
+        },
+        {
+          "vertices": 1122,
+          "triangles": 2240,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 1.4234400799858855e-05,
+          "status": "PASS"
+        }
+      ],
+      "triangles": 38972,
+      "vertices": 19492,
+      "eyes_exact": true
+    },
+    "stylized_l2": {
+      "amplitude": 1.0,
+      "subdivision_level": 2,
+      "deformation": {
+        "max_move_mm": 4.415004253387451,
+        "p95_move_mm": 1.6962019205093384,
+        "protected_vertices": 41622,
+        "protected_exact": true,
+        "area_ratio_min": 0.8399356873196291,
+        "area_ratio_max": 1.10349981848178,
+        "normal_dot_min": 0.9707253122014884,
+        "pass": true
+      },
+      "skin_topology": {
+        "vertices": 68986,
+        "triangles": 137968,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005116407789083237,
+        "status": "PASS"
+      },
+      "reference_distance": {
+        "samples": 24000,
+        "forward_rms_mm": 0.9596261788024297,
+        "reverse_rms_mm": 0.9612109714198547,
+        "rms_mm": 0.9604189019955963,
+        "p95_mm": 2.479823077247135,
+        "max_mm": 3.9488108249622753,
+        "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness"
+      },
+      "eligible": true,
+      "glb_sha256": "8373d5503ff74ed978b97479e9a9a084e504b746217cc4b884f5538cc42eeb59",
+      "source_sha256": "13098a63b901971458c5d6701b21f1780b18c529d7e761d664335d9b6b0bcb96",
+      "topology": [
+        {
+          "vertices": 68986,
+          "triangles": 137968,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 0.005116407789083237,
+          "status": "PASS"
+        },
+        {
+          "vertices": 1122,
+          "triangles": 2240,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 1.4234400799858869e-05,
+          "status": "PASS"
+        },
+        {
+          "vertices": 1122,
+          "triangles": 2240,
+          "components": 1,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "unused_vertices": 0,
+          "euler": 2,
+          "volume_m3": 1.4234400799858855e-05,
+          "status": "PASS"
+        }
+      ],
+      "triangles": 142448,
+      "vertices": 71230,
+      "eyes_exact": true
+    }
+  },
+  "selected": "stylized_l1",
+  "same_style_l1_to_l2_reduction": {
+    "samples": 24000,
+    "forward_rms_mm": 0.05828741101964364,
+    "reverse_rms_mm": 0.05827382533790537,
+    "rms_mm": 0.05828061857464099,
+    "p95_mm": 0.12767916574967245,
+    "max_mm": 0.31528726333788976,
+    "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness",
+    "threshold_p95_mm": 0.8,
+    "pass": true
+  },
+  "selected_quad_count": 17246,
+  "selected_triangles": 38972,
+  "selected_reference_distance": {
+    "samples": 24000,
+    "forward_rms_mm": 0.9468460334714763,
+    "reverse_rms_mm": 0.9412474071024997,
+    "rms_mm": 0.9440508705779173,
+    "p95_mm": 2.428166690857973,
+    "max_mm": 3.8870022114345284,
+    "method": "12,000 deterministic area-weighted samples in each direction; nearest exact triangle via VTK static locator; anterior ROI; not Hausdorff or independent likeness"
+  },
+  "seconds": 26.862,
+  "rendering": {
+    "flat": "existing native clay",
+    "smooth": "exact exported GLB NORMAL attributes via pinned Numba raster",
+    "quad_wire": "selected exact skin quad edges with triangle depth test, at locked camera, 2x resolution"
+  },
+  "input_unchanged": true,
+  "limits": [
+    "Public CC0 authored anatomical mesh, not a scan or target likeness. Head-only derivative, not automatic photogrammetry.",
+    "Eye geometry derives from subdivided eye helpers, not production cornea/iris or eyelid clearance verification.",
+    "Cap and planar UV diagnostic; no scalp binding, full body, rig, PBR, general self-intersection, independent Agent or target-device evidence.",
+    "Nearest-surface metric is template proximity, not aesthetic acceptance. Previous and current geometry have different topology."
+  ],
+  "provider_entitlement": "UNVERIFIED",
+  "additional_paid_api_calls": 0
+}

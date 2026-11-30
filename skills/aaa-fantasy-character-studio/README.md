@@ -5,10 +5,16 @@ Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a determini
 v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-derived MASK atlas/LOD integration, bounded guide repair and matched-camera scalp coverage. Default stays bald. Visual quality remains REVIEW_REQUIRED; see [actual evidence](examples/visual-v34/README.md) and [reproduction](references/visual-fidelity.md).
 
 ## Maintenance v3.4.2
-- [Coverage repair](references/coverage-maintenance.md) and [actual results](examples/coverage-v342/README.md): synthetic all-view scalp coverage 70.72% to 93.78%; 165 tests, three reassembled LODs and 39 sampled poses pass. Prior v3.4.1 CI verified Khronos and software Three.js. New exact candidate independent browser QA pending. Production visual and other open gates remain frozen.
+- [Coverage repair](references/coverage-maintenance.md) and [actual results](examples/coverage-v342/README.md): synthetic all-view scalp coverage 70.72% to 93.78%; 165 tests, three reassembled LODs and 39 sampled poses pass. Prior v3.4.1 CI verified Khronos and software Three.js. Exact v3.4.2 Khronos and Three.js software WebGL CI passed at `40f56208` (run 46412471083); independent Agent and target-device QA remain open. Production visual and other open gates remain frozen.
 
 ## Maintenance v3.4.1
 - See [closure evidence](examples/maintenance-v341/README.md) and [maintenance workflow](references/maintenance.md). Residual elbow area distortion and adaptive LOD2 sampled collision repaired; all three LODs assembled and sampled. Full production visual acceptance, independent Agent and target-device QA remain open. Roadmap advancement frozen.
+
+## Unreleased experiment — head ROI
+- [Diagnostic workflow](references/face-roi-maintenance.md) and [actual trial ledger](examples/face-roi-maintenance/README.md). Optional isolated synthetic head study; 10 local targeted tests and exact native GLB re-read topology pass. Visual acceptance remains REVIEW_REQUIRED; exact branch CI pending. Never replace the accepted body/scalp with this experiment.
+
+## Unreleased landmark refinement
+- [Workflow](references/landmark-refinement.md) and [actual benchmark](examples/landmark-roi/README.md): exact CI baseline, 16 synthetic anchors, 22 targeted tests, unchanged protected vertices and eyes. Reviewed orthographic intake contract exists; no real-reference or production anatomy approval.
 
 ## Install and activate
 Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. The v3.0 compiler/adapter requires Python 3.10+ standard library; v3.1 continuous surface backend uses optional NumPy/SciPy/scikit-image tested on Python 3.13.5 in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.
@@ -49,3 +55,18 @@ See [assembly reference](references/character-assembly.md) for `--prepare-bindin
 [Actual v3.3 assembly evidence](examples/assembly-v33/README.md) — 125/125 tests, two distinct actual companion ribbon assets, immutable 27-file body runtime, exact A-B-A restoration, stale revision/hash blocked, 13 fixed pose samples per style and zero sample penetration >1 mm. Actual renders are gray body/brown diagnostic cards. Earlier [v3.2 surface evidence](examples/surface-v32/README.md), [v3.1 anatomy evidence](examples/anatomy-v31/README.md) and [v3.0 handoff evidence](examples/hair-ready/README.md) retained.
 
 Hosted CPU diagnostic only: independent anatomical acceptance, full scalp/hairline, artist-quality UV/quad topology, dense map bake, remaining arm deformation, native DCC, realistic hair coverage/material, hair dynamics, continuous collision and target engine/device QA remain REVIEW_REQUIRED/NOT_TESTED. Independent Codex/Claude Code/Antigravity/Gemini Agent runs NOT_TESTED, compatible by design where verified hosted tools exist. Existing provider free-tier entitlement UNVERIFIED. No AAA or game-ready claims. The optional assembly route accepts only the exact native v3.2 body layout and tested companion modules; unsupported assets BLOCKED rather than silently converted.
+
+## Unreleased synthetic groom replay recovery
+See [workflow](references/groom-reproducibility.md) and [actual evidence](examples/groom-replay/README.md). Recovered the exact historical selected v3.4 GLB from the failed numeric replay; 218/218 local tests, all three selected maintenance LODs pass sampled collision. Full downstream v3.4.2 CI remains required. No anatomy acceptance or new release.
+
+## Unreleased licensed head-template route
+[Optional CC0 anatomical-template workflow](references/anatomical-template.md) and [actual evidence](examples/anatomical-template/README.md): 239/239 local tests, exact-source geometry, 17,246 selected skin quads and 38,972 total triangles including eyes. Same-style L1/L2 P95 0.128 mm, template proximity RMS 0.944 mm; not likeness or aesthetic certification. Prior replay recovery CI 4/4 PASS at `58b0331`, including full v3.4.2 coverage and Khronos/Three.js. New optional benchmark requires exact branch CI. No replacement of body/scalp/HairIR, no production acceptance or release advancement.
+
+## Unreleased ocular refinement
+[Actual ocular evidence](examples/ocular-refinement/README.md) and [workflow](references/ocular-refinement.md): exact licensed L1 baseline, bounded lid tilt, closed opaque corneal-shaped eye envelope with procedural iris/pupil, unchanged quad connectivity. 261/261 local tests; 80,130 anterior skin samples over ten eye/pose cases, zero inside, minimum gaps 0.305-0.401 mm. New isolated exact-candidate CI required; not physical optics or production anatomy.
+
+## Unreleased layered ocular diagnostic
+[Actual results](examples/ocular-layers/README.md) and [workflow](references/ocular-layers.md): exact prior Fit A CI passed. Separate sclera, iris annulus, pupil backing and closed cornea, 40,636 triangles, exact outer envelope and prior 80,130 sampled clearance rows; 289 local tests PASS. Required glTF optical material extensions authored; new engine CI pending, CPU images not physical optics. Preserve body/scalp/HairIR and keep visual REVIEW_REQUIRED.
+
+## Unreleased anchored eyelid-margin diagnostic
+[Actual results](examples/eyelid-margin/README.md) and [workflow](references/eyelid-margin.md): prior layered engine CI PASS. Four skin-normal/barycentric anchored open strips, exact original GLB data preserved, 43708 total triangles; 313 local tests, 10020 skin and 50100 margin/eye-pose samples, zero inside selected gates. New engine CI pending; separate proxy, no actual tear meniscus, closure or anatomy acceptance. Preserve master and keep visual REVIEW_REQUIRED.

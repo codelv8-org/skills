@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — multi-view landmark refinement
+- Added bounded orthographic landmark fitting, exact-source binding, protected-vertex interpolation, sliver correction, adverse candidate rejection, reviewed-reference intake contract and 22 targeted tests. Synthetic benchmark uses exact PR #15 CI GLB; actual geometry and render evidence retained.
+- No breaking changes or new version. Reference accuracy, production anatomy, inter-part clearance, rig, hair integration, independent Agent and device remain open.
+
+## Unreleased — Head ROI experiment (not a release)
+- Added bounded head ROI diagnostic generator, ten targeted tests, reproduction reference, actual trial ledger and isolated CI packaging workflow.
+- Local topology and exact native GLB re-read PASS; visual acceptance REVIEW_REQUIRED. The local compiler and renderer were older installed modules; exact branch reproduction is pending. No body/scalp/groom or schema replacement, breaking changes, production approval or roadmap advancement.
+- Verified all three v3.4.2 CI suites PASS at `40f56208e1e6372e174033762970cce9be471daa`, including exact GLB Khronos and software WebGL checks (run 46412471083). Independent Agent and target-device evidence remain open.
+
 ## 3.4.2 — 2026-11-30 — Alpha maintenance (PARTIAL)
 
 ### Added / Fixed
@@ -121,3 +130,22 @@ Agent-native cloud MeshIR compiler, native GLB export, CPU clay renderer, exact-
 
 ## 1.0.0 — initial release (historical)
 Fantasy character workflow with independent quality gates and G1 diagnostic prototype. See repository history for original records and evidence.
+
+## Unreleased - synthetic groom replay recovery (maintenance only)
+- Added synthetic-fixture-only numerical replay fingerprint, exact collision evidence gate and new hash-bound repair candidate without modifying the historical recipe. Recovered exact historical selected v3.4 GLB and all three card GLBs/textures. 21 new tests; 218/218 body tests PASS; selected maintenance LODs pass 39 sampled poses. Full v3.4.2 CI still required; no promotion.
+- Corrected the Archify source-reference mismatch without changing the existing schema.
+
+## Unreleased - licensed anatomical-template head diagnostic
+- Verified all four replay recovery CI suites at `58b0331` PASS, including full v3.4.2 coverage, exact GLB validation/software WebGL and Catalog/Archify checks. Historical result only; new commit requires reproduction.
+- Added optional source/license-pinned CC0 hm08 head crop, explicit neck cap, vertex/face provenance, closed-manifold Catmull-Clark quad cage, bounded stylization, actual sampled nearest-triangle reference/reduction gates, exact GLB re-read and flat/smooth/quad evidence. 21 new tests, 239/239 body tests locally. Selected 38,972 triangles; same-style L1/L2 P95 0.128 mm, protected 10,422 skin vertices and eyes exact. Adverse trial rejected. No new required external asset, schema change, breaking change or release. Original default remains unchanged.
+- Known limitations: authored template is not a real-person reference; no production appearance, eye/skin clearance, artist UV, facial rig, PBR, self-intersection, hair/body integration, independent Agent or target device approval.
+
+## Unreleased - ocular refinement diagnostic
+- Added optional hash-bound L1 eye/lid refinement, fixed anterior sample correspondence, sampled eye rotations, depth-tested exposure gate, opaque iris color atlas, exact GLB and quad-cage export. 22 new tests; 261/261 local tests pass. Actual selected candidate: 38,972 triangles, 14,390 protected vertices, 80,130 samples zero inside; prior template CI and Khronos passed. New ocular CI pending; no production promotion or change to accepted body/scalp/hair.
+
+## Unreleased - layered ocular anatomy diagnostic
+- Added optional exact Fit A replay, 5-depth trial, separate 8 eye parts, closed cornea shell and exact outer-envelope recovery, opaque backing manifold, internal signed-distance and exposure gates. 40,636 total triangles; 17,248 skin vertices, normals, indices and UV unchanged; all previous 80,130 samples exact. 28 new tests; 289/289 local PASS.
+- Added actual CPU renders/part isolation/section, required transmission/IOR/volume export, optional software Three.js material smoke. Previous ocular CI PASS; new exact engine CI pending. No production approval; actual optics, tearline, oral structures, rig, body integration and independent Agent remain open.
+
+## Unreleased - anchored eyelid margin diagnostic
+- Prior layered ocular CI 5/5 passed at `b5b2700`, including exact Khronos and software Three.js transmission. Added neutral projected aperture, four tapered skin-normal/barycentric anchored open strips, sampled clearance and depth exposure gates, negative trials, append-only GLB with original BIN and arrays/materials preserved, magnified actual evidence, and optional exact loader/hidden-margin smoke. 24 new tests; 313/313 local PASS. 43708 triangles, 17246 skin quads unchanged, 10020 skin and 50100 margin/eye-pose samples, 0.029-0.194 mm sampled skin gap, 2.101 mm sampled minimum eye gap, front optical counts exact and three-quarter >=98.89% retained. No added mandatory dependency, version or breaking change. New exact CI pending. Not physical tear film, lid closure, oral structure, visual acceptance or master replacement.

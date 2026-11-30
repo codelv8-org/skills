@@ -1,0 +1,27 @@
+test_camera_change (test_landmark_refine.LandmarkTests.test_camera_change) ... ok
+test_duplicate_vertex (test_landmark_refine.LandmarkTests.test_duplicate_vertex) ... ok
+test_duplicate_view (test_landmark_refine.LandmarkTests.test_duplicate_view) ... ok
+test_ill_conditioned_camera (test_landmark_refine.LandmarkTests.test_ill_conditioned_camera) ... ok
+test_inconsistent_holdout (test_landmark_refine.LandmarkTests.test_inconsistent_holdout) ... ok
+test_missing_holdout (test_landmark_refine.LandmarkTests.test_missing_holdout) ... ok
+test_nonfinite_pixel (test_landmark_refine.LandmarkTests.test_nonfinite_pixel) ... ok
+test_outside_pixel (test_landmark_refine.LandmarkTests.test_outside_pixel) ... ok
+test_repair_rejects_large_face (test_landmark_refine.LandmarkTests.test_repair_rejects_large_face) ... ok
+test_review_contract (test_landmark_refine.LandmarkTests.test_review_contract) ... ok
+test_review_hash (test_landmark_refine.LandmarkTests.test_review_hash) ... ok
+test_review_path_escape (test_landmark_refine.LandmarkTests.test_review_path_escape) ... ok
+test_review_requires_dir (test_landmark_refine.LandmarkTests.test_review_requires_dir) ... ok
+test_review_visibility (test_landmark_refine.LandmarkTests.test_review_visibility) ... ok
+test_review_wrong_size (test_landmark_refine.LandmarkTests.test_review_wrong_size) ... ok
+test_shape_gate_rejects_flip (test_landmark_refine.LandmarkTests.test_shape_gate_rejects_flip) ... ok
+test_shape_gate_rejects_locked_motion (test_landmark_refine.LandmarkTests.test_shape_gate_rejects_locked_motion) ... ok
+test_stale_glb (test_landmark_refine.LandmarkTests.test_stale_glb) ... ok
+test_stale_source (test_landmark_refine.LandmarkTests.test_stale_source) ... ok
+test_stale_vertex (test_landmark_refine.LandmarkTests.test_stale_vertex) ... ok
+test_triangulate_exact (test_landmark_refine.LandmarkTests.test_triangulate_exact) ... ok
+test_warp_control_and_lock (test_landmark_refine.LandmarkTests.test_warp_control_and_lock) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.096s
+
+OK

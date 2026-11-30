@@ -89,3 +89,23 @@ python scripts/visual_gap_qa.py RUNTIME NEW_QA_DIR --previous OLD_RUNTIME --rend
 python -m unittest discover -s scripts -p 'test_*.py'
 ```
 Use Python 3.10+ standard library for the v3.0 compiler/adapter; continuous prototype requires optional tested CPU dependencies (see anatomy reference). Optional companion validator requires actual Asian Fantasy Hair Groom installation. Use `body_fixture.py` only for synthetic diagnostics; never as a production body or exact likeness. For scoped production tasks author actual project geometry, not the fixture. See [README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [ROADMAP.md](ROADMAP.md). Respond in Thai when requested.
+
+## Unreleased head ROI maintenance experiment
+For explicit backlog/head-anatomy diagnostic requests, consult [face ROI maintenance](references/face-roi-maintenance.md). Use the bounded optional CPU diagnostic only as an isolated candidate; preserve existing body/scalp/HairIR, reject visual defects even when topology passes, and require authorized reference-driven anatomy before integration. This experiment is not an accepted production capability or a release.
+
+For the unreleased exact-source head ROI landmark experiment, read [landmark-refinement.md](references/landmark-refinement.md). Fit only bound isolated ROI geometry to explicit calibrated orthographic observations; use synthetic evidence only for diagnostics, preserve protected vertices/eyes, reject local distortion and retain prior master until independently reviewed anatomy passes.
+
+## Unreleased synthetic groom replay maintenance
+For the exact v3.4 dense synthetic CI benchmark only, use [groom reproducibility](references/groom-reproducibility.md) when source bytes drift. Keep the historical recipe and generic strict hash validation; require canonical numerical fingerprint, exact assembly evidence, new hash-bound candidate and full recompile/pose/LOD validation. Reject any unrelated source; no production or roadmap promotion.
+
+## Unreleased licensed anatomical-template experiment
+For explicitly authorized template-based head diagnostics, consult [anatomical template](references/anatomical-template.md). Use the pinned CC0 mesh data only, preserve source/quad maps and exact prior GLB, reject excessive deformation, choose resolution by measured reference and same-style surface gates, re-read exact geometry and render actual flat/smooth/quad evidence. This is optional, not default external-asset use or likeness reconstruction. Do not replace the old body/scalp/groom without independent character-reference and integration acceptance.
+
+## Unreleased ocular refinement experiment
+For optional template-based eye refinement, consult [ocular refinement](references/ocular-refinement.md). Require exact selected licensed L1 GLB/MeshIR/quad-cage provenance. Preserve protected skin and all topology, fit bounded opaque eye envelopes and procedural iris, reject sampled overlap or excessive gap/visibility changes, then re-read exact GLB and retest all gaze samples. Keep `REVIEW_REQUIRED`: no physical optics, oral structures, blink/gaze rig, whole-socket clearance or master replacement.
+
+## Unreleased layered ocular experiment
+For the exact verified Fit A candidate only, read [ocular layers](references/ocular-layers.md). Preserve the skin/quad and exterior envelope byte-for-byte by triangle identity, separate sclera, iris, pupil backing and closed cornea shell; require sampled internal clearance, exact export reread and unchanged prior sampled eye poses. Export required glTF transmission/IOR/volume extensions via the specialized script; block unsupported viewers. CPU pictures are non-refractive diagnostics. No optics/anatomy approval, oral/tearline/blink rig or master promotion.
+
+## Unreleased anchored eyelid-margin experiment
+For the exact verified layered ocular benchmark only, read [eyelid margin](references/eyelid-margin.md). Trace neutral projected aperture on actual skin and globe, trim unobserved canthi, bind four separate tapered strips to exact skin triangles with barycentric coordinates and interpolated normals, reject skin penetration/floating or eye occlusion and preserve all previous GLB data. Re-read exact appended geometry, retest sampled margin/eye clearance and visible iris/pupil counts. Treat as an isolated skin-attached open-overlay proxy, not actual tear fluid/contact, lid anatomy or a blink rig. Keep REVIEW_REQUIRED and never replace the body/scalp/HairIR master.

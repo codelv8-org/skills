@@ -1,0 +1,1584 @@
+{
+  "status": "EYELID_MARGIN_DIAGNOSTIC_PASS",
+  "production_visual": "REVIEW_REQUIRED",
+  "selected": "balanced",
+  "input_sha256": {
+    "layer_report": "53d61a3168be27ad139f6e1b58af6fbab22971ca37e14e6010d0f4d6ed064657",
+    "layer_glb": "1977eb83c9fa1cc76663ff7d77d904f467791f6302bef3165f4722c5ea3f04f2",
+    "layer_meshir": "d393695b4507c0114b9ef096e9afedbd0b926feda772b964a9c725a63a8c5467",
+    "iris_texture": "ec5f7cba8290c2dee9da7e02caa4cd10cc6e9a90b4325560933e6dda467e2391",
+    "quad_cage": "7dbae49d7634f8a1382889050cc87e0915a4aa375e16c81108d965579f3ec47a",
+    "ocular_report": "bc136f3b9879d59bf87329f4368896a1e5abec962229b9254be6cf6f9b226fbd",
+    "ocular_glb": "d18108e65532460cb8f13eaa719034a3f330a2147d876769e364f16afd847e75"
+  },
+  "selected_glb_sha256": "9ea491b1546358574338f6ceb24ac2bb9ba2a3a0afd6108abe793ea87f789f71",
+  "selected_meshir_sha256": "7de283bcafea235cf0c3f0ab5ddc5c8423aee02a99449ca72d5499ad336cb1ac",
+  "anchors_sha256": "0ba91acd81807f22cf4a0b18e73995f2c3e4cbfc406aa39c05c2da45293f594f",
+  "prior_attributes_and_bin_exact": true,
+  "baseline_unchanged": true,
+  "skin_quads": 17246,
+  "prior_triangles": 40636,
+  "selected_triangles": 43708,
+  "added_triangles": 3072,
+  "added_vertices": 1940,
+  "prior_pose_samples_unchanged_by_geometry": 80130,
+  "sampled_margin_skin_points": 10020,
+  "sampled_margin_eye_pose_points": 50100,
+  "exact_rows": [
+    {
+      "topology": {
+        "vertices": 485,
+        "triangles": 768,
+        "boundary_edges": 200,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonfront_faces": 0,
+        "pass": true
+      },
+      "samples": 2505,
+      "skin_min_mm": 0.04085521475112124,
+      "skin_max_mm": 0.19400792218594878,
+      "skin_p05_mm": 0.07505278282913494,
+      "skin_p95_mm": 0.12512362443650887,
+      "anchor_error_mm": 5.9260467138166215e-05,
+      "width_mm": 0.36000000000000004,
+      "gaze": [
+        {
+          "pose": "neutral",
+          "samples": 2505,
+          "min_mm": 2.775435877986401,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_left",
+          "samples": 2505,
+          "min_mm": 2.8076915372451388,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_right",
+          "samples": 2505,
+          "min_mm": 2.8272858695261203,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_down",
+          "samples": 2505,
+          "min_mm": 2.662095950759655,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_up",
+          "samples": 2505,
+          "min_mm": 2.839766943886572,
+          "inside": 0
+        }
+      ],
+      "visible_pixels": 2615,
+      "rest_occluded_pixels": 0,
+      "min_eye_gap_mm": 2.662095950759655,
+      "pass": true,
+      "eye": "helper-l-eye",
+      "kind": "upper"
+    },
+    {
+      "topology": {
+        "vertices": 485,
+        "triangles": 768,
+        "boundary_edges": 200,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonfront_faces": 0,
+        "pass": true
+      },
+      "samples": 2505,
+      "skin_min_mm": 0.055392210586211355,
+      "skin_max_mm": 0.11353279510752069,
+      "skin_p05_mm": 0.07723809954510041,
+      "skin_p95_mm": 0.10303523948165627,
+      "anchor_error_mm": 5.963475913242742e-05,
+      "width_mm": 0.36000000000000004,
+      "gaze": [
+        {
+          "pose": "neutral",
+          "samples": 2505,
+          "min_mm": 2.2171435931672696,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_left",
+          "samples": 2505,
+          "min_mm": 2.2311919750772056,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_right",
+          "samples": 2505,
+          "min_mm": 2.2633936344435717,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_down",
+          "samples": 2505,
+          "min_mm": 2.284105689853174,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_up",
+          "samples": 2505,
+          "min_mm": 2.1006753593745726,
+          "inside": 0
+        }
+      ],
+      "visible_pixels": 2394,
+      "rest_occluded_pixels": 0,
+      "min_eye_gap_mm": 2.1006753593745726,
+      "pass": true,
+      "eye": "helper-l-eye",
+      "kind": "lower"
+    },
+    {
+      "topology": {
+        "vertices": 485,
+        "triangles": 768,
+        "boundary_edges": 200,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonfront_faces": 0,
+        "pass": true
+      },
+      "samples": 2505,
+      "skin_min_mm": 0.04669778516301172,
+      "skin_max_mm": 0.19400792218594878,
+      "skin_p05_mm": 0.07514706053222285,
+      "skin_p95_mm": 0.1243337556554683,
+      "anchor_error_mm": 5.926046713822008e-05,
+      "width_mm": 0.36000000000000004,
+      "gaze": [
+        {
+          "pose": "neutral",
+          "samples": 2505,
+          "min_mm": 2.775435877986401,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_left",
+          "samples": 2505,
+          "min_mm": 2.8272858695261203,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_right",
+          "samples": 2505,
+          "min_mm": 2.8076915372451388,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_down",
+          "samples": 2505,
+          "min_mm": 2.662095950759655,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_up",
+          "samples": 2505,
+          "min_mm": 2.839766943886572,
+          "inside": 0
+        }
+      ],
+      "visible_pixels": 2615,
+      "rest_occluded_pixels": 0,
+      "min_eye_gap_mm": 2.662095950759655,
+      "pass": true,
+      "eye": "helper-r-eye",
+      "kind": "upper"
+    },
+    {
+      "topology": {
+        "vertices": 485,
+        "triangles": 768,
+        "boundary_edges": 200,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonfront_faces": 0,
+        "pass": true
+      },
+      "samples": 2505,
+      "skin_min_mm": 0.029014062915028133,
+      "skin_max_mm": 0.11168885269620409,
+      "skin_p05_mm": 0.07755164237852788,
+      "skin_p95_mm": 0.10326166583389665,
+      "anchor_error_mm": 5.963475935455173e-05,
+      "width_mm": 0.36000000000000004,
+      "gaze": [
+        {
+          "pose": "neutral",
+          "samples": 2505,
+          "min_mm": 2.2171435931672696,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_left",
+          "samples": 2505,
+          "min_mm": 2.2633936344435717,
+          "inside": 0
+        },
+        {
+          "pose": "yaw_right",
+          "samples": 2505,
+          "min_mm": 2.2311919750772056,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_down",
+          "samples": 2505,
+          "min_mm": 2.284105689853174,
+          "inside": 0
+        },
+        {
+          "pose": "pitch_up",
+          "samples": 2505,
+          "min_mm": 2.1006753593745726,
+          "inside": 0
+        }
+      ],
+      "visible_pixels": 2394,
+      "rest_occluded_pixels": 0,
+      "min_eye_gap_mm": 2.1006753593745726,
+      "pass": true,
+      "eye": "helper-r-eye",
+      "kind": "lower"
+    }
+  ],
+  "trials": {
+    "buried": {
+      "lift_m": -0.00012,
+      "width_m": 0.00036,
+      "rows": [
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.14462002390041875,
+          "skin_max_mm": -0.0249220025703793,
+          "skin_p05_mm": -0.1272053735885692,
+          "skin_p95_mm": -0.08314953259836622,
+          "anchor_error_mm": 5.9566112101633943e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.828762568457461,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8587897445056676,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8769439529531162,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.7168768080120085,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.883440485272559,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 0,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.7168768080120085,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.14190059168922392,
+          "skin_max_mm": -0.0992682602118897,
+          "skin_p05_mm": -0.12662049462277186,
+          "skin_p95_mm": -0.11297366904123798,
+          "anchor_error_mm": 5.9605289216001235e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.270611268305756,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.292321646819027,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.3082423398095573,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.3249185787044633,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.155597326112491,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 0,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.155597326112491,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "lower"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.14421666479773187,
+          "skin_max_mm": -0.0249220025703793,
+          "skin_p05_mm": -0.12755268123946095,
+          "skin_p95_mm": -0.08392171271392365,
+          "anchor_error_mm": 5.956611210162075e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.828762568457461,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8769439529531162,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8587897445056676,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.7168768080120085,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.883440485272559,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 0,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.7168768080120085,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.13895350093115724,
+          "skin_max_mm": -0.0992682602118897,
+          "skin_p05_mm": -0.12651500572482605,
+          "skin_p95_mm": -0.11272117048816234,
+          "anchor_error_mm": 5.9605289438348685e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.270611268305756,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.3082423398095573,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.292321646819027,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.3249185787044633,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.155597326112491,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 0,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.155597326112491,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "lower"
+        }
+      ],
+      "eligible": false
+    },
+    "near": {
+      "lift_m": 6e-05,
+      "width_m": 0.00036,
+      "rows": [
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.008987537788182674,
+          "skin_max_mm": 0.154207889197041,
+          "skin_p05_mm": 0.038032480615700935,
+          "skin_p95_mm": 0.08674949496104851,
+          "anchor_error_mm": 5.964606386573824e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.785144191398956,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8169925671104816,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8363254959542656,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.672027879771389,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.8471665920561042,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2523,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.672027879771389,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.019694516611430433,
+          "skin_max_mm": 0.0736998135787737,
+          "skin_p05_mm": 0.040434207128493674,
+          "skin_p95_mm": 0.06310548176621704,
+          "anchor_error_mm": 5.9573149657513684e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.22684812313526,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.242325139729609,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2724337345835313,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.2913428245828014,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.109968476672044,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2454,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.109968476672044,
+          "pass": true,
+          "eye": "helper-l-eye",
+          "kind": "lower"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.010477710925897108,
+          "skin_max_mm": 0.154207889197041,
+          "skin_p05_mm": 0.0371799841431941,
+          "skin_p95_mm": 0.08648122731902742,
+          "anchor_error_mm": 5.964606386573824e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.785144191398956,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8363254959542656,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8169925671104816,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.672027879771389,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.8471665920561042,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2521,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.672027879771389,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.0007071732336730818,
+          "skin_max_mm": 0.07175953544676637,
+          "skin_p05_mm": 0.04028717067079132,
+          "skin_p95_mm": 0.06345556797778087,
+          "anchor_error_mm": 5.957314987932388e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.22684812313526,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2724337345835313,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.242325139729609,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.2913428245828014,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.109968476672044,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2454,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.109968476672044,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "lower"
+        }
+      ],
+      "eligible": false
+    },
+    "balanced": {
+      "lift_m": 0.0001,
+      "width_m": 0.00036,
+      "rows": [
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.04085521475112124,
+          "skin_max_mm": 0.19400792218594878,
+          "skin_p05_mm": 0.07505278282913494,
+          "skin_p95_mm": 0.12512362443650887,
+          "anchor_error_mm": 5.9260467138166215e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.775435877986401,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8076915372451388,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8272858695261203,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.662095950759655,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.839766943886572,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2615,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.662095950759655,
+          "pass": true,
+          "eye": "helper-l-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.055392210586211355,
+          "skin_max_mm": 0.11353279510752069,
+          "skin_p05_mm": 0.07723809954510041,
+          "skin_p95_mm": 0.10303523948165627,
+          "anchor_error_mm": 5.963475913242742e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.2171435931672696,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2311919750772056,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2633936344435717,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.284105689853174,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.1006753593745726,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2394,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.1006753593745726,
+          "pass": true,
+          "eye": "helper-l-eye",
+          "kind": "lower"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.04669778516301172,
+          "skin_max_mm": 0.19400792218594878,
+          "skin_p05_mm": 0.07514706053222285,
+          "skin_p95_mm": 0.1243337556554683,
+          "anchor_error_mm": 5.926046713822008e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.775435877986401,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8272858695261203,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8076915372451388,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.662095950759655,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.839766943886572,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2615,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.662095950759655,
+          "pass": true,
+          "eye": "helper-r-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.029014062915028133,
+          "skin_max_mm": 0.11168885269620409,
+          "skin_p05_mm": 0.07755164237852788,
+          "skin_p95_mm": 0.10326166583389665,
+          "anchor_error_mm": 5.963475935455173e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.2171435931672696,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2633936344435717,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2311919750772056,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.284105689853174,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.1006753593745726,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2394,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.1006753593745726,
+          "pass": true,
+          "eye": "helper-r-eye",
+          "kind": "lower"
+        }
+      ],
+      "eligible": true
+    },
+    "raised": {
+      "lift_m": 0.00035,
+      "width_m": 0.00036,
+      "rows": [
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.2400790020805493,
+          "skin_max_mm": 0.4418609265839919,
+          "skin_p05_mm": 0.31074632089862514,
+          "skin_p95_mm": 0.3659914744660488,
+          "anchor_error_mm": 5.961431041664674e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.7150646862228816,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.749645157859684,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.767035175716694,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.6068018799689563,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.7943508777924455,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 3541,
+          "rest_occluded_pixels": 1255,
+          "min_eye_gap_mm": 2.6068018799689563,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.27098433476357003,
+          "skin_max_mm": 0.3621688675057948,
+          "skin_p05_mm": 0.3108234094740853,
+          "skin_p95_mm": 0.352770316391374,
+          "anchor_error_mm": 5.966337021029341e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.1563888951818964,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.1617193209192243,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2109002097366015,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.238791941210558,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.0465397480459453,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2869,
+          "rest_occluded_pixels": 1262,
+          "min_eye_gap_mm": 2.0465397480459453,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "lower"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.24754274304467014,
+          "skin_max_mm": 0.4409226806111491,
+          "skin_p05_mm": 0.31048053041793344,
+          "skin_p95_mm": 0.3645042276332164,
+          "anchor_error_mm": 5.9614310415982214e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.7150646862228816,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.767035175716694,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.749645157859684,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.6068018799689563,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.7943508777924455,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 3541,
+          "rest_occluded_pixels": 1255,
+          "min_eye_gap_mm": 2.6068018799689563,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.24064075593627968,
+          "skin_max_mm": 0.3614309209204206,
+          "skin_p05_mm": 0.31050697154353224,
+          "skin_p95_mm": 0.3528024507620289,
+          "anchor_error_mm": 5.9663370210812514e-05,
+          "width_mm": 0.36000000000000004,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.1563888951818964,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2109002097366015,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.1617193209192243,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.238791941210558,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.0465397480459453,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 2869,
+          "rest_occluded_pixels": 1262,
+          "min_eye_gap_mm": 2.0465397480459453,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "lower"
+        }
+      ],
+      "eligible": false
+    },
+    "wide": {
+      "lift_m": 0.0001,
+      "width_m": 0.0015,
+      "rows": [
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.1466408233964488,
+          "skin_max_mm": 0.1823077329983129,
+          "skin_p05_mm": -0.005554972126697652,
+          "skin_p95_mm": 0.09999684113951708,
+          "anchor_error_mm": 5.961631751012069e-05,
+          "width_mm": 1.5,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.775435877986401,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8076915372451388,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8272858695261203,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.662095950759655,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.839766943886572,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 9082,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.662095950759655,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.007924126699682503,
+          "skin_max_mm": 0.11039661273555648,
+          "skin_p05_mm": 0.0450739020153968,
+          "skin_p95_mm": 0.10221338825293722,
+          "anchor_error_mm": 5.9273735998330633e-05,
+          "width_mm": 1.5,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.2171435931672696,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2311919750772056,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2633936344435717,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.284105689853174,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.1006753593745726,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 10264,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.1006753593745726,
+          "pass": false,
+          "eye": "helper-l-eye",
+          "kind": "lower"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": -0.15228552430759223,
+          "skin_max_mm": 0.1823077329983129,
+          "skin_p05_mm": -0.007558306592021237,
+          "skin_p95_mm": 0.099998335975743,
+          "anchor_error_mm": 5.9616317510306505e-05,
+          "width_mm": 1.5,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.775435877986401,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.8272858695261203,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.8076915372451388,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.662095950759655,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.839766943886572,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 9059,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.662095950759655,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "upper"
+        },
+        {
+          "topology": {
+            "vertices": 485,
+            "triangles": 768,
+            "boundary_edges": 200,
+            "nonmanifold_edges": 0,
+            "winding_errors": 0,
+            "degenerate_faces": 0,
+            "nonfront_faces": 0,
+            "pass": true
+          },
+          "samples": 2505,
+          "skin_min_mm": 0.009471998996831772,
+          "skin_max_mm": 0.11692707305448721,
+          "skin_p05_mm": 0.044903954066436845,
+          "skin_p95_mm": 0.10267359851937276,
+          "anchor_error_mm": 5.9273735998330545e-05,
+          "width_mm": 1.5,
+          "gaze": [
+            {
+              "pose": "neutral",
+              "samples": 2505,
+              "min_mm": 2.2171435931672696,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_left",
+              "samples": 2505,
+              "min_mm": 2.2633936344435717,
+              "inside": 0
+            },
+            {
+              "pose": "yaw_right",
+              "samples": 2505,
+              "min_mm": 2.2311919750772056,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_down",
+              "samples": 2505,
+              "min_mm": 2.284105689853174,
+              "inside": 0
+            },
+            {
+              "pose": "pitch_up",
+              "samples": 2505,
+              "min_mm": 2.1006753593745726,
+              "inside": 0
+            }
+          ],
+          "visible_pixels": 10262,
+          "rest_occluded_pixels": 0,
+          "min_eye_gap_mm": 2.1006753593745726,
+          "pass": false,
+          "eye": "helper-r-eye",
+          "kind": "lower"
+        }
+      ],
+      "eligible": false
+    }
+  },
+  "optical_visibility_diagnostic": {
+    "front": [
+      {
+        "eye": "helper-l-eye",
+        "part": "iris",
+        "baseline_pixels": 1442,
+        "selected_pixels": 1401,
+        "ratio": 0.9715672676837726,
+        "pass": true
+      },
+      {
+        "eye": "helper-l-eye",
+        "part": "pupil",
+        "baseline_pixels": 360,
+        "selected_pixels": 318,
+        "ratio": 0.8833333333333333,
+        "pass": true
+      },
+      {
+        "eye": "helper-r-eye",
+        "part": "iris",
+        "baseline_pixels": 1442,
+        "selected_pixels": 1401,
+        "ratio": 0.9715672676837726,
+        "pass": true
+      },
+      {
+        "eye": "helper-r-eye",
+        "part": "pupil",
+        "baseline_pixels": 360,
+        "selected_pixels": 318,
+        "ratio": 0.8833333333333333,
+        "pass": true
+      }
+    ],
+    "three_quarter": [
+      {
+        "eye": "helper-l-eye",
+        "part": "iris",
+        "baseline_pixels": 1030,
+        "selected_pixels": 992,
+        "ratio": 0.9631067961165048,
+        "pass": true
+      },
+      {
+        "eye": "helper-l-eye",
+        "part": "pupil",
+        "baseline_pixels": 256,
+        "selected_pixels": 227,
+        "ratio": 0.88671875,
+        "pass": true
+      },
+      {
+        "eye": "helper-r-eye",
+        "part": "iris",
+        "baseline_pixels": 881,
+        "selected_pixels": 803,
+        "ratio": 0.9114642451759364,
+        "pass": true
+      },
+      {
+        "eye": "helper-r-eye",
+        "part": "pupil",
+        "baseline_pixels": 257,
+        "selected_pixels": 227,
+        "ratio": 0.8832684824902723,
+        "pass": true
+      }
+    ]
+  },
+  "relative_layered_visibility": [
+    {
+      "view": "front",
+      "eye": "helper-l-eye",
+      "part": "iris",
+      "prior_pixels": 1401,
+      "selected_pixels": 1401,
+      "ratio": 1.0,
+      "pass": true
+    },
+    {
+      "view": "front",
+      "eye": "helper-l-eye",
+      "part": "pupil",
+      "prior_pixels": 318,
+      "selected_pixels": 318,
+      "ratio": 1.0,
+      "pass": true
+    },
+    {
+      "view": "front",
+      "eye": "helper-r-eye",
+      "part": "iris",
+      "prior_pixels": 1401,
+      "selected_pixels": 1401,
+      "ratio": 1.0,
+      "pass": true
+    },
+    {
+      "view": "front",
+      "eye": "helper-r-eye",
+      "part": "pupil",
+      "prior_pixels": 318,
+      "selected_pixels": 318,
+      "ratio": 1.0,
+      "pass": true
+    },
+    {
+      "view": "three_quarter",
+      "eye": "helper-l-eye",
+      "part": "iris",
+      "prior_pixels": 993,
+      "selected_pixels": 992,
+      "ratio": 0.998992950654582,
+      "pass": true
+    },
+    {
+      "view": "three_quarter",
+      "eye": "helper-l-eye",
+      "part": "pupil",
+      "prior_pixels": 227,
+      "selected_pixels": 227,
+      "ratio": 1.0,
+      "pass": true
+    },
+    {
+      "view": "three_quarter",
+      "eye": "helper-r-eye",
+      "part": "iris",
+      "prior_pixels": 812,
+      "selected_pixels": 803,
+      "ratio": 0.9889162561576355,
+      "pass": true
+    },
+    {
+      "view": "three_quarter",
+      "eye": "helper-r-eye",
+      "part": "pupil",
+      "prior_pixels": 227,
+      "selected_pixels": 227,
+      "ratio": 1.0,
+      "pass": true
+    }
+  ],
+  "seconds": 10.146,
+  "limits": [
+    "Skin-attached open surface overlays; not actual tear meniscus, caruncle or lid thickness/rig. Trimmed canthi, neutral projected contour; no character-specific target.",
+    "Sampled distances in five static gaze poses, no blink, continuous or exact global triangle intersection. No master or HairIR changes.",
+    "CPU diffuse with approximate shell highlight, not PBR tear-film or optical validation. Independent Agent, device and production visual acceptance NOT_TESTED."
+  ]
+}

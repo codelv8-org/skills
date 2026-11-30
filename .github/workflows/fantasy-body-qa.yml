@@ -83,8 +83,10 @@ jobs:
           python scripts/surface_pipeline.py "$D/v34-expanded-high" "$D/v34-body" --hair-skill "$H"
           python scripts/strand_assembly_fixture.py "$D/v34-body" "$D/v34-dense" --count 112 --base-count 112 --fibers 32 --lift .017 --tail-clearance .218 --root-lift .015 --root-spread .12 --bundle-spread .009 --radius .00045
           python scripts/textured_assembly.py "$D/v34-body" "$D/v34-dense" "$D/v34-dense-assembly" --hair-skill "$H" --lod LOD0 --compile
-          python scripts/groom_repair.py "$D/v34-body" "$D/v34-dense" assets/visual-v34-repair.example.json "$D/v34-fixed"
+          python scripts/groom_repro.py "$D/v34-body" "$D/v34-dense" "$D/v34-dense-assembly" assets/visual-v34-repair.example.json "$D/v34-replay-evidence" "$D/v34-fixed" --hair-skill "$H"
           python scripts/textured_assembly.py "$D/v34-body" "$D/v34-fixed" "$D/v34-fixed-assembly" --hair-skill "$H" --lod LOD0 --compile
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert a["status"]=="DIAGNOSTIC_PASS" and a["qa"]["penetrating_samples"]==0 and a["qa"]["pose_count"]==13 and a["qa"]["penetration_threshold_m"]==.001 and a["glb_sha256"]==b["glb_sha256"] and a["body_sha256"]==b["body_sha256"] and a["scalp_sha256"]==b["scalp_sha256"] and a["embedded_texture_sha256"]==b["embedded_texture_sha256"] and [(x["id"],x["glb_sha256"]) for x in a["lods"]]==[(x["id"],x["glb_sha256"]) for x in b["lods"]]' "$D/v34-fixed-assembly/qa.json" examples/visual-v34/selected-qa.json
+          python scripts/render_masked.py "$D/v34-dense-assembly/character.glb" "$D/render-v34-dense"
           python scripts/render_masked.py "$D/v33-assembly/flowing/character.glb" "$D/render-v33"
           python scripts/render_masked.py "$D/v34-fixed-assembly/character.glb" "$D/render-v34"
           python scripts/visual_gap_qa.py "$D/v34-body" "$D/v34-visual-qa" --previous "$D/v32-selected" --renders "$D/render-v33" "$D/render-v34"

@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.2 Alpha / Synthetic coverage closure — roadmap frozen",
+    "subtitle": "v3.4.2 Alpha / Anchored eyelid diagnostic — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "d4c0ee1fda409ab1267068ffad2ec3fc6ff43208",
+      "revision": "cea0f78887a61152b021a7d82a3db6dbe2d38dff",
       "provider": "github"
     },
     "legend": {
@@ -97,8 +97,8 @@
       "col": 2,
       "type": "backend",
       "label": "G2–G4 · Body & scalp",
-      "sublabel": "Revisioned scalp disk",
-      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion",
+      "sublabel": "Scalp / anatomy / eyelid margin",
+      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion; optional bounded ocular fit, sampled clearance/exposure and protected topology; no master promotion.; optional exact-exterior layered eye, internal clearance and required transmission export; no master promotion.; optional skin-anchored margin overlay, exact data preservation, sampled clearance and eye visibility; not physical tear film.",
       "width": 168,
       "sources": [
         {
@@ -133,8 +133,8 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Rig & assembly",
-      "sublabel": "Weight / LOD / coverage",
-      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision",
+      "sublabel": "Weight / LOD / replay",
+      "explanation": "ตรวจ exact body/skin, actual companion MASK cards; bounded scalp coverage repair, all-view ROI, adaptive LOD2, 3 LOD sampled collision; exact synthetic numerical replay gate and fresh candidate, recompile before acceptance",
       "width": 168,
       "sources": [
         {
@@ -397,9 +397,15 @@
       "title": "Workflow notes",
       "items": [
         "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
-        "v3.4.1 exact GLBs passed Khronos and software WebGL CI; v3.4.2 new exact output requires re-validation.",
+        "v3.4.2 replay recovery four CI suites PASS on 58b0331, including coverage and exact Khronos/software WebGL. Keep strict source validation.",
         "165 body tests, 227 guides/7,264 fibers, 39 LOD poses, 3,659,240 sampled distances, zero >1 mm. Synthetic coverage mean 70.72→93.78%, all 4 views >=90%, exact raster parity.",
-        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only."
+        "Natural groom, approved anatomy, dense dynamics, production topology/materials, independent Agent and target device remain open. Roadmap frozen; retained ImageGen overview concept only.",
+        "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. Historical stale repair source recovered and full CI passed.",
+        "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full replay CI passed at 58b0331.",
+        "Unreleased optional pinned CC0 anatomical template head: 239 local tests; 17,246 skin quads, 38,972 total triangles, L1/L2 P95 0.128 mm; same-reference proximity only. Preserve master; exact reference CI passed at 6664785; character-specific visual review required.",
+        "Unreleased ocular diagnostic: 261 local tests; 14,390 protected vertices, unchanged 38,972 triangles, 80,130 anterior samples across 10 eye/pose cases zero inside. Opaque proxy, not physical iris/cornea or continuous collision. Exact prior ocular CI passed at 0b2f9d1.",
+        "Unreleased layered eye: exact skin and prior envelope, closed cornea shell and opaque backing, 289 local tests, 80,130 previous samples unchanged, 0.584 mm internal sampled gap. Required glTF optical extensions; exact layered Khronos/software engine CI passed at b5b2700; not physical optics or production approval.",
+        "Unreleased skin-anchored margin: four open tapered strips, 313 local tests, 10,020 skin/50,100 margin-eye samples, original BIN and attributes exact, 0.029–0.194 mm skin gap. New exact margin CI pending. Not true tear film, canthi or closure."
       ]
     }
   ]
