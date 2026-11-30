@@ -1,0 +1,73 @@
+name: Asian Hair Dynamics Bake and Native Playback QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/scripts/dynamics_*.py'
+      - 'skills/asian-fantasy-hair-groom/tests/test_dynamics_bake.py'
+      - '.github/workflows/asian-hair-dynamics-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bake-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v5
+        with:
+          name: hair-v09-dev1-density
+          run-id: 46395701809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/density
+      - uses: actions/download-artifact@v5
+        with:
+          name: hair-backlog-chiang
+          run-id: 46401029621
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/material
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Exact retained input, rejected and selected XPBD trials
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          set -e
+          D="$RUNNER_TEMP/density/fixture"
+          S="examples/native-strands/inputs/scalp.json"
+          O="$RUNNER_TEMP/hair-dynamics"
+          python scripts/dynamics_bake.py "$D" "$S" "$O/control" --variant control
+          python scripts/dynamics_bake.py "$D" "$S" "$O/selected" --variant stiff
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          o=Path(os.environ['RUNNER_TEMP'])/'hair-dynamics'
+          a=json.loads((o/'control/report.json').read_text());b=json.loads((o/'selected/report.json').read_text())
+          assert a['decision']=='REVIEW_REQUIRED' and b['decision']=='PASS_SCOPED_BAKE'
+          assert b['frames']==25 and b['simulated_guides']==768 and b['dense_curves']==6144
+          assert b['worst']['free_radius_contacts']==0 and b['worst']['p95_segment_relative_error']<=.08
+          assert b['worst']['p95_segment_relative_error']<a['worst']['p95_segment_relative_error']
+          assert b['source_hashes']==a['source_hashes']
+          PY
+      - name: Native Blender indexed shape-key playback, every frame readback and Cycles
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          D="$RUNNER_TEMP/density/fixture"
+          S="examples/native-strands/inputs/scalp.json"
+          O="$RUNNER_TEMP/hair-dynamics"
+          python scripts/dynamics_native.py "$D" "$S" "$O/selected" "$RUNNER_TEMP/material/selected/half-up.blend" "$O/native"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v09-dev2-dynamics
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-dynamics/
