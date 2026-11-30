@@ -1,0 +1,70 @@
+name: Asian Hair Exact Body Handoff QA
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/asian-hair-backlog-body-handoff.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  body-handoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          ref: 188480580411161ac8be691959caec613cfb4c1d
+          path: body-source
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v5
+        with:
+          name: fantasy-body-v34-skill-and-evidence
+          run-id: 46398488876
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/body-retained
+      - name: Install pinned body and companion runtime
+        run: python -m pip install -r body-source/skills/aaa-fantasy-character-studio/scripts/requirements-visual.txt -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Recompile exact authored v3.4 repaired HairIR on current hair skill
+        run: |
+          D="$RUNNER_TEMP/body-retained"
+          O="$RUNNER_TEMP/hair-body-handoff"
+          mkdir -p "$O/groom"
+          cp "$D/v34-fixed/groom.hairir.json" "$D/v34-fixed/groom-binding.json" "$D/v34-fixed/strand-settings.json" "$D/v34-fixed/card-settings.json" "$O/groom/"
+          cp "$D/v34-body/scalp/scalp.json" "$O/scalp.json"
+          cp "$D/v34-body/scalp/body-hair-handoff.json" "$O/body-hair-handoff.json"
+          python skills/asian-fantasy-hair-groom/scripts/hair_ir.py verify-bindings "$O/groom/groom.hairir.json" "$O/scalp.json" --output "$O/binding-check.json"
+          python body-source/skills/aaa-fantasy-character-studio/scripts/textured_assembly.py "$D/v34-body" "$O/groom" "$O/assembly" --hair-skill skills/asian-fantasy-hair-groom --lod LOD0 --compile
+          python body-source/skills/aaa-fantasy-character-studio/scripts/render_masked.py "$O/assembly/character.glb" "$O/render"
+          python - <<'PY'
+          import os,json,hashlib
+          from pathlib import Path
+          D=Path(os.environ['RUNNER_TEMP'])/'body-retained';O=Path(os.environ['RUNNER_TEMP'])/'hair-body-handoff'
+          new=json.loads((O/'assembly/qa.json').read_text());old=json.loads((D/'v34-fixed-assembly/qa.json').read_text());b=json.loads((O/'binding-check.json').read_text())
+          assert b['status']=='PASS' and new['status']=='DIAGNOSTIC_PASS' and new['body_master_unchanged'] and new['body_prefix_exact']
+          assert new['qa']['penetrating_samples']==0 and new['qa']['pose_count']==13
+          assert new['scalp_sha256']==old['scalp_sha256'] and new['body_sha256']==old['body_sha256']
+          assert new['hair_triangles']==old['hair_triangles'] and new['strand_count']==old['strand_count']
+          q={'scope':'current hair compiler on exact retained v3.4 authored body/groom; sampled rigid-head pose clearance, not real anatomy, native dynamics, or independent Agent','body_source':'188480580411161ac8be691959caec613cfb4c1d','body_run':46398488876,'body_artifact':15369423279,'baseline':old,'current':new,'exact_character_glb_hash_match':new['glb_sha256']==old['glb_sha256'],'root_status':b['status'],'decision':'PASS_SCOPED_HANDOFF','visual_gate':'REVIEW_REQUIRED'}
+          (O/'handoff-report.json').write_text(json.dumps(q,indent=2)+'\n')
+          # Full original artifact remains separate; preserve exact input body and verified authored groom inputs.
+          import shutil
+          shutil.copy2(D/'v34-body/body.glb',O/'body.glb')
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-backlog-body-handoff
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-body-handoff/
