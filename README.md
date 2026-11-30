@@ -122,7 +122,11 @@ python scripts/build-skill-zips.py
 
 ### Unreleased layered ocular diagnostic
 
-[Actual layered ocular showcase](assets/examples/fantasy-character/ocular-layers/index.html) — 289 local tests, 40,636 triangles, closed cornea and separate iris/pupil backing, 0.584 mm sampled internal gap, exact prior 80,130 samples. Required optical glTF extensions authored; new engine CI pending. No approved visual optics or master replacement.
+[Actual layered ocular showcase](assets/examples/fantasy-character/ocular-layers/index.html) — 289 local tests, 40,636 triangles, closed cornea and separate iris/pupil backing, 0.584 mm sampled internal gap, exact prior 80,130 samples. Required optical glTF extensions authored; exact Khronos/Three.js CI passed at b5b2700. No approved visual optics or master replacement.
+
+### Unreleased anchored eyelid-margin diagnostic
+
+[Actual eyelid margin showcase](assets/examples/fantasy-character/eyelid-margin/index.html) — 313 local tests, 43,708 total triangles, four surface-anchored overlays, 10,020 skin/50,100 margin-eye samples, exact old GLB data. New engine CI pending. No real tear film or master replacement.
 
 ### v2 native compiler fixture — COMPILED_ONLY
 
