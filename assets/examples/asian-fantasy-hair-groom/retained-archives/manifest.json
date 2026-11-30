@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "Original GitHub-hosted evidence bundles; actual diagnostic outputs, not production approval. Public synthetic fixtures and CC0 photo crop only. Code/version sources remain in original commits.",
   "archive_branch": "archive/asian-fantasy-hair-groom",
-  "bytes": 157976926,
+  "bytes": 239647564,
   "archives": [
     {
       "file": "v07-dev1-3-refinement-regression.zip",
@@ -107,6 +107,30 @@
       "bytes": 22605019,
       "sha256": "e895ac15bb25567f8918788c3b51ba9dbc6359e6d4a3e7556d247eefd115a310",
       "source_commit": "c28c982c945273e179f0e95b2139711953e6f932"
+    },
+    {
+      "file": "backlog-highlight-first-rollback.zip",
+      "run_id": 46400204075,
+      "artifact_id": 15369499114,
+      "bytes": 11404732,
+      "sha256": "ff829f428f87613ad9a45bae56c71be9ac2a2439d0ba817b08f8690728c5c294",
+      "source_commit": "af83fbcd192130df0ebdb77493f199106c13bf94"
+    },
+    {
+      "file": "backlog-highlight-chiang.zip",
+      "run_id": 46401029621,
+      "artifact_id": 15370065815,
+      "bytes": 13725776,
+      "sha256": "a12bddf34a2da0daf71fd6567b1916793b953bf20c536d8f886ee952ad3c9ae7",
+      "source_commit": "7f290fba75d12d50a951b9506f0159b71f9a7329"
+    },
+    {
+      "file": "backlog-body-handoff.zip",
+      "run_id": 46401029304,
+      "artifact_id": 15370595191,
+      "bytes": 56540130,
+      "sha256": "57a6beede42d3c1ee91b1f14cdb9d2219c388bd65e3aef37d25f1847046760a2",
+      "source_commit": "7f290fba75d12d50a951b9506f0159b71f9a7329"
     }
   ]
 }
