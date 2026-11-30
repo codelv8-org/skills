@@ -1,0 +1,4482 @@
+[
+  {
+    "id": "curtain-00:000",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.46019846811520565,
+        0.11939275005394222,
+        0.4204087818308522
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:001",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.34108018937574663,
+        0.12522500880030024,
+        0.5336948018239531
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:002",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.25472071596900764,
+        0.39063686791027685,
+        0.3546424161207155
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:003",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.341558830398095,
+        0.0717761910643487,
+        0.5866649785375563
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:004",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.2162012889968513,
+        0.28209553542612226,
+        0.5017031755770265
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:005",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.47608130005471466,
+        0.1500693775835854,
+        0.37384932236169993
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:006",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.14633703352279753,
+        0.4824967187622649,
+        0.37116624771493756
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:007",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.06508608806945938,
+        0.5150252450780998,
+        0.41988866685244086
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:008",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.2706844693875351,
+        0.2973247701702125,
+        0.4319907604422524
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:009",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.3525581918625202,
+        0.148685206189825,
+        0.4987566019476548
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:010",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.07226591128770532,
+        0.18178492109107106,
+        0.7459491676212237
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:011",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.40548008066627494,
+        0.013340624677266395,
+        0.5811792946564587
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:012",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.1432027659687721,
+        0.028580443539416484,
+        0.8282167904918114
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:013",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.035916861336744633,
+        0.48900921254772445,
+        0.4750739261155309
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:014",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.1758896280587116,
+        0.44631664411324773,
+        0.37779372782804066
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:015",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.06826566587923315,
+        0.06971083272686587,
+        0.8620235013939009
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:016",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.4248526661649293,
+        0.11441553179675887,
+        0.4607318020383118
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:017",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.2656164407364309,
+        0.08160938356464902,
+        0.65277417569892
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:018",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.3209370633024171,
+        0.18604323958873784,
+        0.493019697108845
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-00:019",
+    "guide_id": "curtain-00",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 17,
+      "barycentric": [
+        0.24800888394360884,
+        0.0938645632178993,
+        0.6581265528384919
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:000",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.03786285389333148,
+        0.3497766409780644,
+        0.6123605051286042
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:001",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.12524032606931496,
+        0.1779677995780159,
+        0.6967918743526691
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:002",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.10057812991666214,
+        0.1560699095539336,
+        0.7433519605294043
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:003",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.4213432120612749,
+        0.19996505108687504,
+        0.3786917368518501
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:004",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.004995545269813007,
+        0.19638483091321196,
+        0.798619623816975
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:005",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.1501403056429977,
+        0.3455915635441206,
+        0.5042681308128818
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:006",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.05831902029743146,
+        0.1581563373351308,
+        0.7835246423674378
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:007",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.1267968635997877,
+        0.12180186324107639,
+        0.751401273159136
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:008",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.031155351060543443,
+        0.3721432748859903,
+        0.5967013740534662
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:009",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.18246018874573716,
+        0.46052875525174336,
+        0.3570110560025195
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:010",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.2433668643865185,
+        0.12123667600371478,
+        0.6353964596097668
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:011",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.010380133492990162,
+        0.22973999550201632,
+        0.7598798710049935
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:012",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.5162353516840568,
+        0.12230648078872683,
+        0.36145816752721643
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:013",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.33656963069536994,
+        0.05089144306431511,
+        0.6125389262403149
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:014",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.006440093538525671,
+        0.6362432648806159,
+        0.3573166415808584
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:015",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.25531790535551224,
+        0.007370659697845655,
+        0.7373114349466421
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:016",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.10884141269562284,
+        0.12564735371759417,
+        0.765511233586783
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:017",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.5637394051719108,
+        0.035923197612292616,
+        0.40033739721579653
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:018",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.114917049085667,
+        0.06851524467704385,
+        0.8165677062372891
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-01:019",
+    "guide_id": "curtain-01",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 16,
+      "barycentric": [
+        0.21233909771152704,
+        0.2944054578568285,
+        0.4932554444316445
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:000",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.1496910071142895,
+        0.3995249615990087,
+        0.4507840312867018
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:001",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.13689446333462735,
+        0.1028691641005928,
+        0.7602363725647798
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:002",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.2908268532568069,
+        0.3190275552327398,
+        0.3901455915104533
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:003",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.14408705970840643,
+        0.24330961813628982,
+        0.6126033221553038
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:004",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.17633809249908702,
+        0.4227128382390004,
+        0.40094906926191254
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:005",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.07678852894954698,
+        0.39060374549915516,
+        0.5326077255512979
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:006",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.19071867959813557,
+        0.3242609179052593,
+        0.48502040249660516
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:007",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.16346644613187852,
+        0.354064361039659,
+        0.48246919282846246
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:008",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.4178811194539636,
+        0.04658671608153137,
+        0.535532164464505
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:009",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.04816329817504605,
+        0.37567500810565135,
+        0.5761616937193026
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:010",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.0074675834538350866,
+        0.12409071068823592,
+        0.868441705857929
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:011",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.13627706657096397,
+        0.29592929473012636,
+        0.5677936386989098
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:012",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.02109118809697377,
+        0.11244691042272002,
+        0.8664619014803062
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:013",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.21288924703015213,
+        0.366745205565896,
+        0.4203655474039519
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:014",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.39723533255268634,
+        0.21190168626231923,
+        0.3908629811849944
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:015",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.28217822556738814,
+        0.11582321074537764,
+        0.6019985636872343
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:016",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.11085526182332237,
+        0.09000425257583068,
+        0.7991404856008469
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:017",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.3732672002952636,
+        0.11850779470855409,
+        0.5082250049961823
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:018",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.09703325342003602,
+        0.4015989229564222,
+        0.5013678236235417
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-02:019",
+    "guide_id": "curtain-02",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 49,
+      "barycentric": [
+        0.06567857970455038,
+        0.5168666569256422,
+        0.4174547633698075
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:000",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.3158627558525036,
+        0.2685255107535184,
+        0.415611733393978
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:001",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.04929352665722399,
+        0.22502948554163413,
+        0.7256769878011419
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:002",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.20252797170347597,
+        0.010093489584229832,
+        0.7873785387122942
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:003",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.18684639362270294,
+        0.3136444431048606,
+        0.49950916327243644
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:004",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.15634769446693622,
+        0.2452053478673398,
+        0.598446957665724
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:005",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.08848146425105625,
+        0.48857641077592967,
+        0.42294212497301403
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:006",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.5761344120555297,
+        0.06592839965629928,
+        0.357937188288171
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:007",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.04630102460952278,
+        0.14042755197566778,
+        0.8132714234148095
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:008",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.6047460841941392,
+        0.023111827978665057,
+        0.3721420878271957
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:009",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.22610383780273705,
+        0.37579524781355234,
+        0.39810091438371065
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:010",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.3960722847299854,
+        0.22950462380170847,
+        0.3744230914683061
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:011",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.20291741631558208,
+        0.1671173587334489,
+        0.6299652249509691
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:012",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.02830395014075341,
+        0.43676293537565936,
+        0.5349331144835872
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:013",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.1633567745767741,
+        0.00267365692085903,
+        0.8339695685023669
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:014",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.4155239832675173,
+        0.1684098517887112,
+        0.41606616494377147
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:015",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.2522683669783849,
+        0.38082801930903826,
+        0.36690361371257685
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:016",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.16964655955546634,
+        0.24017559233874852,
+        0.5901778481057851
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:017",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.15245389938259232,
+        0.44854192599073917,
+        0.39900417462666854
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:018",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.15457975157024756,
+        0.2111092150514831,
+        0.6343110333782693
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-03:019",
+    "guide_id": "curtain-03",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 6,
+      "barycentric": [
+        0.20305970026166667,
+        0.4152306821776739,
+        0.38170961756065946
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:000",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.3086366420999731,
+        0.07606508907942384,
+        0.615298268820603
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:001",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.39785546137849526,
+        0.1854826413342956,
+        0.41666189728720915
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:002",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.15369549307742766,
+        0.43019014879444983,
+        0.4161143581281225
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:003",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.09128928180140247,
+        0.48395320624687066,
+        0.42475751195172684
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:004",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.015865929500164907,
+        0.12137431262829619,
+        0.8627597578715389
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:005",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.015433330072165291,
+        0.24491816058574184,
+        0.7396485093420928
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:006",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.17899206128172254,
+        0.21022997791056852,
+        0.6107779608077089
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:007",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.04541223778663413,
+        0.06692498807738649,
+        0.8876627741359794
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:008",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.13264486901875316,
+        0.36410807299510617,
+        0.5032470579861407
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:009",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.03197251822391013,
+        0.0924047131143719,
+        0.875622768661718
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:010",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.1153475229141247,
+        0.08097168924938768,
+        0.8036807878364876
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:011",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.34079656595114743,
+        0.07986243857203036,
+        0.5793409954768222
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:012",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.3255524676118834,
+        0.08942991709503162,
+        0.5850176152930849
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:013",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.5464372129487686,
+        0.01735179717425106,
+        0.4362109898769803
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:014",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.18239061298031808,
+        0.10735662981074516,
+        0.7102527572089368
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:015",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.15275750901548155,
+        0.2253672852320177,
+        0.6218752057525008
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:016",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.5615745655999429,
+        0.04286682880189817,
+        0.3955586055981589
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:017",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.43840749507587623,
+        0.1995214281583978,
+        0.362071076765726
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:018",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.24719983595362346,
+        0.020271204502551977,
+        0.7325289595438246
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-04:019",
+    "guide_id": "curtain-04",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 9,
+      "barycentric": [
+        0.15279968099399502,
+        0.036367734636335046,
+        0.81083258436967
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:000",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.23242352516101306,
+        0.2323563687506678,
+        0.5352201060883192
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:001",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.02590685606899713,
+        0.49866545031613196,
+        0.4754276936148709
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:002",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.008214151443263363,
+        0.5243379568319203,
+        0.4674478917248163
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:003",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.12612112053688385,
+        0.4006686578301572,
+        0.47321022163295895
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:004",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.2341600150012911,
+        0.3477322527181446,
+        0.4181077322805643
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:005",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.04326181477702528,
+        0.3681629677658547,
+        0.5885752174571199
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:006",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.20188176343992661,
+        0.30101301962337373,
+        0.4971052169366996
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:007",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.11177232749979743,
+        0.160681567890471,
+        0.7275461046097316
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:008",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.045067573723178066,
+        0.3734607646787682,
+        0.5814716615980537
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:009",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.496703681424629,
+        0.008159309982224477,
+        0.4951370085931465
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:010",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.5101701040832499,
+        0.017155910921809115,
+        0.47267398499494095
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:011",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.033274884606145964,
+        0.18159423273192526,
+        0.7851308826619288
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:012",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.2819908543364926,
+        0.08401473620197526,
+        0.6339944094615322
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:013",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.1805192615813373,
+        0.2532931335518621,
+        0.5661876048668006
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:014",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.39312927512957885,
+        0.04955102527352362,
+        0.5573196995968975
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:015",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.22426094481078857,
+        0.25422826537890425,
+        0.5215107898103072
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:016",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.1548397705545831,
+        0.27747711573717637,
+        0.5676831137082405
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:017",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.49567274718859794,
+        0.086362343810461,
+        0.4179649090009411
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:018",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.06801320793898456,
+        0.48760403850753126,
+        0.44438275355348417
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-05:019",
+    "guide_id": "curtain-05",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 10,
+      "barycentric": [
+        0.2560214852661686,
+        0.1981386280392749,
+        0.5458398866945565
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:000",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.13150484252288755,
+        0.07074617801885251,
+        0.79774897945826
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:001",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.18033277772611758,
+        0.3194425440254601,
+        0.5002246782484223
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:002",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.1142256108170313,
+        0.4338108974480473,
+        0.4519634917349214
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:003",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.07096080692846281,
+        0.0010135884927517103,
+        0.9280256045787855
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:004",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.0606772083251933,
+        0.14431656245022606,
+        0.7950062292245806
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:005",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.23174750560008742,
+        0.185229068307101,
+        0.5830234260928115
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:006",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.022643854782875106,
+        0.6103808511118876,
+        0.3669752941052373
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:007",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.4590713172860986,
+        0.18304807855906627,
+        0.3578806041548351
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:008",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.15455207038577673,
+        0.009737788961372774,
+        0.8357101406528504
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:009",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.08292852816910515,
+        0.058483593081488656,
+        0.8585878787494062
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:010",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.04062892188605622,
+        0.3208405565298412,
+        0.6385305215841026
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:011",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.17632701825183583,
+        0.10352236883560768,
+        0.7201506129125566
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:012",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.3133580090440839,
+        0.2948205975354424,
+        0.3918213934204737
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:013",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.3869977668589528,
+        0.131225290658352,
+        0.4817769424826952
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:014",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.4576284781156376,
+        0.040442715891378024,
+        0.5019288059929843
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:015",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.08266894239561359,
+        0.31554881496657206,
+        0.6017822426378143
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:016",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.047377066635323456,
+        0.5261108866568662,
+        0.42651204670781034
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:017",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.03703535615813493,
+        0.3146830972514659,
+        0.648281546590399
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:018",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.24274574414521183,
+        0.2466637231224481,
+        0.5105905327323401
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-06:019",
+    "guide_id": "curtain-06",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 80,
+      "barycentric": [
+        0.046132118233052376,
+        0.4868913325559393,
+        0.4669765492110083
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:000",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.4137835907107274,
+        0.19353438604051723,
+        0.39268202324875534
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:001",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.026982164735538723,
+        0.13813034100648056,
+        0.8348874942579807
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:002",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.43247460178298036,
+        0.10629312280078689,
+        0.4612322754162328
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:003",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.06363005231052526,
+        0.08750204626954325,
+        0.8488679014199314
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:004",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.27902158176111086,
+        0.06504550604060597,
+        0.6559329121982832
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:005",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.04039858392429954,
+        0.06024622115676413,
+        0.8993551949189363
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:006",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.34582772651377464,
+        0.05321317066324468,
+        0.6009591028229807
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:007",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.029886757460072372,
+        0.03418975339862511,
+        0.9359234891413025
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:008",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.12153414272062506,
+        0.050488485286012616,
+        0.8279773719933623
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:009",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.45543272339653573,
+        0.0842877032061902,
+        0.4602795733972741
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:010",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.4310097080994666,
+        0.061814934515070544,
+        0.5071753573854628
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:011",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.24583933558803978,
+        0.21516631687128426,
+        0.538994347540676
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:012",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.03678432327858099,
+        0.046015233276029424,
+        0.9172004434453895
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:013",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.2742467224956624,
+        0.12866690975921485,
+        0.5970863677451228
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:014",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.10557981074502559,
+        0.2768344022824131,
+        0.6175857869725614
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:015",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.17847162644243236,
+        0.2620515667853089,
+        0.5594768067722588
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:016",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.43363631586990137,
+        0.07620798915492293,
+        0.4901556949751757
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:017",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.06719901593736972,
+        0.33920487000320587,
+        0.5935961140594244
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:018",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.2091954533947807,
+        0.1876795256340508,
+        0.6031250209711685
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-07:019",
+    "guide_id": "curtain-07",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 88,
+      "barycentric": [
+        0.32652171686250553,
+        0.06459989922819893,
+        0.6088783839092955
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:000",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.2915860905052283,
+        0.19454431987299406,
+        0.5138695896217776
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:001",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.0608098080883479,
+        0.5857251781401525,
+        0.35346501377149964
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:002",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.11094969698639524,
+        0.26946055246535755,
+        0.6195897505482473
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:003",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.3686943230735737,
+        0.2677433470669144,
+        0.36356232985951187
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:004",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.44634860903423423,
+        0.13581591468607657,
+        0.4178354762796892
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:005",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.16991936779545938,
+        0.02910739050390004,
+        0.8009732417006405
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:006",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.0824403770322034,
+        0.4229411291265871,
+        0.4946184938412095
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:007",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.10758038695535518,
+        0.49351968842882477,
+        0.39889992461582
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:008",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.6145476750807201,
+        0.00841828849098728,
+        0.3770340364282927
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:009",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.36498940789034107,
+        0.04083499873276911,
+        0.5941755933768899
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:010",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.009763602946715888,
+        0.42586808883185717,
+        0.5643683082214269
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:011",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.31905256399249143,
+        0.2518742432776202,
+        0.4290731927298883
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:012",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.019133760738018587,
+        0.05317680770970501,
+        0.9276894315522765
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:013",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.052974513666016486,
+        0.044640498278202066,
+        0.9023849880557815
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:014",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.02054076370395453,
+        0.03829009808959902,
+        0.9411691382064464
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:015",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.4890545153129716,
+        0.16070889236014663,
+        0.35023659232688176
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:016",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.2623919174458306,
+        0.0004994442817359668,
+        0.7371086382724334
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:017",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.11497658645061047,
+        0.24009469869126646,
+        0.6449287148581231
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:018",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.11979890997851775,
+        0.12698449118112648,
+        0.7532165988403559
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-08:019",
+    "guide_id": "curtain-08",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 90,
+      "barycentric": [
+        0.15604893308046303,
+        0.2027075925110468,
+        0.6412434744084902
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:000",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.10595563128860805,
+        0.31856473948714104,
+        0.5754796292242509
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:001",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.10368510653441974,
+        0.24820104385259573,
+        0.6481138496129846
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:002",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.1357823830274778,
+        0.11913904253826366,
+        0.7450785744342585
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:003",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.14339448212013847,
+        0.3572885166764372,
+        0.49931700120342437
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:004",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.2077939467074573,
+        0.37570096493183036,
+        0.4165050883607123
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:005",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.06755365797753339,
+        0.04626107498620335,
+        0.8861852670362632
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:006",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.09102517587229457,
+        0.15020683546887625,
+        0.7587679886588292
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:007",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.36585566180930357,
+        0.21854202623453686,
+        0.41560231195615954
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:008",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.1844455127172251,
+        0.0067754633650279564,
+        0.808779023917747
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:009",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.20042373115903114,
+        0.22188939803492955,
+        0.5776868708060393
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:010",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.3103585682865816,
+        0.28524333689988174,
+        0.4043980948135366
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:011",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.02064725210328826,
+        0.3666909699838081,
+        0.6126617779129035
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:012",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.10247116671086838,
+        0.1406144582687614,
+        0.7569143750203702
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:013",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.04919052929729995,
+        0.08525264299713135,
+        0.8655568277055687
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:014",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.4085201478633916,
+        0.06949124380139024,
+        0.5219886083352181
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:015",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.5055774270029335,
+        0.017611358021442158,
+        0.47681121497562434
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:016",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.31753776205645023,
+        0.1293892321894143,
+        0.5530730057541354
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:017",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.3142273336872339,
+        0.10072082714123484,
+        0.5850518391715313
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:018",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.46410674577270067,
+        0.007331584070383307,
+        0.528561670156916
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-09:019",
+    "guide_id": "curtain-09",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 325,
+      "barycentric": [
+        0.38963109620711517,
+        0.19444140465821577,
+        0.41592749913466903
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:000",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.02542738877209549,
+        0.03858841809900909,
+        0.9359841931288955
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:001",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.595620366981788,
+        0.006890225128620831,
+        0.3974894078895912
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:002",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.20928429067383994,
+        0.2933935327369871,
+        0.49732217658917294
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:003",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.40445772166644595,
+        0.16179670059431495,
+        0.43374557773923905
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:004",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.37685921885162965,
+        0.05220891227061857,
+        0.5709318688777518
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:005",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.22533965401622813,
+        0.3877757013787302,
+        0.3868846446050417
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:006",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.18610152175313247,
+        0.21556455072851397,
+        0.5983339275183536
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:007",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.39477192586328974,
+        0.07732968276436697,
+        0.5278983913723433
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:008",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.00814736775314745,
+        0.5082394802320437,
+        0.4836131520148088
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:009",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.3551694144461902,
+        0.16541536523615652,
+        0.47941522031765327
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:010",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.46235243305705703,
+        0.05428034182128454,
+        0.4833672251216584
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:011",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.2609386377168295,
+        0.27093444140970446,
+        0.468126920873466
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:012",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.16491201146588055,
+        0.19385687035393193,
+        0.6412311181801875
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:013",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.17579062303072154,
+        0.34527416214537937,
+        0.4789352148238991
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:014",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.30271751142022235,
+        0.27749796378208363,
+        0.41978452479769396
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:015",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.027774333665664182,
+        0.1379157676102982,
+        0.8343098987240376
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:016",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.26807940684191023,
+        0.30138786793922123,
+        0.43053272521886854
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:017",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.27965263933481466,
+        0.04668914651800354,
+        0.6736582141471819
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:018",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.1707033659768709,
+        0.06352661754157886,
+        0.7657700164815502
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-10:019",
+    "guide_id": "curtain-10",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 326,
+      "barycentric": [
+        0.4527737077109589,
+        0.07282665326994354,
+        0.47439963901909754
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:000",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.1447906353489626,
+        0.8180635112518708,
+        0.037145853399166505
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:001",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.11754135367081371,
+        0.5632373708315266,
+        0.3192212754976598
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:002",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.4590695426768559,
+        0.5198400614522827,
+        0.021090395870861485
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:003",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.1955483363655094,
+        0.7217533001626978,
+        0.08269836347179284
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:004",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.23541048134600912,
+        0.7114332448947978,
+        0.053156273759193046
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:005",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.07899905583366974,
+        0.36097822214134934,
+        0.5600227220249809
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:006",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.2863592858124431,
+        0.46311825930830397,
+        0.25052245487925295
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:007",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.22366325720516173,
+        0.4826709932598281,
+        0.2936657495350102
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:008",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.14990877797018592,
+        0.6858352597700967,
+        0.1642559622597173
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:009",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.030038926711157096,
+        0.797771227445464,
+        0.17218984584337885
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:010",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.09687714793982627,
+        0.6520086091852703,
+        0.25111424287490347
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:011",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.08093734834545525,
+        0.3959397842635761,
+        0.5231228673909686
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:012",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.5273201533643748,
+        0.4444700330776766,
+        0.02820981355794864
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:013",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.3327771387182722,
+        0.4905121290951191,
+        0.17671073218660868
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:014",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.4687614269451399,
+        0.47840572708023,
+        0.052832845974630095
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:015",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.49071359137499504,
+        0.36372189089686285,
+        0.1455645177281421
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:016",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.29280214968055834,
+        0.43259715817991773,
+        0.2746006921395239
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:017",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.02012530883621364,
+        0.5008466630976697,
+        0.4790280280661167
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:018",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.5473762423641937,
+        0.38886525976517794,
+        0.06375849787062836
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-11:019",
+    "guide_id": "curtain-11",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 376,
+      "barycentric": [
+        0.1860654051004838,
+        0.3706171791319911,
+        0.4433174157675251
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:000",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.18287482994733534,
+        0.36196625179929753,
+        0.4551589182533672
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:001",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.061790579995533126,
+        0.8262852357824106,
+        0.1119241842220562
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:002",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.3215269735819341,
+        0.4305592059634522,
+        0.2479138204546137
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:003",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.038418468601007574,
+        0.38030108779630034,
+        0.581280443602692
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:004",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.19781245226062477,
+        0.46437262853933237,
+        0.3378149192000429
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:005",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.01406408553490146,
+        0.6769708609767828,
+        0.30896505348831577
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:006",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.38384556328970837,
+        0.3592821084992345,
+        0.25687232821105715
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:007",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.021440960035044903,
+        0.7595289049200877,
+        0.21903013504486735
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:008",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.33472853099692956,
+        0.5607268620597895,
+        0.1045446069432809
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:009",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.18660499175741754,
+        0.6136657773760757,
+        0.19972923086650674
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:010",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.14285765105593576,
+        0.5048297465759709,
+        0.3523126023680933
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:011",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.18859246784626954,
+        0.6989443644895582,
+        0.11246316766417226
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:012",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.03520117627243608,
+        0.4527847455970086,
+        0.5120140781305553
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:013",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.058824463309826984,
+        0.7262900661961227,
+        0.2148854704940504
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:014",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.10998627213697325,
+        0.521372677631732,
+        0.36864105023129473
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:015",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.28033236277733636,
+        0.5154097534374937,
+        0.20425788378516987
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:016",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.1399251445107882,
+        0.7648436270301182,
+        0.09523122845909354
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:017",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.05510511654176622,
+        0.6661318901886715,
+        0.2787629932695622
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:018",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.15617500051189345,
+        0.4062097836208279,
+        0.4376152158672787
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-12:019",
+    "guide_id": "curtain-12",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 352,
+      "barycentric": [
+        0.13353405844048313,
+        0.642333778475552,
+        0.22413216308396494
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:000",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.3689116258464167,
+        0.10448452633363671,
+        0.5266038478199466
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:001",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.043772858053564866,
+        0.5148297352025314,
+        0.4413974067439037
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:002",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.47858110294460987,
+        0.06820511204590331,
+        0.45321378500948684
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:003",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.006576138647982017,
+        0.09904045712484003,
+        0.894383404227178
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:004",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.29934123290800335,
+        0.1990451176790299,
+        0.5016136494129667
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:005",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.397893104931771,
+        0.032604520201160773,
+        0.5695023748670682
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:006",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.03064153436429642,
+        0.11296818912799848,
+        0.856390276507705
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:007",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.3289338888719901,
+        0.2421823369047044,
+        0.4288837742233055
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:008",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.12679704188219806,
+        0.32174163650554954,
+        0.5514613216122524
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:009",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.25395131210802085,
+        0.009859821287408671,
+        0.7361888666045704
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:010",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.09147618938093065,
+        0.2254747744189086,
+        0.6830490362001608
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:011",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.3517573437372904,
+        0.023625303972995133,
+        0.6246173522897145
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:012",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.14290779691222405,
+        0.4226372052580832,
+        0.43445499782969277
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:013",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.13089628262958133,
+        0.356864947859585,
+        0.5122387695108337
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:014",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.0102881783059396,
+        0.501513581007855,
+        0.48819824068620543
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:015",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.110761247294161,
+        0.5085409740137979,
+        0.3806977786920411
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:016",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 0,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.047745353395146344,
+        0.05919772105706046,
+        0.8930569255477931
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:017",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 1,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.15684908319099447,
+        0.4207254969594334,
+        0.42242541984957216
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:018",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 2,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.6060809413811776,
+        0.021110671908975708,
+        0.3728083867098467
+      ]
+    },
+    "tie_downstream": false
+  },
+  {
+    "id": "curtain-13:019",
+    "guide_id": "curtain-13",
+    "region": "curtain",
+    "subclump": 3,
+    "root_binding": {
+      "kind": "scalp_barycentric",
+      "triangle": 353,
+      "barycentric": [
+        0.2603010319526639,
+        0.3618200841204517,
+        0.3778788839268844
+      ]
+    },
+    "tie_downstream": false
+  }
+]

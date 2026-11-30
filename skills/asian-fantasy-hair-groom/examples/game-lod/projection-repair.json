@@ -1,0 +1,354 @@
+{
+  "scope": "same synthetic master, same camera and renderer; trial configurations differ",
+  "trials": [
+    {
+      "mode": "parallel",
+      "scope": "visible hair pixel mask against v0.4 strand mesh, not input reference, no PBR or target-engine validation",
+      "views": {
+        "LOD0": {
+          "front": {
+            "mask_iou": 0.7271742808798647,
+            "area_ratio": 1.1216328566677751,
+            "strand_pixels": 12028,
+            "card_pixels": 13491
+          },
+          "side": {
+            "mask_iou": 0.03688217673489765,
+            "area_ratio": 0.03915191694289824,
+            "strand_pixels": 15989,
+            "card_pixels": 626
+          },
+          "back": {
+            "mask_iou": 0.7109707204470903,
+            "area_ratio": 1.0736977728695012,
+            "strand_pixels": 27165,
+            "card_pixels": 29167
+          },
+          "hero": {
+            "mask_iou": 0.5011046967429263,
+            "area_ratio": 1.0570368200019533,
+            "strand_pixels": 10239,
+            "card_pixels": 10823
+          }
+        },
+        "LOD1": {
+          "front": {
+            "mask_iou": 0.6552994221121483,
+            "area_ratio": 1.1671100764881943,
+            "strand_pixels": 12028,
+            "card_pixels": 14038
+          },
+          "side": {
+            "mask_iou": 0.03136715821044739,
+            "area_ratio": 0.03233473012696229,
+            "strand_pixels": 15989,
+            "card_pixels": 517
+          },
+          "back": {
+            "mask_iou": 0.6493465186213278,
+            "area_ratio": 1.099797533591018,
+            "strand_pixels": 27165,
+            "card_pixels": 29876
+          },
+          "hero": {
+            "mask_iou": 0.49093484419263456,
+            "area_ratio": 1.0560601621252075,
+            "strand_pixels": 10239,
+            "card_pixels": 10813
+          }
+        },
+        "LOD2": {
+          "front": {
+            "mask_iou": 0.49580025313542747,
+            "area_ratio": 1.161622879946791,
+            "strand_pixels": 12028,
+            "card_pixels": 13972
+          },
+          "side": {
+            "mask_iou": 0.030651101816592797,
+            "area_ratio": 0.03258490212020764,
+            "strand_pixels": 15989,
+            "card_pixels": 521
+          },
+          "back": {
+            "mask_iou": 0.5048730884023137,
+            "area_ratio": 1.0974047487575924,
+            "strand_pixels": 27165,
+            "card_pixels": 29811
+          },
+          "hero": {
+            "mask_iou": 0.476029328821207,
+            "area_ratio": 1.0447309307549566,
+            "strand_pixels": 10239,
+            "card_pixels": 10697
+          }
+        }
+      },
+      "settings": {
+        "schema_version": "0.5.0",
+        "tile_width": 40,
+        "tile_height": 96,
+        "padding": 4,
+        "atlas_width": 512,
+        "supersample": 2,
+        "alpha_cutoff": 0.35,
+        "lods": [
+          {
+            "id": "LOD0",
+            "split": 2,
+            "samples": 16,
+            "cross_segments": 1,
+            "triangle_budget": 3000
+          },
+          {
+            "id": "LOD1",
+            "split": 1,
+            "samples": 12,
+            "cross_segments": 1,
+            "triangle_budget": 1000
+          },
+          {
+            "id": "LOD2",
+            "split": 1,
+            "samples": 6,
+            "cross_segments": 1,
+            "triangle_budget": 400
+          }
+        ]
+      }
+    },
+    {
+      "mode": "orthogonal_split",
+      "scope": "visible hair pixel mask against v0.4 strand mesh, not input reference, no PBR or target-engine validation",
+      "views": {
+        "LOD0": {
+          "front": {
+            "mask_iou": 0.5247973827050338,
+            "area_ratio": 0.7049384768872631,
+            "strand_pixels": 12028,
+            "card_pixels": 8479
+          },
+          "side": {
+            "mask_iou": 0.6856381403612674,
+            "area_ratio": 0.7800988179373319,
+            "strand_pixels": 15989,
+            "card_pixels": 12473
+          },
+          "back": {
+            "mask_iou": 0.5181718972188234,
+            "area_ratio": 0.6899687097367937,
+            "strand_pixels": 27165,
+            "card_pixels": 18743
+          },
+          "hero": {
+            "mask_iou": 0.4615272515301661,
+            "area_ratio": 0.9589803691766774,
+            "strand_pixels": 10239,
+            "card_pixels": 9819
+          }
+        },
+        "LOD1": {
+          "front": {
+            "mask_iou": 0.40289497153049325,
+            "area_ratio": 0.7001995344196874,
+            "strand_pixels": 12028,
+            "card_pixels": 8422
+          },
+          "side": {
+            "mask_iou": 0.6410688353180366,
+            "area_ratio": 0.7669022452936394,
+            "strand_pixels": 15989,
+            "card_pixels": 12262
+          },
+          "back": {
+            "mask_iou": 0.42058841862494545,
+            "area_ratio": 0.6779311614209461,
+            "strand_pixels": 27165,
+            "card_pixels": 18416
+          },
+          "hero": {
+            "mask_iou": 0.46456808199121524,
+            "area_ratio": 0.9539017482175993,
+            "strand_pixels": 10239,
+            "card_pixels": 9767
+          }
+        },
+        "LOD2": {
+          "front": {
+            "mask_iou": 0.28473238719531596,
+            "area_ratio": 0.6783338875956102,
+            "strand_pixels": 12028,
+            "card_pixels": 8159
+          },
+          "side": {
+            "mask_iou": 0.5556967620731572,
+            "area_ratio": 0.7608981174557509,
+            "strand_pixels": 15989,
+            "card_pixels": 12166
+          },
+          "back": {
+            "mask_iou": 0.28350869167429094,
+            "area_ratio": 0.6525676421866372,
+            "strand_pixels": 27165,
+            "card_pixels": 17727
+          },
+          "hero": {
+            "mask_iou": 0.42488716956802064,
+            "area_ratio": 0.9425725168473483,
+            "strand_pixels": 10239,
+            "card_pixels": 9651
+          }
+        }
+      },
+      "settings": {
+        "schema_version": "0.5.0",
+        "tile_width": 40,
+        "tile_height": 96,
+        "padding": 4,
+        "atlas_width": 512,
+        "supersample": 2,
+        "alpha_cutoff": 0.35,
+        "lods": [
+          {
+            "id": "LOD0",
+            "split": 2,
+            "samples": 16,
+            "cross_segments": 1,
+            "triangle_budget": 3000
+          },
+          {
+            "id": "LOD1",
+            "split": 2,
+            "samples": 8,
+            "cross_segments": 1,
+            "triangle_budget": 1000
+          },
+          {
+            "id": "LOD2",
+            "split": 2,
+            "samples": 4,
+            "cross_segments": 1,
+            "triangle_budget": 400
+          }
+        ]
+      }
+    },
+    {
+      "mode": "cross_project",
+      "scope": "visible hair pixel mask against v0.4 strand mesh, not input reference, no PBR or target-engine validation",
+      "views": {
+        "LOD0": {
+          "front": {
+            "mask_iou": 0.7189838519102009,
+            "area_ratio": 1.1771699368141004,
+            "strand_pixels": 12028,
+            "card_pixels": 14159
+          },
+          "side": {
+            "mask_iou": 0.8178826416778224,
+            "area_ratio": 1.038338857964851,
+            "strand_pixels": 15989,
+            "card_pixels": 16602
+          },
+          "back": {
+            "mask_iou": 0.706655173438754,
+            "area_ratio": 1.1136388735505245,
+            "strand_pixels": 27165,
+            "card_pixels": 30252
+          },
+          "hero": {
+            "mask_iou": 0.5465565111397034,
+            "area_ratio": 1.2304912589120032,
+            "strand_pixels": 10239,
+            "card_pixels": 12599
+          }
+        },
+        "LOD1": {
+          "front": {
+            "mask_iou": 0.5531205335874226,
+            "area_ratio": 1.168274027269704,
+            "strand_pixels": 12028,
+            "card_pixels": 14052
+          },
+          "side": {
+            "mask_iou": 0.7708720866615604,
+            "area_ratio": 1.0243917693414222,
+            "strand_pixels": 15989,
+            "card_pixels": 16379
+          },
+          "back": {
+            "mask_iou": 0.5660585349721656,
+            "area_ratio": 1.091882937603534,
+            "strand_pixels": 27165,
+            "card_pixels": 29661
+          },
+          "hero": {
+            "mask_iou": 0.5316948697287134,
+            "area_ratio": 1.227756616857115,
+            "strand_pixels": 10239,
+            "card_pixels": 12571
+          }
+        },
+        "LOD2": {
+          "front": {
+            "mask_iou": 0.39652559800844245,
+            "area_ratio": 1.1454107083471898,
+            "strand_pixels": 12028,
+            "card_pixels": 13777
+          },
+          "side": {
+            "mask_iou": 0.6655475206611571,
+            "area_ratio": 1.0166989805491276,
+            "strand_pixels": 15989,
+            "card_pixels": 16256
+          },
+          "back": {
+            "mask_iou": 0.39014587674903245,
+            "area_ratio": 1.062727774710105,
+            "strand_pixels": 27165,
+            "card_pixels": 28869
+          },
+          "hero": {
+            "mask_iou": 0.4775533830717777,
+            "area_ratio": 1.2436761402480712,
+            "strand_pixels": 10239,
+            "card_pixels": 12734
+          }
+        }
+      },
+      "settings": {
+        "schema_version": "0.5.0",
+        "tile_width": 40,
+        "tile_height": 96,
+        "padding": 4,
+        "atlas_width": 512,
+        "supersample": 2,
+        "alpha_cutoff": 0.35,
+        "lods": [
+          {
+            "id": "LOD0",
+            "split": 2,
+            "samples": 16,
+            "cross_segments": 1,
+            "triangle_budget": 3000
+          },
+          {
+            "id": "LOD1",
+            "split": 2,
+            "samples": 8,
+            "cross_segments": 1,
+            "triangle_budget": 1000
+          },
+          {
+            "id": "LOD2",
+            "split": 2,
+            "samples": 4,
+            "cross_segments": 1,
+            "triangle_budget": 400
+          }
+        ],
+        "projection_mode": "cross_project"
+      }
+    }
+  ]
+}

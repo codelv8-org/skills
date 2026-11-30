@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.4.0"
+    },
+    "fibers_per_guide": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 128
+    },
+    "subclumps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "samples": {
+      "type": "integer",
+      "minimum": 4,
+      "maximum": 128
+    },
+    "sides": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 12
+    },
+    "max_triangles": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3000000
+    },
+    "radius_m": {
+      "type": "number",
+      "minimum": 1e-05,
+      "maximum": 0.001
+    },
+    "bundle_spread_m": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.025
+    },
+    "root_spread": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "tip_clump": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "micro_wave_m": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.003
+    },
+    "parent_blend": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.35
+    },
+    "proxy_ellipsoid": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "const": "authored_proxy_only"
+        },
+        "center_m": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "items": false,
+          "minItems": 3
+        },
+        "axes_m": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "items": false,
+          "minItems": 3
+        }
+      },
+      "required": [
+        "scope",
+        "center_m",
+        "axes_m"
+      ],
+      "additionalProperties": false
+    },
+    "allowed_triangles_by_region": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "fibers_per_guide",
+    "subclumps",
+    "samples",
+    "sides",
+    "max_triangles",
+    "radius_m",
+    "bundle_spread_m",
+    "root_spread",
+    "tip_clump",
+    "micro_wave_m",
+    "parent_blend"
+  ],
+  "additionalProperties": false
+}

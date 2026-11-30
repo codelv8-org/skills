@@ -1,0 +1,92 @@
+{
+  "scope": "visible hair pixel mask against v0.4 strand mesh, not input reference, no PBR or target-engine validation",
+  "origin_m": [
+    0,
+    0.025,
+    0.09
+  ],
+  "extent_m": 0.43,
+  "size_px": 640,
+  "threshold": "90/255 (approximately 0.35)",
+  "views": {
+    "LOD0": {
+      "front": {
+        "mask_iou": 0.7189838519102009,
+        "area_ratio": 1.1771699368141004,
+        "strand_pixels": 12028,
+        "card_pixels": 14159
+      },
+      "side": {
+        "mask_iou": 0.8178826416778224,
+        "area_ratio": 1.038338857964851,
+        "strand_pixels": 15989,
+        "card_pixels": 16602
+      },
+      "back": {
+        "mask_iou": 0.706655173438754,
+        "area_ratio": 1.1136388735505245,
+        "strand_pixels": 27165,
+        "card_pixels": 30252
+      },
+      "hero": {
+        "mask_iou": 0.5465565111397034,
+        "area_ratio": 1.2304912589120032,
+        "strand_pixels": 10239,
+        "card_pixels": 12599
+      }
+    },
+    "LOD1": {
+      "front": {
+        "mask_iou": 0.5531205335874226,
+        "area_ratio": 1.168274027269704,
+        "strand_pixels": 12028,
+        "card_pixels": 14052
+      },
+      "side": {
+        "mask_iou": 0.7708720866615604,
+        "area_ratio": 1.0243917693414222,
+        "strand_pixels": 15989,
+        "card_pixels": 16379
+      },
+      "back": {
+        "mask_iou": 0.5660585349721656,
+        "area_ratio": 1.091882937603534,
+        "strand_pixels": 27165,
+        "card_pixels": 29661
+      },
+      "hero": {
+        "mask_iou": 0.5316948697287134,
+        "area_ratio": 1.227756616857115,
+        "strand_pixels": 10239,
+        "card_pixels": 12571
+      }
+    },
+    "LOD2": {
+      "front": {
+        "mask_iou": 0.39652559800844245,
+        "area_ratio": 1.1454107083471898,
+        "strand_pixels": 12028,
+        "card_pixels": 13777
+      },
+      "side": {
+        "mask_iou": 0.6655475206611571,
+        "area_ratio": 1.0166989805491276,
+        "strand_pixels": 15989,
+        "card_pixels": 16256
+      },
+      "back": {
+        "mask_iou": 0.39014587674903245,
+        "area_ratio": 1.062727774710105,
+        "strand_pixels": 27165,
+        "card_pixels": 28869
+      },
+      "hero": {
+        "mask_iou": 0.4775533830717777,
+        "area_ratio": 1.2436761402480712,
+        "strand_pixels": 10239,
+        "card_pixels": 12734
+      }
+    }
+  },
+  "status": "REVIEW_REQUIRED"
+}

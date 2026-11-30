@@ -303,3 +303,9 @@ compatibility:
 The catalog supports versioned community reviews via public GitHub Issues and approved ratings generated at Pages build time. See [moderator setup and review documentation](docs/skill-reviews.md).
 
 Phase 2 adds helpful reactions, approved GitHub attachments, comparison, quality analytics, static repository benchmarks and opt-in AI review summaries. See [the review documentation](docs/skill-reviews.md#community-edition--phase-2).
+
+## Asian Fantasy Hair Groom — v0.6.0 Alpha
+
+[Asian Fantasy Hair Groom](skills/asian-fantasy-hair-groom/SKILL.md) adds bounded calibrated-mask guide refinement, exact-file rendering, candidate rejection/rollback, and equal-budget curvature-aware card LOD selection. [Usage](skills/asian-fantasy-hair-groom/README.md) · [Changelog](skills/asian-fantasy-hair-groom/CHANGELOG.md) · [Roadmap](skills/asian-fantasy-hair-groom/ROADMAP.md) · [Actual QA showcase](assets/examples/asian-fantasy-hair-groom/index.html#feedback).
+
+Retained synthetic evidence: 158/158 automated tests; 12 proposals, one accepted; weighted objective 0.38936 -> 0.55034, absolute target REVIEW_REQUIRED. Same-master LODs retain 840/392/168 triangles; uniform/uniform/adaptive selected. Seven legacy uniform file SHA checks match. Native DCC, real-reference fidelity, independent Agent and engine runtime remain NOT TESTED. Public synthetic fixtures only; retained overview concept is not a measured render. Install via existing Universal Installer with `--skill asian-fantasy-hair-groom` (POSIX) or `-Skill asian-fantasy-hair-groom` (PowerShell).

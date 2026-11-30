@@ -1,0 +1,137 @@
+{
+  "schema_version": "0.3.0",
+  "coordinate_system": {
+    "units": "m",
+    "handedness": "right",
+    "space": "head_local_rest",
+    "axes": {
+      "x": "lateral",
+      "y": "posterior",
+      "z": "up"
+    }
+  },
+  "scope": "diagnostic",
+  "seed": 0,
+  "scalp": null,
+  "regions": [],
+  "anchors": [],
+  "guides": [],
+  "reference": {
+    "file": "reference-analysis.json",
+    "sha256": "8a3d2164a35ab4433515feaeff3b2709e1fa6e27a7e2a9bbcdb31b8b2cd09400",
+    "report": {
+      "schema_version": "0.3.0",
+      "mode": "single",
+      "sparse_landmark_estimates": [],
+      "scope": "reviewed 2D evidence; no automatic 3D reconstruction",
+      "view_count": 1,
+      "views": [
+        {
+          "id": "front",
+          "label": "front",
+          "source_sha256": "7918949237e5b3f58891eb94be2606823032b2c5843911085c3d1419efdb4b88",
+          "source_size_px": [
+            320,
+            400
+          ],
+          "crop_px": [
+            0,
+            0,
+            320,
+            400
+          ],
+          "crop_size_px": [
+            320,
+            400
+          ],
+          "mask_method": "synthetic_ground_truth",
+          "mask_sha256": "b67157546df3504dea17dcb2b3809dcb4fa8fa16123fc129aa1693190df93cfb",
+          "mask_file": "front-mask.png",
+          "hair_pixels": 25131,
+          "mask_bbox_px": [
+            84,
+            55,
+            236,
+            326
+          ],
+          "landmarks": [
+            {
+              "id": "guide_sample",
+              "status": "observed",
+              "xy_px": [
+                93.94387466035954,
+                210.0886403877529
+              ],
+              "basis": "known correspondence from synthetic geometry projection"
+            },
+            {
+              "id": "hidden_inner_root",
+              "status": "unknown",
+              "xy_px": null,
+              "basis": "not visible in this diagnostic"
+            }
+          ],
+          "camera": {
+            "kind": "orthographic_affine_px",
+            "status": "calibrated",
+            "basis": "synthetic known meter-space projection",
+            "matrix": [
+              [
+                750,
+                0,
+                0,
+                160
+              ],
+              [
+                0,
+                0,
+                -750,
+                135
+              ]
+            ]
+          },
+          "orientation": {
+            "kind": "axial_mod_pi",
+            "method": "structure_tensor",
+            "sigma_px": 1.7,
+            "coherence_min": 0.35,
+            "energy_min": 1e-05,
+            "file": "front-orientation.npz",
+            "sha256": "dc6d32fba893aeaf92d6c1d832a74280239c10542d88b9b8d165f7bcc710f9e4",
+            "valid_pixels": 14667,
+            "valid_fraction_of_mask": 0.5836218216545302,
+            "coverage_status": "MEASURED_2D",
+            "mean_coherence_valid": 0.8385982513427734,
+            "signed_root_to_tip": "NOT_INFERRED"
+          },
+          "depth": {
+            "status": "unknown",
+            "reason": "No measured or approved depth supplied"
+          }
+        }
+      ],
+      "unobserved": [
+        "occluded internal roots and dense strand structure",
+        "physical strand properties",
+        "side and rear volume",
+        "hidden depth"
+      ],
+      "calibrated_view_count": 1,
+      "hidden_geometry": "UNKNOWN_OR_INFERRED_NOT_CERTIFIED",
+      "g1_status": "PARTIAL",
+      "full_hairstyle_match": "NOT_TESTED",
+      "automatic_segmentation": "NOT_IMPLEMENTED",
+      "automatic_depth": "NOT_IMPLEMENTED"
+    }
+  },
+  "legacy_card_metadata": {
+    "units": "m"
+  },
+  "material_intent": {
+    "status": "not_specified"
+  },
+  "physics_intent": {
+    "status": "not_specified"
+  },
+  "native_backend_status": "NOT_TESTED"
+}

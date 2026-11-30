@@ -1,0 +1,87 @@
+{
+  "scope": "same exact strand master, same proxy and orthographic cameras, offline alpha mask only; not blueprint likeness",
+  "size_px": 480,
+  "origin_m": [
+    0,
+    0.025,
+    0.09
+  ],
+  "extent_m": 0.43,
+  "lods": {
+    "LOD0": {
+      "views": {
+        "front": {
+          "uniform": 0.7263084275556592,
+          "adaptive": 0.6969801354920198
+        },
+        "side": {
+          "uniform": 0.8177848352520841,
+          "adaptive": 0.8198573127229488
+        },
+        "back": {
+          "uniform": 0.7098080462792532,
+          "adaptive": 0.7178945143219533
+        },
+        "hero": {
+          "uniform": 0.5506744657992121,
+          "adaptive": 0.5460487225193108
+        }
+      },
+      "uniform_mean_iou": 0.7011439437215521,
+      "adaptive_mean_iou": 0.6951951712640582,
+      "min_view_delta": -0.029328292063639405,
+      "selection": "uniform",
+      "visual_approval": "REVIEW_REQUIRED"
+    },
+    "LOD1": {
+      "views": {
+        "front": {
+          "uniform": 0.5555555555555556,
+          "adaptive": 0.5716552088841883
+        },
+        "side": {
+          "uniform": 0.7699484886772281,
+          "adaptive": 0.7600230193746403
+        },
+        "back": {
+          "uniform": 0.567846034214619,
+          "adaptive": 0.6017424689899586
+        },
+        "hero": {
+          "uniform": 0.5396825396825397,
+          "adaptive": 0.5276610644257703
+        }
+      },
+      "uniform_mean_iou": 0.6082581545324856,
+      "adaptive_mean_iou": 0.6152704404186394,
+      "min_view_delta": -0.012021475256769332,
+      "selection": "uniform",
+      "visual_approval": "REVIEW_REQUIRED"
+    },
+    "LOD2": {
+      "views": {
+        "front": {
+          "uniform": 0.3956422018348624,
+          "adaptive": 0.43882513129741296
+        },
+        "side": {
+          "uniform": 0.6665441851919897,
+          "adaptive": 0.6751925192519251
+        },
+        "back": {
+          "uniform": 0.39158874401861365,
+          "adaptive": 0.4724521707137601
+        },
+        "hero": {
+          "uniform": 0.4746184284906727,
+          "adaptive": 0.4675999096861594
+        }
+      },
+      "uniform_mean_iou": 0.4820983898840346,
+      "adaptive_mean_iou": 0.5135174327373144,
+      "min_view_delta": -0.0070185188045133184,
+      "selection": "adaptive",
+      "visual_approval": "REVIEW_REQUIRED"
+    }
+  }
+}

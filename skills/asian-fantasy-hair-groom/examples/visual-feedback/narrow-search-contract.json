@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.6.0",
+  "approved": true,
+  "camera_verified": true,
+  "basis": "synthetic known exact target; deliberately shifted guide baseline, not real photo recovery",
+  "source_hairir_sha256": "4e72f986514898a9017c7c3ca04358ec8272c301a2c4d3682729c5e7267d98ae",
+  "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+  "target_glb_sha256": "0c17ae4410a835919b31e6c7bc4eb48a52fc7d17926b9a15744b699c2c8b70ac",
+  "mask_semantics": "visible_hair_with_same_proxy",
+  "origin_m": [
+    0,
+    0.025,
+    0.09
+  ],
+  "extent_m": 0.43,
+  "size_px": 320,
+  "head_height_px": 148.8372093023256,
+  "views": [
+    {
+      "id": "front",
+      "angle_deg": 0,
+      "pitch_deg": 0,
+      "mask": "target/front-mask.png",
+      "mask_sha256": "cc1070a3ebf855637bdd4425ebe36e20200d569c7a48e804cf643b3a5bf40a52",
+      "reviewed": true,
+      "confidence": 1.0,
+      "basis": "synthetic exact matched orthographic render with same proxy"
+    },
+    {
+      "id": "side",
+      "angle_deg": 90,
+      "pitch_deg": 0,
+      "mask": "target/side-mask.png",
+      "mask_sha256": "eb576b01e09757fb9c788aae7db32e627651447e10637319ea03fbda9023abe8",
+      "reviewed": true,
+      "confidence": 1.0,
+      "basis": "synthetic exact matched orthographic render with same proxy"
+    },
+    {
+      "id": "back",
+      "angle_deg": 180,
+      "pitch_deg": 0,
+      "mask": "target/back-mask.png",
+      "mask_sha256": "e2bdb6c2a6378a6970de63570a3c19c09a50bbdfc1b0a12cd41d7b7d6ff85d14",
+      "reviewed": true,
+      "confidence": 1.0,
+      "basis": "synthetic exact matched orthographic render with same proxy"
+    },
+    {
+      "id": "hero",
+      "angle_deg": -34,
+      "pitch_deg": 7,
+      "mask": "target/hero-mask.png",
+      "mask_sha256": "a75f0f9bc507bf0ae7e30e3637cc84571d9ee9dd65eec649bea305655acb2ccc",
+      "reviewed": true,
+      "confidence": 1.0,
+      "basis": "synthetic exact matched orthographic render with same proxy"
+    }
+  ],
+  "approved_regions": [
+    "curtain"
+  ],
+  "axes": [
+    0,
+    1
+  ],
+  "steps_m": [
+    0.012,
+    0.006
+  ],
+  "max_candidates": 8,
+  "max_displacement_m": 0.025,
+  "max_length_relative_change": 0.15,
+  "min_gain": 0.001,
+  "per_view_iou_drop_limit": 0.015,
+  "target_min_iou": 0.9,
+  "target_max_p95_head_fraction": 0.035
+}

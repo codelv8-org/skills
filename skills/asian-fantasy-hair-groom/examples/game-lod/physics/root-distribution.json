@@ -1,0 +1,16 @@
+{
+  "scope": "face occupancy and root spacing only; not visual hair coverage or automatic repair",
+  "regions": [
+    {
+      "region": "curtain",
+      "guide_count": 14,
+      "scalp_root_count": 14,
+      "tie_root_count": 0,
+      "occupied_triangles": 14,
+      "occupied_area_m2": 0.001012502555131783,
+      "target_coverage": "UNKNOWN_NO_APPROVED_REGION_MASK",
+      "nearest_root_min_m": 0.011903042104689737,
+      "nearest_root_median_m": 0.012259305719610585
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "skill_version": "0.3.0",
+  "status": "PASS",
+  "scope": "synthetic same-geometry vision and HairIR round-trip, not full hairstyle",
+  "execution_mode": "AI Chat hosted Python",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "opencv": "4.13.0",
+    "trimesh": "4.11.1"
+  },
+  "single_view_count": 1,
+  "multiview_count": 2,
+  "single_hidden_depth": "UNKNOWN",
+  "automatic_segmentation": "NOT_IMPLEMENTED",
+  "automatic_depth": "NOT_IMPLEMENTED",
+  "sparse_landmark_error_m": 1.3877787807814457e-17,
+  "sparse_landmark_max_reprojection_px": 0.0,
+  "orientation_valid_fraction_by_view": {
+    "front": 0.5836218216545302,
+    "left": 0.003098030537729586
+  },
+  "reference_only_card_export_blocked": true,
+  "legacy_roundtrip_equal": true,
+  "mesh_sha256_previous": "a21787ce9f3d4e5ae0e050df3c75f36debfd5a443f103a69ef72d9eaedf39536",
+  "mesh_sha256_current": "a21787ce9f3d4e5ae0e050df3c75f36debfd5a443f103a69ef72d9eaedf39536",
+  "preview_pixels_identical": true,
+  "geometry": {
+    "guides": 14,
+    "vertices": 798,
+    "triangles": 1008,
+    "obj_reimport": "PASS",
+    "glb_reimport": "PASS"
+  },
+  "mask_iou_identity": {
+    "scope": "matched 2D opaque silhouettes only",
+    "iou": 1.0,
+    "symmetric_boundary_mean_head_fraction": 0.0,
+    "symmetric_boundary_p95_head_fraction": 0.0,
+    "symmetric_boundary_max_head_fraction": 0.0,
+    "head_height_px": 172.5
+  },
+  "mask_iou_shifted_8px": {
+    "scope": "matched 2D opaque silhouettes only",
+    "iou": 0.6909568025837707,
+    "symmetric_boundary_mean_head_fraction": 0.031311653554439545,
+    "symmetric_boundary_p95_head_fraction": 0.04637681320309639,
+    "symmetric_boundary_max_head_fraction": 0.04637681320309639,
+    "head_height_px": 172.5
+  },
+  "gates": {
+    "G0_live_backend": "BLOCKED",
+    "G1_2d_evidence": "PASS_SYNTHETIC",
+    "G1_reference_match": "NOT_TESTED",
+    "G2_native_groom": "NOT_TESTED",
+    "G3_ribbon_geometry": "PASS",
+    "G3_atlas": "NOT_TESTED",
+    "G4_engine": "NOT_TESTED",
+    "independent_AI_Agent": "NOT_TESTED"
+  },
+  "elapsed_seconds": 0.714
+}

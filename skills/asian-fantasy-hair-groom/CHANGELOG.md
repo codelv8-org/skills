@@ -1,0 +1,93 @@
+# Changelog
+
+## 0.6.0 — 2026-11-30 — Alpha
+
+### Added
+- Reviewed calibrated multiview feedback contract, visible-mask and contour objective, residual boards, bounded region-local guide search, exact regenerated/reimported GLB, rollback and human approval gate. Narrow objective/constraint smoke, actual synthetic end-to-end fixture.
+- Equal-budget sampled swept-edge adaptive LOD, recorded per-card knots and exact exported GLB comparison/selection with per-view guard and SHA-verified copies. No new dependencies. 158/158 automated tests PASS (139 retained + 19 new).
+
+### Changed / fixed
+- Original uniform remains default; all seven retained uniform GLB/map hashes match exactly. Source fixture, HairIR 0.3.0 and native strand semantics preserved; no breaking changes or removed files. Narrow search rejected 8/8 proposals; wider 12-trial search accepted one and raised objective 0.38936 -> 0.55034, worst IoU 0.17982 -> 0.32519, still REVIEW_REQUIRED. Public synthetic adaptive LOD0/1 rolled back to uniform, LOD2 selected at same budget. v0.5 CI verified success; v0.6 native Archify/CI pending.
+
+### Known limitations / pending
+- Reviewed mask/camera flags are provenance assertions, not automatic calibration. No single-view or uncalibrated image optimizer, global convergence, learned depth/segmentation, anatomical/self collision, appearance/material optimization or automatic crown repair. Thin fibers alias at low resolution. Adaptive allocation may reduce chord error yet worsen IoU; roll back per-view. AO, target-engine mipmaps, tangents, overdraw, FPS/VRAM, live DCC and independent Agent NOT TESTED. Alpha; full production benchmark remains pending. Retained concept overview; new visual comparisons are actual synthetic geometry, not fabricated likeness.
+
+## 0.5.0 — 2026-11-30 — Alpha
+
+### Added
+- Source-verified swept cross-section projection from v0.4 centerlines/radii; deterministic padded basecolor/alpha and approximate local normal atlas, authored constant roughness/zero metallic; per-tile offline mip coverage measurements and candidate scales; two-plane cross projection preserving guide/region groups and explicit source vs projected fiber counts.
+- Three budgeted textured card LODs, exact GLB reimport with UV and embedded RGBA/normal/MR comparison. Actual four-view neutral CPU previews and visible hair mask IoU vs the same strand master.
+- Bounded guide proxy PBD stretch/rest force, fixed roots/ties, explicitly scoped analytic ellipsoid centerline collision and saved motion; approved region-local root move/clone with exact barycentric attachment, bounded displacement, retained tips and occupancy evidence.
+- Four distinct fail-closed native capabilities, actual smoke tests, new reference/settings, public synthetic fixture and version comparison. 139/139 tests PASS (110 retained + 29 new).
+
+### Changed / fixed
+- Parallel card projection trial had side IoU 0.037; alternating split subclumps reached 0.686; cross-project same fibers in two perpendicular planes reached 0.818 at LOD0 on the exact synthetic fixture. Not all views improve; retain before/after metrics and limitations. 53,760 strand triangles -> 840/392/168 card triangles. No breaking changes to HairIR or earlier geometry pipelines; no removals. Prior evidence retained.
+- Shorten workflow labels to address v0.4 Archify width validation failure; native Archify CI must be verified separately.
+
+### Limitations / pending
+- Cross planes duplicate projected instances and can increase overdraw; coarse LOD bends angularly, no curvature-aware decimation yet. Alpha scales are diagnostic, not injected mip chains. Normal is approximate; authored color and constant roughness are not lighting/physical bakes. AO NOT BAKED. Guide proxy is not dense simulation or anatomical/swept/self collision; no rig or animated GLB. Root occupancy is not crown visual coverage. Live DCC, full reference likeness, independent Agent, shader/engine performance, native graph interchange and learned segmentation/depth remain NOT TESTED/NOT IMPLEMENTED. Alpha; do not claim game-ready or visual parity. Public synthetic only, retained concept overview.
+
+## 0.4.0 — 2026-11-30 — Alpha
+
+### Added
+- Reviewed root-to-tip stroke tracing from axial field, checked mask hashes/segments, calibrated indexed multiview least-squares fit, approved explicit single-view normal-coordinate prior, bound scalp root and reprojection QA; preserves unknown hidden geometry.
+- CPU Native Strand Engine: region-local hierarchical subclumps, exact barycentric sibling roots, tie pinning, arc-length resampling, parallel-transport tube rings, fiber taper and deterministic budgeted GLB export/reimport; optional labeled analytic proxy centerline correction.
+- Separate router capabilities `strand_geometry` and `strand_glb_export` with executable synthetic smoke; no promotion to native DCC groom. New schemas, CLI, native preview and actual matched-guide public benchmark.
+
+### Changed / fixed
+- Preserve HairIR schema 0.3.0 and legacy card compiler. G1 separates calibrated stroke fit from inferred prior; G2 differentiates offline strand master from game cards. Explicit block on missing prior, invalid camera, mask crossing, nonfinite geometry and over-budget mesh. CPU renderer scalarized after high-resolution run exceeded time budget.
+- 110/110 tests pass (77 retained + 33 new). Synthetic fixture: 14 guides, 280 fibers, 27,440 vertices, 53,760 triangles; exact GLB reimport; v0.3 card baseline 1,064 triangles using same guide set. Analytic correspondence only; no reference-match score. No breaking HairIR changes, no removed functionality.
+
+### Known limitations / pending
+- No learned segmentation/depth adapter, automatic cross-view correspondence, full real-image reconstruction, region-wide geodesic root distribution or actual anatomical collision solver. Reviewed strokes required; single-view metric prior is inferred. Thin fibers may alias; root coverage depends on source guides; offline triangle mesh is far larger than game cards. No PBR atlas, physics, engine performance or live Blender/GroomLab graph integration. Independent AI Agent and matched production reference visual benchmark NOT TESTED. Overview concept retained; public examples synthetic only. Alpha, not AAA/game-ready.
+
+## 0.3.0 — 2026-11-30 — Alpha
+
+### Added
+- Single-view and multiview reviewed-mask intake, coarse polygon include/exclude, observed/inferred/unknown landmarks, source/crop hashes, unsigned structure-tensor orientation with low-coverage reporting and optional provided depth provenance.
+- Calibrated orthographic sparse landmark fitting with rank/condition/reprojection checks; matched-mask IoU and normalized symmetric contour metrics.
+- Unified HairIR 0.3.0 schema, structural/semantic validator, reference-only and legacy migration, scalp barycentric rest-pose root checks, tie/parent graph and material/physics intent, loss-aware legacy card handoff.
+- Actual synthetic image and geometry regression showcase, single and multiview evidence, matched v0.2/v0.3 comparison, 42 additional tests.
+
+### Changed / fixed
+- G1 now requires explicit uncertainty and reviewed masks, separate analysis-only vs geometry outputs, and camera evidence before calibrated metrics. Prevent unknown landmarks from carrying coordinates, duplicate crops from claiming independent evidence, and unverified roots from claiming attachment.
+- Preserve previous 0.2 compiler/router, original fixtures and frontmatter. No breaking change to legacy guide data; HairIR migration is new and requires confirmed coordinate frame. No features removed.
+
+### QA and known limitations
+- 77/77 tests pass (35 retained + 42 new). Exact legacy guide JSON, mesh SHA-256 and preview pixels match v0.2.0; OBJ/GLB geometry reimport passes. Synthetic sparse point and mask metrics measured, not independent likeness metrics.
+- No learned segmentation/depth, no full automatic image-to-guide engine, no live Blender/GroomLab native round-trip, PBR baking, dynamics, engine verification or independent Agent benchmark. Narrow synthetic side view has very low orientation coverage; this is explicitly reported. Release remains Alpha.
+- Retain earlier concept overview (illustrative only), and publish synthetic actual showcase, not user reference derivatives. Native Archify and Pages verification require successful repository CI.
+
+## 0.2.0 — 2026-11-30 — Alpha (packaged candidate)
+
+### Added
+- Capability-based deterministic router, hosted-only default and explicit local opt-in; separate blocked diagnostic route.
+- Opt-in stdio MCP inventory with protocol negotiation, pagination, timeout; no tools/call.
+- Blender MCP and GroomLab MCP/CLI adapter recipes, manifest template and per-capability evidence rules.
+- Retained baseline fixture and same-input geometry regression.
+
+### Changed
+- Broadened Blender-first workflow to approved GroomLab fallback without relaxing QA; updated roadmap and staged catalog.
+- Refreshed overview using earlier generated concept, clearly labeled (not geometry evidence).
+
+### Tests and limits
+- 35 tests passed (13 original, 22 additional). MCP tests use synthetic stdio server; no live Blender/GroomLab server. See examples/backend-router.
+- No complete groom, atlas, simulation, cross-backend performance parity or independent Agent benchmark. Native compiler remains cards-only. No breaking changes to 0.1 guide schema; no removed features. GitHub release and native Archify finalize pending.
+
+## 0.1.0 — 2026-11-30 — Alpha (packaged candidate)
+
+### Added
+- Research-based scalp region, hair mechanics, haircut and fantasy style reference modules.
+- Blender native tools and verified-source optional add-on selection/installation guidance.
+- Deterministic authored-guide ribbon compiler, UV metadata and geometry report; static addon archive inspection.
+- Blender capability probe and editable legacy spline/card handoff (runtime untested).
+- JSON input schema, atlas and QA templates, synthetic fixture and regression tests.
+- Candidate catalog metadata, source-linked workflow draft and matched comparison protocol.
+
+### Tests
+- 13 stdlib unit tests: PASS; input JSON Schema validated.
+- Synthetic AI Chat hosted Python fixture: 14 guides, 798 vertices, 1,008 triangles; OBJ and GLB count reimports PASS; actual CPU mesh preview.
+- Blender probe on system Python: BLOCKED (bpy missing); no Blender/Add-on installation performed.
+
+### Known limitations
+No full reference hairstyle, actual Blender master, baked PBR atlas, motion, engine runtime or independent Agent test. Overview concept and native Archify finalize not generated. GitHub catalog not published. No prior version (fixture baseline only). No breaking changes, removals or prior fixes.

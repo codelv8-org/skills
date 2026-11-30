@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.6.0",
+  "approved": false,
+  "camera_verified": false,
+  "basis": "Unapproved example; replace paths, hashes and camera evidence from actual reviewed input",
+  "source_hairir_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "scalp_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mask_semantics": "visible_hair_with_same_proxy",
+  "origin_m": [
+    0,
+    0.025,
+    0.09
+  ],
+  "extent_m": 0.43,
+  "size_px": 320,
+  "head_height_px": 148.8372093023256,
+  "views": [
+    {
+      "id": "front",
+      "angle_deg": 0,
+      "pitch_deg": 0,
+      "mask": "target/front-mask.png",
+      "mask_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reviewed": false,
+      "confidence": 1.0,
+      "basis": "Unreviewed example"
+    },
+    {
+      "id": "side",
+      "angle_deg": 90,
+      "pitch_deg": 0,
+      "mask": "target/side-mask.png",
+      "mask_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reviewed": false,
+      "confidence": 1.0,
+      "basis": "Unreviewed example"
+    },
+    {
+      "id": "back",
+      "angle_deg": 180,
+      "pitch_deg": 0,
+      "mask": "target/back-mask.png",
+      "mask_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reviewed": false,
+      "confidence": 1.0,
+      "basis": "Unreviewed example"
+    },
+    {
+      "id": "hero",
+      "angle_deg": -34,
+      "pitch_deg": 7,
+      "mask": "target/hero-mask.png",
+      "mask_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reviewed": false,
+      "confidence": 1.0,
+      "basis": "Unreviewed example"
+    }
+  ],
+  "approved_regions": [
+    "curtain"
+  ],
+  "axes": [
+    0,
+    1
+  ],
+  "steps_m": [
+    0.02,
+    0.01,
+    0.005
+  ],
+  "max_candidates": 12,
+  "max_displacement_m": 0.025,
+  "max_length_relative_change": 0.15,
+  "min_gain": 0.001,
+  "per_view_iou_drop_limit": 0.015,
+  "target_min_iou": 0.9,
+  "target_max_p95_head_fraction": 0.035
+}

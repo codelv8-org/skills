@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "ribbon geometry only",
+  "guide_count": 14,
+  "vertices": 798,
+  "triangles": 1008,
+  "triangle_budget": 1600,
+  "degenerate_triangles": 0,
+  "uv_in_unit_square": true,
+  "mesh_sha256": "a21787ce9f3d4e5ae0e050df3c75f36debfd5a443f103a69ef72d9eaedf39536",
+  "not_tested": [
+    "scalp attachment",
+    "likeness",
+    "texture bake",
+    "Blender",
+    "rig",
+    "engine performance"
+  ],
+  "obj_reimport": {
+    "vertices": 798,
+    "triangles": 1008,
+    "status": "PASS",
+    "tool": "trimesh"
+  },
+  "glb_reimport": {
+    "vertices": 798,
+    "triangles": 1008,
+    "status": "PASS",
+    "tool": "trimesh",
+    "material": "not certified"
+  },
+  "skill_version": "0.1.0",
+  "mode": "AI Chat hosted Python",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "blender": "UNAVAILABLE"
+  },
+  "seed": 37,
+  "elapsed_seconds": 0.864,
+  "release_status": "ALPHA",
+  "renders": [
+    "preview.png"
+  ],
+  "gates": {
+    "G0_Blender": "BLOCKED",
+    "G1_reference": "NOT_TESTED",
+    "G2_groom": "NOT_TESTED",
+    "G3_ribbon_geometry": "PASS",
+    "G3_atlas": "NOT_TESTED",
+    "G4_Blender_engine": "NOT_TESTED",
+    "independent_AI_Agent": "NOT_TESTED"
+  }
+}

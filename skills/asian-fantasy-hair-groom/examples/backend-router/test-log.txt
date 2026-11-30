@@ -1,0 +1,40 @@
+test_legacy (test_core.Addon.test_legacy) ... ok
+test_manifest (test_core.Addon.test_manifest) ... ok
+test_traversal (test_core.Addon.test_traversal) ... ok
+test_bad_unit (test_core.Cards.test_bad_unit) ... ok
+test_bad_uv (test_core.Cards.test_bad_uv) ... ok
+test_budget_failure (test_core.Cards.test_budget_failure) ... ok
+test_counts (test_core.Cards.test_counts) ... ok
+test_deterministic (test_core.Cards.test_deterministic) ... ok
+test_duplicate_id (test_core.Cards.test_duplicate_id) ... ok
+test_duplicate_point (test_core.Cards.test_duplicate_point) ... ok
+test_frame_reversal (test_core.Cards.test_frame_reversal) ... ok
+test_uv (test_core.Cards.test_uv) ... ok
+test_width_zero (test_core.Cards.test_width_zero) ... ok
+test_absolute_executable (test_router.MCP.test_absolute_executable) ... ok
+test_inventory_pagination (test_router.MCP.test_inventory_pagination) ... ok
+test_timeout (test_router.MCP.test_timeout) ... ok
+test_actual_native_smoke (test_router.Router.test_actual_native_smoke) ... ok
+test_all_capabilities_one_backend (test_router.Router.test_all_capabilities_one_backend) ... ok
+test_cli_priority (test_router.Router.test_cli_priority) ... ok
+test_diagnostic (test_router.Router.test_diagnostic) ... ok
+test_docs_not_pass (test_router.Router.test_docs_not_pass) ... ok
+test_duplicate_rejected (test_router.Router.test_duplicate_rejected) ... ok
+test_evidence_required (test_router.Router.test_evidence_required) ... ok
+test_groomlab_cli (test_router.Router.test_groomlab_cli) ... ok
+test_groomlab_fallback (test_router.Router.test_groomlab_fallback) ... ok
+test_groomlab_not_blend (test_router.Router.test_groomlab_not_blend) ... ok
+test_local_requires_optin (test_router.Router.test_local_requires_optin) ... ok
+test_missing_approval (test_router.Router.test_missing_approval) ... ok
+test_native_never_fake_groom (test_router.Router.test_native_never_fake_groom) ... ok
+test_native_only (test_router.Router.test_native_only) ... ok
+test_no_silent_downgrade (test_router.Router.test_no_silent_downgrade) ... ok
+test_priority (test_router.Router.test_priority) ... ok
+test_unknown_compute (test_router.Router.test_unknown_compute) ... ok
+test_unknown_request (test_router.Router.test_unknown_request) ... ok
+test_version_missing (test_router.Router.test_version_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.889s
+
+OK

@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.2",
+  "evidence_scope": "runtime discovery; external capabilities require real smoke tests",
+  "backends": [
+    {
+      "id": "blender_cli",
+      "location": "hosted",
+      "available": false,
+      "version": null,
+      "approved": false,
+      "capabilities": {},
+      "discovery": "not found"
+    },
+    {
+      "id": "groomlab_cli",
+      "location": "hosted",
+      "available": false,
+      "version": null,
+      "approved": false,
+      "capabilities": {},
+      "discovery": "not found"
+    },
+    {
+      "id": "blender_mcp",
+      "location": "unknown",
+      "available": false,
+      "version": null,
+      "approved": false,
+      "capabilities": {},
+      "discovery": "agent must supply live inventory and smoke evidence"
+    },
+    {
+      "id": "groomlab_mcp",
+      "location": "unknown",
+      "available": false,
+      "version": null,
+      "approved": false,
+      "capabilities": {},
+      "discovery": "agent must supply live inventory and smoke evidence"
+    },
+    {
+      "id": "native_python",
+      "location": "hosted",
+      "available": true,
+      "approved": true,
+      "version": "3.13.5",
+      "capabilities": {
+        "guide_cards": {
+          "status": "PASS",
+          "evidence": "in-process smoke: four triangles"
+        }
+      },
+      "discovery": "bundled compiler"
+    }
+  ]
+}

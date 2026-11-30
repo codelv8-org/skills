@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asian Fantasy Hair Groom"
+  short_description: "HairIR, strands, atlas, adaptive LOD and bounded visual repair"
+  default_prompt: "Build an editable fantasy hairstyle from a reference or blueprint; use verified Blender/GroomLab or hosted CPU strand, atlas, card LOD, guide proxy and calibrated visual feedback workflows with measured QA."

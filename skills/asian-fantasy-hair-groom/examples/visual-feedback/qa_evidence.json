@@ -1,0 +1,218 @@
+{
+  "skill_version": "0.6.0",
+  "scope": "synthetic perturbed-guide recovery and independent same-master LOD allocation; no real-reference or engine certification",
+  "mode": "AI Chat hosted CPU Python",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  },
+  "feedback": {
+    "candidate_count": 12,
+    "selected": "trial-01",
+    "baseline_score": 0.3893601662349953,
+    "selected_score": 0.5503427282753905,
+    "baseline_min_iou": 0.17982370225269345,
+    "selected_min_iou": 0.32519422863485015,
+    "target_mask_gate": "REVIEW_REQUIRED",
+    "human_visual_approval": "REQUIRED"
+  },
+  "adaptive_card_lods": [
+    {
+      "vertices": 896,
+      "triangles": 840,
+      "degenerate_triangles": 0,
+      "uv_bounds": "PASS",
+      "glb_reimport": "PASS",
+      "embedded_rgba_exact": true,
+      "normal_map_embedded": true,
+      "embedded_normal_mr_exact": true,
+      "alpha_mode": "MASK",
+      "alpha_cutoff": 0.35,
+      "glb_sha256": "c7e1caaa19dcd75755b7d21b4b0fdfe8358f32b4caf058cc981baaf8f19508fa",
+      "bytes": 268432,
+      "id": "LOD0",
+      "cards": 28,
+      "triangle_budget": 3000,
+      "guides_preserved": 14,
+      "regions_preserved": 1,
+      "source_fibers_covered": 280,
+      "projected_fiber_instances": 560,
+      "max_card_center_root_error_m": 0.0,
+      "adaptive_allocation": {
+        "scope": "sampled 3D center and swept edge chord error, not visual match",
+        "total_samples": 448,
+        "min_samples": 14,
+        "max_samples": 17,
+        "uniform_max_error_m": 0.00106989503216163,
+        "adaptive_max_error_m": 0.0003130633172105006,
+        "uniform_mean_card_max_error_m": 0.0006240524375681777,
+        "adaptive_mean_card_max_error_m": 0.00028890336104781574
+      }
+    },
+    {
+      "vertices": 448,
+      "triangles": 392,
+      "degenerate_triangles": 0,
+      "uv_bounds": "PASS",
+      "glb_reimport": "PASS",
+      "embedded_rgba_exact": true,
+      "normal_map_embedded": true,
+      "embedded_normal_mr_exact": true,
+      "alpha_mode": "MASK",
+      "alpha_cutoff": 0.35,
+      "glb_sha256": "29c1f43240aa5d49223e4315c7a1e4630015ff363589b4485166a3d6c0277ffe",
+      "bytes": 248716,
+      "id": "LOD1",
+      "cards": 28,
+      "triangle_budget": 1000,
+      "guides_preserved": 14,
+      "regions_preserved": 1,
+      "source_fibers_covered": 280,
+      "projected_fiber_instances": 560,
+      "max_card_center_root_error_m": 0.0,
+      "adaptive_allocation": {
+        "scope": "sampled 3D center and swept edge chord error, not visual match",
+        "total_samples": 224,
+        "min_samples": 7,
+        "max_samples": 10,
+        "uniform_max_error_m": 0.002314904121493645,
+        "adaptive_max_error_m": 0.0012607491511803554,
+        "uniform_mean_card_max_error_m": 0.0015224797180388785,
+        "adaptive_mean_card_max_error_m": 0.0010799634390105523
+      }
+    },
+    {
+      "vertices": 224,
+      "triangles": 168,
+      "degenerate_triangles": 0,
+      "uv_bounds": "PASS",
+      "glb_reimport": "PASS",
+      "embedded_rgba_exact": true,
+      "normal_map_embedded": true,
+      "embedded_normal_mr_exact": true,
+      "alpha_mode": "MASK",
+      "alpha_cutoff": 0.35,
+      "glb_sha256": "74300f4a6b4dc5b47db0a9b9d9151778aee05ee31283e281eefbbcacce835e50",
+      "bytes": 238856,
+      "id": "LOD2",
+      "cards": 28,
+      "triangle_budget": 400,
+      "guides_preserved": 14,
+      "regions_preserved": 1,
+      "source_fibers_covered": 280,
+      "projected_fiber_instances": 560,
+      "max_card_center_root_error_m": 0.0,
+      "adaptive_allocation": {
+        "scope": "sampled 3D center and swept edge chord error, not visual match",
+        "total_samples": 112,
+        "min_samples": 4,
+        "max_samples": 4,
+        "uniform_max_error_m": 0.006415503167302965,
+        "adaptive_max_error_m": 0.005114112313356603,
+        "uniform_mean_card_max_error_m": 0.004293613810173537,
+        "adaptive_mean_card_max_error_m": 0.003242605779109587
+      }
+    }
+  ],
+  "lod_visual": {
+    "scope": "same exact strand master, same proxy and orthographic cameras, offline alpha mask only; not blueprint likeness",
+    "size_px": 480,
+    "origin_m": [
+      0,
+      0.025,
+      0.09
+    ],
+    "extent_m": 0.43,
+    "lods": {
+      "LOD0": {
+        "views": {
+          "front": {
+            "uniform": 0.7263084275556592,
+            "adaptive": 0.6969801354920198
+          },
+          "side": {
+            "uniform": 0.8177848352520841,
+            "adaptive": 0.8198573127229488
+          },
+          "back": {
+            "uniform": 0.7098080462792532,
+            "adaptive": 0.7178945143219533
+          },
+          "hero": {
+            "uniform": 0.5506744657992121,
+            "adaptive": 0.5460487225193108
+          }
+        },
+        "uniform_mean_iou": 0.7011439437215521,
+        "adaptive_mean_iou": 0.6951951712640582,
+        "min_view_delta": -0.029328292063639405,
+        "selection": "uniform",
+        "visual_approval": "REVIEW_REQUIRED"
+      },
+      "LOD1": {
+        "views": {
+          "front": {
+            "uniform": 0.5555555555555556,
+            "adaptive": 0.5716552088841883
+          },
+          "side": {
+            "uniform": 0.7699484886772281,
+            "adaptive": 0.7600230193746403
+          },
+          "back": {
+            "uniform": 0.567846034214619,
+            "adaptive": 0.6017424689899586
+          },
+          "hero": {
+            "uniform": 0.5396825396825397,
+            "adaptive": 0.5276610644257703
+          }
+        },
+        "uniform_mean_iou": 0.6082581545324856,
+        "adaptive_mean_iou": 0.6152704404186394,
+        "min_view_delta": -0.012021475256769332,
+        "selection": "uniform",
+        "visual_approval": "REVIEW_REQUIRED"
+      },
+      "LOD2": {
+        "views": {
+          "front": {
+            "uniform": 0.3956422018348624,
+            "adaptive": 0.43882513129741296
+          },
+          "side": {
+            "uniform": 0.6665441851919897,
+            "adaptive": 0.6751925192519251
+          },
+          "back": {
+            "uniform": 0.39158874401861365,
+            "adaptive": 0.4724521707137601
+          },
+          "hero": {
+            "uniform": 0.4746184284906727,
+            "adaptive": 0.4675999096861594
+          }
+        },
+        "uniform_mean_iou": 0.4820983898840346,
+        "adaptive_mean_iou": 0.5135174327373144,
+        "min_view_delta": -0.0070185188045133184,
+        "selection": "adaptive",
+        "visual_approval": "REVIEW_REQUIRED"
+      }
+    }
+  },
+  "native_DCC": "NOT_TESTED",
+  "independent_AI_Agent": "NOT_TESTED",
+  "reference_match": "NOT_TESTED",
+  "engine_performance": "NOT_TESTED",
+  "production_ready": false,
+  "elapsed_seconds": 5.066,
+  "automated_tests": {
+    "passed": 158,
+    "total": 158,
+    "retained": 139,
+    "new": 19
+  },
+  "legacy_uniform_regression": "PASS_ALL_7_FILES_SHA_IDENTICAL",
+  "narrow_search_rollback": "ALL_8_REJECTED"
+}

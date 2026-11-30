@@ -1,0 +1,21 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"HairIR 0.3.0 canonical interchange (head-local rest, meters)",
+  "type":"object",
+  "required":["schema_version","coordinate_system","scope","seed","scalp","regions","anchors","guides","reference","legacy_card_metadata","material_intent","physics_intent","native_backend_status"],
+  "additionalProperties":false,
+  "properties":{
+    "schema_version":{"const":"0.3.0"},
+    "coordinate_system":{"const":{"units":"m","handedness":"right","space":"head_local_rest","axes":{"x":"lateral","y":"posterior","z":"up"}}},
+    "scope":{"enum":["diagnostic","authored_candidate","production_candidate"]},
+    "seed":{"type":"integer","minimum":0,"maximum":4294967295},
+    "scalp":{"anyOf":[{"type":"null"},{"type":"object","required":["sha256","triangle_count","format","source"],"properties":{"sha256":{"$ref":"#/$defs/hash"},"triangle_count":{"type":"integer","minimum":1},"format":{"const":"triangulated_head_local_json"},"source":{"type":"string","minLength":1}}}]},
+    "regions":{"type":"array","items":{"type":"object","required":["id","status","basis"],"properties":{"id":{"$ref":"#/$defs/id"},"status":{"enum":["observed","inferred","authored","unverified"]},"basis":{"type":"string","minLength":1},"density":{"type":"number","minimum":0,"maximum":1},"flow_tangent":{"$ref":"#/$defs/vec3"},"mask_refs":{"type":"array","items":{"type":"string","minLength":1}}}}},
+    "anchors":{"type":"array","items":{"type":"object","required":["id","kind","position_m","basis"],"properties":{"id":{"$ref":"#/$defs/id"},"kind":{"const":"tie"},"position_m":{"$ref":"#/$defs/vec3"},"basis":{"type":"string","minLength":1}}}},
+    "guides":{"type":"array","items":{"type":"object","required":["id","region","points_m","root_binding","evidence","card_profile","legacy_extensions"],"additionalProperties":false,"properties":{"id":{"$ref":"#/$defs/id"},"region":{"$ref":"#/$defs/id"},"points_m":{"type":"array","minItems":2,"items":{"$ref":"#/$defs/vec3"}},"clump_parent":{"type":["string","null"]},"root_binding":{"oneOf":[{"type":"object","required":["kind","basis"],"additionalProperties":false,"properties":{"kind":{"const":"unverified"},"basis":{"type":"string","minLength":1}}},{"type":"object","required":["kind","basis","triangle","barycentric"],"additionalProperties":false,"properties":{"kind":{"const":"scalp_barycentric"},"basis":{"type":"string","minLength":1},"triangle":{"type":"integer","minimum":0},"barycentric":{"$ref":"#/$defs/vec3"}}},{"type":"object","required":["kind","basis","anchor_id"],"additionalProperties":false,"properties":{"kind":{"const":"tie"},"basis":{"type":"string","minLength":1},"anchor_id":{"$ref":"#/$defs/id"}}}]},"evidence":{"type":"object","required":["status","basis","view_ids"],"properties":{"status":{"enum":["authored","inferred","observed_projection","imported_unverified"]},"basis":{"type":"string","minLength":1},"view_ids":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/id"}}}},"card_profile":{"type":"object","additionalProperties":false,"properties":{"widths_m":{"type":"array","minItems":2,"items":{"type":"number","exclusiveMinimum":0}},"width_axis":{"$ref":"#/$defs/vec3"},"uv_rect":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"number","minimum":0,"maximum":1}},"cross_segments":{"type":"integer","minimum":1,"maximum":8},"bow":{"type":"number","minimum":-1,"maximum":1},"atlas_family":{"type":"string"}}},"legacy_extensions":{"type":"object"}}}},
+    "reference":{"anyOf":[{"type":"null"},{"type":"object","required":["sha256","file","report"],"properties":{"sha256":{"$ref":"#/$defs/hash"},"file":{"type":"string","minLength":1},"report":{"type":"object","required":["schema_version","mode","views","unobserved","g1_status"]}}}]},
+    "legacy_card_metadata":{"type":"object","required":["units"],"properties":{"units":{"const":"m"}}},
+    "material_intent":{"$ref":"#/$defs/intent"},"physics_intent":{"$ref":"#/$defs/intent"},"native_backend_status":{"const":"NOT_TESTED"}
+  },
+  "$defs":{"id":{"type":"string","minLength":1},"vec3":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"number"}},"hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"intent":{"type":"object","required":["status"],"properties":{"status":{"enum":["not_specified","authored_intent"]}}}}
+}

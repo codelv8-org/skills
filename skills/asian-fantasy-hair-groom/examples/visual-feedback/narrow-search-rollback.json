@@ -1,0 +1,664 @@
+{
+  "skill_version": "0.6.0",
+  "scope": "reviewed calibrated visible 2D mask objective; not appearance, anatomy or hidden 3D fidelity",
+  "status": "PARTIAL_DIAGNOSTIC",
+  "selected": "baseline",
+  "baseline": {
+    "views": {
+      "front": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.17982370225269345,
+        "symmetric_boundary_mean_head_fraction": 0.01604316011071205,
+        "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+        "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.6918429003021148,
+        "excess_fraction": 0.7136623027861698
+      },
+      "side": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.9409620991253644,
+        "symmetric_boundary_mean_head_fraction": 0.0007262926665134728,
+        "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+        "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.03295880149812734,
+        "excess_fraction": 0.027715355805243445
+      },
+      "back": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.2679593721144968,
+        "symmetric_boundary_mean_head_fraction": 0.010953068733215332,
+        "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+        "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.5750475911553669,
+        "excess_fraction": 0.5858837311465808
+      },
+      "hero": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.23183226113890876,
+        "symmetric_boundary_mean_head_fraction": 0.014188118278980255,
+        "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+        "symmetric_boundary_max_head_fraction": 0.08173712342977524,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.63434798947764,
+        "excess_fraction": 0.5772266065388951
+      }
+    },
+    "score": 0.3893601662349953,
+    "min_iou": 0.17982370225269345,
+    "max_p95_head_fraction": 0.06617201864719391
+  },
+  "selected_metrics": {
+    "views": {
+      "front": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.17982370225269345,
+        "symmetric_boundary_mean_head_fraction": 0.01604316011071205,
+        "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+        "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.6918429003021148,
+        "excess_fraction": 0.7136623027861698
+      },
+      "side": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.9409620991253644,
+        "symmetric_boundary_mean_head_fraction": 0.0007262926665134728,
+        "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+        "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.03295880149812734,
+        "excess_fraction": 0.027715355805243445
+      },
+      "back": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.2679593721144968,
+        "symmetric_boundary_mean_head_fraction": 0.010953068733215332,
+        "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+        "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.5750475911553669,
+        "excess_fraction": 0.5858837311465808
+      },
+      "hero": {
+        "scope": "matched 2D opaque silhouettes only",
+        "iou": 0.23183226113890876,
+        "symmetric_boundary_mean_head_fraction": 0.014188118278980255,
+        "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+        "symmetric_boundary_max_head_fraction": 0.08173712342977524,
+        "head_height_px": 148.8372093023256,
+        "missing_fraction": 0.63434798947764,
+        "excess_fraction": 0.5772266065388951
+      }
+    },
+    "score": 0.3893601662349953,
+    "min_iou": 0.17982370225269345,
+    "max_p95_head_fraction": 0.06617201864719391
+  },
+  "proposals": [
+    {
+      "id": "baseline",
+      "operation": null,
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.17982370225269345,
+            "symmetric_boundary_mean_head_fraction": 0.01604316011071205,
+            "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6918429003021148,
+            "excess_fraction": 0.7136623027861698
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.9409620991253644,
+            "symmetric_boundary_mean_head_fraction": 0.0007262926665134728,
+            "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+            "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.03295880149812734,
+            "excess_fraction": 0.027715355805243445
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.2679593721144968,
+            "symmetric_boundary_mean_head_fraction": 0.010953068733215332,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5750475911553669,
+            "excess_fraction": 0.5858837311465808
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.23183226113890876,
+            "symmetric_boundary_mean_head_fraction": 0.014188118278980255,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.08173712342977524,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.63434798947764,
+            "excess_fraction": 0.5772266065388951
+          }
+        },
+        "score": 0.3893601662349953,
+        "min_iou": 0.17982370225269345,
+        "max_p95_head_fraction": 0.06617201864719391
+      },
+      "hairir_sha256": "4e72f986514898a9017c7c3ca04358ec8272c301a2c4d3682729c5e7267d98ae",
+      "glb_sha256": "939e6288afed297e6a72b006e98edd268c9571cf49960ef3b1f81a10764b5bb8",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 422
+    },
+    {
+      "id": "trial-01",
+      "operation": {
+        "region": "curtain",
+        "axis": 0,
+        "delta_m": -0.012,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.14179976626412155,
+            "symmetric_boundary_mean_head_fraction": 0.01111059170216322,
+            "symmetric_boundary_p95_head_fraction": 0.026875000447034836,
+            "symmetric_boundary_max_head_fraction": 0.05416829511523247,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.7556226921785835,
+            "excess_fraction": 0.7233971131252098
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.9799604156358238,
+            "symmetric_boundary_mean_head_fraction": 0.00021231695427559316,
+            "symmetric_boundary_p95_head_fraction": 0.0,
+            "symmetric_boundary_max_head_fraction": 0.015023582614958286,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.010986267166042446,
+            "excess_fraction": 0.009238451935081148
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.31791626095423564,
+            "symmetric_boundary_mean_head_fraction": 0.006814048159867525,
+            "symmetric_boundary_p95_head_fraction": 0.02124655432999134,
+            "symmetric_boundary_max_head_fraction": 0.05416829511523247,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5218919314687362,
+            "excess_fraction": 0.5038805095914483
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.26886906197251026,
+            "symmetric_boundary_mean_head_fraction": 0.008925070986151695,
+            "symmetric_boundary_p95_head_fraction": 0.024224799126386642,
+            "symmetric_boundary_max_head_fraction": 0.038006991147994995,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5809845922585494,
+            "excess_fraction": 0.5584366779406238
+          }
+        },
+        "score": 0.4208060702401242,
+        "min_iou": 0.14179976626412155,
+        "max_p95_head_fraction": 0.026875000447034836
+      },
+      "hairir_sha256": "c9ae0cbedca5c5eb00e4f791b4925c1c77abe30da61384249e7bf3f7c4108657",
+      "glb_sha256": "cd6da227d0be7843b6a57b77d8d1775b57149f547f053347d836fb1e77ec0103",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 436,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-02",
+      "operation": {
+        "region": "curtain",
+        "axis": 0,
+        "delta_m": 0.012,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.11972357116174823,
+            "symmetric_boundary_mean_head_fraction": 0.026630474254488945,
+            "symmetric_boundary_p95_head_fraction": 0.10937332361936569,
+            "symmetric_boundary_max_head_fraction": 0.15467724204063416,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.7848271231957032,
+            "excess_fraction": 0.7972473984558577
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.9114832535885168,
+            "symmetric_boundary_mean_head_fraction": 0.0009894096292555332,
+            "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+            "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.04868913857677903,
+            "excess_fraction": 0.04369538077403246
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.23891402714932128,
+            "symmetric_boundary_mean_head_fraction": 0.015785979107022285,
+            "symmetric_boundary_p95_head_fraction": 0.07236315310001373,
+            "symmetric_boundary_max_head_fraction": 0.15467724204063416,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6134133840972323,
+            "excess_fraction": 0.6180992824718113
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.16928956834532374,
+            "symmetric_boundary_mean_head_fraction": 0.022271927446126938,
+            "symmetric_boundary_p95_head_fraction": 0.08837135881185532,
+            "symmetric_boundary_max_head_fraction": 0.13045454025268555,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.7170236753100339,
+            "excess_fraction": 0.6715520481022172
+          }
+        },
+        "score": 0.33563027881746554,
+        "min_iou": 0.11972357116174823,
+        "max_p95_head_fraction": 0.10937332361936569
+      },
+      "hairir_sha256": "037cf6a10d206cf19f4f79e9498e01de4bbf144df668762fd0546aa373a4ee3a",
+      "glb_sha256": "8f462cf597909d2b028fb65eafd056ffb55cee5cd31ec6d2a46c1fe9d90f4ebe",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 422,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-03",
+      "operation": {
+        "region": "curtain",
+        "axis": 1,
+        "delta_m": -0.012,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.17947214076246334,
+            "symmetric_boundary_mean_head_fraction": 0.01607012376189232,
+            "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6918429003021148,
+            "excess_fraction": 0.7170191339375629
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.4811480022509848,
+            "symmetric_boundary_mean_head_fraction": 0.007635633926838636,
+            "symmetric_boundary_p95_head_fraction": 0.036181576550006866,
+            "symmetric_boundary_max_head_fraction": 0.06851807981729507,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.3595505617977528,
+            "excess_fraction": 0.3310861423220974
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.26603982300884954,
+            "symmetric_boundary_mean_head_fraction": 0.010952104814350605,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5773905403426564,
+            "excess_fraction": 0.5885195489822814
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.18553172067549065,
+            "symmetric_boundary_mean_head_fraction": 0.02083864063024521,
+            "symmetric_boundary_p95_head_fraction": 0.07511790841817856,
+            "symmetric_boundary_max_head_fraction": 0.1150064766407013,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6944757609921083,
+            "excess_fraction": 0.646749342352499
+          }
+        },
+        "score": 0.2578160400298703,
+        "min_iou": 0.17947214076246334,
+        "max_p95_head_fraction": 0.07511790841817856
+      },
+      "hairir_sha256": "3393a4e9fb7851da1e58f1c273a1c6d3bc9573c7690095fcf22a82f32d04191f",
+      "glb_sha256": "81c4a6ae91242146404cda8443881c7f9b3e209680d4916f402e0bb109815f80",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 459,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-04",
+      "operation": {
+        "region": "curtain",
+        "axis": 1,
+        "delta_m": 0.012,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.17974434611602752,
+            "symmetric_boundary_mean_head_fraction": 0.01602242700755596,
+            "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6931856327626721,
+            "excess_fraction": 0.7069486404833837
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.49584026622296173,
+            "symmetric_boundary_mean_head_fraction": 0.007621950935572386,
+            "symmetric_boundary_p95_head_fraction": 0.03425903990864754,
+            "symmetric_boundary_max_head_fraction": 0.06718750298023224,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.3303370786516854,
+            "excess_fraction": 0.350561797752809
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.2690209854858094,
+            "symmetric_boundary_mean_head_fraction": 0.010951670818030834,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5738761165617221,
+            "excess_fraction": 0.583980084931908
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.23835946924004825,
+            "symmetric_boundary_mean_head_fraction": 0.011475871317088604,
+            "symmetric_boundary_p95_head_fraction": 0.030047165229916573,
+            "symmetric_boundary_max_head_fraction": 0.05416829511523247,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6287110108981586,
+            "excess_fraction": 0.557685080796693
+          }
+        },
+        "score": 0.2796212971067268,
+        "min_iou": 0.17974434611602752,
+        "max_p95_head_fraction": 0.06617201864719391
+      },
+      "hairir_sha256": "e389868cc04cd71b5cc14127a02c1071aa2426514317c0e1a3586198d3123fb8",
+      "glb_sha256": "610d3c5abe46bfa7ca8e469073353d3e41d1a2cde770c194fa01365bb1081b2d",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 399,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-05",
+      "operation": {
+        "region": "curtain",
+        "axis": 0,
+        "delta_m": -0.006,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.1423696682464455,
+            "symmetric_boundary_mean_head_fraction": 0.013457780703902245,
+            "symmetric_boundary_p95_head_fraction": 0.04249310865998268,
+            "symmetric_boundary_max_head_fraction": 0.06373965740203857,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.7479019805303794,
+            "excess_fraction": 0.7707284323598523
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.9568310031886191,
+            "symmetric_boundary_mean_head_fraction": 0.0004928626585751772,
+            "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+            "symmetric_boundary_max_head_fraction": 0.03359375149011612,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.025967540574282147,
+            "excess_fraction": 0.017977528089887642
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.2644582215230869,
+            "symmetric_boundary_mean_head_fraction": 0.009183712303638458,
+            "symmetric_boundary_p95_head_fraction": 0.03359375149011612,
+            "symmetric_boundary_max_head_fraction": 0.06373965740203857,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5814907014204129,
+            "excess_fraction": 0.5825157416898521
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.22637467269697692,
+            "symmetric_boundary_mean_head_fraction": 0.01211178582161665,
+            "symmetric_boundary_p95_head_fraction": 0.036181576550006866,
+            "symmetric_boundary_max_head_fraction": 0.05416829511523247,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6426155580608793,
+            "excess_fraction": 0.5787298008267568
+          }
+        },
+        "score": 0.387097012567744,
+        "min_iou": 0.1423696682464455,
+        "max_p95_head_fraction": 0.04249310865998268
+      },
+      "hairir_sha256": "7330d3c479768fcc7091e3aa65c321c6e0ac905f2613026251bc69a40b85eba4",
+      "glb_sha256": "dd17e2750b1de6e0a565dcabb9f7460458cd10c9336f6a27151ac7bf5801c547",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 426,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-06",
+      "operation": {
+        "region": "curtain",
+        "axis": 0,
+        "delta_m": 0.006,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.1314156796390299,
+            "symmetric_boundary_mean_head_fraction": 0.02164079062640667,
+            "symmetric_boundary_p95_head_fraction": 0.08498621731996536,
+            "symmetric_boundary_max_head_fraction": 0.12168174982070923,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.7653575025176234,
+            "excess_fraction": 0.7854984894259819
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.9246690734055355,
+            "symmetric_boundary_mean_head_fraction": 0.0008939065155573189,
+            "symmetric_boundary_p95_head_fraction": 0.006718750111758709,
+            "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.04069912609238452,
+            "excess_fraction": 0.03745318352059925
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.24581209031318282,
+            "symmetric_boundary_mean_head_fraction": 0.01353568583726883,
+            "symmetric_boundary_p95_head_fraction": 0.05416829511523247,
+            "symmetric_boundary_max_head_fraction": 0.12168174982070923,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6046273246448968,
+            "excess_fraction": 0.6084346170742422
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.19197774171110596,
+            "symmetric_boundary_mean_head_fraction": 0.018692946061491966,
+            "symmetric_boundary_p95_head_fraction": 0.06752260029315948,
+            "symmetric_boundary_max_head_fraction": 0.10167314112186432,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6888387824126269,
+            "excess_fraction": 0.6208192408868847
+          }
+        },
+        "score": 0.3547965082687034,
+        "min_iou": 0.1314156796390299,
+        "max_p95_head_fraction": 0.08498621731996536
+      },
+      "hairir_sha256": "9f1ba94c8759c8878c66a59269508220da67f4ed760b16bde581e5f29d1b1809",
+      "glb_sha256": "0a69838a1b6954003f2e2c4498925fdf67102c8ab02ea70de01a8d2fed010ac5",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 418,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-07",
+      "operation": {
+        "region": "curtain",
+        "axis": 1,
+        "delta_m": -0.006,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.1795374362994904,
+            "symmetric_boundary_mean_head_fraction": 0.01605403423309326,
+            "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6925142665323935,
+            "excess_fraction": 0.712655253440752
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.5127521888085268,
+            "symmetric_boundary_mean_head_fraction": 0.00534755177795887,
+            "symmetric_boundary_p95_head_fraction": 0.015023582614958286,
+            "symmetric_boundary_max_head_fraction": 0.03425903990864754,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.32734082397003744,
+            "excess_fraction": 0.3118601747815231
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.26766417290108063,
+            "symmetric_boundary_mean_head_fraction": 0.010926562361419201,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5756333284521892,
+            "excess_fraction": 0.585444428173964
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.2044928207503474,
+            "symmetric_boundary_mean_head_fraction": 0.017177093774080276,
+            "symmetric_boundary_p95_head_fraction": 0.060840874910354614,
+            "symmetric_boundary_max_head_fraction": 0.09430214762687683,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6681698609545283,
+            "excess_fraction": 0.6226982337467117
+          }
+        },
+        "score": 0.27398033794653587,
+        "min_iou": 0.1795374362994904,
+        "max_p95_head_fraction": 0.06617201864719391
+      },
+      "hairir_sha256": "c8c870c1f99184f764d2265f11b49e5858573ee8d4b0307ee5319d8f1d4df36a",
+      "glb_sha256": "de9e5cdf7ede0938af04c96987176905f858c5ab40619faecc201c3918dde7ec",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 441,
+      "decision": "ROLLBACK"
+    },
+    {
+      "id": "trial-08",
+      "operation": {
+        "region": "curtain",
+        "axis": 1,
+        "delta_m": 0.006,
+        "parent": "baseline"
+      },
+      "metrics": {
+        "views": {
+          "front": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.17948214986269126,
+            "symmetric_boundary_mean_head_fraction": 0.016027623787522316,
+            "symmetric_boundary_p95_head_fraction": 0.06617201864719391,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6928499496475328,
+            "excess_fraction": 0.7113125209801947
+          },
+          "side": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.5202191987906274,
+            "symmetric_boundary_mean_head_fraction": 0.005309875588864088,
+            "symmetric_boundary_p95_head_fraction": 0.019003495573997498,
+            "symmetric_boundary_max_head_fraction": 0.03917670622467995,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.31260923845193506,
+            "excess_fraction": 0.32134831460674157
+          },
+          "back": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.2690815006468305,
+            "symmetric_boundary_mean_head_fraction": 0.010933862067759037,
+            "symmetric_boundary_p95_head_fraction": 0.05375000089406967,
+            "symmetric_boundary_max_head_fraction": 0.09406249970197678,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.5735832479133108,
+            "excess_fraction": 0.584712256552936
+          },
+          "hero": {
+            "scope": "matched 2D opaque silhouettes only",
+            "iou": 0.225358739120207,
+            "symmetric_boundary_mean_head_fraction": 0.012459859251976013,
+            "symmetric_boundary_p95_head_fraction": 0.04086856171488762,
+            "symmetric_boundary_max_head_fraction": 0.07660554349422455,
+            "head_height_px": 148.8372093023256,
+            "missing_fraction": 0.6399849680571214,
+            "excess_fraction": 0.5975197294250282
+          }
+        },
+        "score": 0.282803415382451,
+        "min_iou": 0.17948214986269126,
+        "max_p95_head_fraction": 0.06617201864719391
+      },
+      "hairir_sha256": "7857323136aa7b1885dd44154e453a5d7d608ecfe2fe807d759df570089177aa",
+      "glb_sha256": "3e4858cda2d89ce3166630e94cbe82abf97537116e2983be462fcdc2aba85dae",
+      "geometry_triangles": 53760,
+      "root_error_m": 0.0,
+      "proxy_centerline_samples_corrected": 408,
+      "decision": "ROLLBACK"
+    }
+  ],
+  "candidate_count": 8,
+  "target_mask_gate": "REVIEW_REQUIRED",
+  "requires_human_visual_approval": true,
+  "full_collision": "NOT_TESTED",
+  "native_DCC": "NOT_TESTED",
+  "engine_performance": "NOT_TESTED",
+  "elapsed_seconds": 3.067,
+  "source_hairir_sha256": "4e72f986514898a9017c7c3ca04358ec8272c301a2c4d3682729c5e7267d98ae",
+  "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+  "strand_settings_sha256": "bf0f74bc708c4f4f0461ef297b2578a177a1e4498a7d9cc66fe0a0ca16fcdf24"
+}

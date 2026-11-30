@@ -1,0 +1,13 @@
+# Roadmap
+
+| Release | Scope | State |
+|---|---|---|
+| 0.1.0 Alpha | Research, portable guide-to-ribbon compiler and baseline | Retained |
+| 0.2.0 Alpha | Blender/GroomLab MCP and CLI capability router, safe fallback | Implemented; live DCC tests blocked |
+| 0.3.0 Alpha | Single/multiview Vision Reference Analysis, Unified HairIR, loss-aware legacy card handoff | Implemented and tested on synthetic fixtures; native DCC interchange NOT TESTED |
+| 0.4.0 Alpha | Reviewed signed-stroke guide fit, local axial tracing, hierarchical strand mesh, budgeted GLB and CPU preview | Implemented and synthetic-tested; no learned segmentation/depth, automatic matching, full reference reconstruction or native DCC certification |
+| 0.5.0 Alpha | Projected strand atlas, crossed card LODs, reviewed root patch, guide-proxy PBD | Implemented and synthetic-tested; DCC bake/engine/dense motion/visual gates pending |
+| 0.6.0 Alpha | Bounded calibrated render/compare/repair, equal-budget adaptive LOD and rollback | Implemented; synthetic and same-master tests only; absolute target gate REVIEW_REQUIRED |
+| 1.0.0 Stable candidate | Matched reference, Blender/GroomLab/native quality/resource benchmark, independent Chat vs Agent, engine QA and catalog validation | Planned; evidence required |
+
+Next acceptance (v0.7 Alpha / Beta candidate): robust multisampling/appearance-aware silhouette feedback, verified camera/scalp calibration for real references, reviewed crown/tie-specific proposal operators, engine alpha/normal/mip/overdraw evidence and live DCC adapter tests. Add anatomical/swept collision only with exact evidence; retain v0.5 uniform and v0.6 rejected/accepted trials. Before v1.0, matched reference test with independently executed AI Chat and AI Agent, Blender/GroomLab/native resource/quality comparison, verified target engine and full catalog checks. Do not promote to Beta/Stable until those gates pass. Licensed segmentation/depth adapters remain planned; no mandatory paid SaaS.

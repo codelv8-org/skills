@@ -1,0 +1,51 @@
+name: Asian Hair Groom QA and package
+
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - 'data/skills.json'
+      - '.github/workflows/asian-hair-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Package exact tracked skill snapshot
+        run: |
+          mkdir -p "$RUNNER_TEMP/asian-hair-delivery"
+          git archive --format=zip --prefix=asian-fantasy-hair-groom/ HEAD:skills/asian-fantasy-hair-groom > "$RUNNER_TEMP/asian-hair-delivery/skill.zip"
+          python -m zipfile -t "$RUNNER_TEMP/asian-hair-delivery/skill.zip"
+      - name: Install existing skill test dependencies
+        run: python -m pip install -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Run hair-specific regression suite
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests -v 2>&1 | tee "$RUNNER_TEMP/asian-hair-delivery/test-log.txt"
+      - name: Reproduce synthetic feedback fixture
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/feedback_fixture.py "$RUNNER_TEMP/asian-hair-reproduction"
+          cp "$RUNNER_TEMP/asian-hair-reproduction/qa_evidence.json" "$RUNNER_TEMP/asian-hair-delivery/reproduced-qa.json"
+      - name: Publish exact installable skill and test evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: asian-fantasy-hair-groom-skill
+          retention-days: 14
+          if-no-files-found: error
+          path: ${{ runner.temp }}/asian-hair-delivery/

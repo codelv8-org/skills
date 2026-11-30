@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.5.0",
+  "tile_width": 40,
+  "tile_height": 96,
+  "padding": 4,
+  "atlas_width": 512,
+  "supersample": 2,
+  "alpha_cutoff": 0.35,
+  "lods": [
+    {
+      "id": "LOD0",
+      "split": 2,
+      "samples": 16,
+      "cross_segments": 1,
+      "triangle_budget": 3000
+    },
+    {
+      "id": "LOD1",
+      "split": 2,
+      "samples": 8,
+      "cross_segments": 1,
+      "triangle_budget": 1000
+    },
+    {
+      "id": "LOD2",
+      "split": 2,
+      "samples": 4,
+      "cross_segments": 1,
+      "triangle_budget": 400
+    }
+  ],
+  "projection_mode": "cross_project",
+  "segment_allocation": "adaptive"
+}

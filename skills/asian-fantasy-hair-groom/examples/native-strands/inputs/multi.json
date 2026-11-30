@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.3.0",
+  "unobserved": [
+    "hidden fibers and actual human hair anatomy"
+  ],
+  "views": [
+    {
+      "id": "front",
+      "label": "front",
+      "image": "front.png",
+      "mask": "front-mask.png",
+      "mask_method": "synthetic_ground_truth",
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic exact camera",
+        "matrix": [
+          [
+            1000,
+            0,
+            0,
+            200
+          ],
+          [
+            0,
+            0,
+            -1000,
+            285
+          ]
+        ]
+      },
+      "landmarks": []
+    },
+    {
+      "id": "left",
+      "label": "left",
+      "image": "left.png",
+      "mask": "left-mask.png",
+      "mask_method": "synthetic_ground_truth",
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic exact camera",
+        "matrix": [
+          [
+            0,
+            1000,
+            0,
+            180
+          ],
+          [
+            0,
+            0,
+            -1000,
+            285
+          ]
+        ]
+      },
+      "landmarks": []
+    }
+  ],
+  "mode": "multiview"
+}

@@ -1,0 +1,37 @@
+{
+  "LOD0.glb": {
+    "previous_sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+    "current_sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+    "identical": true
+  },
+  "LOD1.glb": {
+    "previous_sha256": "c2accc10091a8f0d46d35777671b9e0eb51632f242d701351e050d790cc19666",
+    "current_sha256": "c2accc10091a8f0d46d35777671b9e0eb51632f242d701351e050d790cc19666",
+    "identical": true
+  },
+  "LOD2.glb": {
+    "previous_sha256": "eb7ec2c18eadad564496b9c6effc7ffbe1c1391a650d25822098a55815a4532c",
+    "current_sha256": "eb7ec2c18eadad564496b9c6effc7ffbe1c1391a650d25822098a55815a4532c",
+    "identical": true
+  },
+  "basecolor-alpha.png": {
+    "previous_sha256": "d3957af87459f810239e6d2f78678b8d66c107b226059c7a7574b6cc7016fffa",
+    "current_sha256": "d3957af87459f810239e6d2f78678b8d66c107b226059c7a7574b6cc7016fffa",
+    "identical": true
+  },
+  "normal.png": {
+    "previous_sha256": "2046cd15a98bfca9c8ef5ab7c867bce3600075facc811be41847081528d8d9aa",
+    "current_sha256": "2046cd15a98bfca9c8ef5ab7c867bce3600075facc811be41847081528d8d9aa",
+    "identical": true
+  },
+  "metallic-roughness.png": {
+    "previous_sha256": "14409e7ab08712df68538d7ce5681324b98d442f89b08084fe81d28795701e06",
+    "current_sha256": "14409e7ab08712df68538d7ce5681324b98d442f89b08084fe81d28795701e06",
+    "identical": true
+  },
+  "alpha.png": {
+    "previous_sha256": "c1bbaca136a43c0fd4686969725f10fb7ef9362c2979f67e35da02bd55121067",
+    "current_sha256": "c1bbaca136a43c0fd4686969725f10fb7ef9362c2979f67e35da02bd55121067",
+    "identical": true
+  }
+}

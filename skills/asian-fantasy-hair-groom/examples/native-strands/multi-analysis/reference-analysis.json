@@ -1,0 +1,152 @@
+{
+  "schema_version": "0.3.0",
+  "mode": "multiview",
+  "sparse_landmark_estimates": [],
+  "scope": "reviewed 2D evidence; no automatic 3D reconstruction",
+  "view_count": 2,
+  "views": [
+    {
+      "id": "front",
+      "label": "front",
+      "source_sha256": "4f0948c5eacb8583c6306768a887ef9e21c55c5fea3ed394c8d722dcf97db83a",
+      "source_size_px": [
+        400,
+        400
+      ],
+      "crop_px": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "crop_size_px": [
+        400,
+        400
+      ],
+      "mask_method": "synthetic_ground_truth",
+      "mask_sha256": "bf4c65d64191fcef5e5c29adcc56ce2bf5af0d62e67fdf57ed389714192f43a2",
+      "mask_file": "front-mask.png",
+      "hair_pixels": 38409,
+      "mask_bbox_px": [
+        110,
+        96,
+        290,
+        365
+      ],
+      "landmarks": [],
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic exact camera",
+        "matrix": [
+          [
+            1000,
+            0,
+            0,
+            200
+          ],
+          [
+            0,
+            0,
+            -1000,
+            285
+          ]
+        ]
+      },
+      "orientation": {
+        "kind": "axial_mod_pi",
+        "method": "structure_tensor",
+        "sigma_px": 1.7,
+        "coherence_min": 0.35,
+        "energy_min": 1e-05,
+        "file": "front-orientation.npz",
+        "sha256": "4eb1eeb7e41a7c2bcfebdba77220c24f0664da286fc21bcd431860946c595f35",
+        "valid_pixels": 24814,
+        "valid_fraction_of_mask": 0.646046499518342,
+        "coverage_status": "MEASURED_2D",
+        "mean_coherence_valid": 0.923651397228241,
+        "signed_root_to_tip": "NOT_INFERRED"
+      },
+      "depth": {
+        "status": "unknown",
+        "reason": "No measured or approved depth supplied"
+      }
+    },
+    {
+      "id": "left",
+      "label": "left",
+      "source_sha256": "78e01bfb5a5589e3fb47d10a219a66ae8a1ab5268328547759ce1b6d31633844",
+      "source_size_px": [
+        400,
+        400
+      ],
+      "crop_px": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "crop_size_px": [
+        400,
+        400
+      ],
+      "mask_method": "synthetic_ground_truth",
+      "mask_sha256": "f35ffdfa26d8d4b3ff00062723920707a3abd4dc007aa4524df90917647e46c5",
+      "mask_file": "left-mask.png",
+      "hair_pixels": 15033,
+      "mask_bbox_px": [
+        202,
+        96,
+        322,
+        365
+      ],
+      "landmarks": [],
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic exact camera",
+        "matrix": [
+          [
+            0,
+            1000,
+            0,
+            180
+          ],
+          [
+            0,
+            0,
+            -1000,
+            285
+          ]
+        ]
+      },
+      "orientation": {
+        "kind": "axial_mod_pi",
+        "method": "structure_tensor",
+        "sigma_px": 1.7,
+        "coherence_min": 0.35,
+        "energy_min": 1e-05,
+        "file": "left-orientation.npz",
+        "sha256": "3d8f85153c0b9050af85b84c467eab507ab26a6231e45cca50f6756af6c9e398",
+        "valid_pixels": 8935,
+        "valid_fraction_of_mask": 0.5943590766979312,
+        "coverage_status": "MEASURED_2D",
+        "mean_coherence_valid": 0.8585596084594727,
+        "signed_root_to_tip": "NOT_INFERRED"
+      },
+      "depth": {
+        "status": "unknown",
+        "reason": "No measured or approved depth supplied"
+      }
+    }
+  ],
+  "unobserved": [
+    "hidden fibers and actual human hair anatomy"
+  ],
+  "calibrated_view_count": 2,
+  "hidden_geometry": "UNKNOWN_OR_INFERRED_NOT_CERTIFIED",
+  "g1_status": "PARTIAL",
+  "full_hairstyle_match": "NOT_TESTED",
+  "automatic_segmentation": "NOT_IMPLEMENTED",
+  "automatic_depth": "NOT_IMPLEMENTED"
+}

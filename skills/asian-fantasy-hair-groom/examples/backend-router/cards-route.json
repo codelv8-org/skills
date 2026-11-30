@@ -1,0 +1,59 @@
+{
+  "status": "ROUTED",
+  "selected": "native_python",
+  "diagnostic_backend": null,
+  "required": [
+    "guide_cards"
+  ],
+  "resource_policy": "hosted_only",
+  "decisions": [
+    {
+      "backend": "blender_mcp",
+      "eligible": false,
+      "reasons": [
+        "not connected or executable unavailable",
+        "backend/license/source not approved",
+        "exact version not recorded",
+        "compute location not permitted or unknown",
+        "missing verified capabilities: guide_cards"
+      ]
+    },
+    {
+      "backend": "blender_cli",
+      "eligible": false,
+      "reasons": [
+        "not connected or executable unavailable",
+        "backend/license/source not approved",
+        "exact version not recorded",
+        "missing verified capabilities: guide_cards"
+      ]
+    },
+    {
+      "backend": "groomlab_mcp",
+      "eligible": false,
+      "reasons": [
+        "not connected or executable unavailable",
+        "backend/license/source not approved",
+        "exact version not recorded",
+        "compute location not permitted or unknown",
+        "missing verified capabilities: guide_cards"
+      ]
+    },
+    {
+      "backend": "groomlab_cli",
+      "eligible": false,
+      "reasons": [
+        "not connected or executable unavailable",
+        "backend/license/source not approved",
+        "exact version not recorded",
+        "missing verified capabilities: guide_cards"
+      ]
+    },
+    {
+      "backend": "native_python",
+      "eligible": true,
+      "reasons": []
+    }
+  ],
+  "note": "Routing is not delivery or production QA; verify exact outputs separately."
+}

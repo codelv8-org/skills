@@ -1,0 +1,83 @@
+{
+  "skill_version": "0.4.0",
+  "status": "PASS_DIAGNOSTIC",
+  "scope": "known-camera synthetic indexed strokes and shared-guide representation comparison, not a full hairstyle benchmark",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "trimesh": "4.11.1",
+    "mode": "AI Chat hosted CPU Python"
+  },
+  "guide_count": 14,
+  "single_view_prior_status": "INFERRED",
+  "single_view_no_prior_blocked": true,
+  "multiview_known_point_max_error_m": 6.088854689467823e-17,
+  "single_view_supplied_prior_max_error_m": 5.1925927263190304e-17,
+  "max_reprojection_px": 5.684341886080802e-14,
+  "v03": {
+    "status": "PASS",
+    "scope": "ribbon geometry only",
+    "guide_count": 14,
+    "vertices": 840,
+    "triangles": 1064,
+    "triangle_budget": null,
+    "degenerate_triangles": 0,
+    "uv_in_unit_square": true,
+    "mesh_sha256": "e7c3dad499d0890158a9ce887d2ef39ef4288ec09b2ceebb2f9b639813444073",
+    "not_tested": [
+      "scalp attachment",
+      "likeness",
+      "texture bake",
+      "Blender",
+      "rig",
+      "engine performance"
+    ]
+  },
+  "v04": {
+    "scope": "verified rest-pose source binding; generated sibling barycentric roots; sampled analytic proxy only if specified",
+    "source_root_status": "PASS",
+    "strand_count": 280,
+    "scalp_root_count": 280,
+    "tie_root_count": 0,
+    "proxy_centerline_samples_corrected": 439,
+    "triangle_budget": 120000,
+    "planned_triangles": 53760,
+    "full_collision": "NOT_TESTED",
+    "dynamic": "NOT_TESTED",
+    "root_sampling": "same bound triangle only; region face map optional; no geodesic coverage claim",
+    "status": "PASS_GEOMETRY_ONLY",
+    "source_hairir_sha256": "f82668607a124d91eb055e2ffeb6f18f3d881cedd25b41049d61395d7e66be34",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+    "guide_count": 14,
+    "vertices": 27440,
+    "triangles": 53760,
+    "degenerate_triangles": 0,
+    "max_generated_root_error_m": 0.0,
+    "glb_reimport": "PASS",
+    "reimport_degenerate_triangles": 0,
+    "glb_max_position_error_m": 7.448406086352222e-09,
+    "glb_sha256": "0c17ae4410a835919b31e6c7bc4eb48a52fc7d17926b9a15744b699c2c8b70ac",
+    "elapsed_seconds": 0.23,
+    "atlas": "NOT_TESTED",
+    "engine_performance": "NOT_TESTED",
+    "reference_fidelity": "NOT_TESTED",
+    "representation": "offline tubular strand geometry, not game hair cards or physical fibers shader"
+  },
+  "same_input_comparison": "PASS_SHARED_GUIDES_DIFFERENT_REPRESENTATIONS",
+  "visual_reference_match": "NOT_TESTED",
+  "native_DCC": "BLOCKED",
+  "independent_AI_Agent": "NOT_TESTED",
+  "learned_segmentation_depth": "NOT_IMPLEMENTED",
+  "elapsed_seconds": 1.99,
+  "automated_tests": {
+    "passed": 110,
+    "total": 110,
+    "retained": 77,
+    "new": 33
+  },
+  "retained_v03_regression": {
+    "legacy_roundtrip_equal": true,
+    "mesh_sha256_identical": true,
+    "preview_pixels_identical": true
+  }
+}

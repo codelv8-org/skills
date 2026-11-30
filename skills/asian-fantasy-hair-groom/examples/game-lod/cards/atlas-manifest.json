@@ -1,0 +1,2515 @@
+{
+  "schema_version": "0.5.0",
+  "scope": "swept cross-section front-surface projection of actual master centerlines and radii; not ray-traced DCC or AO bake",
+  "size_px": [
+    512,
+    512
+  ],
+  "padding_px": 4,
+  "projection_mode": "cross_project",
+  "color_space": {
+    "basecolor-alpha": "sRGB RGB, linear alpha",
+    "normal": "linear, +Y, local card frame approximation",
+    "metallic-roughness": "linear, authored G roughness 166/255, B metallic 0"
+  },
+  "alpha_cutoff": 0.35,
+  "mips": "per-tile offline coverage measurement and candidate scaling only; not injected into GLB; cross-tile minification and engine QA untested",
+  "source_hashes": {
+    "strands.npz": "04a8561160c5ba53850a0048d3f3e013adc182eafa33b12e380f5eafe97049ec",
+    "strand-bindings.json": "5356da54b2ae303bdf73dc69c999837494bf5978569869f04282e1de5df85112"
+  },
+  "swatches": [
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-00",
+        0
+      ],
+      "rect_px": [
+        4,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.0087890625,
+        0.8056640625,
+        0.0849609375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-00:000",
+        "curtain-00:001",
+        "curtain-00:002",
+        "curtain-00:003",
+        "curtain-00:004",
+        "curtain-00:005",
+        "curtain-00:006",
+        "curtain-00:007",
+        "curtain-00:008",
+        "curtain-00:009",
+        "curtain-00:010",
+        "curtain-00:011",
+        "curtain-00:012",
+        "curtain-00:013",
+        "curtain-00:014",
+        "curtain-00:015",
+        "curtain-00:016",
+        "curtain-00:017",
+        "curtain-00:018",
+        "curtain-00:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5473307291666667,
+        "mask_coverage_0_35": 0.60546875,
+        "width_m_min": 0.003181630047933029,
+        "width_m_max": 0.010127607701946307,
+        "depth_span_m_max": 0.00752145871521279
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.60546875,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.60546875
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6677083333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6385416666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7125,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6083333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.6166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-00",
+        1
+      ],
+      "rect_px": [
+        52,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1025390625,
+        0.8056640625,
+        0.1787109375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-00:000",
+        "curtain-00:001",
+        "curtain-00:002",
+        "curtain-00:003",
+        "curtain-00:004",
+        "curtain-00:005",
+        "curtain-00:006",
+        "curtain-00:007",
+        "curtain-00:008",
+        "curtain-00:009",
+        "curtain-00:010",
+        "curtain-00:011",
+        "curtain-00:012",
+        "curtain-00:013",
+        "curtain-00:014",
+        "curtain-00:015",
+        "curtain-00:016",
+        "curtain-00:017",
+        "curtain-00:018",
+        "curtain-00:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5738932291666666,
+        "mask_coverage_0_35": 0.66875,
+        "width_m_min": 0.004330161501724346,
+        "width_m_max": 0.009422975099529144,
+        "depth_span_m_max": 0.0075876198125751125
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.66875,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.66875
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.703125,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6833333333333333
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8458333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6583333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.8,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.65
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-01",
+        0
+      ],
+      "rect_px": [
+        100,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1962890625,
+        0.8056640625,
+        0.2724609375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-01:000",
+        "curtain-01:001",
+        "curtain-01:002",
+        "curtain-01:003",
+        "curtain-01:004",
+        "curtain-01:005",
+        "curtain-01:006",
+        "curtain-01:007",
+        "curtain-01:008",
+        "curtain-01:009",
+        "curtain-01:010",
+        "curtain-01:011",
+        "curtain-01:012",
+        "curtain-01:013",
+        "curtain-01:014",
+        "curtain-01:015",
+        "curtain-01:016",
+        "curtain-01:017",
+        "curtain-01:018",
+        "curtain-01:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.4662109375,
+        "mask_coverage_0_35": 0.5203125,
+        "width_m_min": 0.004302685928534744,
+        "width_m_max": 0.010347859819113485,
+        "depth_span_m_max": 0.007680304994308412
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5203125,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5203125
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.559375,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5385416666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6416666666666667,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.5291666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.6666666666666666,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.5333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-01",
+        1
+      ],
+      "rect_px": [
+        148,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.2900390625,
+        0.8056640625,
+        0.3662109375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-01:000",
+        "curtain-01:001",
+        "curtain-01:002",
+        "curtain-01:003",
+        "curtain-01:004",
+        "curtain-01:005",
+        "curtain-01:006",
+        "curtain-01:007",
+        "curtain-01:008",
+        "curtain-01:009",
+        "curtain-01:010",
+        "curtain-01:011",
+        "curtain-01:012",
+        "curtain-01:013",
+        "curtain-01:014",
+        "curtain-01:015",
+        "curtain-01:016",
+        "curtain-01:017",
+        "curtain-01:018",
+        "curtain-01:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.4153645833333333,
+        "mask_coverage_0_35": 0.46822916666666664,
+        "width_m_min": 0.0036465346462013224,
+        "width_m_max": 0.012085965165897631,
+        "depth_span_m_max": 0.007540672211570279
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.46822916666666664,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.46822916666666664
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.490625,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.478125
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.5333333333333333,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.4666666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.5,
+          "best_scale": 0.95,
+          "scaled_coverage": 0.4666666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-02",
+        0
+      ],
+      "rect_px": [
+        196,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.3837890625,
+        0.8056640625,
+        0.4599609375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-02:000",
+        "curtain-02:001",
+        "curtain-02:002",
+        "curtain-02:003",
+        "curtain-02:004",
+        "curtain-02:005",
+        "curtain-02:006",
+        "curtain-02:007",
+        "curtain-02:008",
+        "curtain-02:009",
+        "curtain-02:010",
+        "curtain-02:011",
+        "curtain-02:012",
+        "curtain-02:013",
+        "curtain-02:014",
+        "curtain-02:015",
+        "curtain-02:016",
+        "curtain-02:017",
+        "curtain-02:018",
+        "curtain-02:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.59921875,
+        "mask_coverage_0_35": 0.6893229166666667,
+        "width_m_min": 0.004390290252540122,
+        "width_m_max": 0.009503586785084664,
+        "depth_span_m_max": 0.00475010552580767
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6893229166666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6893229166666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7229166666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6916666666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8541666666666666,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.7333333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.8833333333333333,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-02",
+        1
+      ],
+      "rect_px": [
+        244,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.4775390625,
+        0.8056640625,
+        0.5537109375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-02:000",
+        "curtain-02:001",
+        "curtain-02:002",
+        "curtain-02:003",
+        "curtain-02:004",
+        "curtain-02:005",
+        "curtain-02:006",
+        "curtain-02:007",
+        "curtain-02:008",
+        "curtain-02:009",
+        "curtain-02:010",
+        "curtain-02:011",
+        "curtain-02:012",
+        "curtain-02:013",
+        "curtain-02:014",
+        "curtain-02:015",
+        "curtain-02:016",
+        "curtain-02:017",
+        "curtain-02:018",
+        "curtain-02:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.678125,
+        "mask_coverage_0_35": 0.7252604166666666,
+        "width_m_min": 0.0026206020330886365,
+        "width_m_max": 0.006494493739799784,
+        "depth_span_m_max": 0.008342853492258565
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7252604166666666,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7252604166666666
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.771875,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.759375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8541666666666666,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7333333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.8833333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.7166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-03",
+        0
+      ],
+      "rect_px": [
+        292,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.5712890625,
+        0.8056640625,
+        0.6474609375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-03:000",
+        "curtain-03:001",
+        "curtain-03:002",
+        "curtain-03:003",
+        "curtain-03:004",
+        "curtain-03:005",
+        "curtain-03:006",
+        "curtain-03:007",
+        "curtain-03:008",
+        "curtain-03:009",
+        "curtain-03:010",
+        "curtain-03:011",
+        "curtain-03:012",
+        "curtain-03:013",
+        "curtain-03:014",
+        "curtain-03:015",
+        "curtain-03:016",
+        "curtain-03:017",
+        "curtain-03:018",
+        "curtain-03:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6418619791666667,
+        "mask_coverage_0_35": 0.7033854166666667,
+        "width_m_min": 0.003340495738136662,
+        "width_m_max": 0.007191476664215228,
+        "depth_span_m_max": 0.006473142503372033
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7033854166666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7033854166666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7697916666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7385416666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8166666666666667,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.7
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9166666666666666,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-03",
+        1
+      ],
+      "rect_px": [
+        340,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.6650390625,
+        0.8056640625,
+        0.7412109375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-03:000",
+        "curtain-03:001",
+        "curtain-03:002",
+        "curtain-03:003",
+        "curtain-03:004",
+        "curtain-03:005",
+        "curtain-03:006",
+        "curtain-03:007",
+        "curtain-03:008",
+        "curtain-03:009",
+        "curtain-03:010",
+        "curtain-03:011",
+        "curtain-03:012",
+        "curtain-03:013",
+        "curtain-03:014",
+        "curtain-03:015",
+        "curtain-03:016",
+        "curtain-03:017",
+        "curtain-03:018",
+        "curtain-03:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6442708333333333,
+        "mask_coverage_0_35": 0.7122395833333334,
+        "width_m_min": 0.002875099030340686,
+        "width_m_max": 0.008075018491515313,
+        "depth_span_m_max": 0.006315908651297085
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7122395833333334,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7122395833333334
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7447916666666666,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.734375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7833333333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7375
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.8333333333333334,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.7
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-04",
+        0
+      ],
+      "rect_px": [
+        388,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.7587890625,
+        0.8056640625,
+        0.8349609375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-04:000",
+        "curtain-04:001",
+        "curtain-04:002",
+        "curtain-04:003",
+        "curtain-04:004",
+        "curtain-04:005",
+        "curtain-04:006",
+        "curtain-04:007",
+        "curtain-04:008",
+        "curtain-04:009",
+        "curtain-04:010",
+        "curtain-04:011",
+        "curtain-04:012",
+        "curtain-04:013",
+        "curtain-04:014",
+        "curtain-04:015",
+        "curtain-04:016",
+        "curtain-04:017",
+        "curtain-04:018",
+        "curtain-04:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.7602213541666667,
+        "mask_coverage_0_35": 0.8015625,
+        "width_m_min": 0.0022858043809749888,
+        "width_m_max": 0.0061486848160858774,
+        "depth_span_m_max": 0.0070463354546101715
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.8015625,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.8015625
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.8395833333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.8166666666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8958333333333334,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7833333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9666666666666667,
+          "best_scale": 0.6,
+          "scaled_coverage": 0.8166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-04",
+        1
+      ],
+      "rect_px": [
+        436,
+        4,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.8525390625,
+        0.8056640625,
+        0.9287109375,
+        0.9912109375
+      ],
+      "fiber_ids": [
+        "curtain-04:000",
+        "curtain-04:001",
+        "curtain-04:002",
+        "curtain-04:003",
+        "curtain-04:004",
+        "curtain-04:005",
+        "curtain-04:006",
+        "curtain-04:007",
+        "curtain-04:008",
+        "curtain-04:009",
+        "curtain-04:010",
+        "curtain-04:011",
+        "curtain-04:012",
+        "curtain-04:013",
+        "curtain-04:014",
+        "curtain-04:015",
+        "curtain-04:016",
+        "curtain-04:017",
+        "curtain-04:018",
+        "curtain-04:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.49876302083333335,
+        "mask_coverage_0_35": 0.5838541666666667,
+        "width_m_min": 0.00451188585803578,
+        "width_m_max": 0.010196617812843506,
+        "depth_span_m_max": 0.004384652267074273
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5838541666666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5838541666666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6177083333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5979166666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7041666666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5791666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7333333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.5666666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-05",
+        0
+      ],
+      "rect_px": [
+        4,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.0087890625,
+        0.6025390625,
+        0.0849609375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-05:000",
+        "curtain-05:001",
+        "curtain-05:002",
+        "curtain-05:003",
+        "curtain-05:004",
+        "curtain-05:005",
+        "curtain-05:006",
+        "curtain-05:007",
+        "curtain-05:008",
+        "curtain-05:009",
+        "curtain-05:010",
+        "curtain-05:011",
+        "curtain-05:012",
+        "curtain-05:013",
+        "curtain-05:014",
+        "curtain-05:015",
+        "curtain-05:016",
+        "curtain-05:017",
+        "curtain-05:018",
+        "curtain-05:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6575520833333334,
+        "mask_coverage_0_35": 0.7114583333333333,
+        "width_m_min": 0.0028228873163516654,
+        "width_m_max": 0.0072067730739801324,
+        "depth_span_m_max": 0.009147578335130812
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7114583333333333,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7114583333333333
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7645833333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.74375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.85,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.7375
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.75
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-05",
+        1
+      ],
+      "rect_px": [
+        52,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1025390625,
+        0.6025390625,
+        0.1787109375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-05:000",
+        "curtain-05:001",
+        "curtain-05:002",
+        "curtain-05:003",
+        "curtain-05:004",
+        "curtain-05:005",
+        "curtain-05:006",
+        "curtain-05:007",
+        "curtain-05:008",
+        "curtain-05:009",
+        "curtain-05:010",
+        "curtain-05:011",
+        "curtain-05:012",
+        "curtain-05:013",
+        "curtain-05:014",
+        "curtain-05:015",
+        "curtain-05:016",
+        "curtain-05:017",
+        "curtain-05:018",
+        "curtain-05:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.48046875,
+        "mask_coverage_0_35": 0.5763020833333333,
+        "width_m_min": 0.0024084006514305473,
+        "width_m_max": 0.010756151398873147,
+        "depth_span_m_max": 0.006047312196643642
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5763020833333333,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5763020833333333
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5854166666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6208333333333333,
+          "best_scale": 0.95,
+          "scaled_coverage": 0.6125
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.5333333333333333,
+          "best_scale": 1.05,
+          "scaled_coverage": 0.6166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-06",
+        0
+      ],
+      "rect_px": [
+        100,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1962890625,
+        0.6025390625,
+        0.2724609375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-06:000",
+        "curtain-06:001",
+        "curtain-06:002",
+        "curtain-06:003",
+        "curtain-06:004",
+        "curtain-06:005",
+        "curtain-06:006",
+        "curtain-06:007",
+        "curtain-06:008",
+        "curtain-06:009",
+        "curtain-06:010",
+        "curtain-06:011",
+        "curtain-06:012",
+        "curtain-06:013",
+        "curtain-06:014",
+        "curtain-06:015",
+        "curtain-06:016",
+        "curtain-06:017",
+        "curtain-06:018",
+        "curtain-06:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.4416015625,
+        "mask_coverage_0_35": 0.5380208333333333,
+        "width_m_min": 0.0061643283597037895,
+        "width_m_max": 0.013260855815880573,
+        "depth_span_m_max": 0.005684983892732038
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5380208333333333,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5380208333333333
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.5604166666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5333333333333333
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6208333333333333,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.5208333333333334
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.6166666666666667,
+          "best_scale": 0.8500000000000001,
+          "scaled_coverage": 0.5333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-06",
+        1
+      ],
+      "rect_px": [
+        148,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.2900390625,
+        0.6025390625,
+        0.3662109375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-06:000",
+        "curtain-06:001",
+        "curtain-06:002",
+        "curtain-06:003",
+        "curtain-06:004",
+        "curtain-06:005",
+        "curtain-06:006",
+        "curtain-06:007",
+        "curtain-06:008",
+        "curtain-06:009",
+        "curtain-06:010",
+        "curtain-06:011",
+        "curtain-06:012",
+        "curtain-06:013",
+        "curtain-06:014",
+        "curtain-06:015",
+        "curtain-06:016",
+        "curtain-06:017",
+        "curtain-06:018",
+        "curtain-06:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6813151041666666,
+        "mask_coverage_0_35": 0.75078125,
+        "width_m_min": 0.00229255121441226,
+        "width_m_max": 0.006810914196089707,
+        "depth_span_m_max": 0.009829850290966329
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.75078125,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.75078125
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7697916666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7625
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.9041666666666667,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.7625
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.95,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7666666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-07",
+        0
+      ],
+      "rect_px": [
+        196,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.3837890625,
+        0.6025390625,
+        0.4599609375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-07:000",
+        "curtain-07:001",
+        "curtain-07:002",
+        "curtain-07:003",
+        "curtain-07:004",
+        "curtain-07:005",
+        "curtain-07:006",
+        "curtain-07:007",
+        "curtain-07:008",
+        "curtain-07:009",
+        "curtain-07:010",
+        "curtain-07:011",
+        "curtain-07:012",
+        "curtain-07:013",
+        "curtain-07:014",
+        "curtain-07:015",
+        "curtain-07:016",
+        "curtain-07:017",
+        "curtain-07:018",
+        "curtain-07:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5435546875,
+        "mask_coverage_0_35": 0.63671875,
+        "width_m_min": 0.003965328666526136,
+        "width_m_max": 0.01113707069820776,
+        "depth_span_m_max": 0.006751993218815721
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.63671875,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.63671875
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6864583333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.64375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7708333333333334,
+          "best_scale": 0.8500000000000001,
+          "scaled_coverage": 0.6541666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7833333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-07",
+        1
+      ],
+      "rect_px": [
+        244,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.4775390625,
+        0.6025390625,
+        0.5537109375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-07:000",
+        "curtain-07:001",
+        "curtain-07:002",
+        "curtain-07:003",
+        "curtain-07:004",
+        "curtain-07:005",
+        "curtain-07:006",
+        "curtain-07:007",
+        "curtain-07:008",
+        "curtain-07:009",
+        "curtain-07:010",
+        "curtain-07:011",
+        "curtain-07:012",
+        "curtain-07:013",
+        "curtain-07:014",
+        "curtain-07:015",
+        "curtain-07:016",
+        "curtain-07:017",
+        "curtain-07:018",
+        "curtain-07:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5602213541666666,
+        "mask_coverage_0_35": 0.6088541666666667,
+        "width_m_min": 0.001040472492971794,
+        "width_m_max": 0.00823902595325324,
+        "depth_span_m_max": 0.00822566769028809
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6088541666666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6088541666666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6520833333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.64375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7375,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6416666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7833333333333333,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.5833333333333334
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-08",
+        0
+      ],
+      "rect_px": [
+        292,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.5712890625,
+        0.6025390625,
+        0.6474609375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-08:000",
+        "curtain-08:001",
+        "curtain-08:002",
+        "curtain-08:003",
+        "curtain-08:004",
+        "curtain-08:005",
+        "curtain-08:006",
+        "curtain-08:007",
+        "curtain-08:008",
+        "curtain-08:009",
+        "curtain-08:010",
+        "curtain-08:011",
+        "curtain-08:012",
+        "curtain-08:013",
+        "curtain-08:014",
+        "curtain-08:015",
+        "curtain-08:016",
+        "curtain-08:017",
+        "curtain-08:018",
+        "curtain-08:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6807291666666667,
+        "mask_coverage_0_35": 0.7307291666666667,
+        "width_m_min": 0.0029114007699667845,
+        "width_m_max": 0.008153286518381642,
+        "depth_span_m_max": 0.008525093428191494
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7307291666666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7307291666666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.778125,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.75625
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8333333333333334,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7375
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.95,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.7166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-08",
+        1
+      ],
+      "rect_px": [
+        340,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.6650390625,
+        0.6025390625,
+        0.7412109375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-08:000",
+        "curtain-08:001",
+        "curtain-08:002",
+        "curtain-08:003",
+        "curtain-08:004",
+        "curtain-08:005",
+        "curtain-08:006",
+        "curtain-08:007",
+        "curtain-08:008",
+        "curtain-08:009",
+        "curtain-08:010",
+        "curtain-08:011",
+        "curtain-08:012",
+        "curtain-08:013",
+        "curtain-08:014",
+        "curtain-08:015",
+        "curtain-08:016",
+        "curtain-08:017",
+        "curtain-08:018",
+        "curtain-08:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.4742838541666667,
+        "mask_coverage_0_35": 0.5486979166666667,
+        "width_m_min": 0.0026918406745950986,
+        "width_m_max": 0.011154157016053845,
+        "depth_span_m_max": 0.006635756697790915
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5486979166666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5486979166666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.5947916666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5802083333333333
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6208333333333333,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.5166666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.5666666666666667,
+          "best_scale": 0.95,
+          "scaled_coverage": 0.55
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-09",
+        0
+      ],
+      "rect_px": [
+        388,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.7587890625,
+        0.6025390625,
+        0.8349609375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-09:000",
+        "curtain-09:001",
+        "curtain-09:002",
+        "curtain-09:003",
+        "curtain-09:004",
+        "curtain-09:005",
+        "curtain-09:006",
+        "curtain-09:007",
+        "curtain-09:008",
+        "curtain-09:009",
+        "curtain-09:010",
+        "curtain-09:011",
+        "curtain-09:012",
+        "curtain-09:013",
+        "curtain-09:014",
+        "curtain-09:015",
+        "curtain-09:016",
+        "curtain-09:017",
+        "curtain-09:018",
+        "curtain-09:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.46295572916666666,
+        "mask_coverage_0_35": 0.5416666666666666,
+        "width_m_min": 0.0054538539184564375,
+        "width_m_max": 0.011866452032621516,
+        "depth_span_m_max": 0.007933467641394581
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.5416666666666666,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.5416666666666666
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.5791666666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5572916666666666
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6833333333333333,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.55
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.65,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.5333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-09",
+        1
+      ],
+      "rect_px": [
+        436,
+        108,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.8525390625,
+        0.6025390625,
+        0.9287109375,
+        0.7880859375
+      ],
+      "fiber_ids": [
+        "curtain-09:000",
+        "curtain-09:001",
+        "curtain-09:002",
+        "curtain-09:003",
+        "curtain-09:004",
+        "curtain-09:005",
+        "curtain-09:006",
+        "curtain-09:007",
+        "curtain-09:008",
+        "curtain-09:009",
+        "curtain-09:010",
+        "curtain-09:011",
+        "curtain-09:012",
+        "curtain-09:013",
+        "curtain-09:014",
+        "curtain-09:015",
+        "curtain-09:016",
+        "curtain-09:017",
+        "curtain-09:018",
+        "curtain-09:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5694661458333333,
+        "mask_coverage_0_35": 0.6390625,
+        "width_m_min": 0.002820717737158206,
+        "width_m_max": 0.009412072939221128,
+        "depth_span_m_max": 0.008366299561367353
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6390625,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6390625
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6447916666666667,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.6375
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7625,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.6291666666666667
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9166666666666666,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.65
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-10",
+        0
+      ],
+      "rect_px": [
+        4,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.0087890625,
+        0.3994140625,
+        0.0849609375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-10:000",
+        "curtain-10:001",
+        "curtain-10:002",
+        "curtain-10:003",
+        "curtain-10:004",
+        "curtain-10:005",
+        "curtain-10:006",
+        "curtain-10:007",
+        "curtain-10:008",
+        "curtain-10:009",
+        "curtain-10:010",
+        "curtain-10:011",
+        "curtain-10:012",
+        "curtain-10:013",
+        "curtain-10:014",
+        "curtain-10:015",
+        "curtain-10:016",
+        "curtain-10:017",
+        "curtain-10:018",
+        "curtain-10:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5277994791666667,
+        "mask_coverage_0_35": 0.59921875,
+        "width_m_min": 0.004328923067590238,
+        "width_m_max": 0.010230629247217751,
+        "depth_span_m_max": 0.006864082977036094
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.59921875,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.59921875
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6479166666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6197916666666666
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.6916666666666667,
+          "best_scale": 0.9,
+          "scaled_coverage": 0.5958333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7333333333333333,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.6333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-10",
+        1
+      ],
+      "rect_px": [
+        52,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1025390625,
+        0.3994140625,
+        0.1787109375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-10:000",
+        "curtain-10:001",
+        "curtain-10:002",
+        "curtain-10:003",
+        "curtain-10:004",
+        "curtain-10:005",
+        "curtain-10:006",
+        "curtain-10:007",
+        "curtain-10:008",
+        "curtain-10:009",
+        "curtain-10:010",
+        "curtain-10:011",
+        "curtain-10:012",
+        "curtain-10:013",
+        "curtain-10:014",
+        "curtain-10:015",
+        "curtain-10:016",
+        "curtain-10:017",
+        "curtain-10:018",
+        "curtain-10:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6287109375,
+        "mask_coverage_0_35": 0.7028645833333333,
+        "width_m_min": 0.003904522945052498,
+        "width_m_max": 0.008710057066940498,
+        "depth_span_m_max": 0.00864254891610466
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7028645833333333,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7028645833333333
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.759375,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7489583333333333
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8541666666666666,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.6666666666666666
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.85,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7166666666666667
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-11",
+        0
+      ],
+      "rect_px": [
+        100,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.1962890625,
+        0.3994140625,
+        0.2724609375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-11:000",
+        "curtain-11:001",
+        "curtain-11:002",
+        "curtain-11:003",
+        "curtain-11:004",
+        "curtain-11:005",
+        "curtain-11:006",
+        "curtain-11:007",
+        "curtain-11:008",
+        "curtain-11:009",
+        "curtain-11:010",
+        "curtain-11:011",
+        "curtain-11:012",
+        "curtain-11:013",
+        "curtain-11:014",
+        "curtain-11:015",
+        "curtain-11:016",
+        "curtain-11:017",
+        "curtain-11:018",
+        "curtain-11:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6822916666666666,
+        "mask_coverage_0_35": 0.7328125,
+        "width_m_min": 0.0026192021579431097,
+        "width_m_max": 0.006491716217846171,
+        "depth_span_m_max": 0.006498385363681085
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7328125,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7328125
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7739583333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7416666666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8375,
+          "best_scale": 0.6,
+          "scaled_coverage": 0.7083333333333334
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.8666666666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.7333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-11",
+        1
+      ],
+      "rect_px": [
+        148,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.2900390625,
+        0.3994140625,
+        0.3662109375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-11:000",
+        "curtain-11:001",
+        "curtain-11:002",
+        "curtain-11:003",
+        "curtain-11:004",
+        "curtain-11:005",
+        "curtain-11:006",
+        "curtain-11:007",
+        "curtain-11:008",
+        "curtain-11:009",
+        "curtain-11:010",
+        "curtain-11:011",
+        "curtain-11:012",
+        "curtain-11:013",
+        "curtain-11:014",
+        "curtain-11:015",
+        "curtain-11:016",
+        "curtain-11:017",
+        "curtain-11:018",
+        "curtain-11:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6673828125,
+        "mask_coverage_0_35": 0.7315104166666667,
+        "width_m_min": 0.002924326848813892,
+        "width_m_max": 0.008186477814787404,
+        "depth_span_m_max": 0.005213323858202503
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.7315104166666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.7315104166666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7854166666666667,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.765625
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8375,
+          "best_scale": 0.6,
+          "scaled_coverage": 0.725
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.7333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-12",
+        0
+      ],
+      "rect_px": [
+        196,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.3837890625,
+        0.3994140625,
+        0.4599609375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-12:000",
+        "curtain-12:001",
+        "curtain-12:002",
+        "curtain-12:003",
+        "curtain-12:004",
+        "curtain-12:005",
+        "curtain-12:006",
+        "curtain-12:007",
+        "curtain-12:008",
+        "curtain-12:009",
+        "curtain-12:010",
+        "curtain-12:011",
+        "curtain-12:012",
+        "curtain-12:013",
+        "curtain-12:014",
+        "curtain-12:015",
+        "curtain-12:016",
+        "curtain-12:017",
+        "curtain-12:018",
+        "curtain-12:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.601171875,
+        "mask_coverage_0_35": 0.6708333333333333,
+        "width_m_min": 0.0036944668355069718,
+        "width_m_max": 0.008241912651173725,
+        "depth_span_m_max": 0.007773552639712449
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6708333333333333,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6708333333333333
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.721875,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.703125
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.75,
+          "best_scale": 0.8,
+          "scaled_coverage": 0.6666666666666666
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7833333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-12",
+        1
+      ],
+      "rect_px": [
+        244,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.4775390625,
+        0.3994140625,
+        0.5537109375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-12:000",
+        "curtain-12:001",
+        "curtain-12:002",
+        "curtain-12:003",
+        "curtain-12:004",
+        "curtain-12:005",
+        "curtain-12:006",
+        "curtain-12:007",
+        "curtain-12:008",
+        "curtain-12:009",
+        "curtain-12:010",
+        "curtain-12:011",
+        "curtain-12:012",
+        "curtain-12:013",
+        "curtain-12:014",
+        "curtain-12:015",
+        "curtain-12:016",
+        "curtain-12:017",
+        "curtain-12:018",
+        "curtain-12:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5883463541666667,
+        "mask_coverage_0_35": 0.6713541666666667,
+        "width_m_min": 0.004059755626715684,
+        "width_m_max": 0.009119027342687425,
+        "depth_span_m_max": 0.006220155895703057
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6713541666666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6713541666666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6989583333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6791666666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.8125,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6833333333333333
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9166666666666666,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-13",
+        0
+      ],
+      "rect_px": [
+        292,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.5712890625,
+        0.3994140625,
+        0.6474609375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-13:000",
+        "curtain-13:001",
+        "curtain-13:002",
+        "curtain-13:003",
+        "curtain-13:004",
+        "curtain-13:005",
+        "curtain-13:006",
+        "curtain-13:007",
+        "curtain-13:008",
+        "curtain-13:009",
+        "curtain-13:010",
+        "curtain-13:011",
+        "curtain-13:012",
+        "curtain-13:013",
+        "curtain-13:014",
+        "curtain-13:015",
+        "curtain-13:016",
+        "curtain-13:017",
+        "curtain-13:018",
+        "curtain-13:019"
+      ],
+      "orientation_quarter_turn": false,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.6139973958333333,
+        "mask_coverage_0_35": 0.6596354166666667,
+        "width_m_min": 0.002736241999974201,
+        "width_m_max": 0.008170264000011281,
+        "depth_span_m_max": 0.007108513504540092
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6596354166666667,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6596354166666667
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.7052083333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6833333333333333
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7291666666666666,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.675
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.7666666666666667,
+          "best_scale": 0.65,
+          "scaled_coverage": 0.6333333333333333
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "curtain",
+        "curtain-13",
+        1
+      ],
+      "rect_px": [
+        340,
+        212,
+        40,
+        96
+      ],
+      "uv_rect": [
+        0.6650390625,
+        0.3994140625,
+        0.7412109375,
+        0.5849609375
+      ],
+      "fiber_ids": [
+        "curtain-13:000",
+        "curtain-13:001",
+        "curtain-13:002",
+        "curtain-13:003",
+        "curtain-13:004",
+        "curtain-13:005",
+        "curtain-13:006",
+        "curtain-13:007",
+        "curtain-13:008",
+        "curtain-13:009",
+        "curtain-13:010",
+        "curtain-13:011",
+        "curtain-13:012",
+        "curtain-13:013",
+        "curtain-13:014",
+        "curtain-13:015",
+        "curtain-13:016",
+        "curtain-13:017",
+        "curtain-13:018",
+        "curtain-13:019"
+      ],
+      "orientation_quarter_turn": true,
+      "projection": {
+        "fiber_count": 20,
+        "mean_coverage": 0.5846354166666666,
+        "mask_coverage_0_35": 0.6380208333333334,
+        "width_m_min": 0.003249211160065155,
+        "width_m_max": 0.008652194166406555,
+        "depth_span_m_max": 0.005849112613130186
+      },
+      "mips": [
+        {
+          "size": [
+            40,
+            96
+          ],
+          "raw_coverage": 0.6380208333333334,
+          "best_scale": 1.0,
+          "scaled_coverage": 0.6380208333333334
+        },
+        {
+          "size": [
+            20,
+            48
+          ],
+          "raw_coverage": 0.6645833333333333,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.6572916666666667
+        },
+        {
+          "size": [
+            10,
+            24
+          ],
+          "raw_coverage": 0.7458333333333333,
+          "best_scale": 0.7,
+          "scaled_coverage": 0.6625
+        },
+        {
+          "size": [
+            5,
+            12
+          ],
+          "raw_coverage": 0.9,
+          "best_scale": 0.75,
+          "scaled_coverage": 0.65
+        }
+      ]
+    }
+  ]
+}
