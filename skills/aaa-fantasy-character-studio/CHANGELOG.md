@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.4.1 — 2026-11-30 — Alpha maintenance (PARTIAL)
+
+### Added / Fixed
+- Bounded elbow weight repair, exact comparison, no source scalp/UV/rest/clip changes; all 20 sampled body poses have zero extreme faces.
+- Strict adaptive card knot and global triangle-budget validation; assembled all three LODs, rejected uniform LOD2 and selected adaptive 4,928-triangle LOD2 after actual sampled collision checks.
+- 153 body tests; companion numerical assertion fix and negative root displacement test (159 tests). Actual guide-proxy step-size comparison, dependency inventory and closure ledger.
+### Known limitations
+- Production anatomy/hairline, natural visual coverage, artist topology/UV, dense bake, facial/finger motion, continuous/hair-hair collision, dense dynamics, independent Agent, target engine/device and free entitlement remain open. No new milestone or schema change.
+
 ## 3.4.0 — 2026-11-30 — Alpha (partial milestone)
 
 ### Added

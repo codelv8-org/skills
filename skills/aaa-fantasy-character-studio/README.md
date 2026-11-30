@@ -1,8 +1,11 @@
-# AAA Fantasy Character Studio v3.4.0 Alpha
+# AAA Fantasy Character Studio v3.4.1 Alpha
 
 Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a deterministic MeshIR-to-HairIR attachment adapter. This alpha retains the protected body runtime mesh, sampled PBR and body rig, and adds explicit companion HairIR/card assembly, immutable shared-skeleton GLB append, animated root/tie tests, sampled collision rejection and deterministic hair swapping. Default remains a bald body; only assemble hair on explicit request. It does not implement automatic production-quality reconstruction, quad retopology, dense baking or full grooming. The prior native compiler and evidence gates remain available.
 
 v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-derived MASK atlas/LOD integration, bounded guide repair and matched-camera scalp coverage. Default stays bald. Visual quality remains REVIEW_REQUIRED; see [actual evidence](examples/visual-v34/README.md) and [reproduction](references/visual-fidelity.md).
+
+## Maintenance v3.4.1
+- See [closure evidence](examples/maintenance-v341/README.md) and [maintenance workflow](references/maintenance.md). Residual elbow area distortion and adaptive LOD2 sampled collision repaired; all three LODs assembled and sampled. Full production visual acceptance, independent Agent and target-device QA remain open. Roadmap advancement frozen.
 
 ## Install and activate
 Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. The v3.0 compiler/adapter requires Python 3.10+ standard library; v3.1 continuous surface backend uses optional NumPy/SciPy/scikit-image tested on Python 3.13.5 in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.

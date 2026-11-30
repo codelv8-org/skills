@@ -1,0 +1,177 @@
+{
+  "status": "PASS_SAMPLED_MAINTENANCE_VISUAL_REVIEW_REQUIRED",
+  "body_tests": 153,
+  "hair_tests": 159,
+  "weight_repair": {
+    "baseline_glb_sha256": "d9a1d50df703acd653f1fc18d503ca9eacd32fc038b9a9e85b79ed1aadb39a0b",
+    "candidate_glb_sha256": "990d6c1dc4b997f30ebc02d4fb8b550256828f6c5ff7ce9bf5794e0f1b1f03b1",
+    "changed_weight_rows": 1505,
+    "decision": "ACCEPT_DIAGNOSTIC_TRIAL",
+    "limitations": "Area-ratio metric only; no collision or production pose acceptance. Extreme faces remain review-required.",
+    "master_unchanged": true,
+    "per_clip": {
+      "arm_flex": {
+        "baseline": {
+          "max_area_ratio": 4.1515714222959454,
+          "min_area_ratio": 0.21034020601492281,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 3
+        },
+        "candidate": {
+          "max_area_ratio": 2.970775603155013,
+          "min_area_ratio": 0.3183934596355763,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "nonregression": true
+      },
+      "head_turn": {
+        "baseline": {
+          "max_area_ratio": 1.9707080105685701,
+          "min_area_ratio": 0.6550589844726279,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "candidate": {
+          "max_area_ratio": 1.9707080105685701,
+          "min_area_ratio": 0.6550589844726279,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "nonregression": true
+      },
+      "leg_step": {
+        "baseline": {
+          "max_area_ratio": 3.6251868642035703,
+          "min_area_ratio": 0.25815323250333894,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "candidate": {
+          "max_area_ratio": 3.6251868642035703,
+          "min_area_ratio": 0.25815323250333894,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "nonregression": true
+      },
+      "torso_turn": {
+        "baseline": {
+          "max_area_ratio": 1.754939545376085,
+          "min_area_ratio": 0.28380530930126247,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "candidate": {
+          "max_area_ratio": 1.754939545376085,
+          "min_area_ratio": 0.28380530930126247,
+          "worst_collapsed_faces": 0,
+          "worst_extreme_faces": 0
+        },
+        "nonregression": true
+      }
+    },
+    "same_rest_geometry_uv_tangent_material_maps_and_motion": true,
+    "scalp_sha256": "a5d38db7c560aa33a26e209fe8bba2e082c548753753b103f2da5ebfb3dc3a6e",
+    "sum_worst_extreme_faces": [
+      3,
+      0
+    ]
+  },
+  "selected_lods": [
+    "lod0",
+    "lod1",
+    "lod2-adaptive12"
+  ],
+  "selected_pose_count": 39,
+  "selected_distance_samples": 3610880,
+  "lods": {
+    "lod0": {
+      "status": "DIAGNOSTIC_PASS",
+      "sha256": "39cb657f7061be4f334453b716a8a159132bc2051631f591b33ac62907bdf750",
+      "triangles": 55552,
+      "samples": 2556736,
+      "hits": 0,
+      "max_penetration_m": 0.00062203051456756,
+      "root_error_m": 8.862108047796282e-08
+    },
+    "lod1": {
+      "status": "DIAGNOSTIC_PASS",
+      "sha256": "58eeb659f1ac4b1d64313d928aac2548719c11f15339458af8a6705fcd722095",
+      "triangles": 17024,
+      "samples": 789152,
+      "hits": 0,
+      "max_penetration_m": 0.0004449453409936152,
+      "root_error_m": 8.870160528904497e-08
+    },
+    "lod2-adaptive12": {
+      "status": "DIAGNOSTIC_PASS",
+      "sha256": "8a825d22fa39cddc0be136833d9cfd31200a4df7b1fcff755da4f125be256805",
+      "triangles": 4928,
+      "samples": 264992,
+      "hits": 0,
+      "max_penetration_m": 0.0004449453409936152,
+      "root_error_m": 9.638970557635695e-08
+    },
+    "lod2-uniform10": {
+      "status": "REVIEW_REQUIRED",
+      "sha256": "398cf3d8f5dd785366208ab8e8d5e82e586e25cedd1d4675945160e25af79061",
+      "triangles": 4032,
+      "samples": 218400,
+      "hits": 117,
+      "max_penetration_m": 0.0031282502329078444,
+      "root_error_m": 9.638970557635695e-08
+    },
+    "lod2-uniform12": {
+      "status": "REVIEW_REQUIRED",
+      "sha256": "c5cb632bce462199f37febf06b32ef2f5ba484549e5d983b37fbc51d539927ed",
+      "triangles": 4928,
+      "samples": 264992,
+      "hits": 39,
+      "max_penetration_m": 0.005604415796176873,
+      "root_error_m": 9.638970557635695e-08
+    }
+  },
+  "proxy_motion_initial": {
+    "status": "FAIL_PROXY",
+    "scope": "guide sampled centerlines, PBD stretch constraints, rest-position force, analytic radial ellipsoid; no bending/twist physics, friction, self collision, anatomical or swept-segment collision",
+    "guide_count": 224,
+    "samples": 24,
+    "frames": 61,
+    "dt_s": 0.008333333333333333,
+    "pinned_points": 224,
+    "max_pin_error_m": 0.0,
+    "max_segment_relative_error": 0.3117979958659418,
+    "segment_error_limit": 0.12,
+    "max_unpinned_radial_penetration_ratio": null,
+    "collider": "NONE",
+    "max_displacement_m": 0.060714853747302365,
+    "dense_strands": "NOT_SIMULATED",
+    "engine_animation": "NOT_TESTED",
+    "elapsed_seconds": 2.407
+  },
+  "proxy_motion_refined": {
+    "status": "PASS_PROXY_ONLY",
+    "scope": "guide sampled centerlines, PBD stretch constraints, rest-position force, analytic radial ellipsoid; no bending/twist physics, friction, self collision, anatomical or swept-segment collision",
+    "guide_count": 224,
+    "samples": 24,
+    "frames": 121,
+    "dt_s": 0.004166666666666667,
+    "pinned_points": 224,
+    "max_pin_error_m": 0.0,
+    "max_segment_relative_error": 0.03483352360935976,
+    "segment_error_limit": 0.12,
+    "max_unpinned_radial_penetration_ratio": null,
+    "collider": "NONE",
+    "max_displacement_m": 0.05354846599629723,
+    "dense_strands": "NOT_SIMULATED",
+    "engine_animation": "NOT_TESTED",
+    "elapsed_seconds": 6.817
+  },
+  "release": "Alpha; previous visual/production gaps remain open",
+  "runtime": "ChatGPT hosted CPU",
+  "independent_agent": "NOT_TESTED",
+  "target_engine": "NOT_TESTED_LOCALLY",
+  "provider_free_entitlement": "UNVERIFIED",
+  "additional_paid_external_api_calls": 0
+}

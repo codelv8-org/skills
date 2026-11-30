@@ -13,11 +13,16 @@
 - 125/125 unit tests, 13 fixed pose samples per style; all selected sample penetrations <=1 mm, exact animated roots/ties <=1 um. Baseline and adverse collision candidates rejected. Actual matched version, repair, swap and pose renders retained.
 - PARTIAL: existing conservative crown only, no full anatomical hairline. Stiff planar ribbons/poor side coverage, no native strands, alpha atlas or hair dynamics, no continuous collision. Body anatomy and remaining v3.2 deformation remain review-required. No production gate waiver.
 
-## Current — 3.4.0 Alpha: Visual fidelity and production gap closure (PARTIAL)
+## Current — 3.4.1 Alpha maintenance (PARTIAL): Visual fidelity and production gap closure (PARTIAL)
 - Authored expanded synthetic scalp disk, seven regions, revision 3; exact legacy attachment verification and immutable welded geometry/pose parity. Actual companion fibers, projected MASK atlas and three hair LODs; exact LOD0 assembly, source/texture checks, sampled collision repair and fixed-camera coverage comparison.
 - Technical diagnostic candidate selected, production visual gate remains REVIEW_REQUIRED. Front/side hair coverage improves but back regresses; insufficient front coverage and stylized card appearance. No approved anatomical hairline or real-reference likeness.
 
-## Next — 3.5: Reference-driven anatomy, scalp and motion acceptance
+## Maintenance closure / no roadmap advance
+- PASS sampled diagnostics: 153 body tests, 159 companion tests (floating-point CI assertion repaired without changing the root validator), exact elbow repair 3 to 0 extreme faces, LOD0/LOD1/adaptive LOD2 assembly at 39 poses and zero samples deeper than 1 mm. Proxy-only guide simulation passes after step-size refinement; no anatomical collider.
+- OPEN: real-reference anatomy and anatomical hairline, per-view visual coverage and natural groom, artist quad/UV, dense PBR, face/finger rig, continuous and hair-hair collision, dense hair dynamics, independent AI Agent, target-device performance, verified free entitlement and legal review. Do not declare closed solely from synthetic diagnostic passes. Keep the next milestone frozen pending closure or an explicitly approved scope change.
+- See [maintenance evidence](examples/maintenance-v341/README.md).
+
+## Next — 3.5 (FROZEN): Reference-driven anatomy, scalp and motion acceptance
 - Independently review actual reference-driven body/face/eyes/ears/hands/feet and anatomical hairline; repair earliest failed anatomy gate before surface/rig. Keep source master and all old scalp revisions, explicitly rebind on accepted change.
 - Artist/deformation-aware quad loops, UV, dense bake and skin lookdev; resolve three residual arm-flex faces and test facial/finger motion. Companion owns improved clump structure and strand/card materials; improve front coverage without hiding regressions. Evaluate true secondary motion and continuous body/hair and hair-hair clearance using a verified free backend. Keep blocked gates honest.
 - Use actual matched real-reference renders and independent review; test target-engine alpha/mips, animation, LOD and performance if available. Do not promote on synthetic coverage alone.
