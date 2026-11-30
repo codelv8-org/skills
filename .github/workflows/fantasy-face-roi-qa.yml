@@ -1,0 +1,45 @@
+name: Fantasy face ROI experiment QA
+on:
+  pull_request:
+    paths:
+      - 'skills/aaa-fantasy-character-studio/**'
+      - '.github/workflows/fantasy-face-roi-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  head-roi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned CPU anatomy dependencies
+        run: |
+          python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-anatomy.txt
+          python -m pip install Pillow==12.3.0
+      - name: Run targeted tests
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          mkdir -p "$RUNNER_TEMP/face-roi-artifact"
+          set -o pipefail
+          python -m unittest discover -s scripts -p 'test_face_roi.py' -v 2>&1 | tee "$RUNNER_TEMP/face-roi-artifact/tests.txt"
+      - name: Generate and re-read actual GLBs
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          python scripts/face_roi.py "$RUNNER_TEMP/face-roi-artifact/output"
+          python -m pip freeze > "$RUNNER_TEMP/face-roi-artifact/dependencies.txt"
+      - name: Package exact tracked skill
+        run: |
+          git rev-parse HEAD > "$RUNNER_TEMP/face-roi-artifact/commit.txt"
+          git archive --format=zip --prefix=aaa-fantasy-character-studio/ -o "$RUNNER_TEMP/face-roi-artifact/skill.zip" HEAD:skills/aaa-fantasy-character-studio
+          python -m zipfile -t "$RUNNER_TEMP/face-roi-artifact/skill.zip"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: fantasy-face-roi-experiment
+          path: ${{ runner.temp }}/face-roi-artifact
+          retention-days: 14
+          if-no-files-found: warn
