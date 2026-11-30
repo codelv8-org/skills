@@ -1,0 +1,22 @@
+{
+  "schema": "0.8-photo-tail-1",
+  "source_kind": "public_photo",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Indian_woman_in_ponytail.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Indian_woman_in_ponytail.jpg",
+  "creator": "Sonisha2112",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [768,1024],
+  "annotation_size": [750,1000],
+  "annotation_basis": "Approximate assistant visual trace of the displayed rear-view photo; NOT independently human reviewed. Only visible ponytail below the tie, excluding loose side hair and hair tie; depth and scale unobserved.",
+  "review_status": "DRAFT_TRACE",
+  "camera_status": "ASSUMED_REAR_ORTHOGRAPHIC",
+  "fit": [[278,249,281],[315,229,293],[390,207,317],[470,194,331],[550,197,331],[630,200,319],[720,212,299],[790,218,278],[840,234,264],[855,250,255]],
+  "holdout": [[350,216,303],[430,199,326],[505,193,333],[590,200,326],[675,207,309],[755,216,290],[820,225,271]],
+  "crop": [0,240,640,880],
+  "assumed_m_per_px": 0.00075,
+  "assumed_depth_ratio": 0.45,
+  "assumed_posterior_m": 0.12,
+  "source_dimensions_only_no_hash": true,
+  "unknown": ["camera intrinsics", "absolute scale", "occluded side and depth", "scalp and upstream hair", "true strand count and material"]
+}

@@ -35,3 +35,7 @@ Implemented reviewed region area root sampling and bounded same-region three-gui
 ## v0.7 development milestone 6 (unreleased)
 
 New synthetic full hair-cap half-up fixture with five disjoint scalp regions, area-weighted adaptive density and authored crown swirl, continuous tube strands and split upstream/tail HairIR, 424 shared tie slots and three sampled kinematic poses, independent bounded nonconvex diagnostic coupon. Matched same-input control/candidate, 217 local tests passed. Optional native rest materialization and Cycles CI pending verification. No full nonconvex repair, reference-driven region inference or live tie rig. Next: calibrated real-reference benchmark, cohesive visual flow, independent agent and remaining release gates.
+
+## v0.8 development milestone 1 (unreleased)
+
+Added first public-photo visible-tail draft trace, fit/holdout isolation, bounded same-budget parametric geometry, exact GLB/render selection and optional native rest materializer. 225 local tests pass. Real-reference multi-view calibrated head and hairline reconstruction, reviewed annotation, material/visual approval and all remaining native/engine/independent Agent release gates remain open.

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — v0.8 development (2026-11-30)
+
+### Dev1 photo-tail
+- Added public CC0 photo provenance and draft visible-tail section trace, disjoint within-photo holdout, same-budget bounded parametric geometry and exact GLB CPU rendering gate, optional native rest materialization. 8 new tests (225 local PASS). No calibrated camera, hidden depth, scalp-bound HairIR or real visual approval; public release unchanged.
+
 ## Unreleased — v0.7 development (2026-11-30)
 
 ### Dev6 regional half-up

@@ -138,3 +138,7 @@ See [anatomical development](references/anatomical-development.md). Scoped close
 ### Dev6 regional half-up (unreleased)
 
 See [regional development](references/regional-development.md). A new authored synthetic cap with five regions, half-up tie slots and separate loose underlayer. Exact template only, not automatic real-reference reconstruction. Reproduce control/candidate and native rest materialization; do not confuse sampled tie poses or concave coupon with full dynamic collision.
+
+### v0.8-dev1 photo-tail benchmark (unreleased)
+
+See [photo-tail development](references/photo-tail-development.md). First public-photo draft trace, exact geometry and held-out section diagnostic. Does not reconstruct hidden depth, full hairstyle or calibrated head; public version unchanged.
