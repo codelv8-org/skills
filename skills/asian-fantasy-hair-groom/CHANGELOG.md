@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — v0.7 development (2026-11-30)
+
+### Added
+- Multi-scale intensity-orientation agreement, reviewed ROI score, orthographic calibration with held-out landmarks (dev1); integrated bounded appearance/mask objective and reviewed root moves with exact-GLB feedback and rollback (dev2).
+- Reproducible actual rear-curtain recovery and matched v0.6 mask-only comparison. 184/184 local unit tests; CI verification pending at commit.
+
+### Fixed
+- Exact-zero root-error test now uses <=1e-12 m numerical tolerance. The production binding threshold and previous outputs are unchanged.
+
+### Limitations
+- Synthetic-only, front-oblique evidence can be insufficient, root proposals are explicit rather than inferred. No anatomical crown reconstruction, native DCC, engine or independent Agent certification. No breaking changes or removals; public version stays 0.6.0 Alpha. Release gates and catalog refresh pending.
+
 ## 0.6.0 — 2026-11-30 — Alpha
 
 ### Added

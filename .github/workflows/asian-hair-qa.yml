@@ -45,7 +45,27 @@ jobs:
       - name: Reproduce v0.7 development fidelity coupon
         working-directory: skills/asian-fantasy-hair-groom
         run: python scripts/fidelity_fixture.py "$RUNNER_TEMP/asian-hair-delivery/fidelity-coupon"
+      - name: Reproduce v0.7 dev2 exact-GLB refinement and version comparison
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/refine_fixture.py "$RUNNER_TEMP/asian-hair-delivery/appearance-refinement"
+          python scripts/refine_compare.py "$RUNNER_TEMP/asian-hair-delivery/appearance-refinement"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"asian-hair-delivery/appearance-refinement"
+          r=json.loads((p/"summary.json").read_text())
+          c=json.loads((p/"version-comparison.json").read_text())
+          assert r["baseline"]["triangles"] == r["selected"]["triangles"] == 129024
+          assert r["accepted"] >= 2 and r["moved_roots"] == ["curtain-00"]
+          assert r["selected"]["score"] > r["baseline"]["score"]
+          assert r["selected"]["mask"]["min_iou"] >= .99
+          assert any(x["decision"] == "ROLLBACK" for x in r["decisions"])
+          assert c["v07_dev2"]["combined_score"] > c["v06"]["combined_score"]
+          assert r["release_gate"] == "REVIEW_REQUIRED"
+          PY
       - name: Publish exact installable skill and test evidence
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: asian-fantasy-hair-groom-skill

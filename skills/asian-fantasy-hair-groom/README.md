@@ -118,3 +118,7 @@ See `examples/diagnostic/preview.png`, `cards.obj`, `cards.glb`, `guides.json`, 
 | Hair Tool / GBH / FollicleFX / 3D Hair Brush / Hair Net | Optional documentation reviewed; not installed or tested |
 
 MCP inventory has been tested against a synthetic stdio server only; live Blender and GroomLab integration remains NOT TESTED / BLOCKED in hosted chat. No AAA/game-ready certification. Native integration and independent execution-mode comparison remain pending; catalog PR uses synthetic fixture only. Use only https://github.com/codelv8-org/skills for official distribution.
+
+## Unreleased v0.7 development
+
+See [refinement contract](references/refinement-development.md) and [synthetic rear-curtain example](examples/appearance-refinement/README.md). The integrated optimizer uses exact regenerated GLB with mask/contour and appearance/ROI guards. The public catalog version remains 0.6.0 Alpha. Native DCC, engine and independent Agent tests remain pending.

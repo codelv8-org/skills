@@ -15,3 +15,7 @@ Next acceptance (v0.7 Alpha / Beta candidate): robust multisampling/appearance-a
 ## v0.7 development milestone 1 (unreleased)
 
 Added matched RGB axial-orientation and region diagnostics, a separate baseline/incumbent guard, and a roll-free orthographic camera fit with disjoint holdout tests. Actual GLB coupon and 12 new local unit tests. See [fidelity development notes](references/fidelity-development.md). Integration into guide search, crown reconstruction, real references, DCC/engine and independent Agent remain pending. No official version promotion.
+
+## v0.7 development milestone 2 (unreleased)
+
+Integrated bounded actual-GLB appearance/mask search and reviewed single-root moves, all-view ROI/contour/orientation/coverage guard and cumulative geometry bounds. Synthetic rear-curtain recovery accepts two of six, with same-budget mask-only comparison; initial front-oblique scope blocked by low evidence. 184 local tests pass including numerical regression fix. See [refinement](references/refinement-development.md). Next: native backend/engine tests, real-reference calibration, anatomy-aware crown proposals and independent benchmark; release remains 0.6.0 until verified.
