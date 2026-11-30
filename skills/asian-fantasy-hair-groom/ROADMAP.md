@@ -27,3 +27,7 @@ Implemented narrow exact GLB static audit, full-mip memory estimate, offline alp
 ## v0.7 development milestone 4 (unreleased)
 
 Implemented exact geometry-preserving texture LOD, per-swatch coverage scaling, optional hashed explicit mip sidecar, matched WebGL2 acceptance/rollback and bounded in-memory card-removal trial. Added deterministic bounded native child curve interpolation, nonrigid scalp QA and Cycles hair render harness. 194 local tests pass; hosted native/browser outcomes require verification. Real-reference, tie dynamics, collision, GroomLab, hardware and independent Agent still pending.
+
+## v0.7 development milestone 5 (unreleased)
+
+Implemented reviewed region area root sampling and bounded same-region three-guide blending, local authored tangent flow, convex scalp segment repair/validation, capsule overlap diagnostic and explicit kinematic tie movement. Equal 448-curve actual GLB comparison; 207 local tests pass. Hosted matched native QA pending verification at initial commit. General nonconvex anatomy, crown whorl, dense tied groom, true fiber collision and real-reference approval still open.

@@ -130,3 +130,7 @@ See [runtime validation](references/runtime-validation.md). Static asset checks 
 ### Dev4 dense and texture QA (unreleased)
 
 See [dev4 optimization](references/dev4-optimization.md). Candidate reduction does not replace original assets until engine guards pass. Native Python child interpolation and nonrigid/Cycles tests are scoped synthetic diagnostics.
+
+### Dev5 region distribution (unreleased)
+
+See [anatomical development](references/anatomical-development.md). Scoped closed-convex scalp diagnostics and separate kinematic tie coupon only; use approved region maps and review actual rendered geometry. Not full anatomical or production approval.

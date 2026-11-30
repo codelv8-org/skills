@@ -23,12 +23,17 @@ def interpolate(ir,sc,children=32,seed=41):
     return rows
 
 
-def main(ip,sp,out):
+def main(ip,sp,out,contract_path=None):
     import bpy
     from mathutils import Vector
     out=Path(out).resolve();out.mkdir(parents=True,exist_ok=False);report={'status':'FAIL','blender':bpy.app.version_string,'scope':'synthetic scalp-only interpolated native curves; not automatic anatomical grooming','source_sha256':hi.digest(ip),'scalp_sha256':hi.digest(sp),'tie':'NOT_TESTED','collision':'NOT_TESTED','groomlab':'NOT_TESTED'}
     try:
-        ir=hi.load(ip);sc=hi.load(sp);require(hi.verify_bindings(ir,sp)['status']=='PASS','verified source required');rows=interpolate(ir,sc);v=np.array(sc['vertices_m']);f=np.array(sc['triangles']);sizes=[len(r[0]) for r in rows];points=np.concatenate([r[0] for r in rows]);starts=np.r_[0,np.cumsum(sizes)[:-1]]
+        ir=hi.load(ip);sc=hi.load(sp);require(hi.verify_bindings(ir,sp)['status']=='PASS','verified source required');rows=interpolate(ir,sc);camera_center=np.concatenate([r[0] for r in rows]).mean(axis=0)
+        if contract_path is not None:
+            import anatomical_groom as ag
+            cfg=hi.load(contract_path);v,f,planes=ag.contract(ir,sp,cfg);rows=ag.distribute(ir,v,f,planes,cfg);report.update(contract_sha256=hi.digest(contract_path),method='reviewed area-sampled child roots and three-guide blending',scoped_geometry=ag.metrics(rows,v,f,planes,cfg))
+            require(report['scoped_geometry']['interior_crossing_segments']==0,'candidate crosses scalp')
+        v=np.array(sc['vertices_m']);f=np.array(sc['triangles']);sizes=[len(r[0]) for r in rows];points=np.concatenate([r[0] for r in rows]);starts=np.r_[0,np.cumsum(sizes)[:-1]]
         bpy.ops.wm.read_factory_settings(use_empty=True);scene=bpy.context.scene;mesh=bpy.data.meshes.new('Scalp');mesh.from_pydata(v.tolist(),[],f.tolist());mesh.update();obj=bpy.data.objects.new('Scalp',mesh);scene.collection.objects.link(obj);uv=mesh.uv_layers.new(name='BindingUV');grid=math.ceil(math.sqrt(len(f)));uvs=[]
         for poly in mesh.polygons:
             t=(np.array([[.12,.12],[.88,.12],[.12,.88]])+[poly.index%grid,poly.index//grid])/grid;uvs.append(t)
@@ -46,7 +51,7 @@ def main(ip,sp,out):
         # Actual CPU Cycles hair shader; diagnostic thick radius, not physical fiber scale.
         mat=bpy.data.materials.new('Diagnostic Hair BSDF');mat.use_nodes=True;nodes=mat.node_tree.nodes;nodes.clear();bs=nodes.new('ShaderNodeBsdfHairPrincipled');bs.parametrization='COLOR';bs.inputs['Color'].default_value=(.10,.045,.025,1);mat.node_tree.links.new(bs.outputs[0],nodes.new('ShaderNodeOutputMaterial').inputs['Surface']);c.materials.append(mat);obj.hide_render=True
         scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=12;scene.cycles.use_denoising=True;scene.render.resolution_x=512;scene.render.resolution_y=512;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='PNG';scene.render.film_transparent=True;scene.world=bpy.data.worlds.new('Diagnostic World');scene.world.use_nodes=True;scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.35,.35,.35,1);scene.world.node_tree.nodes['Background'].inputs[1].default_value=.55
-        cam=bpy.data.objects.new('Camera',bpy.data.cameras.new('Camera'));scene.collection.objects.link(cam);scene.camera=cam;center=Vector(points.mean(axis=0));cam.location=center+Vector((.4,.65,.16));cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=.43
+        cam=bpy.data.objects.new('Camera',bpy.data.cameras.new('Camera'));scene.collection.objects.link(cam);scene.camera=cam;center=Vector(camera_center);cam.location=center+Vector((.4,.65,.16));cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=.43
         for name,pos,power in [('Key',(.35,.4,.4),18),('Rim',(-.3,-.3,.22),24)]:
             data=bpy.data.lights.new(name,'AREA');data.energy=power;data.shape='DISK';data.size=.30;light=bpy.data.objects.new(name,data);scene.collection.objects.link(light);light.location=center+Vector(pos);light.rotation_euler=(center-light.location).to_track_quat('-Z','Y').to_euler()
         path=out/'dense-native.blend';bpy.ops.wm.save_as_mainfile(filepath=str(path));bpy.ops.wm.open_mainfile(filepath=str(path));reopen=evaluate();require(float(np.max(np.linalg.norm(reopen-points,axis=1)))<2e-5,'reopen mismatch');scene=bpy.context.scene;scene.render.filepath=str(out/'hair-render.png');bpy.ops.render.render(write_still=True);img=bpy.data.images.load(str(out/'hair-render.png'));pix=np.array(img.pixels[:]).reshape(-1,4);require(np.count_nonzero(pix[:,3]>.05)>100,'empty hair render');report.update(status='PASS_SCOPED_DENSE_NATIVE',blend_sha256=hi.digest(path),render_sha256=hi.digest(out/'hair-render.png'),render_visible_pixels=int(np.count_nonzero(pix[:,3]>.05)))
@@ -55,4 +60,4 @@ def main(ip,sp,out):
     finally:(out/'dense-report.json').write_text(json.dumps(report,indent=2)+'\n')
 
 if __name__=='__main__':
-    a=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else sys.argv[1:];p=argparse.ArgumentParser(description=__doc__);p.add_argument('hairir');p.add_argument('scalp');p.add_argument('out');q=p.parse_args(a);main(q.hairir,q.scalp,q.out)
+    a=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else sys.argv[1:];p=argparse.ArgumentParser(description=__doc__);p.add_argument('hairir');p.add_argument('scalp');p.add_argument('out');p.add_argument('--reviewed-contract');q=p.parse_args(a);main(q.hairir,q.scalp,q.out,q.reviewed_contract)

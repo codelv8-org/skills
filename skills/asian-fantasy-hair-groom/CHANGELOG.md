@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.7 development (2026-11-30)
 
+### Dev5 region distribution and collision QA
+- Added explicit region/flow contract, deterministic area-sampled roots, bounded same-region guide blending, exact convex scalp segment check/repair, conservative capsule overlap counts and explicit kinematic tie motion with junction and scalp guard. Matched actual equal-budget GLB comparison and optional native candidate render, 11 new tests (207 local PASS). Remaining collision/visual gates explicit; no release promotion.
+
 ### Dev4 dense and texture QA
 - Added reduced atlas candidates, coverage-preserving alpha scales and explicit mip sidecars, exact-accessor guard, matched WebGL2 comparison/rollback and card overlap probes. Added bounded native interpolation and nonrigid/Cycles diagnostic. 194 local tests PASS; hosted results require verification. No public version change or production claim.
 
