@@ -1,21 +1,29 @@
-# AAA Fantasy Character Studio v2.0.0
+# AAA Fantasy Character Studio v3.0.0 Alpha
 
-**Release status: Beta.** Agent-native, cloud-first generation and validation of original semi-realistic Xianxia/Wuxia characters. The name describes the target art direction, not a certified AAA quality level.
+Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a deterministic MeshIR-to-HairIR attachment adapter. This alpha implements a portable integration kernel and a synthetic body fixture; it does not implement automatic production-quality human anatomy reconstruction, retopology, baking, or full grooming. The prior native compiler and evidence gates remain available.
 
-## Use
-Invoke `@AAA Fantasy Character Studio` or request “Create an original Xianxia sword immortal from this A-pose, using STRICT_AGENT_CLOUD, no external 3D API, with editable MeshIR and GLB.” Thai: “ปั้นตัวละครเซียนกระบี่ 3D จากภาพนี้ บน Cloud ไม่ใช้ Meshy/Tripo พร้อม GLB และหลักฐาน QA”. Input: text, reference images, multiview, or authorized mesh. Output: real editable geometry, source/IR, GLB and honest gate evidence; rig, materials and animation only when actually implemented and verified. Do not activate for image-only concepts, tactical characters, low-poly workflows or requests to use an external 3D generation service without authorization.
+## Install and activate
+Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. Requires Python 3.10+ standard library in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.
 
-## Install
-Download the catalog ZIP (built by the repository Pages workflow), extract the skill folder into your agent's supported skill directory, or run the repository's existing installer:
+English: “Create a bald adult stylized Xianxia body in A-pose, hair-ready, export editable MeshIR and GLB.” Thai: “สร้างบอดี้ตัวละครเทพเซียนแบบไม่มีผม พร้อม scalp สำหรับ Asian Fantasy Hair Groom.” Direct: `@AAA Fantasy Character Studio`. Activate on body/face reference, turnaround, MeshIR, or authorized body mesh. Do not activate for hair-only, image-only, tactical, or low-poly-only requests.
+
+## Included implementation
+- `scripts/hair_ready.py`: validate reviewed scalp selection, explicit head identity, rigid head weights, stable source topology, unique attachment UV and coordinate conversion. Generate immutable canonical scalp and handoff.
+- `scripts/verify_export.py`: compare actual native GLB bind-pose scalp topology, positions, and weights against the source handoff.
+- `scripts/body_fixture.py`: reproducible analytic synthetic body, editable MeshIR, GLB, real clay views, diagnostic root probes, optional companion verification.
+- `scripts/test_hair_ready.py`: 20 new regression tests. Existing 26 compiler/gate tests retained.
+- `templates/scalp-selection.schema.json`, `assets/project.json`: authoring contracts.
+- `references/body-hair.md`, `references/free-only.md`: integration and operating policy. Other references describe scoped production workflow and known limitations.
+
+## Reproduce
+From skill root:
 
 ```sh
-./scripts/install-skill.sh --skill aaa-fantasy-character-studio --agent codex
+python -m unittest discover -s scripts -p 'test_*.py'
+python scripts/body_fixture.py NEW_OUTPUT_DIR --hair-skill /path/to/asian-fantasy-hair-groom --runtime YOUR_VERIFIED_RUNTIME
 ```
 
-Use `--agent antigravity` or `--agent claude` for the corresponding agent. Windows: `.\scripts\install-skill.ps1 -Skill aaa-fantasy-character-studio -Agent codex`. Chat platforms: import the complete skill ZIP when supported. Check [SKILL.md](SKILL.md) and [agent-native.md](references/agent-native.md) before execution.
+Omit `--hair-skill` to run without the companion; cross-skill root verification will be NOT_TESTED. Use the actual companion version, not guessed schema. See [benchmark evidence](examples/hair-ready/README.md).
 
-## Runtime and compatibility
-Python 3.10+ standard library for the native compiler and diagnostic renderer. Requires verified agent-platform cloud execution and writable artifacts; no additional Python packages, external 3D SaaS, local GPU or local generation in STRICT_AGENT_CLOUD. CLOUD_DCC requires explicit opt-in; PLAN_ONLY if hosted execution is missing. Codex, Claude Code and Antigravity are compatible by design when configured for hosted execution, not certified across provider/model tiers. Gemini 4 Hydrogen+, GPT-6 Sol+ and Claude Opus 5.5+ are user-selected targets, not verified execution entitlements or benchmark results. Chat-side fixture execution tested; separate agent-platform execution NOT TESTED.
-
-## Evidence and limitations
-See the [native compiler fixture showcase](../../assets/examples/fantasy-character/native-compiler-v2/index.html) and [v1 diagnostic baseline](../../assets/examples/fantasy-character/index.html). v2 compiles an authored 18-triangle, 19-vertex fixture with two joints and one explicit animation, not a full humanoid. 26 unit tests pass. The prior v1 G1 blockout and the v2 compiler fixture are different scenarios; do not interpret these as a visual quality comparison. The existing v1 overview illustration is retained as concept art; refreshed v2 overview and matched full-character mode/version benchmarks are pending. No AAA, photoreal, production-ready or game-ready certification. See [CHANGELOG.md](CHANGELOG.md) and [ROADMAP.md](ROADMAP.md).
+## Compatibility and limitations
+ChatGPT hosted CPU: diagnostic and automated tests PASS. Independent Codex/Claude Code/Antigravity/Gemini agent runs: NOT_TESTED; portable Python contract compatible by design where hosted execution is available. Blender, FBX, true deformation, full human reference fidelity, full body UV/PBR, physics, collisions, hair swapping, assembly, game performance and free-plan quota availability: NOT_TESTED or BLOCKED. No native scalp hair is authored. Do not use the fixture as an anatomical base or call it AAA/game-ready. The hair-ready adapter supports a reviewed connected scalp and rigid head skinning in native MeshIR v1; unsupported meshes must be repaired or handled by a separately validated backend.

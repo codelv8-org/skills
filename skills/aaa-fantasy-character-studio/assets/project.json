@@ -1,49 +1,13 @@
 {
-  "version": 2,
-  "profile": "DESKTOP_HERO",
-  "archetype": "XIANXIA_SWORD_IMMORTAL",
-  "reference_mode": "MULTIVIEW_CONCEPT",
-  "height_m": null,
-  "scale_is_assumed": true,
-  "pose": "A_POSE",
-  "views": [
-    "front",
-    "anatomical_left",
-    "back",
-    "anatomical_right",
-    "three_quarter"
-  ],
-  "engine": null,
-  "export_formats": [
-    "meshir.json",
-    "glb"
-  ],
-  "rig_required": true,
-  "clips": [
-    "idle",
-    "walk",
-    "run"
-  ],
-  "target_device": null,
-  "simultaneous_characters": null,
-  "triangle_budget": null,
-  "texture_budget": null,
-  "asset_licenses": [],
-  "observed_features": [],
-  "inferred_features": [],
-  "accepted_interpretation": null,
-  "critical_parts": [],
-  "execution_mode": "STRICT_AGENT_CLOUD",
-  "runtime_location": "UNVERIFIED",
-  "model_id": null,
-  "external_3d_api_allowed": false,
-  "local_generation_allowed": false,
-  "downloaded_3d_weights_allowed": false,
-  "capability_report": null,
-  "backend": null,
-  "limits": {
-    "max_iterations": 4,
-    "max_triangles": 150000,
-    "max_texture_bytes": 33554432
-  }
+  "version": 3, "mode": "hair-ready", "style_target": "STYLIZED_DONGHUA", "profile": "DESKTOP_HERO",
+  "archetype": "XIANXIA_SWORD_IMMORTAL", "reference_mode": "MULTIVIEW_CONCEPT", "height_m": null,
+  "scale_is_assumed": true, "pose": "A_POSE", "views": ["front", "anatomical_left", "back", "anatomical_right", "three_quarter"],
+  "engine": null, "export_formats": ["meshir.json", "glb"], "rig_required": true, "clips": [], "target_device": null,
+  "simultaneous_characters": null, "triangle_budget": null, "texture_budget": null, "asset_licenses": [],
+  "observed_features": [], "inferred_features": [], "accepted_interpretation": null, "critical_parts": [],
+  "execution_mode": "STRICT_AGENT_CLOUD", "runtime_location": "UNVERIFIED", "model_id": null, "free_only": true,
+  "free_entitlement": "UNVERIFIED", "external_3d_api_allowed": false, "local_generation_allowed": false,
+  "downloaded_3d_weights_allowed": false, "capability_report": null, "backend": null,
+  "hair_owner": "asian-fantasy-hair-groom", "hairir_schema": "0.3.0", "scalp_revision": null, "anatomical_left_axis": null,
+  "limits": {"max_iterations": 4, "max_triangles": 150000, "max_texture_bytes": 33554432}
 }

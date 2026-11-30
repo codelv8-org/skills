@@ -1,29 +1,31 @@
 # Changelog
 
-## 2.0.0 — 2026-11-28 — Beta
+## 3.0.0 — 2026-11-30 — Alpha (candidate)
 
 ### Added
-- STRICT_AGENT_CLOUD, CLOUD_DCC (opt-in), and PLAN_ONLY capability routing.
-- Editable MeshIR, standard-library GLB compiler, runtime preflight and deterministic CPU bind-clay renderer with camera lock.
-- Semantic parts, stable IDs, local repair checkpoints, authored skeleton/weights and explicit animation tracks.
-- Meshy/Tripo public workflow research and constraints; no proprietary model weights or service calls.
-- Eleven native tests (26 total including 15 prior tests), fixture and rendered evidence.
+- Mandatory free-only and cloud-first runtime/entitlement policy.
+- Body-only, hair-ready and head-only scopes; separate optional outfit scope.
+- Native body-to-scalp adapter for HairIR 0.3.0, exact source/selection hashes, semantic roles, head frame and attachment UV validation.
+- Actual GLB bind-surface verification and synthetic body/scalp benchmark with 12 root probes and a negative 1 mm test using the companion validator.
+- 20 new tests, 46 total passing in the hosted development environment.
 
 ### Changed
-- Default from DCC-first to verified cloud execution. Use Y-up/+Z in native MeshIR/glTF; explicitly map Blender axes. GLB and editable IR/code are primary outputs; FBX/BLEND require a verified cloud backend.
-- Retain all 12 G0–G11 quality gates and independent-review requirements.
+- Body owns the complete bald head, skin and scalp. Asian Fantasy Hair Groom owns all scalp hair, guides, cards, textures and hair dynamics.
+- Model choice is capability-based; no model name is assumed to guarantee tools or free entitlements.
+- Production gates retained, with scoped exclusions explicitly recorded.
 
 ### Fixed
-- Make absent tools and incomplete QA explicit rather than silently assuming Blender, model access, or a valid runtime. Add deterministic camera and compiler checks.
+- Explicit axis conversion and anatomical-side convention; reject altered source/selection/scalp, unsupported topology, inconsistent triangle winding, invalid rigid head weights and attachment UV overlap.
 
-### Removed
-- Mandatory Blender dependency for native GLB compilation. No existing production gate is removed.
-
-### Breaking changes
-- Default backend and source coordinate convention change; migrate axes explicitly and keep old accepted source/exports. DCC-only deliverables require opt-in.
+### Removed / breaking changes
+- Hair construction no longer belongs to the default character pipeline. Default output excludes clothing, armor and accessories; opt in to separate outfit assets.
+- Native MeshIR v1 and HairIR 0.3.0 unchanged. Do not reuse legacy scalp binding without verifying exact geometry and rebinding after edits.
 
 ### Tests and known limitations
-- 26/26 Python unit tests PASS on the ChatGPT-hosted development container; deterministic 4,708-byte fixture GLB SHA-256 `431c64a27d2c9c16b1710522757762b92cb0be60307c232e36e386ff3c52294b`; five bind-clay views produced. External learned reconstruction, automatic retopology, full UV overlap, high-to-low bakes, deformation, full glTF validator, target-engine performance and independent review are not certified. Matched v1/v2 visual and AI Chat/AI Agent benchmarks NOT TESTED. Separate provider/model execution NOT TESTED. Existing v1 concept overview retained pending refresh.
+46/46 local hosted Python unit tests pass. Native CPU fixture is not an anatomical or visual production benchmark. Independent agent, matched v2/v3 real character comparison, complete companion groom, native animation/rig, collisions, PBR, full engine import, free-tier quota and target device performance are not tested. New concept overview and production-level release evidence are pending.
 
-## 1.0.0 — prior baseline
-DCC-first production contract, G0–G11 quality gates, GLB inspection and evidence sealing. 15 synthetic tool tests. Prior G1 reference-traced prototype is preserved and explicitly failed visual fidelity; see the historical showcase.
+## 2.0.0 — previous release (historical)
+Agent-native cloud MeshIR compiler, native GLB export, CPU clay renderer, exact-candidate gate tooling; published diagnostic compiler fixture (18 triangles, 19 vertices). Prior tests retained, not a matched body-quality baseline.
+
+## 1.0.0 — initial release (historical)
+Fantasy character workflow with independent quality gates and G1 diagnostic prototype. See repository history for original records and evidence.

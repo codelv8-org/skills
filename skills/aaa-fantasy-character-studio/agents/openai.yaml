@@ -1,9 +1,7 @@
 interface:
   display_name: AAA Fantasy Character Studio
-  short_description: Cloud-first fantasy 3D meshes, rigs and staged QA
-  default_prompt: Build an original semi-realistic xianxia character from my reference,
-    using platform cloud execution, no external 3D SaaS, editable geometry, PBR, rigging, game export and independent quality
-    gates.
+  short_description: Free-only Xianxia body meshes with hair-ready scalp handoff
+  default_prompt: Create an original stylized Donghua adult Xianxia body and bald head in A-pose, free-only hosted execution, editable MeshIR and GLB, verified scalp handoff for Asian Fantasy Hair Groom. Do not create scalp hair.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
