@@ -42,6 +42,9 @@ jobs:
         run: |
           python scripts/feedback_fixture.py "$RUNNER_TEMP/asian-hair-reproduction"
           cp "$RUNNER_TEMP/asian-hair-reproduction/qa_evidence.json" "$RUNNER_TEMP/asian-hair-delivery/reproduced-qa.json"
+      - name: Reproduce v0.7 development fidelity coupon
+        working-directory: skills/asian-fantasy-hair-groom
+        run: python scripts/fidelity_fixture.py "$RUNNER_TEMP/asian-hair-delivery/fidelity-coupon"
       - name: Publish exact installable skill and test evidence
         uses: actions/upload-artifact@v7
         with:

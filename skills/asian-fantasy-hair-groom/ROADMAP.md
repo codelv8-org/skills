@@ -11,3 +11,7 @@
 | 1.0.0 Stable candidate | Matched reference, Blender/GroomLab/native quality/resource benchmark, independent Chat vs Agent, engine QA and catalog validation | Planned; evidence required |
 
 Next acceptance (v0.7 Alpha / Beta candidate): robust multisampling/appearance-aware silhouette feedback, verified camera/scalp calibration for real references, reviewed crown/tie-specific proposal operators, engine alpha/normal/mip/overdraw evidence and live DCC adapter tests. Add anatomical/swept collision only with exact evidence; retain v0.5 uniform and v0.6 rejected/accepted trials. Before v1.0, matched reference test with independently executed AI Chat and AI Agent, Blender/GroomLab/native resource/quality comparison, verified target engine and full catalog checks. Do not promote to Beta/Stable until those gates pass. Licensed segmentation/depth adapters remain planned; no mandatory paid SaaS.
+
+## v0.7 development milestone 1 (unreleased)
+
+Added matched RGB axial-orientation and region diagnostics, a separate baseline/incumbent guard, and a roll-free orthographic camera fit with disjoint holdout tests. Actual GLB coupon and 12 new local unit tests. See [fidelity development notes](references/fidelity-development.md). Integration into guide search, crown reconstruction, real references, DCC/engine and independent Agent remain pending. No official version promotion.
