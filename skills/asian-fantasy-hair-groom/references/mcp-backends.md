@@ -40,3 +40,7 @@ Use the agent's own MCP client when available (do not launch another server unne
 
 ## v0.5 narrow native capabilities
 `projected_strand_atlas`, `strand_card_lods`, `guide_proxy_dynamics`, `reviewed_root_patch` route only after actual bundled synthetic smoke checks. These do not imply `atlas_bake`, `dynamics`, `native_groom`, native graph or engine fidelity. Require approved hosted location; do not silently satisfy a full DCC request with this diagnostic.
+
+## Backlog verification
+
+See [backlog-closure.md](backlog-closure.md) for current measured scopes. The optional pinned Linux GroomLab 0.52.1 smoke uses actual custom synthetic scalp and retained guides; only claim PASS after exact runtime report. No native application, full graph parity or independent Agent inferred from CLI.

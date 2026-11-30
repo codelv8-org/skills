@@ -1,0 +1,57 @@
+name: Asian Hair Indexed Cache QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/scripts/playback_cache.py'
+      - 'skills/asian-fantasy-hair-groom/tests/test_playback_cache.py'
+      - '.github/workflows/asian-hair-indexed-cache-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact-cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v5
+        with:
+          name: hair-v09-dev2-dynamics
+          run-id: 46411531522
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/retained-dynamics
+      - run: python -m pip install --no-cache-dir numpy==2.3.5 Pillow
+      - name: Exact frame cache and regression
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python -m unittest discover -s tests -p test_playback_cache.py -v
+          python scripts/playback_cache.py "$RUNNER_TEMP/retained-dynamics/selected/dynamics.npz" "$RUNNER_TEMP/hair-indexed-cache" --expected-sha dce5628438047ae7941db9cbd83d8cc6ab620cef46e8f898fd8b9dfb9c031429
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-indexed-cache'
+          r=json.loads((p/'report.json').read_text())
+          assert r['frames']==25 and r['curves']==6144 and len(r['frame_audit'])==25
+          assert r['unchanged_baseline'] and r['gates']['all_array_bits_exact']
+          assert r['decision'] in ('ACCEPT_SCOPED_RANDOM_ACCESS','ROLLBACK')
+          assert len(r['render_audit'])==3 and all(x['baseline_pixels_sha256']==x['indexed_pixels_sha256'] for x in r['render_audit'])
+          assert r['contact_gate']=='UNCHANGED_FAIL_SCOPED_SAMPLE' and r['visual_gate']=='REVIEW_REQUIRED'
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v09-dev4-indexed-cache
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-indexed-cache/

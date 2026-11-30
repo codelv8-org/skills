@@ -1,5 +1,70 @@
 # Changelog
 
+## Unreleased - 0.9.0-alpha.4 (2026-11-30)
+
+- Added optional byte-shuffled DEFLATE indexed frame cache, strict integrity and readback checks, deterministic benchmark and actual matched centerline diagnostic. Exact 25-frame Dev2 cache retained; 17.88% smaller sidecar and 96% lower logical dynamic payload per frame, hosted random-reload median 3.62225 -> 0.11023 s. Already-loaded NPZ remains faster. 292/292 local tests across completed module groups; ten new. Native indexed integration, RSS/VRAM, hardware, visual/contact, GroomLab and independent Agent remain open. No breaking change, removal or public promotion.
+
+## Unreleased - 0.9.0-alpha.3 (2026-11-30)
+
+- Added region-safe metric scalp pigment field, native material candidates, separate visible cap/protected scalp/hair metrics, held-out pose/relighting audit, six unit tests and immutable animated-geometry readback gate.
+- Fixed direct-color Random Color socket incompatibility by explicit Hair Info variance; compared six trials. Artistic shadow-lift passed fit but failed held-out cap objective; ROLLBACK, retain exact Dev2 material. Native evaluation and 25-frame readback passed; 282/282 regression. No physical BRDF or geometric coverage improvement, no breaking HairIR or public promotion.
+
+## Unreleased - 0.9.0-alpha.2 (2026-11-30)
+
+- Added bounded XPBD guide and dense child bake on exact prior synthetic scalp; rejected control and selected stiff trial retained. 25 frames, 96 guide substeps, zero conservative free-segment scalp violations. Original HairIR/runtime GLB unchanged.
+- Added native indexed shape-key playback with all 25 evaluated frames verified after save/reopen, 5 actual Cycles frames. 276/276 regression tests at core source commit e4f86abf.
+- Added actual rigid vs baked version comparison and sampled capsule audit; overlap increased 187 to 261, short span error and self-contact remain open. No live physics, free tie, CCD or independent Agent certification. No breaking schema or public promotion.
+
+## Unreleased - 0.9.0-alpha.1 backlog closure (2026-11-30)
+
+- Reconciled historical QA and archived original development evidence on a dedicated branch.
+- Added fixed-scene highlight repair with rollback, scoped artistic Chiang selection, and exact current-core AAA v3.4 synthetic body handoff regression.
+- Updated draft catalog, generated concept-only overview and actual comparison showcase; native Archify QA separate from public deployment.
+- GroomLab pinned hosted fallback smoke requires verification. Real reference, human visual, physical contact, hardware and independent Agent gates remain; no new roadmap or public release. No breaking HairIR changes.
+
+## Unreleased - v0.9 development (2026-11-30)
+
+### Dev1 offline render density
+- Added inferred render layer with bounded same-region guide interpolation, exact barycentric roots, rest tie classes, tail detail, convex centerline guard, actual tube raster visible-cap coverage and optional native material trials. Local 6144 curves/221184 points, mean coverage gain .2520, zero crossings, immutable master HairIR and runtime GLB. Native results require verification; real visual, physical clearance and hardware untested. No breaking HairIR change or public release promotion.
+
+## Unreleased — v0.8 development (2026-11-30)
+
+### Dev4 metric scalp registration and completion
+- Added proper metric similarity registration with disjoint holdout, reviewed region root binding, bounded local guide residual completion and explicit unknown/short-gap/neighbor/prior provenance. Same-budget synthetic half-up benchmark: 64 sparse training guides, 80 audit guides, 768 curves, 424 preserved ties, zero convex centerline crossings. 13 new tests (257 local PASS). Real multi-view, actual body handoff, native dynamics and visual approval remain unverified; native CI pending. No breaking HairIR changes or public release change.
+
+### Dev3 calibrated multi-view guides
+- Added normalized metric pinhole calibration, disjoint calibration holdout, robust corresponding-knot triangulation with unknown/rejected/missing evidence, withheld guide-camera audit, exact matched-budget GLB and optional native materialization. 11 new tests (244 local PASS). Synthetic known prior only; no real-view, automatic correspondence, scalp binding or visual approval. No breaking HairIR changes. Hosted native verification pending.
+
+### Dev2 photo-flow and appearance
+- Added exact-GLB visible tangent field, guarded same-photo training/holdout, bounded geometry and clump-wave trials and fixed-scene Cycles material fitting/rollback. Four local flow candidates rolled back for insufficient gain; original geometry preserved. 8 new tests (233 local PASS). Native results require CI verification. No material or visual approval claim.
+
+### Dev1 photo-tail
+- Added public CC0 photo provenance and draft visible-tail section trace, disjoint within-photo holdout, same-budget bounded parametric geometry and exact GLB CPU rendering gate, optional native rest materialization. 8 new tests (225 local PASS). No calibrated camera, hidden depth, scalp-bound HairIR or real visual approval; public release unchanged.
+
+## Unreleased — v0.7 development (2026-11-30)
+
+### Dev6 regional half-up
+- Added five-region synthetic cap, adaptive root budget, authored crown swirl, continuous half-up and loose underlayer geometry, split HairIR tie anchors and three sampled kinematic poses. Added bounded concave-mesh segment diagnostic and optional native rest materialization with matched Cycles rendering. 217 local tests PASS, hosted results require verification. New fixture is not a previous-version comparison; public version and visual gate unchanged.
+
+### Dev5 region distribution and collision QA
+- Added explicit region/flow contract, deterministic area-sampled roots, bounded same-region guide blending, exact convex scalp segment check/repair, conservative capsule overlap counts and explicit kinematic tie motion with junction and scalp guard. Matched actual equal-budget GLB comparison and optional native candidate render, 11 new tests (207 local PASS). Remaining collision/visual gates explicit; no release promotion.
+
+### Dev4 dense and texture QA
+- Added reduced atlas candidates, coverage-preserving alpha scales and explicit mip sidecars, exact-accessor guard, matched WebGL2 comparison/rollback and card overlap probes. Added bounded native interpolation and nonrigid/Cycles diagnostic. 194 local tests PASS; hosted results require verification. No public version change or production claim.
+
+### Dev3 runtime QA
+- Added strict fixture GLB audit, offline alpha mip drift and decoded allocation estimates, 5 new tests (189 total local PASS). Added isolated Blender native attachment/deformation/save-reopen and browser Three.js GLTFLoader QA harnesses, read-only hosted CI. Runtime outcomes must be independently verified. No claim of measured hardware VRAM/FPS or GroomLab parity.
+
+### Added
+- Multi-scale intensity-orientation agreement, reviewed ROI score, orthographic calibration with held-out landmarks (dev1); integrated bounded appearance/mask objective and reviewed root moves with exact-GLB feedback and rollback (dev2).
+- Reproducible actual rear-curtain recovery and matched v0.6 mask-only comparison. 184/184 local unit tests; CI verification pending at commit.
+
+### Fixed
+- Exact-zero root-error test now uses <=1e-12 m numerical tolerance. The production binding threshold and previous outputs are unchanged.
+
+### Limitations
+- Synthetic-only, front-oblique evidence can be insufficient, root proposals are explicit rather than inferred. No anatomical crown reconstruction, native DCC, engine or independent Agent certification. No breaking changes or removals; public version stays 0.6.0 Alpha. Release gates and catalog refresh pending.
+
 ## 0.6.0 — 2026-11-30 — Alpha
 
 ### Added

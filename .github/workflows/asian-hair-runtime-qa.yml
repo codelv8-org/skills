@@ -1,0 +1,74 @@
+name: Asian Hair Native and Engine QA
+
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-runtime-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  blender-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Prepare evidence
+        run: mkdir -p "$RUNNER_TEMP/hair-native"
+      - name: Install pinned Blender Python module
+        run: python -m pip install --no-cache-dir bpy==4.5.3
+      - name: Native surface attachment, evaluated deformation, save/reopen and card roundtrip
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/blender_native_qa.py examples/native-strands/fitted.hairir.json examples/native-strands/inputs/scalp.json examples/visual-feedback/selected-lods/LOD0.glb "$RUNNER_TEMP/hair-native/native"
+      - name: Retain native results even if gate fails
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: hair-native-runtime
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-native/
+
+  browser-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Prepare evidence
+        run: mkdir -p "$RUNNER_TEMP/hair-engine"
+      - name: Install isolated pinned browser test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/hair-web" --ignore-scripts --no-audit --no-fund three@0.180.0 playwright@1.55.0
+          cp "$RUNNER_TEMP/hair-web/package-lock.json" "$RUNNER_TEMP/hair-engine/package-lock.json"
+          python -m pip install numpy Pillow
+      - name: Static exact asset audit
+        working-directory: skills/asian-fantasy-hair-groom
+        run: python scripts/runtime_asset_qa.py examples/visual-feedback/selected-lods "$RUNNER_TEMP/hair-engine/static-report.json"
+      - name: Three.js GLTFLoader WebGL2 engine runtime
+        working-directory: skills/asian-fantasy-hair-groom
+        run: node scripts/engine/run.cjs "$RUNNER_TEMP/hair-web" examples/visual-feedback/selected-lods "$RUNNER_TEMP/hair-engine/browser"
+      - name: Retain browser results even if gate fails
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: hair-browser-runtime
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-engine/

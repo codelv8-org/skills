@@ -1,0 +1,137 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.9.0-alpha.3",
+  "source_commit": "f1fb5ac1f378a66b9557a779dcbdc6beaf0397f7",
+  "release_gate": "REVIEW_REQUIRED",
+  "public_version": "0.6.0",
+  "scope": "native art-directed appearance, exact retained synthetic animated geometry; no new accepted material, no physical BRDF or geometry improvement",
+  "first_attempt": {
+    "source_commit": "62148e2e5d66c9f515586799ecffd9be26283448",
+    "run": 46414741185,
+    "artifact": 15375639322,
+    "decision": "FAIL_SOCKET",
+    "error": "Missing Random Color socket on Chiang direct-color",
+    "archive_sha256": "daeb35145210b0afd14326cb044f8dc413f9c4a151c317d0a89ad2dd0f7376bb"
+  },
+  "corrected": {
+    "run": 46415276202,
+    "artifact": 15376286450,
+    "archive_sha256": "7cabe6d5348af89906e3a552b8d31ccdf8373b2d5e5c67c8d6f6bdb8e7aec038",
+    "bytes": 71080852,
+    "regression_run": 46415276555,
+    "tests": 282,
+    "passed": 282,
+    "blender": "4.5.3 LTS",
+    "elapsed_s": 99.463,
+    "report_sha256": "9de17b9c81a11a09c7e04b717a5fdc500d68f076545ec6375052bccfa893d695",
+    "decision": "ROLLBACK",
+    "training_choice": "stylized-shadow-lift",
+    "selected": "baseline",
+    "trials": 6
+  },
+  "scalp": {
+    "faces": 1280,
+    "approved": 655,
+    "excluded": 625,
+    "weighted_vertices": 302,
+    "fully_weighted": 300,
+    "excluded_vertex_max": 0,
+    "fade_m": 0.012,
+    "field_sha256": "8ebc98e824ecb1f6da0032f3254067c551437c31a20873d825a9cc00afda368b"
+  },
+  "fit": [
+    {
+      "view": "front",
+      "cap_pixels": 328,
+      "cap_drop": 5.675879268292683,
+      "zero_weight_mean_abs_delta": 0.02966136963696372,
+      "hair_p10": [
+        2.2126,
+        6.1404
+      ],
+      "hair_p90": [
+        68.8464,
+        71.5708
+      ]
+    },
+    {
+      "view": "hero",
+      "cap_pixels": 377,
+      "cap_drop": 22.33715702917772,
+      "zero_weight_mean_abs_delta": 0.09584618291761128,
+      "hair_p10": [
+        16,
+        19.353
+      ],
+      "hair_p90": [
+        72.4252,
+        73.2848
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "view": "side-motion",
+      "cap_pixels": 356,
+      "cap_drop": 3.098229213483147,
+      "zero_weight_mean_abs_delta": 0.026196435845213823,
+      "hair_p10": [
+        15,
+        18.353
+      ],
+      "hair_p90": [
+        100.42156,
+        99.4934
+      ]
+    },
+    {
+      "view": "front-motion",
+      "cap_pixels": 276,
+      "cap_drop": 5.07144420289855,
+      "zero_weight_mean_abs_delta": 0.04078919520336262,
+      "hair_p10": [
+        2.2126,
+        6.4934
+      ],
+      "hair_p90": [
+        84.7555,
+        90.80862
+      ]
+    }
+  ],
+  "guards": {
+    "min_cap_drop_per_view": 5,
+    "min_mean_cap_drop": 10,
+    "max_zero_weight_mean_abs_delta": 3,
+    "max_zero_weight_p95_abs_delta": 8,
+    "hair_p10_min": 5,
+    "thresholds_unchanged": true
+  },
+  "geometry": {
+    "frames": 25,
+    "curves": 6144,
+    "points": 221184,
+    "attributes_exact": true,
+    "max_local_error_m": 3.3527612686157227e-8,
+    "max_matrix_error": 6.567801813517349e-8,
+    "source_blend_sha256": "373808a316610c8d1b80546774e0b96af79a2913e4c813fabe5e206cbcd86ee2",
+    "cache_sha256": "dce5628438047ae7941db9cbd83d8cc6ab620cef46e8f898fd8b9dfb9c031429",
+    "rollback_readback_copy_sha256": "9de8b8858c9e6bc17393bfb9398d5706a50ef8be5b4ffcd2652cb9f203218553",
+    "rollback_copy_bytes": 65781776,
+    "original_remains_master": true
+  },
+  "actual_comparison": {
+    "thumbnail": "rejected-thumb.webp",
+    "sha256": "11f7ba71c958516cf73aa3e633f7032bb07caaa60174f5db4fba62cf84affd17",
+    "comparison_sha256": "4a52c81c9d21e560f4045405f1debf3de2e57e48b805ed23f99846174768446b",
+    "all_trials_sha256": "1e20b852335120efb6bd1562db36446e31aa78f27003f1cbf0c76c7106e68939"
+  },
+  "independent_agent": "NOT_TESTED",
+  "limitations": [
+    "stylized-shadow-lift has deliberate nonphysical emission",
+    "synthetic scalp, only two intermediate-weight vertices",
+    "material changes cannot fill geometric gaps",
+    "held-out cap objective FAIL",
+    "self-contact, short-span strain, real capture, live physics, hardware, GroomLab and independent Agent unresolved"
+  ]
+}

@@ -1,0 +1,55 @@
+name: Asian Hair Backlog Material QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/scripts/material_repair.py'
+      - 'skills/asian-fantasy-hair-groom/tests/test_material_repair.py'
+      - '.github/workflows/asian-hair-backlog-material-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  highlight-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v5
+        with:
+          name: hair-v09-dev1-density
+          run-id: 46395701809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/retained-density
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Exact previous BLEND, held-out highlight audit and rollback
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/material_repair.py "$RUNNER_TEMP/retained-density/native/dense-dark/half-up.blend" "$RUNNER_TEMP/hair-material-repair"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-material-repair'
+          r=json.loads((p/'report.json').read_text())
+          assert r['exact_geometry_attributes_after_reopen'] and r['curves']==6144 and r['points']==221184
+          assert r['visual_gate']=='REVIEW_REQUIRED' and len(r['trials'])==4
+          assert r['decision'] in ('ACCEPT_SCOPED_HIGHLIGHT_REPAIR','ROLLBACK')
+          if r['decision']=='ACCEPT_SCOPED_HIGHLIGHT_REPAIR':
+              assert len(r['holdout_audit'])==2 and all(v['opaque_iou']>=.985 for v in r['holdout_audit'].values())
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-backlog-material
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-material-repair/

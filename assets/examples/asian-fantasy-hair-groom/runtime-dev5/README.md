@@ -1,0 +1,10 @@
+# v0.7-dev5 region distribution and tie evidence (unreleased)
+
+Actual scoped benchmark at [source commit b9f28c1](https://github.com/codelv8-org/skills/commit/b9f28c1fb32f3923d9a1fbd753797fd05d13bb57). See [measured QA JSON](qa-evidence.json).
+
+- [Matched native and GLB CI](https://github.com/codelv8-org/skills/actions/runs/46372083205); [actual GLBs, native BLENDs, renders, HairIR tie coupon and reports](https://github.com/codelv8-org/skills/actions/runs/46372083205/artifacts/15354717642).
+- [Regression and exact skill archive](https://github.com/codelv8-org/skills/actions/runs/46372083097/artifacts/15355385644): 207/207 local and CI tests, validated 299-file skill package content-identical to CI snapshot. Full artifact retention 14 days; reproduce using pinned source and workflows. Binary previews are not permanently committed in this draft.
+- Equal 448 curves / 8960 points / 71680 triangles: occupied area fraction 0.114594 -> 1.0 over the approved synthetic 118-face posterior band, median root spacing 0.235 -> 3.971 mm, convex scalp centerline crossings 899 -> 0, conservative capsule overlap pairs 162789 -> 8971. Geometry gate accepted; visual gate remains REVIEW_REQUIRED. No claim of full collision or anatomical hair coverage.
+- Explicit two-guide kinematic tie move preserves shared junction (0 m error), fixed scalp root and unrelated tip, max length change 1.209%, zero moved centerline crossings. No dense dynamics or physical tie simulation.
+- Matched Blender 4.5.3 LTS CPU Cycles renders: 448 editable curves in both, visible alpha pixels 19634 -> 57947; candidate nonrigid root error 3.8223e-8 m, save/reopen PASS. Geometry Nodes handles surface deformation, Python materializes child interpolation. The render has a synthetic posterior band and intentionally thick fibers; crown and realistic hairline not established.
+- Public release remains 0.6.0 Alpha; keep PR #13 draft. No independent AI Agent execution or hardware performance certification. No private reference data.

@@ -1,0 +1,10 @@
+# v0.7-dev4 native dense groom and texture evidence (unreleased)
+
+Actual scoped tests, not production or reference approval. Initial source [e55aad3](https://github.com/codelv8-org/skills/commit/e55aad3069518d6eecf01100746ab04867832526), mixed-resolution follow-up [20c2ae0](https://github.com/codelv8-org/skills/commit/20c2ae028d15690af7edf14720107c6c39700f68). [Measured QA JSON](qa-evidence.json).
+
+- [Native and initial texture run](https://github.com/codelv8-org/skills/actions/runs/46370140157), [native .blend and actual Cycles image](https://github.com/codelv8-org/skills/actions/runs/46370140157/artifacts/15354057416), [mixed-resolution engine run](https://github.com/codelv8-org/skills/actions/runs/46370635011), [mixed and rejected GLBs and actual WebGL2 PNGs](https://github.com/codelv8-org/skills/actions/runs/46370635011/artifacts/15353479927), [exact skill and 196/196 regression](https://github.com/codelv8-org/skills/actions/runs/46370635083/artifacts/15353753198). Full artifacts expire after 14 days; reproduce with pinned source and scoped workflows. Binary previews not permanently committed in this draft.
+- Native Blender 4.5.3 LTS: 448 editable curves / 8960 control points, 434 children; max nonrigid root error 4.096e-8 m, CPU Cycles actual render. Python interpolation is not built-in GN Interpolate Hair Curves. Render is a separated synthetic clump diagnostic, not production hair.
+- Initial 512/256/128 all-map and custom mip trials: LOD1/2 rollback, all eight overlap trials rollback. Keep evidence and original GLBs.
+- Mixed follow-up: exact basecolor PNG, reduce normal resolution and only constant MR to 1x1. All 20 alpha masks per LOD and all four fragment layer ratios exact; accepted at original thresholds or stricter. Estimated decoded texture savings 33.33/58.33/64.58%; not measured hardware VRAM. Encoded LOD0 grows slightly. Selected mixed assets inside artifact `mixed/`; no change to retained baseline release. No independent Agent output, tie/collision/GroomLab/physical GPU or real-reference proof.
+
+Keep PR #13 draft; public catalog remains 0.6.0 Alpha. No private reference data used.

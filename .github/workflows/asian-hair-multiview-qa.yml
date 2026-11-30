@@ -1,0 +1,67 @@
+name: Asian Hair Metric Multi-view QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-multiview-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  multiview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: mkdir -p "$RUNNER_TEMP/hair-multiview"
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Synthetic metric camera calibration, correspondence and exact GLB audit
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/multiview_guides.py "$RUNNER_TEMP/hair-multiview/fixture"
+          python scripts/multiview_guides.py "$RUNNER_TEMP/hair-multiview/solve" --contract "$RUNNER_TEMP/hair-multiview/fixture/training-contract.json"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-multiview'
+          r=json.loads((p/'fixture/report.json').read_text())
+          assert r['decision']=='ACCEPT_SCOPED_MULTIVIEW'
+          assert r['unknown_knots']==0 and r['outlier_recall']==1 and r['clean_rejected_knots']==0
+          assert r['missing_observations']==307 and r['injected_outliers']==205
+          assert r['multiview']['curves']==64 and r['multiview']['points']==1536
+          assert r['truth']['triangles']==r['single_view']['triangles']==r['multiview']['triangles']==12288
+          assert r['multiview']['rmse_mm']<1 and r['multiview']['audit_reprojection_rms_px']<1.5
+          assert r['real_multiview']=='NOT_TESTED' and r['visual_gate']=='REVIEW_REQUIRED'
+          s=json.loads((p/'solve/reconstructed-guides.json').read_text())
+          assert s['qa']['unknown_knots']==0 and s['status']=='TRIANGULATED_REVIEW_REQUIRED'
+          PY
+      - name: Matched Blender native curves, camera projection and Cycles render
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/multiview_native.py "$RUNNER_TEMP/hair-multiview/fixture" "$RUNNER_TEMP/hair-multiview/native"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'hair-multiview/native/native-report.json').read_text())
+          assert r['status']=='PASS_SCOPED_NATIVE_REST'
+          assert len(r['variants'])==3 and r['visual_gate']=='REVIEW_REQUIRED'
+          for v in r['variants'].values():
+              assert v['curves']==64 and v['points']==1536 and v['reopen_max_coordinate_error_m']<1e-6
+              assert len(v['renders'])==3 and all(q['camera_max_error_px']<.01 for q in v['renders'].values())
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v08-dev3-multiview
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-multiview/

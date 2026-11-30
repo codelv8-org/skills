@@ -1,0 +1,59 @@
+name: Asian Hair Region Distribution and Tie QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-dev5-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  matched-groom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Prepare evidence
+        run: mkdir -p "$RUNNER_TEMP/hair-dev5"
+      - name: Install isolated native and CPU dependencies
+        run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Matched exact GLB geometry, convex scalp segments and tie coupon
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/anatomical_fixture.py "$RUNNER_TEMP/hair-dev5/fixture"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'hair-dev5/fixture/report.json').read_text())
+          assert r['decision']=='ACCEPT_SCOPED_GEOMETRY'
+          assert r['candidate']['curves']==r['baseline']['curves']==448
+          assert r['candidate']['triangles']==r['baseline']['triangles']==71680
+          assert r['candidate']['occupied_faces']==118
+          assert r['candidate']['interior_crossing_segments']==0
+          assert r['candidate']['capsule_overlap']['overlap_pairs'] < r['baseline']['capsule_overlap']['overlap_pairs']
+          assert r['tie_coupon']['max_junction_error_m']<1e-7
+          assert r['tie_coupon']['moved_crossing_segments']==0
+          assert r['visual_gate']=='REVIEW_REQUIRED'
+          PY
+      - name: Matched native baseline and candidate Cycles renders
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/dense_native.py examples/native-strands/fitted.hairir.json examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-dev5/native-baseline"
+          python scripts/dense_native.py examples/native-strands/fitted.hairir.json examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-dev5/native-candidate" --reviewed-contract "$RUNNER_TEMP/hair-dev5/fixture/reviewed-contract.json"
+      - name: Retain actual geometry, binding reports and native renders
+        uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-dev5-anatomical
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-dev5/

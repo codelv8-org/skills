@@ -1,0 +1,186 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.7-dev3",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "scope": "retained synthetic 14-guide scalp and three exact card LODs, not a real-reference or independent AI Agent benchmark",
+  "source_commit": "b42c61c71833476c02c47f563679300eaac5ee40",
+  "github_actions": {
+    "native_browser_run": 46367391253,
+    "regression_run": 46367391116,
+    "conclusion": "success",
+    "native_artifact": 15352733478,
+    "browser_artifact": 15353505065,
+    "skill_artifact": 15352204981,
+    "artifact_retention_days": 14
+  },
+  "regression": {
+    "local_passed": 189,
+    "ci_passed": 189,
+    "total": 189,
+    "new_tests": 5,
+    "skill_files": 287,
+    "ci_skill_zip_sha256": "d886b7327f7158dba893b05e84969048710413921f0e06b7a297081c440f786d",
+    "validated_skill_zip_sha256": "d69645dc92cf6c51e03ee388f9c17ee074e6ef5a74e4b61a1700165df17eaee9",
+    "package_file_content_match": true
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_ONLY",
+    "environment": "GitHub hosted Blender 4.5.3 LTS Python module",
+    "guides": 14,
+    "control_points": 280,
+    "scalp_uv_islands": 1280,
+    "source_hairir_sha256": "f82668607a124d91eb055e2ffeb6f18f3d881cedd25b41049d61395d7e66be34",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+    "rest_max_error_m": 3.3785330740273034e-8,
+    "shape_key_translation_m": [
+      0.004,
+      -0.003,
+      0.006
+    ],
+    "deformation_max_root_error_m": 4.789490362849392e-9,
+    "deformation_max_point_error_m": 5.578513569831876e-7,
+    "reopen_max_point_error_m": 3.3785330740273034e-8,
+    "blend_sha256": "b5fdb5fdecc119e04ee0ec669ebe1deba99fd7c40a0c187839e6dc865ecd136b",
+    "roundtrip": {
+      "status": "PASS_SCOPED_GEOMETRY_AND_STATIC_TEXTURES",
+      "source_sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+      "export_sha256": "f4f5de45eb4fdf2e7d44379f51794ea2623fbe41162809b511fd4bb9790bb2c1",
+      "triangles": [
+        840,
+        840
+      ],
+      "vertices": [
+        896,
+        896
+      ],
+      "bidirectional_nearest_vertex_max_m": [
+        0,
+        0
+      ],
+      "decoded_rgba_equal": {
+        "basecolor": true,
+        "normal": true,
+        "metallic_roughness": true
+      },
+      "alpha_mode_preserved": true,
+      "double_sided_preserved": true,
+      "alpha_cutoff_delta": 5.960464455334602e-9,
+      "engine_render_parity": "NOT_TESTED"
+    },
+    "nonrigid_pose": "NOT_TESTED",
+    "tie_deformation": "NOT_TESTED",
+    "dense_native_groom": "NOT_TESTED",
+    "native_hair_render": "NOT_TESTED",
+    "groomlab": "NOT_TESTED"
+  },
+  "browser": {
+    "status": "PASS_SCOPED_ENGINE_ONLY",
+    "engine": "Three.js r180",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "browser": "158.0.8127.36",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "hardware_fps": "NOT_MEASURED",
+    "vram": "NOT_MEASURED",
+    "performance_scope": "20 synchronized renderer.render+gl.finish wall-clock samples, not hardware FPS or interactive throughput",
+    "overdraw_scope": "alpha-surviving additive fragment layers with depth disabled, not hardware shader invocation counter",
+    "camera_oblique_deg": -35,
+    "table": [
+      {
+        "lod": "LOD0",
+        "sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+        "triangles": 840,
+        "vertices": 896,
+        "draw_calls": 1,
+        "textures": 3,
+        "front_visible_pixels": 23015,
+        "front_alpha_disabled_pixels": 29351,
+        "front_normal_map_mean_abs_rgb_delta": 5.841277427764501,
+        "oblique_visible_pixels": 17171,
+        "oblique_mean_layers": 2.011472832100635,
+        "oblique_max_layers": 8,
+        "oblique_saturation": 0,
+        "back_32px_mip_visible": 112,
+        "back_32px_linear_base_visible": 90,
+        "finish_ms_mean": 0.05499999999883585,
+        "finish_ms_p95": 0.10000000009313226,
+        "render_png_sha256": "08c2f732293856591227a6f4ebcfe3d4d7eb8a8470c6f36aa276c4794ae5d000"
+      },
+      {
+        "lod": "LOD1",
+        "sha256": "c2accc10091a8f0d46d35777671b9e0eb51632f242d701351e050d790cc19666",
+        "triangles": 392,
+        "vertices": 448,
+        "draw_calls": 1,
+        "textures": 3,
+        "front_visible_pixels": 22916,
+        "front_alpha_disabled_pixels": 29269,
+        "front_normal_map_mean_abs_rgb_delta": 5.87315994647117,
+        "oblique_visible_pixels": 17125,
+        "oblique_mean_layers": 2.011737226277372,
+        "oblique_max_layers": 9,
+        "oblique_saturation": 0,
+        "back_32px_mip_visible": 114,
+        "back_32px_linear_base_visible": 91,
+        "finish_ms_mean": 0.025,
+        "finish_ms_p95": 0.09999999997671694,
+        "render_png_sha256": "90c5013f375bcb4b3575ba1b5f70529ab558ba4d1c6b42d64d27f5f198b88017"
+      },
+      {
+        "lod": "LOD2",
+        "sha256": "74300f4a6b4dc5b47db0a9b9d9151778aee05ee31283e281eefbbcacce835e50",
+        "triangles": 168,
+        "vertices": 224,
+        "draw_calls": 1,
+        "textures": 3,
+        "front_visible_pixels": 22684,
+        "front_alpha_disabled_pixels": 28944,
+        "front_normal_map_mean_abs_rgb_delta": 5.943190501381297,
+        "oblique_visible_pixels": 17111,
+        "oblique_mean_layers": 1.9646426275495295,
+        "oblique_max_layers": 8,
+        "oblique_saturation": 0,
+        "back_32px_mip_visible": 101,
+        "back_32px_linear_base_visible": 99,
+        "finish_ms_mean": 0.025,
+        "finish_ms_p95": 0.09999999997671694,
+        "render_png_sha256": "a021314d30ba6a63deee94ff61660ff7b2b025b38bc9a002508fdfc8c56244de"
+      }
+    ]
+  },
+  "texture": {
+    "mode": "MASK",
+    "alpha_cutoff": 0.35,
+    "double_sided": true,
+    "authored_tangents": false,
+    "each_lod_texture_count": 3,
+    "dimensions_px": [
+      512,
+      512
+    ],
+    "rgba8_full_mip_estimate_bytes": 4194300,
+    "offline_box_mip_coverage_percent": [
+      26.61,
+      28.23,
+      31.21,
+      30.83,
+      33.11,
+      39.45,
+      48.44,
+      37.5,
+      50,
+      0
+    ],
+    "visual_mip_gate": "REVIEW_REQUIRED"
+  },
+  "pending": [
+    "GroomLab native graph",
+    "native dense grooming and nonrigid anatomical deformation",
+    "anatomical/self collision",
+    "real-reference calibration and likeness",
+    "texture/alpha mip quality and target GPU runtime",
+    "hardware FPS/VRAM",
+    "independent AI Chat vs AI Agent benchmark",
+    "permanent binary previews/assets and official catalog/Archify/overview refresh"
+  ]
+}

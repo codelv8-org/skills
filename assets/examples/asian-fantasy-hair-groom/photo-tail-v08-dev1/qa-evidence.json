@@ -1,0 +1,125 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.8-dev1",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "8d7b3352aa44bbd8c948d238f608ac09bb3ebe66",
+  "scope": "single real public photo, visible detached tail; approximate draft trace, no calibrated or multi-view 3D recovery",
+  "photo": {
+    "creator": "Sonisha2112",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_woman_in_ponytail.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Indian_woman_in_ponytail.jpg",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_size": [
+      768,
+      1024
+    ],
+    "hosted_sha256": "757d0522bf668c4bae764679cf60d6fd3da3e7daf5db0f9c54b89e87d303b175",
+    "status": "PHOTO_BYTES_VERIFIED_DIMENSIONS_AND_HASH_RECORDED",
+    "crop_sha256": "e91b796337a6da7fd3c2897088c04273f22dbb730a67e22b76d5530c9bb5ac6d",
+    "annotation_sha256": "1136e688e678e4bdf963b5b32b978a8b26518e231edbf968bd501272f84ea999",
+    "annotation_size": [
+      750,
+      1000
+    ],
+    "fit_sections": 10,
+    "holdout_sections": 7,
+    "human_review": "NOT_TESTED",
+    "camera": "ASSUMED_REAR_ORTHOGRAPHIC",
+    "assumed_m_per_px": 0.00075,
+    "assumed_depth_ratio": 0.45
+  },
+  "ci": {
+    "photo_tail_run": 46378079096,
+    "regression_run": 46378078998,
+    "regional_run": 46378078878,
+    "dev4_runtime_run": 46378078925,
+    "dev5_run": 46378079052,
+    "dev3_runtime_run": 46378078861,
+    "conclusion": "success",
+    "photo_tail_artifact": 15356719233,
+    "skill_artifact": 15356998391,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 225,
+    "ci_pass": 225,
+    "total": 225,
+    "new": 8,
+    "package_files": 308,
+    "package_bytes": 11984609,
+    "package_content_matches_exact_ci": true,
+    "package_sha256": "993f8f7d3b105b4af6504a52202ec8ad9137adae58d14eba74894f8922b3c68f",
+    "ci_zip_sha256": "4b44c1192cd593ef62a6532c945d2a7bb238ac115fe7f8fb9b5fa331e45ace6e"
+  },
+  "geometry": {
+    "decision": "ACCEPT_SCOPED_TRACE_FIT",
+    "report_sha256": "b2c9eb7745239ca40ab0b129685cd5d6a3985d57da6acb0e39c985016f08ad36",
+    "curves": 768,
+    "points": 30720,
+    "vertices": 124416,
+    "triangles": 245760,
+    "control": {
+      "mask_iou": 0.6710816777041942,
+      "holdout_edge_mae_px": 17.285714285714285,
+      "holdout_max_edge_error_px": 26.5,
+      "local_glb_sha256": "35fb31153d19029a3475a285d6f55dd798325dbdf5db51d7097a1170cc23c43c",
+      "ci_glb_sha256": "e4aff4046ea6a66422331fbac55ebbffd227fa83b91b17c983fb60141465a16e"
+    },
+    "fitted": {
+      "mask_iou": 0.982760718071703,
+      "holdout_edge_mae_px": 1.2857142857142858,
+      "holdout_max_edge_error_px": 2.5,
+      "local_ci_glb_sha256": "733206be5408109cfff5d3b6a9c6f4dcbdcfb379148849097aca36e094fcba29"
+    },
+    "local_ci_coordinate_max_delta_m": 0,
+    "local_ci_glb_vertex_max_delta_m": 0,
+    "local_ci_indices_equal": true,
+    "local_ci_masks_equal": true,
+    "control_binary_hash_equal": false,
+    "fitted_binary_hash_equal": true,
+    "comparison_sha256": "3efa5f36fccd7d272cf5f6ca1391f9d524d67630927c950927eca8de4a7cd7c1",
+    "trace_error_comparison_sha256": "098f6dd659b3554e154c4974b4ed8a84dd5491136e2e5a141227f4a69c7a66c5"
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_REST",
+    "environment": "GitHub-hosted Blender 4.5.3 LTS CPU Cycles",
+    "curves": 768,
+    "points": 30720,
+    "control": {
+      "reopen_max_coordinate_error_m": 1.4900725708866247e-8,
+      "blend_sha256": "e85c7185a63cd326d5a65ab4c18314bc985be7fa0c79fd9875bed953a1dd91f7",
+      "report_sha256": "65c3df3c7d786a858da7267d031148f9db2174188fb707eb88a67328cfbe4a9a",
+      "rear_render_sha256": "761222f0f332f4ba9e3733b3e272cdc1022ed50f0350b56e5f40e82a951bf139",
+      "rear_visible_pixels": 39280
+    },
+    "fitted": {
+      "reopen_max_coordinate_error_m": 1.4900725708866247e-8,
+      "blend_sha256": "2ae5819308ba1181dd85b2897e5bafcda65ace025ceeae128e823ec3b6391a21",
+      "report_sha256": "5e919494b173e0f7246dccf93d7695aa99d715b7b8a87a0234931b381de20582",
+      "rear_render_sha256": "7bb26387e557427660e9579cb68d1e8bbbe95244d4ac793a44558aaf0c34366b",
+      "rear_visible_pixels": 58105
+    },
+    "native_comparison_sha256": "27c795efd16184e89dab8fe2e73403ccb0c4b04b11cb77cc26c8c0bdb8bb7fdb",
+    "permanent_actual_preview": {
+      "file": "native-fitted-thumb.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "00aeba9ac74c8baae8e12fa6968e33f99847f35998e36c8278de0b81e7264e68",
+      "scope": "resized actual native fitted render; not a concept or photo"
+    },
+    "visual_gate": "REVIEW_REQUIRED"
+  },
+  "pending": [
+    "human-reviewed reference annotations",
+    "calibrated matched views and complete scalp/hairline reconstruction",
+    "real strand appearance and material fitting",
+    "verified depth and absolute scale",
+    "dense native tie and collision",
+    "GroomLab",
+    "hardware FPS/VRAM",
+    "independent AI Chat vs AI Agent benchmark",
+    "full permanent version/mode/binary showcase, updated overview, Archify and official catalog"
+  ]
+}

@@ -1,0 +1,60 @@
+name: Asian Hair One-time Evidence Retention
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/asian-hair-retain-evidence.yml'
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: asian-hair-retain-evidence
+  cancel-in-progress: false
+jobs:
+  retain:
+    if: github.repository == 'codelv8-org/skills' && github.event.pull_request.number == 13 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'dev/asian-fantasy-hair-groom-v0.7.0'
+    permissions:
+      actions: read
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: archive/asian-fantasy-hair-groom
+          persist-credentials: true
+      - name: Retain original archives without extraction or executing artifact code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git branch --show-current)" = "archive/asian-fantasy-hair-groom"
+          python - <<'PY'
+          import json, hashlib, subprocess, zipfile
+          from pathlib import Path, PurePosixPath
+          root=Path('assets/examples/asian-fantasy-hair-groom/retained-archives')
+          root.mkdir(parents=True,exist_ok=True)
+          manifest=json.loads('''{"schema":1,"scope":"Original GitHub-hosted evidence bundles; actual diagnostic outputs, not production approval. Public synthetic fixtures and CC0 photo crop only. Code/version sources remain in original commits.","archive_branch":"archive/asian-fantasy-hair-groom","bytes":313628208,"archives":[{"file":"v07-dev1-3-refinement-regression.zip","run_id":46367391116,"artifact_id":15352204981,"bytes":39626994,"sha256":"c22cc6f1383beee42770cabafcc9acf941cd91d0431f6e7e38d1c5c26e84e4ee","source_commit":"b42c61c71833476c02c47f563679300eaac5ee40"},{"file":"v07-dev3-browser.zip","run_id":46367391253,"artifact_id":15353505065,"bytes":148748,"sha256":"23066e0d62e1b74abf16bea1ee61566cd116f5bb643fa400fb2acc3d901a037f","source_commit":"b42c61c71833476c02c47f563679300eaac5ee40"},{"file":"v07-dev3-native.zip","run_id":46367391253,"artifact_id":15352733478,"bytes":379755,"sha256":"8ce02156fc7be30b8689e0608d373eced26530cec738874138fbe4b21cc0d800","source_commit":"b42c61c71833476c02c47f563679300eaac5ee40"},{"file":"v07-dev4-texture-initial.zip","run_id":46370140157,"artifact_id":15354246567,"bytes":1745284,"sha256":"101695b227148c4a3b29b0fac2e5a9834cd5a49f3c859ed3307fed7b9b063f76","source_commit":"e55aad3069518d6eecf01100746ab04867832526"},{"file":"v07-dev4-dense.zip","run_id":46370140157,"artifact_id":15354057416,"bytes":391008,"sha256":"1ec924d74696269cee9111dd37e0bcfec2570f184d077d4a59de16f3591bf3ec","source_commit":"e55aad3069518d6eecf01100746ab04867832526"},{"file":"v07-dev4-texture-final.zip","run_id":46370635011,"artifact_id":15353479927,"bytes":2356882,"sha256":"53ba2be3e5d2ea7772a02e9be3d4aa44dc953715c8b6bb0caa3639bcffac3c35","source_commit":"20c2ae028d15690af7edf14720107c6c39700f68"},{"file":"v07-dev5-anatomical.zip","run_id":46372083205,"artifact_id":15354717642,"bytes":4668057,"sha256":"2ce8de56ba40dbb5e914ee2d272ab444e6df8defa9ab38466b3f070b91868d23","source_commit":"b9f28c1fb32f3923d9a1fbd753797fd05d13bb57"},{"file":"v07-dev6-regional.zip","run_id":46375232403,"artifact_id":15356750497,"bytes":17576487,"sha256":"2b50a19c8760b3f57bd1b543b12239670a5a8de2fbdf5d4aef8484c4b6d49cef","source_commit":"96263fb5272698a2ab488335c2affbf11af20cec"},{"file":"v08-dev1-photo-tail.zip","run_id":46378079096,"artifact_id":15356719233,"bytes":10937324,"sha256":"3af9eea8c0f7f2177598d504d5836cd78aca84fe9304bb36bb9a7a54e15714fa","source_commit":"8d7b3352aa44bbd8c948d238f608ac09bb3ebe66"},{"file":"v08-dev2-photo-flow.zip","run_id":46383575452,"artifact_id":15359008594,"bytes":29491025,"sha256":"672581962834d1185de6289760204d68509cffcf4806c2c142d64c2361c430c6","source_commit":"55d03e2d50fed374e8aefb1e6d72e41a482801e4"},{"file":"v08-dev3-multiview.zip","run_id":46386911550,"artifact_id":15361616238,"bytes":3337842,"sha256":"5436dc03f2346ed9db691ff4863e31ddf4c7f3f8a90c9c76dc669bae7376cd14","source_commit":"338b5a0c20d756a18f9e80fbbf2ba31db5844d5f"},{"file":"v08-dev4-scalp-completion.zip","run_id":46393239062,"artifact_id":15364683042,"bytes":24712501,"sha256":"575ec7b92873b468187d5c70a67a0c7014ec67b2dd210a478e96f8f7612d1d63","source_commit":"67f10346e7bcfa3936daa2f08c6395f1655cbe74"},{"file":"v09-dev1-density.zip","run_id":46395701809,"artifact_id":15368020486,"bytes":22605019,"sha256":"e895ac15bb25567f8918788c3b51ba9dbc6359e6d4a3e7556d247eefd115a310","source_commit":"c28c982c945273e179f0e95b2139711953e6f932"},{"file":"backlog-highlight-first-rollback.zip","run_id":46400204075,"artifact_id":15369499114,"bytes":11404732,"sha256":"ff829f428f87613ad9a45bae56c71be9ac2a2439d0ba817b08f8690728c5c294","source_commit":"af83fbcd192130df0ebdb77493f199106c13bf94"},{"file":"backlog-highlight-chiang.zip","run_id":46401029621,"artifact_id":15370065815,"bytes":13725776,"sha256":"a12bddf34a2da0daf71fd6567b1916793b953bf20c536d8f886ee952ad3c9ae7","source_commit":"7f290fba75d12d50a951b9506f0159b71f9a7329"},{"file":"backlog-body-handoff.zip","run_id":46401029304,"artifact_id":15370595191,"bytes":56540130,"sha256":"57a6beede42d3c1ee91b1f14cdb9d2219c388bd65e3aef37d25f1847046760a2","source_commit":"7f290fba75d12d50a951b9506f0159b71f9a7329"},{"file":"backlog-archify-draft.zip","run_id":46402977224,"artifact_id":15372020404,"bytes":253339,"sha256":"a64b752c7750abb61f7ca691c16e531ba9f9abd8b1fb8233a125e3a71587a1ad","source_commit":"86aa3b7b19fc8af9585cd930b4a99a4fde5f7529"},{"file":"backlog-groomlab-unmodified-build-fail.zip","run_id":46402153340,"artifact_id":15370306465,"bytes":17002,"sha256":"a48e64795f45f469b6945fc80d605dc226716518b3268b7057ea83e5a0b8407a","source_commit":"dbddb9a93f1a4ed98360589294e68ff723066fdf"},{"file":"v09-dev3-first-failed.zip","run_id":46414741185,"artifact_id":15375639322,"bytes":2629451,"sha256":"daeb35145210b0afd14326cb044f8dc413f9c4a151c317d0a89ad2dd0f7376bb","source_commit":"62148e2e5d66c9f515586799ecffd9be26283448"},{"file":"v09-dev3-visual-rollback.zip","run_id":46415276202,"artifact_id":15376286450,"bytes":71080852,"sha256":"7cabe6d5348af89906e3a552b8d31ccdf8373b2d5e5c67c8d6f6bdb8e7aec038","source_commit":"f1fb5ac1f378a66b9557a779dcbdc6beaf0397f7"}]}''')
+          for item in manifest['archives']:
+              p=root/item['file']
+              if not p.exists():
+                  with p.open('xb') as fh:
+                      subprocess.run(['gh','api','repos/codelv8-org/skills/actions/artifacts/'+str(item['artifact_id'])+'/zip'],stdout=fh,check=True)
+              assert p.stat().st_size==item['bytes']
+              with p.open('rb') as fh:
+                  assert hashlib.file_digest(fh,'sha256').hexdigest()==item['sha256']
+              with zipfile.ZipFile(p) as z:
+                  assert all(not PurePosixPath(n).is_absolute() and '..' not in PurePosixPath(n).parts for n in z.namelist())
+                  assert z.testzip() is None
+              print('VERIFIED',p.name,p.stat().st_size)
+          (root/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          (root/'README.md').write_text('# Retained development evidence\n\nOriginal hash-verified CI archives. Unreleased diagnostic scope; not production approval or independent Agent evidence. Photo crop is from the CC0 source documented in Dev1. See manifest.json for exact source commits, run IDs, artifact IDs and SHA-256. No archive is executed.\n')
+          PY
+      - name: Append evidence to dedicated archive branch only (no force)
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/examples/asian-fantasy-hair-groom/retained-archives
+          if git diff --cached --quiet; then echo "All exact archives already retained"; else
+            git commit -m "archive(hair): retain verified original development evidence bundles"
+            git push origin HEAD:refs/heads/archive/asian-fantasy-hair-groom
+          fi
+          git rev-parse HEAD
