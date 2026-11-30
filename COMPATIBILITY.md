@@ -104,9 +104,9 @@ skills/<skill-name>/
 - **Dynamic Catalog Search API**: เพิ่ม REST/JSON Endpoint สำหรับการดึงข้อมูล Skill แบบอัตโนมัติ
 
 
-## AAA Fantasy Character Studio — v3.0.0 Alpha
+## AAA Fantasy Character Studio — v3.1.0 Alpha
 
-Portable two-field Agent Skills frontmatter and native Python 3.10+ standard library. FREE_ONLY and STRICT_AGENT_CLOUD defaults, no required paid API or purchased credits; verify free-tier runtime entitlement per run. Antigravity, Claude Code and Codex compatible by design with verified hosted execution; independent Agent NOT_TESTED. Chat-hosted 46/46 tests and synthetic body/scalp fixture passed. HairIR 0.3.0 root binding verified with the exact companion validator used by Asian Fantasy Hair Groom 0.6.0. Native FBX/BLEND, animation, full hair assembly, engine, and matched visual benchmarks remain NOT_TESTED. See [free-only policy](skills/aaa-fantasy-character-studio/references/free-only.md) and [handoff contract](skills/aaa-fantasy-character-studio/references/body-hair.md).
+Portable two-field Agent Skills frontmatter and native Python 3.10+ standard-library compiler/adapter. Optional continuous prototype tested on Python 3.13.5 with NumPy 2.3.5, SciPy 1.17.0 and scikit-image 0.26.0. FREE_ONLY and STRICT_AGENT_CLOUD defaults, verify free-tier entitlement per run; no required paid API. Antigravity, Claude Code and Codex compatible by design with verified hosted execution; independent Agent NOT_TESTED. Chat-hosted 74/74 tests and synthetic continuous body/ROI fixture passed; HairIR 0.3.0 root binding verified with exact companion validator. No real-reference anatomy certification; full hairline/groom, UV/PBR, animation, FBX/BLEND, engine remain NOT_TESTED. See [anatomical body reference](skills/aaa-fantasy-character-studio/references/anatomical-body.md), [free-only policy](skills/aaa-fantasy-character-studio/references/free-only.md), [handoff contract](skills/aaa-fantasy-character-studio/references/body-hair.md).
 
 ## Asian Fantasy Hair Groom — v0.6.0 Alpha
 

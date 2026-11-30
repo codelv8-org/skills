@@ -4102,12 +4102,12 @@
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Free-only Body & Hair-Ready: native MeshIR/GLB, verified scalp handoff to Asian Fantasy Hair Groom, 46 passing tests; no scalp hair generation.",
-      "description": "สร้างตัวละครเทพเซียน/Donghua แบบ body-only และ hair-ready ด้วย verified hosted Python 3.10+ standard library โดยไม่ต้องซื้อเครดิตหรือเรียก paid 3D API; อนุญาต free cloud DCC แบบ opt-in. Adapter แปลง scalp ของ MeshIR v1 เป็น HairIR 0.3.0 พร้อม source mapping, hashes, attachment UV และ head bind. 46/46 tests PASS; synthetic mannequin 5,040 triangles ไม่ใช่ production anatomy. Companion root check ผ่าน แต่ full groom, animation, independent Agent, matched version visual benchmark และ free-tier entitlement ยัง NOT_TESTED/UNVERIFIED. ภาพ overview รุ่นเดิมเป็น concept เท่านั้น; refresh pending.",
+      "summary": "Free-only continuous body prototype: anatomical implicit surface, exact GLB/scalp verification, bounded visual feedback, 74 passing tests.",
+      "description": "สร้าง Body เทพเซียน/Donghua แบบ bald, hair-ready จาก authored bounded parameters ด้วย optional hosted CPU NumPy/SciPy/scikit-image; ไม่ใช้ paid 3D API หรือ local generation โดยปริยาย. Native MeshIR v1 และ HairIR 0.3.0 คงเดิม. Prototype 132,850 triangles, 66,427 vertices, 1 connected component, 2,127 crown triangles, 13/13 root probes และ 74/74 unit tests. Synthetic ROI IoU 0.9001→0.9758; adverse trial rejected. ไม่ใช่ automatic real-image reconstruction หรือ production anatomy. Independent Agent, full hairline/groom, retopology, UV/PBR, humanoid rig, engine, free-tier entitlement ยัง NOT_TESTED/UNVERIFIED. Previous concept overview retained pending refresh.",
       "tags": [
         "3D",
         "Fantasy",
@@ -4123,7 +4123,14 @@
         "Cloud-native",
         "Rigging",
         "Scalp",
-        "No 3D SaaS"
+        "No 3D SaaS",
+        "Continuous mesh",
+        "Anatomy",
+        "Implicit surface",
+        "Marching cubes",
+        "Visual feedback",
+        "Silhouette IoU",
+        "CPU"
       ],
       "supportedAgents": [
         "antigravity",
@@ -4171,7 +4178,14 @@
         "Asian Fantasy Hair Groom",
         "HairIR",
         "scalp attachment",
-        "free-only"
+        "free-only",
+        "สร้าง body ต่อเนื่อง",
+        "anatomical body",
+        "continuous anatomical surface",
+        "ปรับสัดส่วน",
+        "silhouette feedback",
+        "closed mesh",
+        "body prototype"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -4335,9 +4349,135 @@
           "name": "README.md",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/hair-ready/README.md"
+        },
+        {
+          "name": "anatomical-body.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/anatomical-body.md"
+        },
+        {
+          "name": "anatomical_body.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/anatomical_body.py"
+        },
+        {
+          "name": "body_feedback.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/body_feedback.py"
+        },
+        {
+          "name": "anatomy_target.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/anatomy_target.py"
+        },
+        {
+          "name": "test_anatomical.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_anatomical.py"
+        },
+        {
+          "name": "requirements-anatomy.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-anatomy.txt"
+        },
+        {
+          "name": "anatomy-spec.schema.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/templates/anatomy-spec.schema.json"
+        },
+        {
+          "name": "anatomical-body.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-body.example.json"
+        },
+        {
+          "name": "anatomical-refined.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-refined.example.json"
+        },
+        {
+          "name": "anatomical-adverse.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/anatomical-adverse.example.json"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/README.md"
+        },
+        {
+          "name": "qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/qa.json"
+        },
+        {
+          "name": "selection-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/selection-report.json"
+        },
+        {
+          "name": "version-comparison.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/version-comparison.json"
+        },
+        {
+          "name": "target-manifest.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/target-manifest.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/tests.txt"
+        },
+        {
+          "name": "export-surface-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/export-surface-check.json"
+        },
+        {
+          "name": "companion-root-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/companion-root-check.json"
+        },
+        {
+          "name": "negative-root-check.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/negative-root-check.json"
+        },
+        {
+          "name": "version-comparison.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/version-comparison.png"
+        },
+        {
+          "name": "refinement-comparison.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/refinement-comparison.png"
+        },
+        {
+          "name": "front.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/front.png"
+        },
+        {
+          "name": "three_quarter.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/three_quarter.png"
+        },
+        {
+          "name": "face_front.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/face_front.png"
         }
       ],
       "examples": [
+        {
+          "title": "v3.1 Continuous Body — actual geometry and bounded visual feedback",
+          "description": "Chat-hosted CPU: 132,850 triangles, 1 connected body, 2,127 scalp triangles, 13/13 root probes, 74 tests. Synthetic two-ROI mean IoU 0.9001→0.9758; adverse candidate rejected. Matched-camera v3.0/v3.1 technical comparison, not real-reference fidelity; independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/anatomy-v31/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/anatomy-v31/README.md"
+        },
         {
           "title": "v3 Hair-Ready Body — actual synthetic integration diagnostic",
           "description": "Chat-hosted CPU: 5,040 body triangles, 360 scalp triangles; 46 tests, 12 root probes PASS, 0 UV overlaps. Actual clay renders. Independent Agent, matched previous version and production anatomy/groom NOT_TESTED.",
@@ -4358,22 +4498,22 @@
         }
       ],
       "highlights": [
-        "Mandatory free-only hosted execution; no paid API, purchased credits, required subscription or paid GPU",
-        "Native body-only / hair-ready scope; scalp hair delegated to Asian Fantasy Hair Groom",
-        "MeshIR v1 to HairIR 0.3.0 scalp adapter with hash, rigid head weights, region mapping and UV validation",
-        "Actual GLB surface check and root-binding verification; 46/46 unit tests",
-        "Synthetic fixture only; independent Agent, native deformation, full hair assembly and engine performance NOT_TESTED"
+        "Free-only hosted execution; no paid API or local generation by default; optional CPU libraries with explicit license/capability check",
+        "Bounded continuous implicit anatomical body prototype; closed oriented edge topology, Euler 2 and exact native GLB checks",
+        "Reviewed fixed-camera ROI mask feedback: candidate rejection, checkpoint retention, exact SHA and scalp revision",
+        "MeshIR v1 → HairIR 0.3.0, 2,127 crown triangles, zero attachment UV overlap, 13/13 companion probes",
+        "74/74 tests PASS; real anatomy, full groom, independent Agent, UV/PBR/rig and engine evidence NOT_TESTED"
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "4dc3ae058265d9e9850d70c5626200cf69f71585",
+        "revision": "f6d19d610686fde3ea2912993600911f6a80df71",
         "steps": [
           {
             "id": "capability",
             "title": "Runtime · Free-only",
             "subtitle": "Capability + cost",
-            "description": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; ไม่ใช้ paid API/credit หรือ local generation โดยปริยาย",
+            "description": "ตรวจ hosted runtime, free entitlement, license และทรัพยากร; optional NumPy/SciPy/scikit-image; ไม่มี paid API หรือ local generation โดยปริยาย",
             "kind": "security",
             "line": 8,
             "endLine": 14
@@ -4389,39 +4529,39 @@
           },
           {
             "id": "anatomy",
-            "title": "G2–G4 · Body / scalp",
-            "subtitle": "No scalp hair",
-            "description": "สร้าง bald head/body; reviewed scalp faces, attachment UV, hash และ HairIR handoff; optional outfit แยกชิ้น",
+            "title": "G2–G4 · Continuous body",
+            "subtitle": "Implicit mesh / scalp",
+            "description": "สร้าง continuous skin prototype, ตรวจ closed oriented edges, Euler และ micro-edge repair; fixed-camera ROI feedback, preserve scalp handoff; ไม่สร้าง scalp hair",
             "kind": "backend",
             "line": 22,
-            "endLine": 30
+            "endLine": 32
           },
           {
             "id": "surface",
             "title": "G5–G8 · Surface",
             "subtitle": "Retopo / UV / PBR",
-            "description": "ตรวจ topology, UV, bake และ PBR จริง; ห้ามอ้างว่า native compiler ทำขั้นที่ยังไม่มีหลักฐาน",
+            "description": "ตรวจ topology, UV, bake และ PBR จริง; ห้ามอ้างว่า prototype หรือ native compiler ทำขั้นที่ยังไม่มีหลักฐาน",
             "kind": "backend",
-            "line": 32,
-            "endLine": 42
+            "line": 34,
+            "endLine": 44
           },
           {
             "id": "runtime",
             "title": "G9–G10 · Export",
             "subtitle": "Rig / GLB / handoff",
-            "description": "ตรวจ head weights, exact GLB surface และ companion binding; BLEND/FBX เฉพาะ verified free DCC",
+            "description": "ตรวจ head weights, exact GLB surface และ companion binding; full humanoid rig และ native DCC ต้องมีหลักฐานจริง",
             "kind": "messagebus",
-            "line": 44,
-            "endLine": 48
+            "line": 46,
+            "endLine": 50
           },
           {
             "id": "release",
             "title": "G11 · Evidence",
             "subtitle": "Body + QA ZIP",
-            "description": "ส่ง editable geometry, scalp handoff, actual renders, QA และ license/cost evidence; แยก diagnostic จาก production",
+            "description": "ส่ง editable geometry, scalp handoff, actual renders, QA และ license/cost evidence; แยก prototype จาก production",
             "kind": "frontend",
-            "line": 50,
-            "endLine": 51
+            "line": 52,
+            "endLine": 53
           }
         ],
         "branches": [
@@ -4450,13 +4590,13 @@
           {
             "from": "anatomy",
             "id": "shape-repair",
-            "title": "Repair body / scalp",
-            "subtitle": "Stable source",
-            "description": "แก้ anatomy หรือ scalp selection, UV และ binding mapping; ถ้า scalp เปลี่ยนต้อง rebind",
-            "condition": "Anatomy / handoff failed",
+            "title": "Repair / rollback",
+            "subtitle": "Bounded feedback",
+            "description": "ตรวจ actual clay, topology และ mask metrics; ปฏิเสธ per-view regression หรือ scalp revision เก่า; เก็บ baseline",
+            "condition": "Anatomy / feedback failed",
             "returnTo": "anatomy",
-            "line": 22,
-            "endLine": 30
+            "line": 23,
+            "endLine": 32
           },
           {
             "from": "surface",
@@ -4466,8 +4606,8 @@
             "description": "แก้ topology, UV, bake; ถ้าไม่มี capability ให้ NOT_TESTED",
             "condition": "Surface QA failed",
             "returnTo": "surface",
-            "line": 32,
-            "endLine": 42
+            "line": 34,
+            "endLine": 44
           },
           {
             "from": "release",
@@ -4477,15 +4617,15 @@
             "description": "ถ้าหลักฐานไม่ครบ ให้รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
             "condition": "QA incomplete",
             "returnTo": null,
-            "line": 50,
-            "endLine": 51
+            "line": 52,
+            "endLine": 53
           }
         ],
         "notes": [
-          "FREE_ONLY and STRICT_AGENT_CLOUD defaults; no paid service or local generation required. Provider free entitlement remains unverified.",
-          "Native MeshIR to HairIR 0.3.0 scalp extraction and exact GLB bind surface verification; hair construction belongs to the separate Asian Fantasy Hair Groom skill.",
-          "46/46 unit tests and synthetic 5,040-triangle body diagnostic; actual root probe pass does not imply full groom or production quality.",
-          "Independent Agent, matched version visual benchmark, native animation, collision, and engine performance NOT_TESTED. Previous overview concept retained, refresh pending."
+          "FREE_ONLY and STRICT_AGENT_CLOUD; optional CPU dependencies only in verified free runtime. Provider free entitlement unverified.",
+          "Continuous implicit prototype: one connected body, exact GLB and crown validation; no general self-intersection, anatomical acceptance or automatic real image reconstruction claim.",
+          "74/74 hosted tests; synthetic two-ROI mean IoU 0.9001→0.9758, adverse candidate rejected; 13/13 companion root probes. Face relief unscored.",
+          "Matched-camera related synthetic v3.0/v3.1 comparison is technical, not matched real-reference fidelity. Independent Agent, full hairline/groom, UV/PBR/rig/engine NOT_TESTED. Previous concept overview retained, refresh pending."
         ]
       }
     },

@@ -1,0 +1,65 @@
+name: Fantasy body QA and package
+
+on:
+  pull_request:
+    paths:
+      - 'skills/aaa-fantasy-character-studio/**'
+      - 'skills/asian-fantasy-hair-groom/scripts/hair_ir.py'
+      - 'skills/asian-fantasy-hair-groom/templates/hairir.schema.json'
+      - '.github/workflows/fantasy-body-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Package exact tracked skill snapshot
+        run: |
+          mkdir -p "$RUNNER_TEMP/fantasy-body-delivery"
+          git archive --format=zip --prefix=aaa-fantasy-character-studio/ HEAD:skills/aaa-fantasy-character-studio > "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
+          python -m zipfile -t "$RUNNER_TEMP/fantasy-body-delivery/skill.zip"
+      - name: Install pinned free CPU test dependencies
+        run: python -m pip install -r skills/aaa-fantasy-character-studio/scripts/requirements-anatomy.txt
+      - name: Run body-specific regression suite
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          set -o pipefail
+          python -m unittest discover -s scripts -p 'test_*.py' -v 2>&1 | tee "$RUNNER_TEMP/fantasy-body-delivery/tests.txt"
+          if grep -q 'skipped=' "$RUNNER_TEMP/fantasy-body-delivery/tests.txt"; then exit 1; fi
+      - name: Reproduce three actual geometry candidates
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          python scripts/anatomical_body.py assets/anatomical-body.example.json "$D/v31-baseline"
+          python scripts/anatomical_body.py assets/anatomical-refined.example.json "$D/v31-repair"
+          python scripts/anatomical_body.py assets/anatomical-adverse.example.json "$D/v31-adverse"
+          python scripts/anatomy_target.py "$D/feedback"
+          python scripts/body_feedback.py "$D/feedback/manifest.json" "$D/v31-baseline" "$D/feedback/selection-report.json" "$D/v31-repair" "$D/v31-adverse"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["decision"]=="ACCEPT_TRIAL" and r["selected"]=="v31-repair" and any(t["candidate"]=="v31-adverse" and not t["eligible"] for t in r["trials"])' "$D/feedback/selection-report.json"
+      - name: Verify exact companion root bindings
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery/v31-repair"
+          python ../asian-fantasy-hair-groom/scripts/hair_ir.py verify-bindings "$D/binding-probe.hairir.json" "$D/scalp/scalp.json" --output "$D/companion-root-check.json"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="PASS"' "$D/companion-root-check.json"
+      - name: Upload exact skill and generated QA evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: fantasy-body-v31-skill-and-evidence
+          retention-days: 14
+          if-no-files-found: error
+          path: ${{ runner.temp }}/fantasy-body-delivery/
