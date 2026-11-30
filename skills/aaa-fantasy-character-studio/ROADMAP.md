@@ -27,6 +27,10 @@
 - See [experiment](examples/face-roi-maintenance/README.md) and [reference intake and gates](references/face-roi-maintenance.md). The installed runtime used older compiler/renderer modules; exact branch CI must reproduce independently. Do not replace the accepted full-body master or scalp revision 3.
 - No production approval, new version or milestone advancement. The approved real-reference anatomy and natural groom remain the next blocking gates.
 
+## Unreleased landmark-driven refinement (no roadmap advance)
+- PR #15 isolated Head ROI CI PASS, run 46416222981; actual exact CI source and GLB reused. 16 synthetic landmarks, 22/22 targeted tests, bounded interpolation and local sliver repair, 59,107 exact protected vertices, eye geometry unchanged. [Actual evidence](examples/landmark-roi/README.md).
+- Reviewed orthographic intake contract added and tested structurally on synthetic images; actual authorized reference and production anatomy still REVIEW_REQUIRED. Do not use the diagnostic as master. Next close reference calibration/visible correspondence, orbital/cheek anatomy, clearance and independent visual review before rebind and full-body/hair gates.
+
 ## Maintenance closure / no roadmap advance
 - PASS sampled diagnostics: 153 body tests, 159 companion tests (floating-point CI assertion repaired without changing the root validator), exact elbow repair 3 to 0 extreme faces, LOD0/LOD1/adaptive LOD2 assembly at 39 poses and zero samples deeper than 1 mm. Proxy-only guide simulation passes after step-size refinement; no anatomical collider.
 - OPEN: real-reference anatomy and anatomical hairline, natural groom and reference-based visual acceptance, artist quad/UV, dense PBR, face/finger rig, continuous and hair-hair collision, dense hair dynamics, independent AI Agent, target-device performance, verified free entitlement and legal review. Do not declare closed solely from synthetic diagnostic passes. Keep the next milestone frozen pending closure or an explicitly approved scope change.

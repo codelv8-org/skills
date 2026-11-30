@@ -13,6 +13,9 @@ v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-de
 ## Unreleased experiment — head ROI
 - [Diagnostic workflow](references/face-roi-maintenance.md) and [actual trial ledger](examples/face-roi-maintenance/README.md). Optional isolated synthetic head study; 10 local targeted tests and exact native GLB re-read topology pass. Visual acceptance remains REVIEW_REQUIRED; exact branch CI pending. Never replace the accepted body/scalp with this experiment.
 
+## Unreleased landmark refinement
+- [Workflow](references/landmark-refinement.md) and [actual benchmark](examples/landmark-roi/README.md): exact CI baseline, 16 synthetic anchors, 22 targeted tests, unchanged protected vertices and eyes. Reviewed orthographic intake contract exists; no real-reference or production anatomy approval.
+
 ## Install and activate
 Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. The v3.0 compiler/adapter requires Python 3.10+ standard library; v3.1 continuous surface backend uses optional NumPy/SciPy/scikit-image tested on Python 3.13.5 in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.
 

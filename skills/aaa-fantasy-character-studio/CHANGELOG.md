@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — multi-view landmark refinement
+- Added bounded orthographic landmark fitting, exact-source binding, protected-vertex interpolation, sliver correction, adverse candidate rejection, reviewed-reference intake contract and 22 targeted tests. Synthetic benchmark uses exact PR #15 CI GLB; actual geometry and render evidence retained.
+- No breaking changes or new version. Reference accuracy, production anatomy, inter-part clearance, rig, hair integration, independent Agent and device remain open.
+
 ## Unreleased — Head ROI experiment (not a release)
 - Added bounded head ROI diagnostic generator, ten targeted tests, reproduction reference, actual trial ledger and isolated CI packaging workflow.
 - Local topology and exact native GLB re-read PASS; visual acceptance REVIEW_REQUIRED. The local compiler and renderer were older installed modules; exact branch reproduction is pending. No body/scalp/groom or schema replacement, breaking changes, production approval or roadmap advancement.

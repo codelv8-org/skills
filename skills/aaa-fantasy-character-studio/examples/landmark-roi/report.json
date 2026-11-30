@@ -1,0 +1,368 @@
+{
+  "status": "DIAGNOSTIC_PASS",
+  "evidence_class": "SYNTHETIC_DESIGN",
+  "selected": "full",
+  "source_sha256": "e393c77efd3fff2c9648f9a06e78041ece881805e0e1838afd32888c11bf26f9",
+  "baseline_glb_sha256": "fe56feb441ed3e91952a3fe289df1fc8a737021a544c71710f2f3bc9db0e383f",
+  "manifest_sha256": "6fcc15bdb7d054dddc5fd0700126366595426ad3bc1164df677326be5e930a99",
+  "camera": {
+    "center_m": [
+      0,
+      1.715,
+      0.01
+    ],
+    "pixels_per_meter": 1500,
+    "resolution": 400
+  },
+  "baseline_score": {
+    "fit": {
+      "rms_px": 4.064903143908452,
+      "max_px": 9.486833145266413
+    },
+    "holdout": {
+      "rms_px": 4.082518638940689,
+      "max_px": 7.424715408656517
+    }
+  },
+  "triangulation": [
+    {
+      "id": "bridge",
+      "fit_px": 8.242295734817162e-13,
+      "holdout_px": 7.256309228920077e-07
+    },
+    {
+      "id": "tip",
+      "fit_px": 3.411345200037716e-13,
+      "holdout_px": 3.9055916991542247e-07
+    },
+    {
+      "id": "subnasale",
+      "fit_px": 1.1457157353758233e-13,
+      "holdout_px": 1.614638033159758e-07
+    },
+    {
+      "id": "upperlip",
+      "fit_px": 6.821210263296962e-13,
+      "holdout_px": 6.265294614057885e-07
+    },
+    {
+      "id": "lowerlip",
+      "fit_px": 3.981576164199481e-13,
+      "holdout_px": 3.526955032821869e-07
+    },
+    {
+      "id": "chin",
+      "fit_px": 1.7053025658242404e-13,
+      "holdout_px": 3.241458757610729e-07
+    },
+    {
+      "id": "cheek_-1",
+      "fit_px": 3.126388037344441e-13,
+      "holdout_px": 3.02160469195318e-07
+    },
+    {
+      "id": "jaw_-1",
+      "fit_px": 3.410605131648481e-13,
+      "holdout_px": 7.247004084552166e-07
+    },
+    {
+      "id": "mouth_-1",
+      "fit_px": 5.115907697472721e-13,
+      "holdout_px": 3.465942450303605e-07
+    },
+    {
+      "id": "alar_-1",
+      "fit_px": 1.080118446774342e-12,
+      "holdout_px": 7.050297403311285e-07
+    },
+    {
+      "id": "brow_-1",
+      "fit_px": 3.126388037344441e-13,
+      "holdout_px": 3.170852732325729e-07
+    },
+    {
+      "id": "cheek_1",
+      "fit_px": 3.126388037344441e-13,
+      "holdout_px": 5.722016957774268e-07
+    },
+    {
+      "id": "jaw_1",
+      "fit_px": 3.410605131648481e-13,
+      "holdout_px": 7.183979740530458e-07
+    },
+    {
+      "id": "mouth_1",
+      "fit_px": 5.115907697472721e-13,
+      "holdout_px": 8.207453570775726e-07
+    },
+    {
+      "id": "alar_1",
+      "fit_px": 1.080118446774342e-12,
+      "holdout_px": 2.5553288955364234e-07
+    },
+    {
+      "id": "brow_1",
+      "fit_px": 3.126388037344441e-13,
+      "holdout_px": 5.979714840194585e-07
+    }
+  ],
+  "trials": [
+    {
+      "name": "adverse",
+      "amplitude": 3.0,
+      "shape": {
+        "max_displacement_mm": 18.973678588867188,
+        "locked_vertices": 59107,
+        "locked_exact": true,
+        "area_ratio_min": 0.22671767095750917,
+        "area_ratio_max": 20.963860363964812,
+        "normal_dot_min": -0.9632569602104921,
+        "edge_ratio_min": 0.3948981820521093,
+        "edge_ratio_max": 1.5604295880862131,
+        "pass": false
+      },
+      "sliver_repair": null,
+      "topology": {
+        "vertices": 77132,
+        "triangles": 154260,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005012110585508222,
+        "status": "PASS"
+      },
+      "score": {
+        "fit": {
+          "rms_px": 8.129808373927727,
+          "max_px": 18.973684597866455
+        },
+        "holdout": {
+          "rms_px": 8.165039084476557,
+          "max_px": 14.849425720954958
+        }
+      },
+      "fit_gain": -1.000000513200622,
+      "eligible": false
+    },
+    {
+      "name": "raw_full",
+      "amplitude": 1.0,
+      "shape": {
+        "max_displacement_mm": 6.324544429779053,
+        "locked_vertices": 59107,
+        "locked_exact": true,
+        "area_ratio_min": 0.6616183392065623,
+        "area_ratio_max": 6.5684943572673005,
+        "normal_dot_min": -0.9493891776963175,
+        "edge_ratio_min": 0.7936999198507642,
+        "edge_ratio_max": 1.1691305772339466,
+        "pass": false
+      },
+      "sliver_repair": null,
+      "topology": {
+        "vertices": 77132,
+        "triangles": 154260,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.0050455199331679934,
+        "status": "PASS"
+      },
+      "score": {
+        "fit": {
+          "rms_px": 4.793436147473723e-05,
+          "max_px": 7.016389256167813e-05
+        },
+        "holdout": {
+          "rms_px": 4.7973369304676564e-05,
+          "max_px": 7.02845357032629e-05
+        }
+      },
+      "fit_gain": 0.9999882077481854,
+      "eligible": false
+    },
+    {
+      "name": "full",
+      "amplitude": 1.0,
+      "shape": {
+        "max_displacement_mm": 6.324544429779053,
+        "locked_vertices": 59107,
+        "locked_exact": true,
+        "area_ratio_min": 0.5510824859668453,
+        "area_ratio_max": 2.1223869039416012,
+        "normal_dot_min": 0.8485218569257412,
+        "edge_ratio_min": 0.5685581741630816,
+        "edge_ratio_max": 1.2813463612778186,
+        "pass": true
+      },
+      "sliver_repair": {
+        "patch_faces": [
+          20711,
+          71348,
+          77862
+        ],
+        "unrepairable_faces": [],
+        "adjusted_vertices": 45,
+        "max_adjustment_mm": 0.3323706388473511,
+        "pass": true
+      },
+      "topology": {
+        "vertices": 77132,
+        "triangles": 154260,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005045520738776431,
+        "status": "PASS"
+      },
+      "score": {
+        "fit": {
+          "rms_px": 4.793436147473723e-05,
+          "max_px": 7.016389256167813e-05
+        },
+        "holdout": {
+          "rms_px": 4.7973369304676564e-05,
+          "max_px": 7.02845357032629e-05
+        }
+      },
+      "fit_gain": 0.9999882077481854,
+      "eligible": true,
+      "glb_sha256": "3d5d9c0116e97cdeedf46d34d44ec23082628026111ff280a5fe20ccfa52b8c4",
+      "exact_eye_geometry_unchanged": true
+    },
+    {
+      "name": "reduced",
+      "amplitude": 0.75,
+      "shape": {
+        "max_displacement_mm": 4.74342155456543,
+        "locked_vertices": 59107,
+        "locked_exact": true,
+        "area_ratio_min": 0.6608842112753492,
+        "area_ratio_max": 1.8524961527363129,
+        "normal_dot_min": 0.9243755251700804,
+        "edge_ratio_min": 0.6707209674970772,
+        "edge_ratio_max": 1.2032934583601747,
+        "pass": true
+      },
+      "sliver_repair": {
+        "patch_faces": [
+          20711,
+          71348,
+          77862
+        ],
+        "unrepairable_faces": [],
+        "adjusted_vertices": 45,
+        "max_adjustment_mm": 0.24962760508060455,
+        "pass": true
+      },
+      "topology": {
+        "vertices": 77132,
+        "triangles": 154260,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005049823906410529,
+        "status": "PASS"
+      },
+      "score": {
+        "fit": {
+          "rms_px": 1.0162429420671808,
+          "max_px": 2.371701058959196
+        },
+        "holdout": {
+          "rms_px": 1.0206467344543697,
+          "max_px": 1.8561791389780302
+        }
+      },
+      "fit_gain": 0.7499957794590768,
+      "eligible": true,
+      "glb_sha256": "b0a2954127680217b60959dca22d4ff9a261c41927d8c548ec1b00f59555afca",
+      "exact_eye_geometry_unchanged": true
+    },
+    {
+      "name": "half",
+      "amplitude": 0.5,
+      "shape": {
+        "max_displacement_mm": 3.1622910499572754,
+        "locked_vertices": 59107,
+        "locked_exact": true,
+        "area_ratio_min": 0.772768068993992,
+        "area_ratio_max": 2.0141372396455113,
+        "normal_dot_min": 0.7774131438766316,
+        "edge_ratio_min": 0.7775994635028656,
+        "edge_ratio_max": 1.1298268752502982,
+        "pass": true
+      },
+      "sliver_repair": {
+        "patch_faces": [
+          71348,
+          77862
+        ],
+        "unrepairable_faces": [],
+        "adjusted_vertices": 31,
+        "max_adjustment_mm": 0.16646988689899445,
+        "pass": true
+      },
+      "topology": {
+        "vertices": 77132,
+        "triangles": 154260,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "unused_vertices": 0,
+        "euler": 2,
+        "volume_m3": 0.005054155286278242,
+        "status": "PASS"
+      },
+      "score": {
+        "fit": {
+          "rms_px": 2.032456624048459,
+          "max_px": 4.743396440320063
+        },
+        "holdout": {
+          "rms_px": 2.041264129341361,
+          "max_px": 3.7123578964771298
+        }
+      },
+      "fit_gain": 0.4999987571427771,
+      "eligible": false,
+      "glb_sha256": "ebf4f2f551ee180fb8903df45714955ca1d161e15d9be60a7b6583bf6988cb79",
+      "exact_eye_geometry_unchanged": true
+    }
+  ],
+  "seconds": 25.619,
+  "compiler_sha256": "011342a9b9637d6133c726cdfd1865edc4ddbc2da224ae4807190a9e52ecf01d",
+  "renderer_sha256": "b4697fd5f2fe64a40760537aefd13455c30d04fa2caa7be59d0d320e05dfe527",
+  "production_visual": "REVIEW_REQUIRED",
+  "reference_fidelity": "NOT_TESTED",
+  "independent_agent": "NOT_TESTED",
+  "limitations": [
+    "Synthetic targets and consistency holdout; no observed real reference.",
+    "Protected region mask is specific to this ROI; no general head/scalp approval.",
+    "Topology and local distortion are not a self-intersection or eye/skin clearance proof.",
+    "UVs diagnostic; no full body, rig, hair or target-device test."
+  ]
+}

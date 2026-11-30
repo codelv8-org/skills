@@ -31,6 +31,18 @@ jobs:
         run: |
           python scripts/face_roi.py "$RUNNER_TEMP/face-roi-artifact/output"
           python -m pip freeze > "$RUNNER_TEMP/face-roi-artifact/dependencies.txt"
+      - name: Reproduce landmark refinement on exact generated ROI
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          D="$RUNNER_TEMP/face-roi-artifact"
+          set -o pipefail
+          python -m unittest discover -s scripts -p 'test_landmark_refine.py' -v 2>&1 | tee "$D/landmark-tests.txt"
+          python scripts/landmark_refine.py fixture "$D/output/refined_roi/head.meshir.json" "$D/output/refined_roi/head.glb" "$D/landmark-manifest.json"
+          python scripts/landmark_refine.py fit "$D/output/refined_roi/head.meshir.json" "$D/output/refined_roi/head.glb" "$D/landmark-manifest.json" "$D/landmark-fit"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="DIAGNOSTIC_PASS" and r["selected"] and r["production_visual"]=="REVIEW_REQUIRED" and not next(t for t in r["trials"] if t["name"]=="adverse")["eligible"]' "$D/landmark-fit/report.json"
       - name: Package exact tracked skill
         run: |
           git rev-parse HEAD > "$RUNNER_TEMP/face-roi-artifact/commit.txt"

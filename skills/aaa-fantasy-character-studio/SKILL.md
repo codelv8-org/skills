@@ -92,3 +92,5 @@ Use Python 3.10+ standard library for the v3.0 compiler/adapter; continuous prot
 
 ## Unreleased head ROI maintenance experiment
 For explicit backlog/head-anatomy diagnostic requests, consult [face ROI maintenance](references/face-roi-maintenance.md). Use the bounded optional CPU diagnostic only as an isolated candidate; preserve existing body/scalp/HairIR, reject visual defects even when topology passes, and require authorized reference-driven anatomy before integration. This experiment is not an accepted production capability or a release.
+
+For the unreleased exact-source head ROI landmark experiment, read [landmark-refinement.md](references/landmark-refinement.md). Fit only bound isolated ROI geometry to explicit calibrated orthographic observations; use synthetic evidence only for diagnostics, preserve protected vertices/eyes, reject local distortion and retain prior master until independently reviewed anatomy passes.
