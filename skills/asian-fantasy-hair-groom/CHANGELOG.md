@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.7 development (2026-11-30)
 
+### Dev4 dense and texture QA
+- Added reduced atlas candidates, coverage-preserving alpha scales and explicit mip sidecars, exact-accessor guard, matched WebGL2 comparison/rollback and card overlap probes. Added bounded native interpolation and nonrigid/Cycles diagnostic. 194 local tests PASS; hosted results require verification. No public version change or production claim.
+
 ### Dev3 runtime QA
 - Added strict fixture GLB audit, offline alpha mip drift and decoded allocation estimates, 5 new tests (189 total local PASS). Added isolated Blender native attachment/deformation/save-reopen and browser Three.js GLTFLoader QA harnesses, read-only hosted CI. Runtime outcomes must be independently verified. No claim of measured hardware VRAM/FPS or GroomLab parity.
 

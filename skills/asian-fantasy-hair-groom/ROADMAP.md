@@ -23,3 +23,7 @@ Integrated bounded actual-GLB appearance/mask search and reviewed single-root mo
 ## v0.7 development milestone 3 (unreleased)
 
 Implemented narrow exact GLB static audit, full-mip memory estimate, offline alpha drift and new Blender/Three.js runtime test harnesses. 189 local tests passed; Blender/browser hosted QA pending verification at initial commit. Physical GPU/VRAM, GroomLab, dense native grooming, real-reference visual gates remain open. See [runtime validation](references/runtime-validation.md).
+
+## v0.7 development milestone 4 (unreleased)
+
+Implemented exact geometry-preserving texture LOD, per-swatch coverage scaling, optional hashed explicit mip sidecar, matched WebGL2 acceptance/rollback and bounded in-memory card-removal trial. Added deterministic bounded native child curve interpolation, nonrigid scalp QA and Cycles hair render harness. 194 local tests pass; hosted native/browser outcomes require verification. Real-reference, tie dynamics, collision, GroomLab, hardware and independent Agent still pending.

@@ -126,3 +126,7 @@ See [refinement contract](references/refinement-development.md) and [synthetic r
 ### Dev3 runtime gates (unreleased)
 
 See [runtime validation](references/runtime-validation.md). Static asset checks and optional hosted Blender/Three.js diagnostics do not replace real-reference, anatomical or hardware production QA.
+
+### Dev4 dense and texture QA (unreleased)
+
+See [dev4 optimization](references/dev4-optimization.md). Candidate reduction does not replace original assets until engine guards pass. Native Python child interpolation and nonrigid/Cycles tests are scoped synthetic diagnostics.
