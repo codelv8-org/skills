@@ -3,7 +3,7 @@ name: aaa-fantasy-character-studio
 description: Build, repair and validate original stylized or semi-realistic Xianxia/Donghua humanoid BODY meshes with editable bald head, face, scalp, skin, UV, PBR, rig, animation and GLB. Use for เซียนกระบี่, เทพเซียน, ถังซาน-inspired direction, ปั้นตัวละคร 3D, body-only, head-only, hair-ready, A-pose and authorized meshes. Includes CPU anatomical prototypes, bounded visual feedback, protected-head reduction, measured UV, sampled maps, deformation QA, and explicit HairIR assembly, scalp revision and strand-atlas integration diagnostics. Free-only, cloud-first; no mandatory paid platform, API, credits or local generation. Default bald body without outfit; delegate hair to Asian Fantasy Hair Groom using HairIR 0.3.0. Require actual geometry and measured QA, not a concept or mannequin labeled AAA. Exclude hair-only, image-only, tactical and low-poly tasks.
 ---
 
-# AAA Fantasy Character Studio v3.4.1 — Alpha
+# AAA Fantasy Character Studio v3.4.2 — Alpha
 
 ## Operating contract
 - Read [free-only.md](references/free-only.md), [agent-native.md](references/agent-native.md) and [body-hair.md](references/body-hair.md) first. Recover existing project, accepted snapshots and earliest failed gate on short follow-ups. Do not re-ask known requirements. Record assumptions and only ask for indispensable missing information.
@@ -58,10 +58,12 @@ description: Build, repair and validate original stylized or semi-realistic Xian
 
 - For v3.4 maintenance, use [maintenance.md](references/maintenance.md): repair residual elbow weights without changing scalp/rest geometry; test all assembled LODs, validate adaptive knots and reject stale candidates. Do not proceed to the next milestone while release-critical gaps remain.
 
+- For v3.4.2 synthetic coverage repair, read [coverage-maintenance.md](references/coverage-maintenance.md); use `coverage_repair.py` with verified optional Numba runtime and actual companion. Preserve the prior body/scalp, repair short guide roots/paths only, compare locked MASK coverage, reject stale or collision-failing candidates, and re-test all LODs. Synthetic coverage PASS does not equal production visual acceptance.
+
 ## G11 - Exact-candidate release
 - Render actual final body and scalp from fixed front/back/both sides/three-quarter with face and UV/wire closeups; record material, motion and integration only when tested. Preserve editable geometry, selection, handoff, source/export hashes, cost/licensing, tool versions and QA. Use `scripts/gate.py` and independent review for production release, not a synthetic fixture. Keep same prompt/reference/camera and actual render for AI Chat vs AI Agent and previous vs current version comparisons; separate comparison dimensions. Record BLOCKED/PROTOTYPE/REVIEW_REQUIRED/NOT_TESTED honestly. Release Alpha until production anatomy, full scalp, animation, collisions, hair swapping, independent agent and actual target benchmarks pass.
 
-- v3.4 diagnostic success does not close G2/G5/G7/G9/G11: no independent anatomy/hairline review, insufficient front coverage, no artist topology/dense bake/secondary hair motion/engine benchmark. Keep Alpha; do not silently downgrade these gates.
+- v3.4 diagnostic success does not close G2/G5/G7/G9/G11: no independent anatomy/hairline review or natural groom acceptance, no artist topology/dense bake/secondary hair motion or target-device benchmark. v3.4.2 synthetic all-view coverage passes; prior v3.4.1 Khronos/software Three.js CI passed, but new exact candidate requires re-validation. Keep Alpha; do not silently downgrade these gates.
 
 ## Commands
 ```sh

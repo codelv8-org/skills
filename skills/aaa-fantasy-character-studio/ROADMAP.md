@@ -13,13 +13,18 @@
 - 125/125 unit tests, 13 fixed pose samples per style; all selected sample penetrations <=1 mm, exact animated roots/ties <=1 um. Baseline and adverse collision candidates rejected. Actual matched version, repair, swap and pose renders retained.
 - PARTIAL: existing conservative crown only, no full anatomical hairline. Stiff planar ribbons/poor side coverage, no native strands, alpha atlas or hair dynamics, no continuous collision. Body anatomy and remaining v3.2 deformation remain review-required. No production gate waiver.
 
-## Current — 3.4.1 Alpha maintenance (PARTIAL): Visual fidelity and production gap closure (PARTIAL)
+## Previous — 3.4.1 Alpha maintenance (PARTIAL): Visual fidelity and production gap closure (PARTIAL)
 - Authored expanded synthetic scalp disk, seven regions, revision 3; exact legacy attachment verification and immutable welded geometry/pose parity. Actual companion fibers, projected MASK atlas and three hair LODs; exact LOD0 assembly, source/texture checks, sampled collision repair and fixed-camera coverage comparison.
 - Technical diagnostic candidate selected, production visual gate remains REVIEW_REQUIRED. Front/side hair coverage improves but back regresses; insufficient front coverage and stylized card appearance. No approved anatomical hairline or real-reference likeness.
 
+## Current — 3.4.2 Alpha maintenance (PARTIAL)
+- Prior v3.4.1 all three GitHub CI suites passed, including Khronos validator and Three.js software WebGL on exact v3.4.1 GLBs.
+- Synthetic coverage gate closed: 70.72% to 93.78%, all 4 views >=90%, no view regression. Actual guide repair, 227 guides, 7,264 fibers, 681 swatches, three LODs, 39 sampled poses and zero >1 mm across 3,659,240 samples. 165 body tests PASS; new 227-guide proxy passes, no anatomical collider. New exact GLB browser CI pending.
+- Natural hair/face anatomy and remaining production gates OPEN; no next milestone.
+
 ## Maintenance closure / no roadmap advance
 - PASS sampled diagnostics: 153 body tests, 159 companion tests (floating-point CI assertion repaired without changing the root validator), exact elbow repair 3 to 0 extreme faces, LOD0/LOD1/adaptive LOD2 assembly at 39 poses and zero samples deeper than 1 mm. Proxy-only guide simulation passes after step-size refinement; no anatomical collider.
-- OPEN: real-reference anatomy and anatomical hairline, per-view visual coverage and natural groom, artist quad/UV, dense PBR, face/finger rig, continuous and hair-hair collision, dense hair dynamics, independent AI Agent, target-device performance, verified free entitlement and legal review. Do not declare closed solely from synthetic diagnostic passes. Keep the next milestone frozen pending closure or an explicitly approved scope change.
+- OPEN: real-reference anatomy and anatomical hairline, natural groom and reference-based visual acceptance, artist quad/UV, dense PBR, face/finger rig, continuous and hair-hair collision, dense hair dynamics, independent AI Agent, target-device performance, verified free entitlement and legal review. Do not declare closed solely from synthetic diagnostic passes. Keep the next milestone frozen pending closure or an explicitly approved scope change.
 - See [maintenance evidence](examples/maintenance-v341/README.md).
 
 ## Next — 3.5 (FROZEN): Reference-driven anatomy, scalp and motion acceptance

@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.4.2 — 2026-11-30 — Alpha maintenance (PARTIAL)
+
+### Added / Fixed
+- Verified previous v3.4.1 Body, Hair and Catalog CI all PASS (including Khronos and software WebGL).
+- Optional Numba matched-camera MASK raster with exact label/RGB parity on selected GLB; source-bound coverage score rejects stale reports, ROI regressions, collision failure and roots-only runs.
+- Bounded short-layer scalp repair, actual companion fibers/atlas, seven localized collision guide repairs and three posterior fills. Synthetic mean coverage 70.72% to 93.78%, all views >=90%. 227 guides, 7,264 fibers; LOD0/1/adaptive2 56,296/17,252/4,994 hair triangles; 39 poses, 3,659,240 samples, zero >1 mm; 165 tests. Guide-proxy revalidated (1.0177% stretch, zero pin error, no anatomical collider).
+### Known limitations
+- Synthetic coverage PASS only; natural groom and production anatomy/hairline remain REVIEW_REQUIRED. Artist quad/UV, dense PBR, face/finger rig, continuous/hair-hair collision, dense motion, independent Agent, new exact GLB software/target-device QA, free entitlement and legal audit remain open. No new schema or roadmap advancement.
+
 ## 3.4.1 — 2026-11-30 — Alpha maintenance (PARTIAL)
 
 ### Added / Fixed

@@ -1,8 +1,11 @@
-# AAA Fantasy Character Studio v3.4.1 Alpha
+# AAA Fantasy Character Studio v3.4.2 Alpha
 
 Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a deterministic MeshIR-to-HairIR attachment adapter. This alpha retains the protected body runtime mesh, sampled PBR and body rig, and adds explicit companion HairIR/card assembly, immutable shared-skeleton GLB append, animated root/tie tests, sampled collision rejection and deterministic hair swapping. Default remains a bald body; only assemble hair on explicit request. It does not implement automatic production-quality reconstruction, quad retopology, dense baking or full grooming. The prior native compiler and evidence gates remain available.
 
 v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-derived MASK atlas/LOD integration, bounded guide repair and matched-camera scalp coverage. Default stays bald. Visual quality remains REVIEW_REQUIRED; see [actual evidence](examples/visual-v34/README.md) and [reproduction](references/visual-fidelity.md).
+
+## Maintenance v3.4.2
+- [Coverage repair](references/coverage-maintenance.md) and [actual results](examples/coverage-v342/README.md): synthetic all-view scalp coverage 70.72% to 93.78%; 165 tests, three reassembled LODs and 39 sampled poses pass. Prior v3.4.1 CI verified Khronos and software Three.js. New exact candidate independent browser QA pending. Production visual and other open gates remain frozen.
 
 ## Maintenance v3.4.1
 - See [closure evidence](examples/maintenance-v341/README.md) and [maintenance workflow](references/maintenance.md). Residual elbow area distortion and adaptive LOD2 sampled collision repaired; all three LODs assembled and sampled. Full production visual acceptance, independent Agent and target-device QA remain open. Roadmap advancement frozen.

@@ -1,0 +1,62 @@
+{
+  "additional_paid_external_calls": 0,
+  "deps": {
+    "Pillow": {
+      "license_expression": "MIT-CMU",
+      "license_files": [
+        "LICENSE"
+      ],
+      "version": "12.3.0"
+    },
+    "llvmlite": {
+      "license_expression": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+      "license_files": [
+        "LICENSE",
+        "LICENSE.thirdparty"
+      ],
+      "version": "0.47.0"
+    },
+    "numba": {
+      "license_expression": null,
+      "license_files": [
+        "LICENSE",
+        "LICENSES.third-party"
+      ],
+      "version": "0.65.1"
+    },
+    "numpy": {
+      "license_expression": null,
+      "license_files": [],
+      "version": "2.3.5"
+    },
+    "scikit-image": {
+      "license_expression": null,
+      "license_files": [],
+      "version": "0.26.0"
+    },
+    "scipy": {
+      "license_expression": null,
+      "license_files": [],
+      "version": "1.17.0"
+    },
+    "trimesh": {
+      "license_expression": null,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "version": "4.11.1"
+    },
+    "vtk": {
+      "license_expression": null,
+      "license_files": [
+        "LICENSE"
+      ],
+      "version": "9.6.2"
+    }
+  },
+  "free_entitlement": "UNVERIFIED",
+  "legal_review": "PARTIAL: installed metadata and license files, no third-party wheels redistributed",
+  "mode": "Chat hosted CPU",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5"
+}
