@@ -1,0 +1,64 @@
+name: Asian Hair GroomLab Fallback Smoke
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/scripts/groomlab_backlog_probe.py'
+      - '.github/workflows/asian-hair-groomlab-backlog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  core-mcp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: thekesslereffect/groomlab
+          ref: 4e5d38b69de23efebe858c45c13358ff9105b26f
+          path: groomlab-source
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v5
+        with:
+          name: hair-v09-dev1-density
+          run-id: 46395701809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/retained-density
+      - name: Build pinned free Linux CLI only (no proprietary SDK)
+        working-directory: groomlab-source
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/hair-groomlab-logs"
+          test "$(git rev-parse HEAD)" = "4e5d38b69de23efebe858c45c13358ff9105b26f"
+          cp LICENSE NOTICE THIRD_PARTY_NOTICES.txt "$RUNNER_TEMP/hair-groomlab-logs/"
+          cmake --preset linux-core -DCMAKE_BUILD_TYPE=Release -DGROOMLAB_BUILD_TESTS=OFF -DGROOMLAB_BUILD_PYTHON=OFF -DGROOMLAB_BUILD_CAPI=OFF -DGROOMLAB_BUILD_BLENDER_HELPER=OFF -DGROOMLAB_BUILD_ARNOLD=OFF -DGROOMLAB_BUILD_PROCEDURAL=OFF -DGROOMLAB_BUILD_VRAY=OFF -DGROOMLAB_BUILD_RENDERMAN=OFF 2>&1 | tee "$RUNNER_TEMP/hair-groomlab-logs/configure.txt"
+          cmake --build --preset linux-core --target groomlab-cli --parallel 2 2>&1 | tee "$RUNNER_TEMP/hair-groomlab-logs/build.txt"
+          EXE="$(find "$PWD/build/linux-core" -type f -name groomlab-cli -perm -111 | head -n 1)"
+          test -n "$EXE"
+          echo "GROOMLAB_EXE=$EXE" >> "$GITHUB_ENV"
+          "$EXE" --help > "$RUNNER_TEMP/hair-groomlab-logs/cli-help.txt"
+          "$EXE" mcp --help > "$RUNNER_TEMP/hair-groomlab-logs/mcp-help.txt"
+      - name: Run exact prior guide import, editable groom, preview and USD roundtrip
+        run: |
+          python -m pip install numpy pillow
+          timeout 180 python skills/asian-fantasy-hair-groom/scripts/groomlab_backlog_probe.py "$GROOMLAB_EXE" skills/asian-fantasy-hair-groom/examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/retained-density/fixture" "$RUNNER_TEMP/hair-groomlab-smoke"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-groomlab-backlog
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            ${{ runner.temp }}/hair-groomlab-logs/
+            ${{ runner.temp }}/hair-groomlab-smoke/
