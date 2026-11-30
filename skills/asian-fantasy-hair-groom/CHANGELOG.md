@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - 0.9.0-alpha.3 (2026-11-30)
+
+- Added region-safe metric scalp pigment field, native material candidates, separate visible cap/protected scalp/hair metrics, held-out pose/relighting audit, six unit tests and immutable animated-geometry readback gate.
+- Fixed direct-color Random Color socket incompatibility by explicit Hair Info variance; compared six trials. Artistic shadow-lift passed fit but failed held-out cap objective; ROLLBACK, retain exact Dev2 material. Native evaluation and 25-frame readback passed; 282/282 regression. No physical BRDF or geometric coverage improvement, no breaking HairIR or public promotion.
+
 ## Unreleased - 0.9.0-alpha.2 (2026-11-30)
 
 - Added bounded XPBD guide and dense child bake on exact prior synthetic scalp; rejected control and selected stiff trial retained. 25 frames, 96 guide substeps, zero conservative free-segment scalp violations. Original HairIR/runtime GLB unchanged.

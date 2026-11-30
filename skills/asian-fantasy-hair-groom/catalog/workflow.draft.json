@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.9 Alpha draft / reference, density, offline dynamics and QA",
+    "subtitle": "v0.9 Alpha draft / reference, density, bake, appearance and rollback",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "Export + review",
-      "sublabel": "Native / GLB",
-      "explanation": "Verify exact source binding, geometry, material and rendered candidate. Roll back failed gates.",
+      "sublabel": "Material / native / GLB",
+      "explanation": "Verify immutable geometry, approved scalp mask and held-out native appearance; rollback failing candidate.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 45,
-          "end_line": 49,
+          "line": 84,
+          "end_line": 84,
           "label": "SKILL.md"
         }
       ]
@@ -371,8 +371,9 @@
       "items": [
         "Draft Alpha; source revision bound during native Archify QA.",
         "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
-        "Offline XPBD and indexed native playback pass sampled scalp clearance; hair-hair contact remains a failed sampled gate.",
-        "Live physics, continuous collision, real reference, target hardware, independent Agent and visual approval gate public release."
+        "Offline bake/native playback pass sampled scalp clearance; sampled hair-hair contact remains failing.",
+        "Dev3 native appearance evaluated, failed held-out cap gate and rolled back; no physical or geometric fidelity claim.",
+        "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release."
       ]
     }
   ]

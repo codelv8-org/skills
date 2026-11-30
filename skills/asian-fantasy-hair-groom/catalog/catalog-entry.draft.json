@@ -3,12 +3,12 @@
   "name": "Asian Fantasy Hair Groom",
   "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
   "category": "UIUX",
-  "version": "0.9.0-alpha.2",
+  "version": "0.9.0-alpha.3",
   "status": "Alpha",
   "phase": "Phase 1",
   "author": "CODELV8",
-  "summary": "Reviewed HairIR and reference fitting, dense native grooming, offline XPBD bake with verified integer-frame native playback, separate card LOD and explicit diagnostic gates.",
-  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates. Dev2 includes scoped XPBD guide bake with conservative scalp radius clearance, dense transfer and native indexed playback; sampled hair-hair overlap regressed, no live or production physics claim.",
+  "summary": "HairIR, reference fitting, dense native grooming, offline XPBD and native playback, region-safe appearance trial/rollback, separate card LOD and measured diagnostic gates.",
+  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates. Dev2 includes scoped XPBD guide bake with conservative scalp radius clearance, dense transfer and native indexed playback; sampled hair-hair overlap regressed, no live or production physics claim. Dev3 evaluates region-limited scalp pigment and native shader trials under held-out poses/relighting; the candidate failed audit and rolled back, no geometry or production improvement claimed.",
   "tags": [
     "Blender",
     "Hair Curves",
@@ -1320,6 +1320,11 @@
       "path": "skills/asian-fantasy-hair-groom/references/visual-feedback.md"
     },
     {
+      "name": "references/visual-refinement-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/visual-refinement-development.md",
+      "type": "reference"
+    },
+    {
       "name": "scripts/adaptive_lod.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/adaptive_lod.py"
@@ -1620,6 +1625,11 @@
       "path": "skills/asian-fantasy-hair-groom/scripts/visual_feedback.py"
     },
     {
+      "name": "scripts/visual_refinement.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/visual_refinement.py",
+      "type": "script"
+    },
+    {
       "name": "templates/atlas-manifest.example.json",
       "type": "template",
       "path": "skills/asian-fantasy-hair-groom/templates/atlas-manifest.example.json"
@@ -1778,6 +1788,11 @@
       "name": "tests/test_visual_feedback.py",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/tests/test_visual_feedback.py"
+    },
+    {
+      "name": "tests/test_visual_refinement.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_visual_refinement.py",
+      "type": "script"
     }
   ],
   "highlights": [
@@ -1786,7 +1801,8 @@
     "Offline 6144-curve render density with 768 immutable master guides and unchanged runtime GLB; native Blender rest QA.",
     "Scoped fixed-scene highlight repair and exact synthetic AAA v3.4 body handoff with 13 sampled rigid-head poses.",
     "Actual historical evidence archives and explicit release gates; no production or independent Agent claim.",
-    "25-frame offline XPBD guide bake, 6,144 dense curves, radius-aware scalp bound and verified Blender playback; sampled self-contact remains a failing gate."
+    "25-frame offline XPBD guide bake, 6,144 dense curves, radius-aware scalp bound and verified Blender playback; sampled self-contact remains a failing gate.",
+    "Region-limited scalp appearance mask, native shader trials and held-out relighting QA on exact 25-frame bake; visual candidate rolled back."
   ],
   "examples": [
     {
@@ -1838,6 +1854,13 @@
       "htmlPath": "assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/index.html",
       "markdownPath": "skills/asian-fantasy-hair-groom/references/dynamics-development.md",
       "image": "assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/native-thumb.webp"
+    },
+    {
+      "title": "v0.9-dev3 — actual material trial and rollback",
+      "description": "Same geometry, poses and matched lights, actual Cycles fit/audit renders. Rejected shadow-lift candidate, original Dev2 retained.",
+      "htmlPath": "assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/index.html",
+      "markdownPath": "skills/asian-fantasy-hair-groom/references/visual-refinement-development.md",
+      "image": "assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/rejected-thumb.webp"
     }
   ],
   "workflow": {
@@ -1884,11 +1907,11 @@
       {
         "id": "export",
         "title": "Export + review",
-        "subtitle": "Native / GLB",
-        "description": "Verify exact source binding, geometry, material and rendered candidate. Roll back failed gates.",
+        "subtitle": "Material / native / GLB",
+        "description": "Verify immutable geometry, approved scalp mask and held-out native appearance; rollback failing candidate.",
         "kind": "messagebus",
-        "line": 45,
-        "endLine": 49
+        "line": 84,
+        "endLine": 84
       },
       {
         "id": "deliver",
@@ -1965,11 +1988,12 @@
     "notes": [
       "Draft Alpha; source revision bound during native Archify QA.",
       "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
-      "Offline XPBD and indexed native playback pass sampled scalp clearance; hair-hair contact remains a failed sampled gate.",
-      "Live physics, continuous collision, real reference, target hardware, independent Agent and visual approval gate public release."
+      "Offline bake/native playback pass sampled scalp clearance; sampled hair-hair contact remains failing.",
+      "Dev3 native appearance evaluated, failed held-out cap gate and rolled back; no physical or geometric fidelity claim.",
+      "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release."
     ]
   },
   "publicationStatus": "DRAFT_REVIEW_REQUIRED",
   "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom-v09-concept.webp",
-  "overviewImageNote": "Generated 16:9 concept only; NOT 3D output or visual QA. See actual showcase and retained archives separately."
+  "overviewImageNote": "Retained generated 16:9 concept only; NOT 3D output or visual QA. Actual Dev3 rejected comparison and original geometry evidence are linked separately."
 }
