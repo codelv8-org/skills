@@ -1,14 +1,14 @@
 # Roadmap
 
-## Current — 3.1.0 Alpha
+## Previous — 3.1.0 Alpha
 - Bounded CPU continuous anatomical prototype, closed edge topology, micro-edge repair, 74 tests, exact GLB and HairIR crown verification. Actual synthetic ROI feedback accepts revised candidate and rejects adverse candidate. Prior v3.0 baseline preserved.
 - Remaining G2 gaps: independently reviewed stylized face, distinct eye structures, fingers/toes, credible landmark-driven fit to authorized calibrated references, full reviewed hairline/nape. No production release from prototype.
 
-## Next — 3.2: Surface & Deformation
-- Establish reviewed anatomy first; support anatomically credible user-supplied or authored mesh, topology/landmark correspondence and controlled refinement. Add deformation-friendly retopology, measured UV islands/texel density/overlap, skin PBR maps with actual bake validation, humanoid skeleton/weights and measured pose/animation battery. Preserve MeshIR and exact scalp binding; rebind on changes.
-- Keep free-only hosted CPU route and verified optional DCC, explicit resource budgets and license manifest. Do not mark unsupported stages PASS.
+## Current — 3.2.0 Alpha: Surface & Deformation diagnostic
+- Protected-head triangle reduction, float32 overlap repair, sampled normal/AO and procedural skin maps, explicit 20-joint skeleton, continuous weights and exact GLB pose checks. Previous master and scalp bytes preserved.
+- Still REVIEW_REQUIRED: independently reviewed head/eye/hand/foot anatomy, artist quad loops and UV packing, subpixel islands, dense bake, facial/finger rig, residual extreme arm-flex triangles, collision and native/engine acceptance. Do not interpret technical prototype as completed production gates.
 
-## 3.3: Cross-skill Character Assembly
+## Next — 3.3: Cross-skill Character Assembly
 - Full anatomically reviewed scalp region/hairline map; actual companion groom and non-destructive hair swaps; collision and animated head/shoulder root/cloth checks. Separate scalp ownership from hair construction.
 
 ## 4.0: Production candidate

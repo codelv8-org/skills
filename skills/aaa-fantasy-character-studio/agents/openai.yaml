@@ -1,6 +1,6 @@
 interface:
   display_name: AAA Fantasy Character Studio
-  short_description: Free-only continuous Xianxia body prototypes and hair-ready scalp handoff
+  short_description: Free-only Xianxia body, surface and deformation prototypes
   default_prompt: Create an original stylized Donghua adult Xianxia body and bald head in A-pose, free-only hosted execution, editable MeshIR and GLB, verified scalp handoff for Asian Fantasy Hair Groom. Do not create scalp hair.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg

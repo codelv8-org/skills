@@ -1,5 +1,25 @@
 # Changelog
 
+## 3.2.0 — 2026-11-30 — Alpha (candidate)
+
+### Added
+- Optional free CPU protected-head triangle reduction, sampled two-way surface-distance check, exact float32 technical UV atlas with bounded overlap repair, explicit weld map, sampled high normals and finite-ray AO with original procedural skin maps.
+- Translation-bind 20-joint body skeleton, continuous landmark-zone skin weights, four authored test clips, exact GLB CPU pose evaluator, rigid scalp and UV seam checks. Compare two real GLBs on identical geometry, materials and pose battery; graph baseline preserved.
+- 24 new tests (98/98 hosted regression tests PASS). Selected runtime: 35,586 triangles from 132,850 (73.21% reduction), 17,795 welded / 23,856 runtime vertices, 11,272 protected head triangles, 2,127 unchanged scalp triangles, 835 UV charts, 0 positive-area overlaps after 67→10→0 repair, 3 embedded 2048 PNGs, 106,770 AO rays. 13/13 companion root probes pass. 20 pose samples, max scalp residual 7.993e-8 m, zero seam gap and collapsed faces. Same-pose extreme-face sum of per-clip maxima 204→3; remaining 3 arm-flex faces require review.
+- Actual matched v3.1/v3.2 render, pose and sampled-map previews, exact QA and selection report.
+
+### Changed
+- Body runtime candidate is separate from immutable high master; no crown hash or attachment UV change in tested fixture. Native MeshIR v1 has optional additive `smooth_seam_groups` and `tangents`; older consumers must be checked, HairIR 0.3.0 unchanged.
+
+### Fixed
+- Reject overlap using integer SAT on packed float32 UVs, not an approximate overlap threshold; isolate offending non-crown faces and repack. Replace nearest-segment weight switches with continuous landmark-zone blends in selected candidate; reject per-clip distortion regression.
+
+### Removed / breaking changes
+- No required schema or existing compiler changes; optional MeshIR extension fields require a compatible compiler for correct shading. No production gates removed.
+
+### Known limitations
+- Diagnostic body uses the unapproved v3.1 synthetic anatomy; no automatic anatomy fitting, eyelid/eyeball/finger rig, deformation-aware quad retopology, semantic artist unwrap, dense ray/cage bake, verified engine PBR render, full mip/bleed QA, full hairline, actual groom/collision, independent Agent or target-device performance. 63 subpixel charts use fallback vertex averages; 3 residual extreme arm-flex faces. Provider free entitlement UNVERIFIED. New concept overview and independent mode comparison pending. Alpha only.
+
 ## 3.1.0 — 2026-11-30 — Alpha (candidate)
 
 ### Added
