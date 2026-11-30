@@ -1,0 +1,83 @@
+name: Asian Hair Photo Flow and Appearance QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-photo-flow-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  photo-appearance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: mkdir -p "$RUNNER_TEMP/hair-dev8-flow"
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Verify pinned CC0 original and exact retained crop
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          curl --fail --location --max-time 35 --retry 1 --user-agent 'CODELV8SkillBenchmark/0.8 (https://github.com/codelv8-org/skills)' 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Indian_woman_in_ponytail.jpg' -o "$RUNNER_TEMP/hair-original.jpg"
+          python - <<'PY'
+          import sys,os
+          from pathlib import Path
+          from PIL import Image
+          sys.path.insert(0,'scripts')
+          import photo_flow as pf
+          import hair_ir as hi
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-original.jpg'
+          assert hi.digest(p)==pf.ORIGINAL_SHA, 'source hash changed'
+          c=hi.load('examples/photo-tail/annotation.json')
+          with Image.open(p) as im:
+              assert list(im.size)==c['original_size']
+              im.convert('RGB').resize(tuple(c['annotation_size']),Image.Resampling.LANCZOS).crop(tuple(c['crop'])).save(Path(os.environ['RUNNER_TEMP'])/'hair-dev8-flow/photo-crop.png')
+          p.unlink()
+          pf.load_photo(Path(os.environ['RUNNER_TEMP'])/'hair-dev8-flow/photo-crop.png')
+          PY
+      - name: Exact visible tangent field and four bounded geometry trials
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/photo_flow.py "$RUNNER_TEMP/hair-dev8-flow/photo-crop.png" examples/photo-tail/annotation.json "$RUNNER_TEMP/hair-dev8-flow/flow"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-dev8-flow/flow'
+          r=json.loads((p/'flow-report.json').read_text())
+          assert len(r['trials'])==4 and r['train_samples_sigma2']>=256
+          assert r['selected_metrics']['triangles']==245760
+          assert r['selected_metrics']['mask_iou']>=r['baseline']['mask_iou']-.01
+          if r['decision']=='ROLLBACK':
+              assert (p/'selected/tail.glb').read_bytes()==(p/'baseline/tail.glb').read_bytes()
+          assert r['visual_gate']=='REVIEW_REQUIRED'
+          PY
+      - name: Actual Cycles material candidates and holdout audit
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/photo_material.py "$RUNNER_TEMP/hair-dev8-flow/photo-crop.png" examples/photo-tail/annotation.json "$RUNNER_TEMP/hair-dev8-flow/flow/selected" "$RUNNER_TEMP/hair-dev8-flow/material"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'hair-dev8-flow/material/material-report.json').read_text())
+          assert r['geometry_exact_after_reopen'] and r['curves']==768 and r['points']==30720
+          assert r['holdout_audit']['mask_iou']>=.995
+          assert r['visual_gate']=='REVIEW_REQUIRED'
+          if r['decision']=='ACCEPT_SCOPED_APPEARANCE':
+              assert r['holdout_gain']>=3 and r['holdout_audit']['retained']>=.98
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v08-dev2-flow-appearance
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-dev8-flow/

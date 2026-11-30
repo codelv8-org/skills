@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "case_id": "half-up-v09-dev1-density",
+  "status": "NOT_TESTED_INDEPENDENT_AGENT",
+  "skill_development_version": "0.9.0-alpha.1",
+  "baseline_source_commit": "c28c982c945273e179f0e95b2139711953e6f932",
+  "prompt": "Use Asian Fantasy Hair Groom on the retained synthetic Half-up source from v0.8-dev4. Preserve all 768 master guide coordinates and original HairIR/runtime GLB. Generate a 6144-curve inferred render layer, audit approved visible scalp cap coverage in front/side/rear/hero, materialize editable native curves if an authorized hosted Blender is available, preserve failures and report all measured limitations. Do not claim real-reference or production quality.",
+  "inputs": {
+    "archive": "https://github.com/codelv8-org/skills/blob/archive/asian-fantasy-hair-groom/assets/examples/asian-fantasy-hair-groom/retained-archives/v09-dev1-density.zip",
+    "archive_sha256": "e895ac15bb25567f8918788c3b51ba9dbc6359e6d4a3e7556d247eefd115a310",
+    "source_hairir_sha256": "c1da708a8353a12662adb925085c2559aaf5ddc2b340bc0147d032b3cae64aeb",
+    "runtime_glb_sha256": "52c776f2d4761f390380c0d592a087fcffdd6dcbaf9b40de1be783da5babe009",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef"
+  },
+  "reference_command": "python scripts/scalp_completion.py SOURCE && python scripts/production_density.py SOURCE/completed examples/native-strands/inputs/scalp.json OUT --count 6144",
+  "required_evidence": [
+    "independent agent product and model identifiers",
+    "actual transcript or trace with tool calls and runtime",
+    "source and input hashes",
+    "candidate outputs and exact readback",
+    "matched actual render front/side/rear/hero",
+    "count, coverage, geometry, timing and resource evidence",
+    "limitations and failed gates"
+  ],
+  "chat_baseline": {
+    "curves": 6144,
+    "points": 221184,
+    "mean_coverage_gain": 0.2520123969895228,
+    "runtime_triangles": 221184,
+    "actual_evidence_commit": "5fd54c312da415b73a4d41f95e0cc076514d9e7a"
+  },
+  "note": "Do not use a deterministic CI rerun or scripted MCP as an independent agent result."
+}

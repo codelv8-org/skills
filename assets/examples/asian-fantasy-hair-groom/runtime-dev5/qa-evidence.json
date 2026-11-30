@@ -1,0 +1,102 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.7-dev5",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "b9f28c1fb32f3923d9a1fbd753797fd05d13bb57",
+  "scope": "synthetic posterior band on closed convex ellipsoid; no anatomical or real-reference approval",
+  "ci": {
+    "anatomical_run": 46372083205,
+    "regression_run": 46372083097,
+    "dev4_runtime_run": 46372083141,
+    "dev3_runtime_run": 46372083148,
+    "conclusion": "success",
+    "native_artifact": 15354717642,
+    "skill_artifact": 15355385644,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 207,
+    "ci_pass": 207,
+    "total": 207,
+    "new": 11,
+    "package_files": 299,
+    "package_content_matches_exact_ci": true,
+    "package_sha256": "51f2780b20263b315c6803d3744810b187371293ef5d9ded275935b867f593e3",
+    "ci_zip_sha256": "b33fe30600a55b9d81cddbea55e1e7b29ee23ae518fceec089455ccd82ab0934"
+  },
+  "geometry": {
+    "decision": "ACCEPT_SCOPED_GEOMETRY",
+    "source_hairir_sha256": "f82668607a124d91eb055e2ffeb6f18f3d881cedd25b41049d61395d7e66be34",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+    "ci_report_sha256": "39e645a69e7f3596a0794dac98ea054a84099d8b5426b0f9abc21a204e4097b8",
+    "matched_comparison_sha256": "71afac3213bb1885e2a0cc447161a543d590685561efc0c556c7464ad599620d",
+    "curves": 448,
+    "control_points": 8960,
+    "triangles": 71680,
+    "vertices": 36736,
+    "approved_faces": 118,
+    "baseline": {
+      "occupied_faces": 14,
+      "occupied_area_fraction": 0.11459437849897494,
+      "median_root_spacing_m": 0.00023487649522268514,
+      "interior_crossing_segments": 899,
+      "curves_crossing_scalp": 347,
+      "overlap_pairs": 162789,
+      "glb_sha256": "d37a2158eb43f7ec8962dce8070e080ace20320e1946b2266c8f22c33d87c116"
+    },
+    "candidate": {
+      "occupied_faces": 118,
+      "occupied_area_fraction": 1,
+      "median_root_spacing_m": 0.0039711471855159676,
+      "interior_crossing_segments": 0,
+      "curves_crossing_scalp": 0,
+      "overlap_pairs": 8971,
+      "glb_sha256": "53f7a7228c2038fd348bbaf2836d37ea7e049783b44bc8511e3b2a1364194974"
+    },
+    "collision_scope": "convex centerline interior clipping at rest with 1e-7 m tolerance; conservative constant radius capsule pair counts, not full strand or time sweep collision"
+  },
+  "tie": {
+    "status": "PASS_KINEMATIC_TIE_ONLY",
+    "delta_m": [
+      0.005,
+      0.007,
+      0.003
+    ],
+    "max_junction_error_m": 0,
+    "max_relative_length_change": 0.012086830316549335,
+    "rest_crossing_segments": 0,
+    "moved_crossing_segments": 0,
+    "unrelated_tip_preserved": true
+  },
+  "native": {
+    "status": "PASS_SCOPED_DENSE_NATIVE",
+    "environment": "GitHub hosted Blender 4.5.3 LTS / CPU Cycles",
+    "curves": 448,
+    "points": 8960,
+    "comparison_sha256": "2933988f7968ae9c0b4cd39435663e957dbdd7fbaf6028dd6521acadc7fdae74",
+    "baseline": {
+      "visible_pixels": 19634,
+      "nonrigid_root_error_m": 4.095988333860802e-8,
+      "blend_sha256": "da58ee4e4edc14d7616ddfd78a80ae27098b4ac8a04da2d75f562dc2bddb7050",
+      "render_sha256": "fdfb0622fe1e7452e7640d5efd8711e0446ccaddfb05aa6c27c10481f1bf9187"
+    },
+    "candidate": {
+      "visible_pixels": 57947,
+      "nonrigid_root_error_m": 3.822294367949829e-8,
+      "blend_sha256": "0f6e2f6d9fd2244b3d64ad3f9653efbfe87e846d3d697393e52abf6811c3b59e",
+      "render_sha256": "abb2de3fb2a8455af9c9a4c6adaf22830685614207cd95f5e8dd5dc17b955abf"
+    },
+    "limitations": "editable materialized curves, authored flow and thick diagnostic fibers; no full procedural GN interpolation, no post-deformation segment QA or dense tie dynamics"
+  },
+  "pending": [
+    "real-reference crown/hairline and full hairstyle",
+    "nonconvex scalp and continuous-time collision",
+    "residual capsule overlaps",
+    "dense tie and procedural native interpolation",
+    "GroomLab",
+    "hardware FPS/VRAM",
+    "independent AI Chat vs AI Agent benchmark",
+    "permanent binary previews, overview, Archify, catalog release"
+  ]
+}

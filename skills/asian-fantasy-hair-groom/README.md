@@ -1,5 +1,7 @@
 # Asian Fantasy Hair Groom v0.6.0 — Alpha
 
+> Current development: 0.9.0-alpha.4, unreleased. Dev4: [lossless indexed cache](references/playback-cache-development.md), scoped CPU performance benchmark. Dev3: [region-safe material and visual refinement](references/visual-refinement-development.md); material trial ROLLBACK. Dev2 [offline dynamics and native playback](references/dynamics-development.md) remains scoped. Public release HOLD; [backlog closure and evidence](references/backlog-closure.md) still applies. Historical pending flags below are superseded by the current ledger only within their measured scopes. Public 0.6.0 stays Alpha.
+
 Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, CPU strand geometry, reviewed root patches, projected swatch atlas, crossed card LODs and guide-proxy PBD motion. No learned segmentation/depth, full automatic reconstruction, native Hair Curves graph, full physical atlas bake, dense dynamics, production rigging or game-ready certification.
 
 ## Install and run
@@ -118,3 +120,43 @@ See `examples/diagnostic/preview.png`, `cards.obj`, `cards.glb`, `guides.json`, 
 | Hair Tool / GBH / FollicleFX / 3D Hair Brush / Hair Net | Optional documentation reviewed; not installed or tested |
 
 MCP inventory has been tested against a synthetic stdio server only; live Blender and GroomLab integration remains NOT TESTED / BLOCKED in hosted chat. No AAA/game-ready certification. Native integration and independent execution-mode comparison remain pending; catalog PR uses synthetic fixture only. Use only https://github.com/codelv8-org/skills for official distribution.
+
+## Unreleased v0.7 development
+
+See [refinement contract](references/refinement-development.md) and [synthetic rear-curtain example](examples/appearance-refinement/README.md). The integrated optimizer uses exact regenerated GLB with mask/contour and appearance/ROI guards. The public catalog version remains 0.6.0 Alpha. Native DCC, engine and independent Agent tests remain pending.
+
+### Dev3 runtime gates (unreleased)
+
+See [runtime validation](references/runtime-validation.md). Static asset checks and optional hosted Blender/Three.js diagnostics do not replace real-reference, anatomical or hardware production QA.
+
+### Dev4 dense and texture QA (unreleased)
+
+See [dev4 optimization](references/dev4-optimization.md). Candidate reduction does not replace original assets until engine guards pass. Native Python child interpolation and nonrigid/Cycles tests are scoped synthetic diagnostics.
+
+### Dev5 region distribution (unreleased)
+
+See [anatomical development](references/anatomical-development.md). Scoped closed-convex scalp diagnostics and separate kinematic tie coupon only; use approved region maps and review actual rendered geometry. Not full anatomical or production approval.
+
+### Dev6 regional half-up (unreleased)
+
+See [regional development](references/regional-development.md). A new authored synthetic cap with five regions, half-up tie slots and separate loose underlayer. Exact template only, not automatic real-reference reconstruction. Reproduce control/candidate and native rest materialization; do not confuse sampled tie poses or concave coupon with full dynamic collision.
+
+### v0.8-dev1 photo-tail benchmark (unreleased)
+
+See [photo-tail development](references/photo-tail-development.md). First public-photo draft trace, exact geometry and held-out section diagnostic. Does not reconstruct hidden depth, full hairstyle or calibrated head; public version unchanged.
+
+### v0.8-dev2 photo-flow and appearance (unreleased)
+
+See [photo-flow development](references/photo-flow-development.md). Exact pinned photo crop, guarded within-photo orientation field and bounded actual geometry/material trials; preserve baseline when a gate fails. Single view and uncalibrated lighting; no real material or visual approval.
+
+### v0.8-dev3 calibrated multi-view (unreleased)
+
+See [multiview development](references/multiview-development.md). Metric pinhole calibration, robust corresponding-knot triangulation, withheld guide-camera audit and exact GLB comparison on a synthetic known prior. Optional native materialization is diagnostic only. Real multi-view matching and full scalp integration pending.
+
+### v0.8-dev4 scalp completion (unreleased)
+
+See [scalp completion development](references/scalp-completion-development.md). Proper metric registration, bounded barycentric root binding and same-region guide residual completion with per-knot method provenance and a synthetic withheld-guide benchmark. The real body/scalp handoff and visual approval remain unverified.
+
+### v0.9-dev1 render density (unreleased)
+
+See [production density development](references/production-density-development.md). Inferred offline render layer on exact synthetic Dev4 half-up, matched visible-cap diagnostic, optional native materialization, immutable guide master and runtime GLB. Native/real visual approval remains separate.

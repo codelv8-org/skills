@@ -1,0 +1,129 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.8-dev3",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "338b5a0c20d756a18f9e80fbbf2ba31db5844d5f",
+  "scope": "synthetic known photo-derived prior, known correspondence IDs with seeded corruption; not real multiview or automatic matching",
+  "ci": {
+    "multiview_run": 46386911550,
+    "regression_run": 46386911300,
+    "native_engine_run": 46386911394,
+    "region_tie_run": 46386911414,
+    "photo_tail_run": 46386911303,
+    "photo_flow_run": 46386911612,
+    "texture_run": 46386911423,
+    "half_up_run": 46386911400,
+    "conclusion": "success",
+    "multiview_artifact": 15361616238,
+    "skill_artifact": 15360792696,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 244,
+    "ci_pass": 244,
+    "new": 11,
+    "package_files": 316,
+    "package_bytes": 12009815,
+    "package_sha256": "b24ad8d55e751bb28f030296f8ae0adb1d0c2e2d5ccd51a7e0d3b43d57810d8c",
+    "ci_zip_sha256": "353e2732bb0048feac5c07fb629b89fcd197f66f3945a2adbb3f49b354a2a63e",
+    "package_content_matches_exact_ci": true
+  },
+  "benchmark": {
+    "decision": "ACCEPT_SCOPED_MULTIVIEW",
+    "fit_cameras": 4,
+    "audit_cameras": 1,
+    "fit_calibration_points_per_camera": 24,
+    "holdout_calibration_points_per_camera": 8,
+    "calibration_noise_sigma_px": 0.12,
+    "guide_noise_sigma_px": 0.25,
+    "max_calibration_holdout_rms_px": 0.2263347549729493,
+    "curves": 64,
+    "knots": 1536,
+    "triangles": 12288,
+    "unknown_knots": 0,
+    "missing_observations": 307,
+    "injected_outliers": 205,
+    "outlier_recall": 1,
+    "clean_rejected_knots": 0,
+    "min_parallax_deg": 60.07035952567914,
+    "single_view": {
+      "curves": 64,
+      "points": 1536,
+      "triangles": 12288,
+      "vertices": 6272,
+      "reimport_max_error_m": 1.4884219912136842e-8,
+      "glb_sha256": "b71311b7639bdd2a809b6ea8e4bf78a1ac36f43699f0f35e47e34e1e2cd8fdb2",
+      "mask_iou_vs_truth": {
+        "rear fit": 0.7665738794523661,
+        "side fit": 0.03336306868867083,
+        "held-out view": 0.39081759583851633
+      },
+      "rmse_mm": 8.671281430050657,
+      "p95_mm": 17.15753275879529,
+      "depth_rmse_mm": 8.615765319097683,
+      "audit_reprojection_rms_px": 4.836718308085975
+    },
+    "multiview": {
+      "curves": 64,
+      "points": 1536,
+      "triangles": 12288,
+      "vertices": 6272,
+      "reimport_max_error_m": 1.48910664354851e-8,
+      "glb_sha256": "73a50c0e99d78232ac60d0143fa139f7dbb1c244b4d91ada80151b5bf1512a33",
+      "mask_iou_vs_truth": {
+        "rear fit": 0.8028840562856147,
+        "side fit": 0.8995759117896522,
+        "held-out view": 0.786673404562518
+      },
+      "rmse_mm": 0.313267088107918,
+      "p95_mm": 0.513832155384702,
+      "depth_rmse_mm": 0.17435567612166986,
+      "audit_reprojection_rms_px": 0.4389308592472883
+    },
+    "local_ci_parity": {
+      "truth": {
+        "max_coordinate_difference_m": 0,
+        "radii_equal": true,
+        "masks_equal": true,
+        "glb_binary_equal": true
+      },
+      "single-view": {
+        "max_coordinate_difference_m": 1.7208456881689926e-14,
+        "radii_equal": true,
+        "masks_equal": true,
+        "glb_binary_equal": false
+      },
+      "multiview": {
+        "max_coordinate_difference_m": 1.6233349950725562e-10,
+        "radii_equal": true,
+        "masks_equal": true,
+        "glb_binary_equal": false
+      }
+    },
+    "report_sha256": "d73c1ffc6b64bdff694aa18a1627d831beea2b463c39a02567b8f17427309413",
+    "training_contract_sha256": "e91105628f5f060c99cd134c169d101efb359ffc9b08ddfe9c872c1411a95c1d",
+    "audit_sha256": "6de1391c5df762501efea24d6cbd34e9e94c75f5894c3645bb3ba91311774cb0"
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_REST",
+    "blender": "4.5.3 LTS",
+    "render_count": 9,
+    "max_camera_projection_error_px": 0.00011396705684238979,
+    "max_reopen_coordinate_error_m": 1.4890575161796704e-8,
+    "max_reopen_radius_error_m": 2.672036105832304e-11,
+    "selected_blend_sha256": "712ab25c1a17b3c033dc548b1812d2b6df865fa1ebea2603ddc6390989d49b29",
+    "native_report_sha256": "2612be77e1026e507f21448d395393324ccb52ee81273c6558d950ba75ec0376",
+    "comparison_sha256": "13662d60138b3a966f76bf2ad64f286f157233871e2decf800f427af69c0ca54",
+    "thumbnail_sha256": "ef4710b7142b1fe1da8645996c0dd23f36620ae2a82b71753d6ada87382a50fd"
+  },
+  "pending": [
+    "real calibrated multiview and reviewed matching",
+    "complete hairstyle and scalp binding",
+    "strand visibility, collision and native dynamics",
+    "GroomLab",
+    "hardware FPS/VRAM",
+    "independent Chat vs Agent",
+    "full permanent assets, updated overview, Archify and catalog"
+  ]
+}

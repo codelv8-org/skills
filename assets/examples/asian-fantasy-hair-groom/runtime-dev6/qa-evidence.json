@@ -1,0 +1,180 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.7-dev6",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "96263fb5272698a2ab488335c2affbf11af20cec",
+  "scope": "new authored synthetic ellipsoid half-up fixture; matched control/candidate, not previous-version or independent Chat/Agent comparison",
+  "ci": {
+    "regional_native_run": 46375232403,
+    "regression_run": 46375232311,
+    "dev5_regression_run": 46375232344,
+    "dev4_runtime_run": 46375232406,
+    "dev3_runtime_run": 46375232375,
+    "conclusion": "success",
+    "regional_artifact": 15356750497,
+    "skill_artifact": 15356177066,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 217,
+    "ci_pass": 217,
+    "total": 217,
+    "new": 10,
+    "package_files": 303,
+    "package_bytes": 11973498,
+    "package_content_matches_exact_ci": true,
+    "package_sha256": "10cae95d2080016433a25fcb10268e6adde3f4af7bf15081a273b811c7b3766d",
+    "ci_zip_sha256": "5af668f22253aa849e8ff7c27c828ba5887c64ed0afdb70a44a76293a2e5c239"
+  },
+  "geometry": {
+    "decision": "ACCEPT_SCOPED_GEOMETRY",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+    "local_report_sha256": "b6841b1de386215d0a8ace9fa129028f99d329efa0e20c2e671b187f98320856",
+    "ci_report_sha256": "a76770f518348bc3a7180d2c9b2751fb6687b8965384ea15b9c534d6593f1e7d",
+    "matched_cpu_comparison_sha256": "ec1591c715993eb3fd8ab961e02f82f40ac0e16687832139f2e7d803fabdf587",
+    "local_ci_geometry_sections_identical": true,
+    "curves": 768,
+    "points": 27648,
+    "triangles": 221184,
+    "vertices": 112128,
+    "control": {
+      "tie_slots": 361,
+      "median_root_spacing_m": 0.0039103978115335725,
+      "p05_root_spacing_m": 0.0009737472173634575,
+      "crossing_segments": 0,
+      "glb_sha256": "1aafbdd54b6003233d3bcab7452e99987ddcde8afb4e846ccccdef65af9103c2"
+    },
+    "candidate": {
+      "tie_slots": 424,
+      "median_root_spacing_m": 0.006758641344922565,
+      "p05_root_spacing_m": 0.0020009477387624842,
+      "crossing_segments": 0,
+      "glb_sha256": "0725abf6f2211aabd45785ebcdecc32c25c8335a01a6917d3c31c7cb8eac597f"
+    },
+    "region_metrics": [
+      {
+        "region": "hairline",
+        "approved_faces": 56,
+        "control_roots": 63,
+        "candidate_roots": 64,
+        "control_occupied_faces": 38,
+        "candidate_occupied_faces": 47,
+        "control_area_fraction": 0.6892247228833445,
+        "candidate_area_fraction": 0.847609892799619
+      },
+      {
+        "region": "temple",
+        "approved_faces": 92,
+        "control_roots": 112,
+        "candidate_roots": 109,
+        "control_occupied_faces": 70,
+        "candidate_occupied_faces": 78,
+        "control_area_fraction": 0.764791391860044,
+        "candidate_area_fraction": 0.8518816883361227
+      },
+      {
+        "region": "crown",
+        "approved_faces": 174,
+        "control_roots": 186,
+        "candidate_roots": 251,
+        "control_occupied_faces": 113,
+        "candidate_occupied_faces": 158,
+        "control_area_fraction": 0.6478169479142539,
+        "candidate_area_fraction": 0.9087914733793144
+      },
+      {
+        "region": "side",
+        "approved_faces": 73,
+        "control_roots": 90,
+        "candidate_roots": 83,
+        "control_occupied_faces": 54,
+        "candidate_occupied_faces": 62,
+        "control_area_fraction": 0.7409146058693872,
+        "candidate_area_fraction": 0.8501117396928375
+      },
+      {
+        "region": "nape",
+        "approved_faces": 260,
+        "control_roots": 317,
+        "candidate_roots": 261,
+        "control_occupied_faces": 184,
+        "candidate_occupied_faces": 208,
+        "control_area_fraction": 0.7144548740348831,
+        "candidate_area_fraction": 0.8034391128765787
+      }
+    ]
+  },
+  "tie": {
+    "scope": "sampled kinematic poses, not native rig, time-swept or self collision",
+    "slots": 424,
+    "poses": 3,
+    "delta_m": [
+      0.003,
+      0.004,
+      0.003
+    ],
+    "max_junction_error_m": 4.422694427346622e-18,
+    "max_relative_length_change": 0.01853778306182341,
+    "crossing_segments_at_sampled_poses": 0,
+    "root_and_tip_preserved": true,
+    "loose_underlayer_preserved": true,
+    "hairir_candidate_records": 1192
+  },
+  "nonconvex": {
+    "scope": "separate authored concave L-prism four-segment diagnostic; no boundary, coplanar, tube clearance or repair certification",
+    "flags": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "expected_flags": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "flagged_segments": 3
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_REST",
+    "environment": "GitHub-hosted Blender 4.5.3 LTS CPU Cycles",
+    "curves": 768,
+    "points": 27648,
+    "matched_views": 4,
+    "control": {
+      "reopen_max_coordinate_error_m": 7.450545597142977e-9,
+      "blend_sha256": "19649340259583189446a41173f962797c22c3cfc04bc8f7959a3f22dfc1e93e",
+      "report_sha256": "f8374dc144b3ff16cb75d458eab28f4b392112b0de534560f066f85ea7fe4d9d"
+    },
+    "candidate": {
+      "reopen_max_coordinate_error_m": 7.4504260538788e-9,
+      "blend_sha256": "24482d45149448b6674bd166a6aefb3647d08096c6543760cc6ced42a37a35cf",
+      "hairir_sha256": "76a94c7b885fa6a9de0eaa26df11ffdb5cc07a5855780c4b1687d9f8aa189547",
+      "report_sha256": "36c36c85cc804d5feb5a550e0ccc6ce28b2c30f03b1d70f332d4738fd723022f",
+      "hero_render_sha256": "6cd685732c02d1a2c4875f5862f7fb657a8236aec8ff65bbfa0792d4ce90d878"
+    },
+    "native_comparison_sha256": "fdc1bd682342eee73dd9fcaefae13c17e02401b04966a5a3110c36ddfc20014e",
+    "permanent_actual_preview": {
+      "file": "native-candidate-thumb.webp",
+      "width": 256,
+      "height": 256,
+      "scope": "resized actual native candidate hero render; not a concept image",
+      "sha256": "e01cdca0516ab6013b0cb88d65b589ed0b2b25d4c956dd3d1f3439ef11a59655"
+    },
+    "native_tie_deformation": "NOT_TESTED",
+    "visual_gate": "REVIEW_REQUIRED"
+  },
+  "pending": [
+    "calibrated real-reference benchmark and human visual approval",
+    "general reviewed scalp-region contract and realistic hairline/whorl",
+    "dense cohesive visual flow, true fiber clearance and self collision",
+    "general nonconvex repair",
+    "live native tie rig and native procedural interpolation",
+    "GroomLab",
+    "physical GPU FPS/VRAM",
+    "independent AI Chat vs AI Agent benchmark",
+    "full permanent binary/version showcases, refreshed overview and Archify/official catalog"
+  ]
+}

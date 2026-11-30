@@ -1,0 +1,196 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.7-dev4",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "scope": "synthetic rear-curtain fixture, matched retained GLBs and scalp-bound native child curves; not full hairstyle or independent AI Agent benchmark",
+  "source_commits": {
+    "initial": "e55aad3069518d6eecf01100746ab04867832526",
+    "mixed_followup": "20c2ae028d15690af7edf14720107c6c39700f68"
+  },
+  "ci": {
+    "initial": 46370140157,
+    "initial_regression": 46370139968,
+    "final": 46370635011,
+    "final_regression": 46370635083,
+    "legacy_runtime": 46370635024,
+    "conclusion": "success",
+    "native_artifact": 15354057416,
+    "initial_texture_artifact": 15354246567,
+    "final_texture_artifact": 15353479927,
+    "final_skill_artifact": 15353753198,
+    "retention_days": 14
+  },
+  "regression": {
+    "local": 196,
+    "ci": 196,
+    "total": 196,
+    "new": 7,
+    "package_files": 295,
+    "package_content_matches_exact_ci": true,
+    "validated_zip_sha256": "9b4be70eab28c8c136ddfda5bd9ab987ce4495d6082ed39d542111304fee83a5",
+    "ci_zip_sha256": "46664b4f4eedc6cf8910c620641cf45e8f85c58bf85c59ae06adb56bd8aea600"
+  },
+  "native": {
+    "status": "PASS_SCOPED_DENSE_NATIVE",
+    "source_commit": "e55aad3069518d6eecf01100746ab04867832526",
+    "blender": "4.5.3 LTS",
+    "source_guides": 14,
+    "curves": 448,
+    "points": 8960,
+    "children": 434,
+    "mixed_neighbor_children": 434,
+    "rest_error_m": 4.112583001364349e-8,
+    "nonrigid_root_error_m": 4.095988331102448e-8,
+    "max_relative_length_change": 1.8909140364620214e-7,
+    "visible_pixels": 19634,
+    "blend_sha256": "ffb6c836198a0bf9b2905a2caadcefdc7c645312d345d7c0559dda20173c891d",
+    "render_sha256": "55adba7dc99c4d2268a598f40cbe494ee5f05b4c6d25fabac15191c860af07ba",
+    "report_sha256": "41ea9d96b2a887c94d4a9f9c2949c93ff5d1f18b14c7c6caaa8c0e6a7447ff67",
+    "method": "bounded Python guide interpolation, editable native Curves, GeometryNodeDeformCurvesOnSurface, nonrigid shape key, CPU Cycles Principled Hair BSDF",
+    "visual_gate": "REVIEW_REQUIRED: separated clumps, diagnostic thick fibers, no anatomical crown/tie, not real-reference hair"
+  },
+  "engine": {
+    "environment": "Three.js r180, Chrome 158.0.8127.36, ANGLE SwiftShader WebGL2",
+    "views": [
+      0,
+      90,
+      180,
+      -35
+    ],
+    "frame_sizes": [
+      512,
+      256,
+      128,
+      64,
+      32
+    ],
+    "hardware_vram": "NOT_MEASURED",
+    "hardware_fps": "NOT_MEASURED",
+    "report_sha256": "bbc87cdf1a6294be4093143a0bbcbc83289b42ba652435f563c9b6cd095036d0",
+    "initial_all_map_candidates": [
+      {
+        "lod": "LOD0",
+        "standard_large_iou": 1,
+        "custom_large_iou": 0.8169642857142857,
+        "standard_small_iou": 1,
+        "custom_small_iou": 0.4824561403508772,
+        "selected": "standard"
+      },
+      {
+        "lod": "LOD1",
+        "raw_tile_error_pp": 3.957403273809523,
+        "adjusted_tile_error_pp": 2.019159226190477,
+        "standard_large_iou": 0.7591436217662801,
+        "custom_large_iou": 0.8198037466547725,
+        "standard_small_iou": 0.3333333333333333,
+        "custom_small_iou": 0.42105263157894735,
+        "selected": "baseline"
+      },
+      {
+        "lod": "LOD2",
+        "raw_tile_error_pp": 11.204427083333336,
+        "adjusted_tile_error_pp": 1.1932663690476188,
+        "standard_large_iou": 0.6986666666666667,
+        "custom_large_iou": 0.8454545454545455,
+        "standard_small_iou": 0.19801980198019803,
+        "custom_small_iou": 0.48,
+        "selected": "baseline"
+      }
+    ],
+    "overlap": {
+      "trials": 8,
+      "accepted": 0,
+      "rolled_back": 8,
+      "best_mean_fragment_ratio": 0.9439456200129351,
+      "best_reduction_trial_large_iou": 0.9125374713454417,
+      "scope": "single-card removals tested in memory only; no geometry removed"
+    },
+    "mixed": {
+      "status": "ACCEPT_SCOPED_ALL_LODS",
+      "basecolor_png_byte_identical": true,
+      "geometry_accessors_exact": true,
+      "mr_constant_rgba": [
+        255,
+        166,
+        0,
+        255
+      ],
+      "full_mip_baseline_bytes_per_lod": 4194300,
+      "report_sha256": "8a10709136d9b13cf780acb68181878267f9d3e83709f72d0ccf47666cb58adb",
+      "rows": [
+        {
+          "lod": "LOD0",
+          "sizes": [
+            512,
+            512,
+            1
+          ],
+          "triangles": 840,
+          "estimate_bytes": 2796204,
+          "estimated_saving_pct": 33.333237965810746,
+          "worst_large_iou": 1,
+          "worst_small_iou": 1,
+          "max_fragment_ratio": 1,
+          "max_large_rgb_delta": 0,
+          "encoded_glb_bytes": [
+            268432,
+            277540
+          ],
+          "sha256": "a0f0585edc9b248e5978d873a58c666a41d295b42c61be5bab4bcfb95af622f4"
+        },
+        {
+          "lod": "LOD1",
+          "sizes": [
+            512,
+            256,
+            1
+          ],
+          "triangles": 392,
+          "estimate_bytes": 1747628,
+          "estimated_saving_pct": 58.333261807691386,
+          "worst_large_iou": 1,
+          "worst_small_iou": 1,
+          "max_fragment_ratio": 1,
+          "max_large_rgb_delta": 4.420228918476991,
+          "encoded_glb_bytes": [
+            248716,
+            132100
+          ],
+          "sha256": "a44c47fcfaf14e1cce4cba7420b855d1e1bf058aaebf616ddf5d55c6ddb4973b"
+        },
+        {
+          "lod": "LOD2",
+          "sizes": [
+            512,
+            128,
+            1
+          ],
+          "triangles": 168,
+          "estimate_bytes": 1485484,
+          "estimated_saving_pct": 64.58326776816155,
+          "worst_large_iou": 1,
+          "worst_small_iou": 1,
+          "max_fragment_ratio": 1,
+          "max_large_rgb_delta": 4.217591771590707,
+          "encoded_glb_bytes": [
+            238856,
+            86460
+          ],
+          "sha256": "799a6887e56fd5a57698419c07a72b894606cb066c1c35c26145bae4d4959ff8"
+        }
+      ]
+    }
+  },
+  "pending": [
+    "true physical fiber density/visual refinement",
+    "built-in procedural GN interpolation and tie deformation",
+    "GroomLab",
+    "anatomical/self collision",
+    "real-reference benchmark",
+    "hardware runtime/VRAM",
+    "coverage-preserving mip chain and overlap improvement beyond current baseline",
+    "independent AI Chat vs AI Agent mode",
+    "permanent binary showcase and official catalog/Archify/overview"
+  ]
+}

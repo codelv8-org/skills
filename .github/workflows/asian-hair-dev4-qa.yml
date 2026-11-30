@@ -1,0 +1,68 @@
+name: Asian Hair Dense Groom and Texture QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-dev4-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dense-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: mkdir -p "$RUNNER_TEMP/hair-dense"
+      - run: python -m pip install --no-cache-dir bpy==4.5.3
+      - name: Build native child curves, nonrigid root check, save/reopen, Cycles render
+        working-directory: skills/asian-fantasy-hair-groom
+        run: python scripts/dense_native.py examples/native-strands/fitted.hairir.json examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-dense/native"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-dev4-dense
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-dense/
+  texture-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir -p "$RUNNER_TEMP/hair-textures"
+      - run: |
+          python -m pip install numpy Pillow
+          npm install --prefix "$RUNNER_TEMP/hair-web" --ignore-scripts --no-audit --no-fund three@0.180.0 playwright@1.55.0
+      - name: Generate exact-geometry texture candidates and custom mip sidecars
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          cp -r examples/visual-feedback/selected-lods "$RUNNER_TEMP/hair-textures/baseline"
+          cp examples/visual-feedback/adaptive/LOD2-bindings.json "$RUNNER_TEMP/hair-textures/LOD2-bindings.json"
+          python scripts/texture_lod.py "$RUNNER_TEMP/hair-textures/baseline" examples/game-lod/cards/atlas-manifest.json "$RUNNER_TEMP/hair-textures/candidate"
+          python scripts/mixed_texture_lod.py "$RUNNER_TEMP/hair-textures/baseline" "$RUNNER_TEMP/hair-textures/mixed"
+      - name: Actual matched camera WebGL2 comparison and bounded card removal trials
+        working-directory: skills/asian-fantasy-hair-groom
+        env:
+          HAIR_TEXTURE_COMPARE: '1'
+        run: node scripts/engine/run.cjs "$RUNNER_TEMP/hair-web" "$RUNNER_TEMP/hair-textures" "$RUNNER_TEMP/hair-textures/browser"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-dev4-texture
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-textures/

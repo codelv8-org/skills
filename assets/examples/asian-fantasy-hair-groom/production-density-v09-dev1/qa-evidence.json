@@ -1,0 +1,151 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.9-dev1",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "c28c982c945273e179f0e95b2139711953e6f932",
+  "scope": "same synthetic Dev4 Half-up fixture, inferred offline render density, not real-reference or arbitrary scalp",
+  "ci": {
+    "density_run": 46395701809,
+    "regression_run": 46395701477,
+    "all_runs": [
+      46395701809,
+      46395701477,
+      46395701394,
+      46395701649,
+      46395701389,
+      46395701514,
+      46395701723,
+      46395701441,
+      46395701742,
+      46395701509
+    ],
+    "conclusion": "success",
+    "density_artifact": 15368020486,
+    "skill_artifact": 15365971053,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 264,
+    "ci_pass": 264,
+    "new": 7,
+    "package_files": 323,
+    "package_bytes": 12034771,
+    "package_sha256": "69fc573df8134a4bd175f85299a0fe96bd794b5ca0c0e9fb1b8bf230d5aa3f59",
+    "ci_zip_sha256": "3558012854fdf0a500612a012a68bbd4347bb3db6800d36db8cba6c621694055",
+    "package_content_matches_exact_ci": true
+  },
+  "density": {
+    "decision": "ACCEPT_SCOPED_DENSITY",
+    "curves": 6144,
+    "retained_guides": 768,
+    "children": 5376,
+    "points": 221184,
+    "rejected_children": 0,
+    "repaired_children": 12,
+    "max_root_error_m": 5.594315114139762e-17,
+    "centerline_crossings": 0,
+    "tie_slots": 3146,
+    "original_ties_retained": 424,
+    "flyaway_children": 112,
+    "radius_range_mm": [
+      0.03323800362093502,
+      0.3421944771473681
+    ],
+    "regions": {
+      "hairline": 595,
+      "temple": 956,
+      "crown": 1595,
+      "side": 647,
+      "nape": 2351
+    },
+    "coverage": {
+      "front": [
+        0.40401435299394484,
+        0.7669881139268895
+      ],
+      "side": [
+        0.6143550093001203,
+        0.869287720194026
+      ],
+      "rear": [
+        0.8214931217993775,
+        0.9706546842052415
+      ],
+      "hero": [
+        0.665462601743486,
+        0.9064441554688629
+      ]
+    },
+    "mean_coverage_gain": 0.2520123969895228,
+    "max_outside_dilated_baseline_fraction": 0.00028788751174278006,
+    "primary_guide_weight_median": 0.8729265951616709,
+    "tied_child_junction_parent_distance_mm_median": 1.2765398222825763,
+    "tied_child_junction_parent_distance_mm_p95": 2.9420244127749653,
+    "array_bytes_float64": 7077888,
+    "array_bytes_float32": 3538944,
+    "baseline_array_bytes_float64": 884736,
+    "runtime_triangles": 221184,
+    "runtime_glb_bytes": 5795088,
+    "master_unchanged": true,
+    "local_ci_all_six_sidecar_hashes_equal": true,
+    "local_ci_all_masks_equal": true,
+    "local_elapsed_seconds": 8.844,
+    "ci_elapsed_seconds": 16.539,
+    "report_sha256": "5a9ca73ea0355dbb3acd32c8af23a41ad12cd058f39170f856991054c95d0c87",
+    "comparison_sha256": "5437e07dd317565315f5a1fe9dc17b9d4bb2ed26eba007e7d5b0cfcbf2000cb6",
+    "sidecar_sha256": {
+      "dense-curves.npz": "8f7d1f40d2ca45b604fdaedde4bc66041ce9b517f992851fb72adee5305825e6",
+      "dense-bindings.json": "a45d1eeb91bdbeaf2ba618910f65a54f4df5a01398e2d30279d1490106ea93be",
+      "baseline-curves.npz": "ebc79bb1a6e5d323c3a242e89fcd058f6da6b568b9825f1025afd97d79dc4c12",
+      "baseline-bindings.json": "f54cd1a7bd43750df507ef3decf57fb3264aea870b97e620f33df5f8a0eed256",
+      "master.hairir.json": "c1da708a8353a12662adb925085c2559aaf5ddc2b340bc0147d032b3cae64aeb",
+      "runtime.glb": "52c776f2d4761f390380c0d592a087fcffdd6dcbaf9b40de1be783da5babe009"
+    }
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_REST",
+    "blender": "4.5.3 LTS",
+    "render_count": 12,
+    "variants": {
+      "legacy": {
+        "curves": 768,
+        "elapsed_seconds": 28.823,
+        "blend_bytes": 997285
+      },
+      "dark": {
+        "curves": 768,
+        "elapsed_seconds": 25.222,
+        "blend_bytes": 997285
+      },
+      "dense_dark": {
+        "curves": 6144,
+        "elapsed_seconds": 30.984,
+        "blend_bytes": 4206757,
+        "blend_sha256": "ce2aaf3291c45b91e897fc07f35e8eb9f8c140b79113978e5a447eb56738f2b6"
+      }
+    },
+    "exact_float32_reopen_all": true,
+    "report_sha256": "75d5ea2c9c0069da77fbb6ecc11c5155bb8f2e928d3dbe22f607e7036192fb51",
+    "comparison_sha256": "d31967db1b5dc7cd32252a318cc1eddf83b49070419d20bf21bcf289de8b8d44",
+    "thumbnail": {
+      "file": "native-comparison-thumb.webp",
+      "sha256": "373b8e88d099c1cacd8b44eb420a9df8e795607cb7e408a77763c7ec7260b1ff",
+      "size": [
+        320,
+        176
+      ]
+    },
+    "visual_gate": "REVIEW_REQUIRED",
+    "limitations": "pale silver/gray specular response remains despite dark direct color; sparse frontal edge, regular separated layers; no real-reference material fit or physical clearance"
+  },
+  "pending": [
+    "real calibrated multiview and actual body scalp handoff",
+    "realistic hairline/material and visual approval",
+    "native live tie and physical contact/collision",
+    "GroomLab",
+    "hardware FPS/VRAM",
+    "independent AI Chat vs AI Agent",
+    "permanent full binaries, refreshed overview, Archify and catalog"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.9.0-alpha.1",
+  "roadmap": "HOLD_EXISTING_GATES",
+  "release_gate": "REVIEW_REQUIRED",
+  "public_version": "0.6.0",
+  "tested_source": "86aa3b7b19fc8af9585cd930b4a99a4fde5f7529",
+  "regression": {
+    "run": 46402977113,
+    "tests": 270,
+    "passed": 270,
+    "artifact": 15371066668,
+    "files": 331,
+    "package_sha256": "d5f3d675253486af49f1d7d2c962088795deb21639c95a1f27db1b49c50bbdb8",
+    "package_scope": "exact tested CI contents except the two closure documentation files; validated with official package_skill.py"
+  },
+  "retention": {
+    "verified_archive_commit": "6439d72101cb7edd91b2ab066eafa37d5776c5d4",
+    "verified_archives": 16,
+    "verified_bytes": 239647564,
+    "additional_archive_plan": [
+      {
+        "file": "backlog-archify-draft.zip",
+        "run_id": 46402977224,
+        "artifact_id": 15372020404,
+        "bytes": 253339,
+        "sha256": "a64b752c7750abb61f7ca691c16e531ba9f9abd8b1fb8233a125e3a71587a1ad",
+        "source_commit": "86aa3b7b19fc8af9585cd930b4a99a4fde5f7529"
+      },
+      {
+        "file": "backlog-groomlab-unmodified-build-fail.zip",
+        "run_id": 46402153340,
+        "artifact_id": 15370306465,
+        "bytes": 17002,
+        "sha256": "a48e64795f45f469b6945fc80d605dc226716518b3268b7057ea83e5a0b8407a",
+        "source_commit": "dbddb9a93f1a4ed98360589294e68ff723066fdf"
+      }
+    ],
+    "additional_status": "PENDING_VERIFICATION"
+  },
+  "material": {
+    "source_sha256": "ce2aaf3291c45b91e897fc07f35e8eb9f8c140b79113978e5a447eb56738f2b6",
+    "first_batch": {
+      "run": 46400204075,
+      "decision": "ROLLBACK"
+    },
+    "second_batch": {
+      "run": 46401029621,
+      "decision": "ACCEPT_SCOPED_HIGHLIGHT_REPAIR",
+      "selected": "chiang-115",
+      "curves": 6144,
+      "points": 221184,
+      "fit_p90": {
+        "rear": [
+          172,
+          73.44
+        ],
+        "hero": [
+          167,
+          72
+        ]
+      },
+      "audit_p90": {
+        "front": [
+          124.6398,
+          64.9934
+        ],
+        "side": [
+          170.1404,
+          102.412
+        ]
+      },
+      "opaque_iou": 1,
+      "exact_geometry_and_attachment": true,
+      "blend_sha256": "557d2e71924ac1992175b09bb80ee25caeb732339e4068682bd72d9b85676df4",
+      "limitations": "artistic IOR 1.15; hairline holes and separated clumps remain; no physical or reference fit claim"
+    }
+  },
+  "body_handoff": {
+    "run": 46401029304,
+    "source": "188480580411161ac8be691959caec613cfb4c1d",
+    "artifact": 15370595191,
+    "decision": "PASS_SCOPED_HANDOFF",
+    "body_triangles": 35586,
+    "hair_triangles": 55552,
+    "fibers": 7168,
+    "poses": 13,
+    "samples": 2556736,
+    "penetrating_gt_1mm": 0,
+    "max_penetration_mm": 0.622,
+    "combined_glb_sha256": "5d62f86f628c7e6ade4199961fc302b50948b83e1aab13d79c2abbd942827225",
+    "exact_baseline_glb": true,
+    "limitations": "synthetic authored diagnostic body, sampled rigid pose only"
+  },
+  "catalog": {
+    "run": 46402977224,
+    "artifact": 15372020404,
+    "archify_version": "3.3.0",
+    "gates": {
+      "validate": "pass",
+      "deliver": "pass",
+      "check": "pass",
+      "browser-check": "pass"
+    },
+    "source_reference_count": 11,
+    "html_sha256": "40f964ab2c7b405e68cac52cd2f79043fed5e38a169c7bb5387dee21509ddd1f",
+    "public_unchanged": true
+  },
+  "groomlab": {
+    "first_run": 46402153340,
+    "first_status": "FAIL_BUILD",
+    "cause": "missing stdexcept include in clone.cpp",
+    "patched_run": 46402977324,
+    "patched_status_at_audit": "IN_PROGRESS_NOT_TESTED",
+    "pin": "4e5d38b69de23efebe858c45c13358ff9105b26f",
+    "release": "0.52.1",
+    "manual_after_checkpoint": true
+  },
+  "remaining": [
+    {
+      "id": "v08-image-flow",
+      "state": "OPEN_ROLLBACK",
+      "scope": "Four flow candidates below predeclared gain; preserve exact Dev1 geometry.",
+      "evidence": "v08-dev2-photo-flow.zip"
+    },
+    {
+      "id": "groomlab",
+      "state": "BLOCKED_UNVERIFIED_RUNTIME",
+      "scope": "Unmodified pinned 0.52.1 build failed on missing <stdexcept> in clone.cpp. Include-only patched hosted run 46402977324 had not completed at this audit; no CLI/MCP capability asserted.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402977324"
+    },
+    {
+      "id": "real-reference",
+      "state": "BLOCKED",
+      "scope": "No consented/license-cleared calibrated multi-view capture with reviewed matching and paired scalp; H3DS access is restricted to non-commercial research.",
+      "evidence": "https://pypi.org/project/h3ds/"
+    },
+    {
+      "id": "visual-approval",
+      "state": "OPEN",
+      "scope": "Native synthetic scalp and body remain non-production; highlight objective is not human likeness approval.",
+      "evidence": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "physical-contact",
+      "state": "OPEN",
+      "scope": "Convex centerline and sampled rigid-body clearance only; tube radius, self/continuous contact and native live tie/deformation not established.",
+      "evidence": "NOT_TESTED"
+    },
+    {
+      "id": "hardware",
+      "state": "BLOCKED",
+      "scope": "No target physical GPU/mobile test runtime available; software WebGL2 and CPU runtime only.",
+      "evidence": "NOT_TESTED"
+    },
+    {
+      "id": "independent-agent",
+      "state": "BLOCKED",
+      "scope": "No separate authenticated agent execution in this context; CI and scripted MCP are not independent AI Agent.",
+      "evidence": "catalog/agent-benchmark-request.json"
+    },
+    {
+      "id": "stable-publication",
+      "state": "BLOCKED",
+      "scope": "Real reference, human visual, live contact, target hardware, independent Agent gates remain; keep Draft PR and public 0.6.0.",
+      "evidence": "https://github.com/codelv8-org/skills/pull/13"
+    }
+  ]
+}

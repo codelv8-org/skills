@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.6.0 Alpha / bounded feedback and adaptive LOD",
+    "subtitle": "v0.9 Alpha draft / reference, bake, appearance and cache",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -61,8 +61,8 @@
       "col": 0,
       "type": "security",
       "label": "Runtime router",
-      "sublabel": "MCP / CLI / CPU",
-      "explanation": "Discover verified runtime and narrow capability, compute policy and resource budget.",
+      "sublabel": "Verified backend",
+      "explanation": "Discover hosted capability, approved backend and resource budget.",
       "width": 168,
       "sources": [
         {
@@ -78,9 +78,9 @@
       "lane": "main",
       "col": 1,
       "type": "external",
-      "label": "Vision + scalp",
-      "sublabel": "Reviewed guides",
-      "explanation": "Review masks, stroke fit, unknown depth and exact scalp; apply only approved root patches.",
+      "label": "Reference + scalp",
+      "sublabel": "Calibrate / bind",
+      "explanation": "Review evidence, calibrate cameras and register exact scalp. Preserve UNKNOWN.",
       "width": 168,
       "sources": [
         {
@@ -96,15 +96,15 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "Strand master",
-      "sublabel": "G2 / feedback",
-      "explanation": "Create verified strand master and optional guide proxy. Run bounded calibrated mask search; pin roots/ties and reject regression.",
+      "label": "Guide + bake",
+      "sublabel": "HairIR / XPBD",
+      "explanation": "Preserve roots and ties; fit guides, infer render children, optionally bake bounded motion and audit scalp clearance.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 28,
-          "end_line": 36,
+          "line": 64,
+          "end_line": 82,
           "label": "SKILL.md"
         }
       ]
@@ -115,8 +115,8 @@
       "col": 3,
       "type": "backend",
       "label": "Atlas + card LOD",
-      "sublabel": "G3 / adaptive",
-      "explanation": "Project actual swatches; allocate equal-budget curvature knots, compare actual GLBs and retain uniform on regression.",
+      "sublabel": "Runtime separate",
+      "explanation": "Keep native render density separate; generate projected cards and bounded runtime LOD.",
       "width": 168,
       "sources": [
         {
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "Export + review",
-      "sublabel": "G4 / exact file",
-      "explanation": "Reimport exact geometry and textures; check all-view mask metrics, absolute target and human approval separately.",
+      "sublabel": "Material / native / GLB",
+      "explanation": "Verify immutable geometry, approved scalp mask and held-out native appearance; rollback failing candidate.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 45,
-          "end_line": 49,
+          "line": 84,
+          "end_line": 84,
           "label": "SKILL.md"
         }
       ]
@@ -151,8 +151,8 @@
       "col": 5,
       "type": "frontend",
       "label": "QA + delivery",
-      "sublabel": "Evidence / package",
-      "explanation": "Retain failed trials, exact source and version evidence; independent Agent and visual gates explicit.",
+      "sublabel": "Evidence / status",
+      "explanation": "Record actual assets, benchmark mode, version and release gates. Do not promote unverified scope.",
       "width": 168,
       "sources": [
         {
@@ -170,7 +170,7 @@
       "type": "security",
       "label": "Fallback / stop",
       "sublabel": "Blocked scope",
-      "explanation": "If no eligible backend, report blocked; offer separately labeled diagnostic or plan only.",
+      "explanation": "Use verified fallback only; otherwise report blocked or diagnostic.",
       "width": 168,
       "icon": "stop",
       "sources": [
@@ -189,7 +189,7 @@
       "type": "security",
       "label": "Repair evidence",
       "sublabel": "Mask / camera",
-      "explanation": "Repair mask, signed samples, calibration or prior provenance; no invented correspondence.",
+      "explanation": "Reject unsupported correspondences; keep unknown observations and prior provenance.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -208,7 +208,7 @@
       "type": "security",
       "label": "Repair guides",
       "sublabel": "Root / tie / shape",
-      "explanation": "Apply reviewed root patch or bounded offsets; regenerate strand master, compare exact masks and roll back failed trials.",
+      "explanation": "Bound guide changes; preserve source and reject failed visual or geometry candidates.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -227,7 +227,7 @@
       "type": "security",
       "label": "Repair card LOD",
       "sublabel": "Alpha / shape",
-      "explanation": "Compare uniform/adaptive same-master LOD; enforce budget and view guard, preserve failures and select exact SHA.",
+      "explanation": "Compare same-master LODs; enforce budget and view guards.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -245,8 +245,8 @@
       "col": 4,
       "type": "security",
       "label": "Repair export",
-      "sublabel": "UV / material",
-      "explanation": "Fix evaluated geometry, UV, embedded maps or export; reimport exact file.",
+      "sublabel": "Material / geometry",
+      "explanation": "Repair exact export or material with bounded trials, verify or roll back.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -369,10 +369,12 @@
       "dot": "cyan",
       "title": "Evidence and limitations",
       "items": [
-        "Exact source revision bound at integration; procedure, not live DCC execution.",
-        "158 tests; synthetic bounded search objective improves but target REVIEW_REQUIRED. Retain rejected trials.",
-        "Equal-budget adaptive LOD uses sampled edge deviation and actual all-view selection; uniform SHA preserved.",
-        "Human approval, real reference, native DCC, independent Agent and engine QA remain pending."
+        "Draft Alpha; source revision bound during native Archify QA.",
+        "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
+        "Offline bake/native playback pass sampled scalp clearance; sampled hair-hair contact remains failing.",
+        "Dev3 native appearance evaluated, failed held-out cap gate and rolled back; no physical or geometric fidelity claim.",
+        "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release.",
+        "Dev4 optional indexed cache: exact bitwise readback and CPU performance guard; retain original."
       ]
     }
   ]

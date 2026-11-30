@@ -1,0 +1,131 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.8-dev2",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "55d03e2d50fed374e8aefb1e6d72e41a482801e4",
+  "scope": "same CC0 single-view detached ponytail, draft trace, assumed camera/depth/scale and fixed studio lighting; not physical 3D or calibrated material reconstruction",
+  "photo": {
+    "creator": "Sonisha2112",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_woman_in_ponytail.jpg",
+    "license": "CC0-1.0",
+    "original_sha256": "757d0522bf668c4bae764679cf60d6fd3da3e7daf5db0f9c54b89e87d303b175",
+    "crop_sha256": "e91b796337a6da7fd3c2897088c04273f22dbb730a67e22b76d5530c9bb5ac6d"
+  },
+  "ci": {
+    "photo_flow_run": 46383575452,
+    "regression_run": 46383575379,
+    "regional_run": 46383575330,
+    "dev5_run": 46383575397,
+    "photo_tail_run": 46383575354,
+    "texture_run": 46383575351,
+    "native_engine_run": 46383575346,
+    "conclusion": "success",
+    "appearance_artifact": 15359008594,
+    "skill_artifact": 15358654735,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 233,
+    "ci_pass": 233,
+    "total": 233,
+    "new": 8,
+    "package_files": 312,
+    "package_bytes": 11995902,
+    "package_content_matches_exact_ci": true,
+    "package_sha256": "e1aae26730b7ba091bf65c3cfdcc36529c912839787538e9f049782d32e72329",
+    "ci_zip_sha256": "109cced92ef3bb54a4cea1ecb3764fb939f46df018dfd26950c5123b7cc3ad07"
+  },
+  "flow": {
+    "decision": "ROLLBACK",
+    "selected": "baseline",
+    "curves": 768,
+    "points": 30720,
+    "triangles": 245760,
+    "training_samples_sigma2": 12835,
+    "scales_px": [
+      1,
+      2,
+      4
+    ],
+    "holdout_half_width_px": 6,
+    "training_exclusion_radius_px": 28,
+    "min_training_gain": 0.0005,
+    "train_gains": [
+      0.0002756146851026949,
+      0.00034803583611590455,
+      0.00030200861345922964,
+      0.0002314382891606126
+    ],
+    "candidate_iou": [
+      0.9825869349877483,
+      0.98227412543663,
+      0.9818049111099526,
+      0.9822393688198391
+    ],
+    "selected_iou": 0.982760718071703,
+    "selected_glb_sha256": "733206be5408109cfff5d3b6a9c6f4dcbdcfb379148849097aca36e094fcba29",
+    "local_ci_max_candidate_point_delta_m": 6.938893903907228e-18,
+    "local_ci_all_masks_equal": true,
+    "local_ci_all_radii_equal": true,
+    "report_sha256": "a970531e1ef242bb544c68f5b71d8bc15c65cf45b4d18ef659bf2292986798a6",
+    "comparison_sha256": "b822d685d35f8f4483c21e557175372700e547bd0b1391032c8b31e30c8a468f",
+    "limitations": "no geometry improvement accepted, wave trial only; no flyaways, physical clearance, independent views or recovered 3D strand identity"
+  },
+  "material": {
+    "decision": "ACCEPT_SCOPED_APPEARANCE",
+    "selected": "deeper",
+    "environment": "GitHub-hosted Blender 4.5.3 LTS CPU Cycles",
+    "fixed_geometry": true,
+    "geometry_and_radii_exact_after_reopen": true,
+    "source_glb_sha256": "733206be5408109cfff5d3b6a9c6f4dcbdcfb379148849097aca36e094fcba29",
+    "training_baseline_error": 64.11111111111111,
+    "training_trial_errors": [
+      28.666666666666668,
+      27.38888888888889,
+      47.44444444444444,
+      42.333333333333336
+    ],
+    "holdout_pixels": 7010,
+    "holdout_baseline_error": 64.55555555555556,
+    "holdout_candidate_error": 25.22222222222222,
+    "holdout_gain": 39.333333333333336,
+    "holdout_retained": 1,
+    "mask_iou": 1,
+    "selected_parameters": {
+      "color": [
+        0.0003,
+        0.00015,
+        0.00008
+      ],
+      "roughness": 0.3,
+      "radial_roughness": 0.3
+    },
+    "blend_sha256": "0285dd0360f01b0b14281c8303db5b9921efd028058a5941e70c84bf9b3d3d97",
+    "rear_render_sha256": "e198ad3bd0999222552951ec5617940737f6b5df889fff4488337bda6cf2f486",
+    "oblique_render_sha256": "ccac3039720054ecf414bf30077f25fc3a4676ae531e9af1d574cc3ef16ee587",
+    "report_sha256": "f65e2d0dad2612c88c51d2c53ca24b2087eae01dd87e03a28c1d7bde3a36121c",
+    "comparison_sha256": "8c4d3a20ff3b245bebb6dbd690cea567ef5a7996419897ea0ddb4c8c2ff37260",
+    "permanent_actual_preview": {
+      "file": "native-selected-thumb.webp",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "65dfcc382731e0e17133de480bb524e186e42cf93d2d2d763741fdfff9d9e586"
+    },
+    "visual_gate": "REVIEW_REQUIRED",
+    "physical_material": "NOT_IDENTIFIABLE_FROM_ONE_UNCALIBRATED_PHOTO",
+    "limitations": "overly uniform clump silhouette and bright highlight remain; native BSDF only, GLB appearance parity untested"
+  },
+  "pending": [
+    "calibrated independent multi-view references",
+    "reviewed hairline and full scalp reconstruction",
+    "flyaways and physically credible clump detail",
+    "native tie and collision",
+    "GroomLab",
+    "hardware performance",
+    "independent Chat vs Agent output",
+    "full permanent binaries, overview, Archify and official catalog"
+  ]
+}

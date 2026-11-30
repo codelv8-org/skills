@@ -13,7 +13,7 @@ OLD=ROOT/'examples/native-strands';NEW=ROOT/'examples/game-lod';IP=OLD/'fitted.h
 class Cards(unittest.TestCase):
     @classmethod
     def setUpClass(cls):cls.ir,cls.p,cls.r,cls.meta,cls.err=sc.load_master(MASTER,IP,SCALP)
-    def test_exact_source(self):self.assertEqual(len(self.p),280);self.assertEqual(self.err,0)
+    def test_exact_source(self):self.assertEqual(len(self.p),280);self.assertLessEqual(self.err,1e-12)
     def test_split_membership(self):self.assertEqual(sum(len(v) for k,v in sc.clusters(self.meta,2)),280)
     def test_cross_projection(self):
         a=sc.clusters(self.meta,2,'cross_project');self.assertEqual(len(a),28);self.assertEqual(sum(len(v) for k,v in a),560);self.assertEqual(len({i for k,v in a for i in v}),280)

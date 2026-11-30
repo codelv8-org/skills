@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "scope": "CPU local file random-access specialization; warm OS cache; no GPU or RSS claim",
+  "decision": "ACCEPT_SCOPED_RANDOM_ACCESS",
+  "source_sha256": "dce5628438047ae7941db9cbd83d8cc6ab620cef46e8f898fd8b9dfb9c031429",
+  "candidate_sha256": "0a275a51d89a7d1dabb60e5e581fe32a24ad436a69a87bc4b94e2dfcb5da5584",
+  "source_bytes": 68218064,
+  "candidate_bytes": 56020543,
+  "storage_ratio": 0.8211980773890036,
+  "random_ratio": 0.030432657947167804,
+  "sequential_ratio": 0.7577549108826989,
+  "logical_full_dynamic_array_bytes": 74652000,
+  "logical_single_frame_bytes": 2986080,
+  "encode_s": 2.367880641000056,
+  "timings": {
+    "npz_reload_random": {
+      "median_s": 3.6222485459999234,
+      "samples_s": [
+        3.7887566770000376,
+        3.587837193999917,
+        3.6222485459999234
+      ]
+    },
+    "indexed_random": {
+      "median_s": 0.1102346510000416,
+      "samples_s": [
+        0.1102346510000416,
+        0.10743759500007855,
+        0.11059178799996516
+      ]
+    },
+    "npz_eager_random": {
+      "median_s": 0.000007621000008839474,
+      "samples_s": [
+        0.000019157999986418872,
+        0.000007621000008839474,
+        0.000007440999979735352
+      ]
+    },
+    "npz_load_once_sequential": {
+      "median_s": 0.30057192599997506,
+      "samples_s": [
+        0.2999306289999595,
+        0.30234023699995305,
+        0.30057192599997506
+      ]
+    },
+    "indexed_sequential": {
+      "median_s": 0.22775985299995227,
+      "samples_s": [
+        0.22484136800005672,
+        0.22775985299995227,
+        0.2296036230000027
+      ]
+    }
+  },
+  "requests": [
+    14,
+    23,
+    14,
+    18,
+    10,
+    6,
+    15,
+    0,
+    15,
+    9,
+    20,
+    3
+  ],
+  "gates": {
+    "all_array_bits_exact": true,
+    "storage_ratio_le_1_05": true,
+    "random_reload_ratio_le_half": true,
+    "frame_payload_le_one_tenth": true
+  },
+  "frames": 25,
+  "curves": 6144,
+  "points_per_curve": 36,
+  "render_audit": [
+    {
+      "frame": 0,
+      "baseline_pixels_sha256": "e412eba5ca18860d42bb90ebca8cac759da96e5ef4dfd0d1f06210a601008866",
+      "indexed_pixels_sha256": "e412eba5ca18860d42bb90ebca8cac759da96e5ef4dfd0d1f06210a601008866"
+    },
+    {
+      "frame": 12,
+      "baseline_pixels_sha256": "9a872ab7813a33da17e9abacd95a1d0160a3f5c628e62dbab61480de2d0e40d9",
+      "indexed_pixels_sha256": "9a872ab7813a33da17e9abacd95a1d0160a3f5c628e62dbab61480de2d0e40d9"
+    },
+    {
+      "frame": 24,
+      "baseline_pixels_sha256": "c51b374c71e4ee41771ed842324e3859fb0ef83bb7fd4c7581dd347b790397f1",
+      "indexed_pixels_sha256": "c51b374c71e4ee41771ed842324e3859fb0ef83bb7fd4c7581dd347b790397f1"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "unchanged_baseline": true,
+  "visual_gate": "REVIEW_REQUIRED",
+  "contact_gate": "UNCHANGED_FAIL_SCOPED_SAMPLE",
+  "native_playback": "NOT_TESTED_INDEXED_READER",
+  "hardware": "NOT_TESTED",
+  "independent_agent": "NOT_TESTED",
+  "frame_count_bit_exact": 25,
+  "regression": {
+    "passed": 292,
+    "total": 292,
+    "scope": "completed module groups; initial full run timed out during vision, reran vision and both visual modules"
+  }
+}

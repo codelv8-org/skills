@@ -1,0 +1,66 @@
+name: Asian Hair Production Density QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-production-density-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  density:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: mkdir -p "$RUNNER_TEMP/hair-production-density"
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Reproduce source and dense sidecar with actual coverage QA
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/scalp_completion.py "$RUNNER_TEMP/hair-density-source"
+          python scripts/production_density.py "$RUNNER_TEMP/hair-density-source/completed" examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-production-density/fixture"
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          import numpy as np
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-production-density/fixture'
+          r=json.loads((p/'report.json').read_text())
+          assert r['decision']=='ACCEPT_SCOPED_DENSITY' and r['master_unchanged']
+          assert r['density']['curves']==6144 and r['density']['children']==5376
+          assert r['density']['centerline_crossings']==0 and r['density']['max_root_error_m']<1e-8
+          assert r['mean_coverage_gain']>=.10 and r['visual_gate']=='REVIEW_REQUIRED'
+          a=np.load(p/'baseline-curves.npz',allow_pickle=False)['points_m']
+          b=np.load(p/'dense-curves.npz',allow_pickle=False)['points_m']
+          assert np.array_equal(a,b[:768])
+          PY
+      - name: Actual native rest attachment and matched Cycles material comparison
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/production_native.py "$RUNNER_TEMP/hair-production-density/fixture" examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-production-density/native"
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-production-density/native'
+          r=json.loads((p/'native-report.json').read_text())
+          assert r['status']=='PASS_SCOPED_NATIVE_REST'
+          assert r['variants']['dense-dark']['curves']==6144
+          assert all(v['exact_float32_reopen'] and len(v['renders'])==4 for v in r['variants'].values())
+          assert r['visual_gate']=='REVIEW_REQUIRED'
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v09-dev1-density
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-production-density/
