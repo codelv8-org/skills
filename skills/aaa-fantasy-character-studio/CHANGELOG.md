@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Head ROI experiment (not a release)
+- Added bounded head ROI diagnostic generator, ten targeted tests, reproduction reference, actual trial ledger and isolated CI packaging workflow.
+- Local topology and exact native GLB re-read PASS; visual acceptance REVIEW_REQUIRED. The local compiler and renderer were older installed modules; exact branch reproduction is pending. No body/scalp/groom or schema replacement, breaking changes, production approval or roadmap advancement.
+- Verified all three v3.4.2 CI suites PASS at `40f56208e1e6372e174033762970cce9be471daa`, including exact GLB Khronos and software WebGL checks (run 46412471083). Independent Agent and target-device evidence remain open.
+
 ## 3.4.2 — 2026-11-30 — Alpha maintenance (PARTIAL)
 
 ### Added / Fixed
