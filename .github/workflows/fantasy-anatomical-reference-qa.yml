@@ -45,7 +45,7 @@ jobs:
           D="$RUNNER_TEMP/anatomical-reference"
           python scripts/face_roi.py "$D/prior-roi"
           python scripts/landmark_refine.py fixture "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-landmarks.json"
-          python scripts/landmark_refine.py fit "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-fit"
+          python scripts/landmark_refine.py fit "$D/prior-roi/refined_roi/head.meshir.json" "$D/prior-roi/refined_roi/head.glb" "$D/prior-landmarks.json" "$D/prior-fit"
       - name: Test and build actual licensed template candidate
         working-directory: skills/aaa-fantasy-character-studio
         env:
