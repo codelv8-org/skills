@@ -1,0 +1,68 @@
+name: Asian Hair Draft Catalog and Archify QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/catalog/**'
+      - '.github/workflows/asian-hair-draft-catalog-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Check unchanged public catalog and draft inventory / source graph
+        run: |
+          node scripts/build-skill-workflows.mjs --check
+          mkdir -p "$RUNNER_TEMP/hair-draft-catalog/assets/skill-workflows"
+          python - <<'PY'
+          import json,os,subprocess,re
+          from pathlib import Path
+          root=Path('skills/asian-fantasy-hair-groom');d=json.loads((root/'catalog/catalog-entry.draft.json').read_text());g=json.loads((root/'catalog/workflow.draft.json').read_text());rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          assert d['publicationStatus']=='DRAFT_REVIEW_REQUIRED' and d['version']=='0.9.0-alpha.1'
+          tracked=set(subprocess.check_output(['git','ls-files',str(root)],text=True).splitlines())
+          assert {x['path'] for x in d['assets']}==tracked
+          assert all(Path(x['path']).is_file() for x in d['assets']) and Path(d['overviewImage']).is_file()
+          assert g['mainPath']==[n['id'] for n in d['workflow']['steps']]
+          assert g['cards'][0]['items']==d['workflow']['notes']
+          nodes={x['id']:x for x in g['nodes']}
+          assert len(nodes)==len(g['nodes'])==len(d['workflow']['steps'])+len(d['workflow']['branches'])
+          lines=(root/'SKILL.md').read_text().splitlines()
+          for n in d['workflow']['steps']+d['workflow']['branches']:
+              actual=nodes[n['id']]
+              assert actual['label']==n['title'] and actual['sublabel']==n['subtitle'] and actual['explanation']==n['description']
+              assert 0<=actual['col']<=5 and 1<=n['line']<=n['endLine']<=len(lines)
+              assert actual['sources']==[{'path':str(root/'SKILL.md'),'line':n['line'],'end_line':n['endLine'],'label':'SKILL.md'}]
+          page=Path('assets/examples/asian-fantasy-hair-groom/backlog/index.html')
+          for link in re.findall(r'(?:src|href)="([^"]+)"',page.read_text()):
+              if not link.startswith('https://'):assert (page.parent/link).is_file(),link
+          g['meta']['repository']['revision']=rev;d['workflow']['revision']=rev
+          out=Path(os.environ['RUNNER_TEMP'])/'hair-draft-catalog'
+          (out/'catalog-entry.json').write_text(json.dumps(d,indent=2)+'\n')
+          (out/'workflow.json').write_text(json.dumps(g,indent=2)+'\n')
+          print('PASS',len(tracked),'tracked files, draft source graph and showcase links')
+          PY
+      - name: Native Archify finalize (same exact pinned release, draft only)
+        run: |
+          git init "$RUNNER_TEMP/archify"
+          git -C "$RUNNER_TEMP/archify" fetch --depth=1 https://github.com/tt-a1i/archify.git 3ca198d867ce4b616332f846ff66e5c8e5e60f95
+          git -C "$RUNNER_TEMP/archify" checkout --detach FETCH_HEAD
+          ROOT="$PWD"
+          cd "$RUNNER_TEMP/hair-draft-catalog"
+          node "$RUNNER_TEMP/archify/archify/bin/archify.mjs" finalize workflow workflow.json assets/skill-workflows/asian-fantasy-hair-groom.html --repo-root "$ROOT" --quality showcase --out-dir qa --json > finalize.json
+          test -s assets/skill-workflows/asian-fantasy-hair-groom.html
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-backlog-catalog
+          retention-days: 14
+          path: ${{ runner.temp }}/hair-draft-catalog/

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "skill_id": "asian-fantasy-hair-groom",
+  "development_version": "0.9.0-alpha.1",
+  "public_version": "0.6.0",
+  "status": "ALPHA_REVIEW_REQUIRED",
+  "roadmap": "HOLD_EXISTING_GATES",
+  "as_of": "2026-11-30",
+  "gates": [
+    {
+      "id": "v07-calibration-refinement",
+      "state": "PASS_SCOPED",
+      "scope": "Synthetic bounded candidate and exact GLB QA; not real reference.",
+      "evidence": "v07-dev1-3-refinement-regression.zip"
+    },
+    {
+      "id": "v07-runtime",
+      "state": "PASS_SCOPED",
+      "scope": "Blender native rest and Three.js WebGL2 software-renderer smoke; not GPU.",
+      "evidence": "v07-dev3-native.zip; v07-dev3-browser.zip"
+    },
+    {
+      "id": "v07-dense-textures",
+      "state": "PASS_SCOPED",
+      "scope": "Native rest/nonrigid sampled deformation and offline texture LOD.",
+      "evidence": "v07-dev4-dense.zip; v07-dev4-texture-final.zip"
+    },
+    {
+      "id": "v07-regional",
+      "state": "PASS_SCOPED",
+      "scope": "Convex centerline and kinematic ties; no native dynamics.",
+      "evidence": "v07-dev5-anatomical.zip; v07-dev6-regional.zip"
+    },
+    {
+      "id": "v08-single-photo",
+      "state": "PASS_SCOPED",
+      "scope": "CC0 single photo, manual draft trace; actual photo likeness not approved.",
+      "evidence": "v08-dev1-photo-tail.zip"
+    },
+    {
+      "id": "v08-image-flow",
+      "state": "OPEN_ROLLBACK",
+      "scope": "Four flow candidates below predeclared gain; preserve exact Dev1 geometry.",
+      "evidence": "v08-dev2-photo-flow.zip"
+    },
+    {
+      "id": "v08-multiview",
+      "state": "PASS_SCOPED",
+      "scope": "Synthetic known correspondence calibration and triangulation; real capture not tested.",
+      "evidence": "v08-dev3-multiview.zip"
+    },
+    {
+      "id": "v08-scalp",
+      "state": "PASS_SCOPED",
+      "scope": "Synthetic approved-region completion, unsupported Nape preserved.",
+      "evidence": "v08-dev4-scalp-completion.zip"
+    },
+    {
+      "id": "v09-density",
+      "state": "PASS_SCOPED",
+      "scope": "6144 native rest curves, immutable HairIR and runtime GLB.",
+      "evidence": "v09-dev1-density.zip"
+    },
+    {
+      "id": "highlight-repair",
+      "state": "PASS_SCOPED",
+      "scope": "First batch rollback; second Chiang IOR 1.15 passes fixed artistic luminance and exact attribute gates, not physical IOR.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46401029621"
+    },
+    {
+      "id": "body-handoff",
+      "state": "PASS_SCOPED",
+      "scope": "Exact AAA Studio v3.4 diagnostic asset, 13 rigid-head poses and 2556736 samples, zero >1mm, GLB byte identical.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46401029304"
+    },
+    {
+      "id": "historical-archives",
+      "state": "PASS",
+      "scope": "13 original CI ZIPs, 157976926 bytes, exact hash/CRC and archive branch commit verified.",
+      "evidence": "https://github.com/codelv8-org/skills/commit/6e7df6c1e3de1e1b4d7d065de096c43db75bd755"
+    },
+    {
+      "id": "concept-overview",
+      "state": "PASS",
+      "scope": "Generated 16:9 concept labeled NOT 3D OUTPUT; separate from actual rendered evidence.",
+      "evidence": "assets/overview-concept-v09.webp"
+    },
+    {
+      "id": "draft-catalog",
+      "state": "PENDING_QA",
+      "scope": "Prepared draft schema, source workflow and actual showcase; native Archify and source validation must be checked.",
+      "evidence": "catalog/workflow.draft.json"
+    },
+    {
+      "id": "groomlab",
+      "state": "PENDING_QA",
+      "scope": "Pinned 0.52.1 Linux core/MCP custom retained-guide smoke initiated; no claim until output checked.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402153340"
+    },
+    {
+      "id": "real-reference",
+      "state": "BLOCKED",
+      "scope": "No consented/license-cleared calibrated multi-view capture with reviewed matching and paired scalp; H3DS access is restricted to non-commercial research.",
+      "evidence": "https://pypi.org/project/h3ds/"
+    },
+    {
+      "id": "visual-approval",
+      "state": "OPEN",
+      "scope": "Native synthetic scalp and body remain non-production; highlight objective is not human likeness approval.",
+      "evidence": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "physical-contact",
+      "state": "OPEN",
+      "scope": "Convex centerline and sampled rigid-body clearance only; tube radius, self/continuous contact and native live tie/deformation not established.",
+      "evidence": "NOT_TESTED"
+    },
+    {
+      "id": "hardware",
+      "state": "BLOCKED",
+      "scope": "No target physical GPU/mobile test runtime available; software WebGL2 and CPU runtime only.",
+      "evidence": "NOT_TESTED"
+    },
+    {
+      "id": "independent-agent",
+      "state": "BLOCKED",
+      "scope": "No separate authenticated agent execution in this context; CI and scripted MCP are not independent AI Agent.",
+      "evidence": "catalog/agent-benchmark-request.json"
+    },
+    {
+      "id": "stable-publication",
+      "state": "BLOCKED",
+      "scope": "Real reference, human visual, live contact, target hardware, independent Agent gates remain; keep Draft PR and public 0.6.0.",
+      "evidence": "https://github.com/codelv8-org/skills/pull/13"
+    }
+  ]
+}

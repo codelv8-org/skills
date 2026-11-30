@@ -1,5 +1,7 @@
 # Roadmap
 
+**HOLD:** close [existing gates](references/backlog-closure.md) before proceeding to any new roadmap milestone. Historical milestones below are retained; scoped tests are not production release approval.
+
 | Release | Scope | State |
 |---|---|---|
 | 0.1.0 Alpha | Research, portable guide-to-ribbon compiler and baseline | Retained |

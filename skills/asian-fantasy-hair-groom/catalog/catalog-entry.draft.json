@@ -3,12 +3,12 @@
   "name": "Asian Fantasy Hair Groom",
   "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
   "category": "UIUX",
-  "version": "0.6.0",
+  "version": "0.9.0-alpha.1",
   "status": "Alpha",
   "phase": "Phase 1",
   "author": "CODELV8",
   "summary": "Reviewed HairIR, CPU strand and card LOD pipeline with bounded calibrated mask refinement and curvature-aware equal-budget allocation.",
-  "description": "Retains reviewed guide fit, HairIR, native strand master, projected atlas and guide proxy. Adds bounded calibrated multiview render-and-compare, region-local pinned guide offsets with rollback, and sampled swept-edge adaptive LOD. 158 tests PASS; synthetic objective 0.389 to 0.550, target REVIEW_REQUIRED; equal-budget LOD selection with rollback, exact exports and 7 legacy uniform SHA matches. No full real-image reconstruction, appearance optimization, DCC/engine or independent Agent certification.",
+  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates.",
   "tags": [
     "Blender",
     "Hair Curves",
@@ -125,9 +125,44 @@
       "path": "skills/asian-fantasy-hair-groom/agents/openai.yaml"
     },
     {
+      "name": "assets/overview-concept-v09.webp",
+      "path": "skills/asian-fantasy-hair-groom/assets/overview-concept-v09.webp",
+      "type": "asset"
+    },
+    {
       "name": "assets/overview-concept.webp",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/assets/overview-concept.webp"
+    },
+    {
+      "name": "catalog/README.md",
+      "path": "skills/asian-fantasy-hair-groom/catalog/README.md",
+      "type": "reference"
+    },
+    {
+      "name": "catalog/agent-benchmark-request.json",
+      "path": "skills/asian-fantasy-hair-groom/catalog/agent-benchmark-request.json",
+      "type": "reference"
+    },
+    {
+      "name": "catalog/backlog-status.json",
+      "path": "skills/asian-fantasy-hair-groom/catalog/backlog-status.json",
+      "type": "reference"
+    },
+    {
+      "name": "catalog/catalog-entry.draft.json",
+      "path": "skills/asian-fantasy-hair-groom/catalog/catalog-entry.draft.json",
+      "type": "reference"
+    },
+    {
+      "name": "catalog/workflow.draft.json",
+      "path": "skills/asian-fantasy-hair-groom/catalog/workflow.draft.json",
+      "type": "reference"
+    },
+    {
+      "name": "examples/appearance-refinement/README.md",
+      "path": "skills/asian-fantasy-hair-groom/examples/appearance-refinement/README.md",
+      "type": "reference"
     },
     {
       "name": "examples/backend-router/README.md",
@@ -315,6 +350,11 @@
       "path": "skills/asian-fantasy-hair-groom/examples/game-lod/patched.hairir.json"
     },
     {
+      "name": "examples/game-lod/physics-settings.json",
+      "type": "resource",
+      "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics-settings.json"
+    },
+    {
       "name": "examples/game-lod/physics/guide-motion.npz",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics/guide-motion.npz"
@@ -328,11 +368,6 @@
       "name": "examples/game-lod/physics/root-distribution.json",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics/root-distribution.json"
-    },
-    {
-      "name": "examples/game-lod/physics-settings.json",
-      "type": "resource",
-      "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics-settings.json"
     },
     {
       "name": "examples/game-lod/preview/LOD0-back.webp",
@@ -725,6 +760,16 @@
       "path": "skills/asian-fantasy-hair-groom/examples/native-strands/version-comparison.webp"
     },
     {
+      "name": "examples/photo-tail/annotation.json",
+      "path": "skills/asian-fantasy-hair-groom/examples/photo-tail/annotation.json",
+      "type": "reference"
+    },
+    {
+      "name": "examples/runtime-validation/README.md",
+      "path": "skills/asian-fantasy-hair-groom/examples/runtime-validation/README.md",
+      "type": "reference"
+    },
+    {
       "name": "examples/vision-hairir/README.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/README.md"
@@ -855,6 +900,11 @@
       "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/roundtrip/preview.png"
     },
     {
+      "name": "examples/vision-hairir/single-analysis-only.hairir.json",
+      "type": "resource",
+      "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single-analysis-only.hairir.json"
+    },
+    {
       "name": "examples/vision-hairir/single/front-crop.png",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/front-crop.png"
@@ -883,11 +933,6 @@
       "name": "examples/vision-hairir/single/reference-analysis.json",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single/reference-analysis.json"
-    },
-    {
-      "name": "examples/vision-hairir/single-analysis-only.hairir.json",
-      "type": "resource",
-      "path": "skills/asian-fantasy-hair-groom/examples/vision-hairir/single-analysis-only.hairir.json"
     },
     {
       "name": "examples/vision-hairir/test-log.txt",
@@ -923,6 +968,11 @@
       "name": "examples/visual-feedback/README.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/examples/visual-feedback/README.md"
+    },
+    {
+      "name": "examples/visual-feedback/adaptive-settings.json",
+      "type": "resource",
+      "path": "skills/asian-fantasy-hair-groom/examples/visual-feedback/adaptive-settings.json"
     },
     {
       "name": "examples/visual-feedback/adaptive/LOD0-bindings.json",
@@ -983,11 +1033,6 @@
       "name": "examples/visual-feedback/adaptive/normal.png",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/examples/visual-feedback/adaptive/normal.png"
-    },
-    {
-      "name": "examples/visual-feedback/adaptive-settings.json",
-      "type": "resource",
-      "path": "skills/asian-fantasy-hair-groom/examples/visual-feedback/adaptive-settings.json"
     },
     {
       "name": "examples/visual-feedback/baseline.glb",
@@ -1140,9 +1185,19 @@
       "path": "skills/asian-fantasy-hair-groom/examples/visual-feedback/uniform-regression.json"
     },
     {
+      "name": "references/anatomical-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/anatomical-development.md",
+      "type": "reference"
+    },
+    {
       "name": "references/api_reference.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/references/api_reference.md"
+    },
+    {
+      "name": "references/backlog-closure.md",
+      "path": "skills/asian-fantasy-hair-groom/references/backlog-closure.md",
+      "type": "reference"
     },
     {
       "name": "references/benchmark.md",
@@ -1153,6 +1208,16 @@
       "name": "references/cards-and-export.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/references/cards-and-export.md"
+    },
+    {
+      "name": "references/dev4-optimization.md",
+      "path": "skills/asian-fantasy-hair-groom/references/dev4-optimization.md",
+      "type": "reference"
+    },
+    {
+      "name": "references/fidelity-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/fidelity-development.md",
+      "type": "reference"
     },
     {
       "name": "references/game-lod.md",
@@ -1170,9 +1235,24 @@
       "path": "skills/asian-fantasy-hair-groom/references/mcp-backends.md"
     },
     {
+      "name": "references/multiview-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/multiview-development.md",
+      "type": "reference"
+    },
+    {
       "name": "references/native-strands.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/references/native-strands.md"
+    },
+    {
+      "name": "references/photo-flow-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/photo-flow-development.md",
+      "type": "reference"
+    },
+    {
+      "name": "references/photo-tail-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/photo-tail-development.md",
+      "type": "reference"
     },
     {
       "name": "references/physics-and-cutting.md",
@@ -1185,14 +1265,39 @@
       "path": "skills/asian-fantasy-hair-groom/references/pipeline.md"
     },
     {
+      "name": "references/production-density-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/production-density-development.md",
+      "type": "reference"
+    },
+    {
       "name": "references/quality-gates.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/references/quality-gates.md"
     },
     {
+      "name": "references/refinement-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/refinement-development.md",
+      "type": "reference"
+    },
+    {
+      "name": "references/regional-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/regional-development.md",
+      "type": "reference"
+    },
+    {
+      "name": "references/runtime-validation.md",
+      "path": "skills/asian-fantasy-hair-groom/references/runtime-validation.md",
+      "type": "reference"
+    },
+    {
       "name": "references/scalp-and-style.md",
       "type": "reference",
       "path": "skills/asian-fantasy-hair-groom/references/scalp-and-style.md"
+    },
+    {
+      "name": "references/scalp-completion-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/scalp-completion-development.md",
+      "type": "reference"
     },
     {
       "name": "references/tool-stack.md",
@@ -1215,6 +1320,16 @@
       "path": "skills/asian-fantasy-hair-groom/scripts/adaptive_lod.py"
     },
     {
+      "name": "scripts/anatomical_fixture.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/anatomical_fixture.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/anatomical_groom.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/anatomical_groom.py",
+      "type": "script"
+    },
+    {
       "name": "scripts/backend_router.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/backend_router.py"
@@ -1223,6 +1338,11 @@
       "name": "scripts/blender_import.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/blender_import.py"
+    },
+    {
+      "name": "scripts/blender_native_qa.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/blender_native_qa.py",
+      "type": "script"
     },
     {
       "name": "scripts/blender_probe.py",
@@ -1235,6 +1355,36 @@
       "path": "skills/asian-fantasy-hair-groom/scripts/card_core.py"
     },
     {
+      "name": "scripts/dense_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/dense_native.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/engine/browser.html",
+      "path": "skills/asian-fantasy-hair-groom/scripts/engine/browser.html",
+      "type": "script"
+    },
+    {
+      "name": "scripts/engine/engine.js",
+      "path": "skills/asian-fantasy-hair-groom/scripts/engine/engine.js",
+      "type": "script"
+    },
+    {
+      "name": "scripts/engine/run.cjs",
+      "path": "skills/asian-fantasy-hair-groom/scripts/engine/run.cjs",
+      "type": "script"
+    },
+    {
+      "name": "scripts/engine/texture.html",
+      "path": "skills/asian-fantasy-hair-groom/scripts/engine/texture.html",
+      "type": "script"
+    },
+    {
+      "name": "scripts/engine/texture_compare.js",
+      "path": "skills/asian-fantasy-hair-groom/scripts/engine/texture_compare.js",
+      "type": "script"
+    },
+    {
       "name": "scripts/feedback_fixture.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/feedback_fixture.py"
@@ -1243,6 +1393,16 @@
       "name": "scripts/feedback_smoke.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/feedback_smoke.py"
+    },
+    {
+      "name": "scripts/fidelity.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/fidelity.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/fidelity_fixture.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/fidelity_fixture.py",
+      "type": "script"
     },
     {
       "name": "scripts/fixture.py",
@@ -1258,6 +1418,11 @@
       "name": "scripts/game_smoke.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/game_smoke.py"
+    },
+    {
+      "name": "scripts/groomlab_backlog_probe.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/groomlab_backlog_probe.py",
+      "type": "script"
     },
     {
       "name": "scripts/guide_physics.py",
@@ -1280,14 +1445,94 @@
       "path": "skills/asian-fantasy-hair-groom/scripts/inspect_addon.py"
     },
     {
+      "name": "scripts/material_repair.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/material_repair.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/material_repair_followup.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/material_repair_followup.py",
+      "type": "script"
+    },
+    {
       "name": "scripts/mcp_inventory.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/mcp_inventory.py"
     },
     {
+      "name": "scripts/mixed_texture_lod.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/mixed_texture_lod.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/multiview_guides.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/multiview_guides.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/multiview_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/multiview_native.py",
+      "type": "script"
+    },
+    {
       "name": "scripts/native_strands.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/native_strands.py"
+    },
+    {
+      "name": "scripts/photo_flow.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/photo_flow.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/photo_material.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/photo_material.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/photo_tail_fit.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/photo_tail_fit.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/photo_tail_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/photo_tail_native.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/production_density.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/production_density.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/production_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/production_native.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/refine_appearance.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/refine_appearance.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/refine_compare.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/refine_compare.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/refine_fixture.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/refine_fixture.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/regional_groom.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/regional_groom.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/regional_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/regional_native.py",
+      "type": "script"
     },
     {
       "name": "scripts/requirements-game.txt",
@@ -1310,6 +1555,16 @@
       "path": "skills/asian-fantasy-hair-groom/scripts/root_repair.py"
     },
     {
+      "name": "scripts/runtime_asset_qa.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/runtime_asset_qa.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/scalp_completion.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/scalp_completion.py",
+      "type": "script"
+    },
+    {
       "name": "scripts/strand_cards.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/strand_cards.py"
@@ -1323,6 +1578,11 @@
       "name": "scripts/strand_preview.py",
       "type": "script",
       "path": "skills/asian-fantasy-hair-groom/scripts/strand_preview.py"
+    },
+    {
+      "name": "scripts/texture_lod.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/texture_lod.py",
+      "type": "script"
     },
     {
       "name": "scripts/vision_fixture.py",
@@ -1400,9 +1660,24 @@
       "path": "skills/asian-fantasy-hair-groom/templates/vision-reference.schema.json"
     },
     {
+      "name": "tests/test_anatomical_groom.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_anatomical_groom.py",
+      "type": "script"
+    },
+    {
       "name": "tests/test_core.py",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/tests/test_core.py"
+    },
+    {
+      "name": "tests/test_dev4.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_dev4.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_fidelity.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_fidelity.py",
+      "type": "script"
     },
     {
       "name": "tests/test_game_lod.py",
@@ -1410,14 +1685,64 @@
       "path": "skills/asian-fantasy-hair-groom/tests/test_game_lod.py"
     },
     {
+      "name": "tests/test_material_repair.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_material_repair.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_mixed_texture.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_mixed_texture.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_multiview_guides.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_multiview_guides.py",
+      "type": "script"
+    },
+    {
       "name": "tests/test_native_strands.py",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/tests/test_native_strands.py"
     },
     {
+      "name": "tests/test_photo_flow.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_photo_flow.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_photo_tail.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_photo_tail.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_production_density.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_production_density.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_refine_appearance.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_refine_appearance.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_regional_groom.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_regional_groom.py",
+      "type": "script"
+    },
+    {
       "name": "tests/test_router.py",
       "type": "resource",
       "path": "skills/asian-fantasy-hair-groom/tests/test_router.py"
+    },
+    {
+      "name": "tests/test_runtime_asset_qa.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_runtime_asset_qa.py",
+      "type": "script"
+    },
+    {
+      "name": "tests/test_scalp_completion.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_scalp_completion.py",
+      "type": "script"
     },
     {
       "name": "tests/test_vision_hairir.py",
@@ -1431,14 +1756,11 @@
     }
   ],
   "highlights": [
-    "Reviewed reference evidence, signed guide fit and canonical HairIR; unknown depth remains explicit",
-    "Exact strand source and scalp binding; reviewed region-local root patches and occupancy QA",
-    "Actual projected fiber alpha/local cross-section normal swatches with padding and offline mip coverage tests",
-    "Crossed card LODs with exact GLB reimport, unique fibers vs projected instances, explicit budgets",
-    "Guide proxy PBD with root/tie pins and sampled analytic ellipsoid; not dense simulation",
-    "Reviewed calibrated visible-mask refinement, bounded region offsets, fixed roots/tie endpoints and exact regenerated GLB",
-    "Adaptive swept-edge equal-budget allocation; actual matched-camera LOD selection and rollback, exact selected SHA",
-    "158/158 tests, 7 uniform assets SHA-identical; synthetic feedback objective improves but target REVIEW_REQUIRED; independent Agent and native DCC/engine not tested"
+    "HairIR 0.3.0 preserved: verified barycentric roots, ties, guide records and exact GLB checks.",
+    "Scoped CC0 single-view tail trace fit, multi-scale axial field with rollback, synthetic calibrated multiview and registered regional completion.",
+    "Offline 6144-curve render density with 768 immutable master guides and unchanged runtime GLB; native Blender rest QA.",
+    "Scoped fixed-scene highlight repair and exact synthetic AAA v3.4 body handoff with 13 sampled rigid-head poses.",
+    "Actual historical evidence archives and explicit release gates; no production or independent Agent claim."
   ],
   "examples": [
     {
@@ -1476,6 +1798,13 @@
       "description": "Actual opaque card geometry; OBJ/GLB reimport, not native groom or reference match.",
       "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#legacy",
       "markdownPath": "skills/asian-fantasy-hair-groom/examples/diagnostic/README.md"
+    },
+    {
+      "title": "v0.9 development — actual backlog evidence",
+      "description": "Native before/after material and cross-skill assembly; previous actual versions, archived ZIPs and remaining gates. Synthetic and scoped only.",
+      "htmlPath": "assets/examples/asian-fantasy-hair-groom/backlog/index.html",
+      "markdownPath": "skills/asian-fantasy-hair-groom/references/backlog-closure.md",
+      "image": "assets/examples/asian-fantasy-hair-groom/backlog/material-thumb.webp"
     }
   ],
   "workflow": {
@@ -1486,35 +1815,35 @@
       {
         "id": "runtime",
         "title": "Runtime router",
-        "subtitle": "MCP / CLI / CPU",
-        "description": "Discover verified runtime and narrow capability, compute policy and resource budget.",
+        "subtitle": "Verified backend",
+        "description": "Discover hosted capability, approved backend and resource budget.",
         "kind": "security",
         "line": 8,
         "endLine": 14
       },
       {
         "id": "scalp",
-        "title": "Vision + scalp",
-        "subtitle": "Reviewed guides",
-        "description": "Review masks, stroke fit, unknown depth and exact scalp; apply only approved root patches.",
+        "title": "Reference + scalp",
+        "subtitle": "Calibrate / bind",
+        "description": "Review evidence, calibrate cameras and register exact scalp. Preserve UNKNOWN.",
         "kind": "external",
         "line": 16,
         "endLine": 26
       },
       {
         "id": "groom",
-        "title": "Strand master",
-        "subtitle": "G2 / feedback",
-        "description": "Create verified strand master and optional guide proxy. Run bounded calibrated mask search; pin roots/ties and reject regression.",
+        "title": "Guide + density",
+        "subtitle": "HairIR / children",
+        "description": "Preserve roots and ties; fit reviewed guides, complete regional prior and infer offline children.",
         "kind": "backend",
-        "line": 28,
-        "endLine": 36
+        "line": 64,
+        "endLine": 78
       },
       {
         "id": "cards",
         "title": "Atlas + card LOD",
-        "subtitle": "G3 / adaptive",
-        "description": "Project actual swatches; allocate equal-budget curvature knots, compare actual GLBs and retain uniform on regression.",
+        "subtitle": "Runtime separate",
+        "description": "Keep native render density separate; generate projected cards and bounded runtime LOD.",
         "kind": "backend",
         "line": 38,
         "endLine": 43
@@ -1522,8 +1851,8 @@
       {
         "id": "export",
         "title": "Export + review",
-        "subtitle": "G4 / exact file",
-        "description": "Reimport exact geometry and textures; check all-view mask metrics, absolute target and human approval separately.",
+        "subtitle": "Native / GLB",
+        "description": "Verify exact source binding, geometry, material and rendered candidate. Roll back failed gates.",
         "kind": "messagebus",
         "line": 45,
         "endLine": 49
@@ -1531,8 +1860,8 @@
       {
         "id": "deliver",
         "title": "QA + delivery",
-        "subtitle": "Evidence / package",
-        "description": "Retain failed trials, exact source and version evidence; independent Agent and visual gates explicit.",
+        "subtitle": "Evidence / status",
+        "description": "Record actual assets, benchmark mode, version and release gates. Do not promote unverified scope.",
         "kind": "frontend",
         "line": 51,
         "endLine": 55
@@ -1543,7 +1872,7 @@
         "id": "fallback",
         "title": "Fallback / stop",
         "subtitle": "Blocked scope",
-        "description": "If no eligible backend, report blocked; offer separately labeled diagnostic or plan only.",
+        "description": "Use verified fallback only; otherwise report blocked or diagnostic.",
         "kind": "security",
         "line": 8,
         "endLine": 14,
@@ -1555,7 +1884,7 @@
         "id": "vision-repair",
         "title": "Repair evidence",
         "subtitle": "Mask / camera",
-        "description": "Repair mask, signed samples, calibration or prior provenance; no invented correspondence.",
+        "description": "Reject unsupported correspondences; keep unknown observations and prior provenance.",
         "kind": "security",
         "line": 16,
         "endLine": 26,
@@ -1567,7 +1896,7 @@
         "id": "shape-repair",
         "title": "Repair guides",
         "subtitle": "Root / tie / shape",
-        "description": "Apply reviewed root patch or bounded offsets; regenerate strand master, compare exact masks and roll back failed trials.",
+        "description": "Bound guide changes; preserve source and reject failed visual or geometry candidates.",
         "kind": "security",
         "line": 28,
         "endLine": 36,
@@ -1579,7 +1908,7 @@
         "id": "atlas-repair",
         "title": "Repair card LOD",
         "subtitle": "Alpha / shape",
-        "description": "Compare uniform/adaptive same-master LOD; enforce budget and view guard, preserve failures and select exact SHA.",
+        "description": "Compare same-master LODs; enforce budget and view guards.",
         "kind": "security",
         "line": 38,
         "endLine": 43,
@@ -1590,8 +1919,8 @@
       {
         "id": "export-repair",
         "title": "Repair export",
-        "subtitle": "UV / material",
-        "description": "Fix evaluated geometry, UV, embedded maps or export; reimport exact file.",
+        "subtitle": "Material / geometry",
+        "description": "Repair exact export or material with bounded trials, verify or roll back.",
         "kind": "security",
         "line": 45,
         "endLine": 49,
@@ -1601,13 +1930,13 @@
       }
     ],
     "notes": [
-      "Exact source revision bound at integration; procedure, not live DCC execution.",
-      "158 tests; synthetic bounded search objective improves but target REVIEW_REQUIRED. Retain rejected trials.",
-      "Equal-budget adaptive LOD uses sampled edge deviation and actual all-view selection; uniform SHA preserved.",
-      "Human approval, real reference, native DCC, independent Agent and engine QA remain pending."
+      "Draft Alpha; source revision bound during native Archify QA.",
+      "Exact geometry and previous evidence retained; known-ID synthetic multiview and scoped body assembly only.",
+      "Render density and highlight repair are separate from runtime GLB; visual REVIEW_REQUIRED.",
+      "Do not begin new roadmap or promote while real reference, dynamics/contact, physical hardware or independent Agent gates remain."
     ]
   },
-  "publicationStatus": "DRAFT_SOURCE_REVISION_PENDING",
-  "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom.webp",
-  "overviewImageNote": "Retained AI-generated concept only; v0.6 actual synthetic feedback and equal-budget LOD evidence separate."
+  "publicationStatus": "DRAFT_REVIEW_REQUIRED",
+  "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom-v09-concept.webp",
+  "overviewImageNote": "Generated 16:9 concept only; NOT 3D output or visual QA. See actual showcase and retained archives separately."
 }

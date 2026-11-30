@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased - 0.9.0-alpha.1 backlog closure (2026-11-30)
+
+- Reconciled historical QA and archived original development evidence on a dedicated branch.
+- Added fixed-scene highlight repair with rollback, scoped artistic Chiang selection, and exact current-core AAA v3.4 synthetic body handoff regression.
+- Updated draft catalog, generated concept-only overview and actual comparison showcase; native Archify QA separate from public deployment.
+- GroomLab pinned hosted fallback smoke requires verification. Real reference, human visual, physical contact, hardware and independent Agent gates remain; no new roadmap or public release. No breaking HairIR changes.
+
 ## Unreleased - v0.9 development (2026-11-30)
 
 ### Dev1 offline render density
