@@ -19,8 +19,13 @@
 
 ## Current — 3.4.2 Alpha maintenance (PARTIAL)
 - Prior v3.4.1 all three GitHub CI suites passed, including Khronos validator and Three.js software WebGL on exact v3.4.1 GLBs.
-- Synthetic coverage gate closed: 70.72% to 93.78%, all 4 views >=90%, no view regression. Actual guide repair, 227 guides, 7,264 fibers, 681 swatches, three LODs, 39 sampled poses and zero >1 mm across 3,659,240 samples. 165 body tests PASS; new 227-guide proxy passes, no anatomical collider. New exact GLB browser CI pending.
+- Synthetic coverage gate closed: 70.72% to 93.78%, all 4 views >=90%, no view regression. Actual guide repair, 227 guides, 7,264 fibers, 681 swatches, three LODs, 39 sampled poses and zero >1 mm across 3,659,240 samples. 165 body tests PASS; new 227-guide proxy passes, no anatomical collider. Exact v3.4.2 Khronos/Three.js software WebGL CI PASS at 40f56208 (run 46412471083).
 - Natural hair/face anatomy and remaining production gates OPEN; no next milestone.
+
+## Unreleased experiment — head ROI (no roadmap advance)
+- Isolated 1.8 mm head ROI with separate closed eyeball meshes; 10 targeted tests passed in Chat-hosted CPU execution. Both final diagnostic meshes pass exact native re-read topology; visual anatomy remains REVIEW_REQUIRED.
+- See [experiment](examples/face-roi-maintenance/README.md) and [reference intake and gates](references/face-roi-maintenance.md). The installed runtime used older compiler/renderer modules; exact branch CI must reproduce independently. Do not replace the accepted full-body master or scalp revision 3.
+- No production approval, new version or milestone advancement. The approved real-reference anatomy and natural groom remain the next blocking gates.
 
 ## Maintenance closure / no roadmap advance
 - PASS sampled diagnostics: 153 body tests, 159 companion tests (floating-point CI assertion repaired without changing the root validator), exact elbow repair 3 to 0 extreme faces, LOD0/LOD1/adaptive LOD2 assembly at 39 poses and zero samples deeper than 1 mm. Proxy-only guide simulation passes after step-size refinement; no anatomical collider.
