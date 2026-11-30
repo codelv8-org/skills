@@ -1,0 +1,168 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.8-dev4",
+  "public_version": "0.6.0 Alpha",
+  "release_gate": "REVIEW_REQUIRED",
+  "source_commit": "67f10346e7bcfa3936daa2f08c6395f1655cbe74",
+  "scope": "synthetic known-ID half-up target, exact dev6 authored prior and ellipsoid; not real calibrated images or executed AAA body handoff",
+  "ci": {
+    "scalp_completion_run": 46393239062,
+    "regression_run": 46393238937,
+    "region_tie_run": 46393239044,
+    "multiview_run": 46393238985,
+    "photo_flow_run": 46393238923,
+    "photo_tail_run": 46393238970,
+    "native_engine_run": 46393238924,
+    "texture_run": 46393239092,
+    "regional_run": 46393238930,
+    "conclusion": "success",
+    "completion_artifact": 15364683042,
+    "skill_artifact": 15364817777,
+    "retention_days": 14
+  },
+  "regression": {
+    "local_pass": 257,
+    "ci_pass": 257,
+    "new": 13,
+    "package_files": 319,
+    "package_bytes": 12021963,
+    "package_sha256": "a0d0cf30ef852f3aec8308163fe6c94f51b118f9caf4301cd93c5bbbaf626813",
+    "ci_zip_sha256": "743c0a911d0e7b35fa9ba5e5ac84567be75515406f648ce54c423df969fef417",
+    "package_content_matches_exact_ci": true
+  },
+  "registration": {
+    "fit_landmarks": 16,
+    "holdout_landmarks": 8,
+    "scale": 1.069958905844408,
+    "det_rotation": 1.0000000000000009,
+    "fit_rms_m": 0.00021642491596644164,
+    "holdout_rms_m": 0.0002211127134253601,
+    "holdout_max_m": 0.00028907307127776704
+  },
+  "completion": {
+    "decision": "ACCEPT_SCOPED_COMPLETION",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+    "scalp_triangles": 1280,
+    "fit_cameras": 4,
+    "training_guides": 64,
+    "audit_guides": 80,
+    "unknown_input_knots": 342,
+    "registered_observed_rmse_mm": 0.2858863525497174,
+    "root_snap_max_mm": 0.2958068414273713,
+    "retained_snaps": 64,
+    "verified_roots": 768,
+    "max_root_binding_error_m": 3.122502256758253e-17,
+    "curves": 768,
+    "points": 27648,
+    "triangles": 221184,
+    "vertices": 112128,
+    "hairir_records": 1192,
+    "tie_slots": 424,
+    "tie_junction_max_m": 0,
+    "convex_centerline_crossings": 0,
+    "repaired_guides": 1,
+    "rolled_back_guides": 0,
+    "provenance_counts": {
+      "authored_prior": 12374,
+      "authored_tie_constraint": 424,
+      "collision_repaired": 1,
+      "inferred_neighbor": 12913,
+      "inferred_short_gap": 22,
+      "smoothed_triangulated": 1850,
+      "snapped_triangulated": 64
+    },
+    "region_audit": {
+      "hairline": {
+        "prior_rmse_mm": 16.937917265044113,
+        "candidate_rmse_mm": 0.3231474749196471
+      },
+      "temple": {
+        "prior_rmse_mm": 16.69761664506555,
+        "candidate_rmse_mm": 0.34670754406853843
+      },
+      "crown": {
+        "prior_rmse_mm": 16.80333266279456,
+        "candidate_rmse_mm": 0.7982980171423182
+      },
+      "side": {
+        "prior_rmse_mm": 11.80620772876315,
+        "candidate_rmse_mm": 0.46560410680716413
+      },
+      "nape": {
+        "prior_rmse_mm": 8.987312002156898,
+        "candidate_rmse_mm": 8.987312002156898,
+        "prior_unchanged": true
+      }
+    },
+    "mask_iou": {
+      "prior": {
+        "front": 0.4510832797056251,
+        "side": 0.6501167096649643,
+        "rear": 0.6070000608877433,
+        "hero": 0.6368942888392221
+      },
+      "completed": {
+        "front": 0.5876113935815428,
+        "side": 0.824395472152232,
+        "rear": 0.7321474348257375,
+        "hero": 0.7231741193244672
+      }
+    },
+    "local_ci_parity": {
+      "all_masks_equal": true,
+      "all_radii_equal": true,
+      "truth_prior_glb_hash_equal": true,
+      "completed_glb_hash_equal": false,
+      "max_coordinate_delta_m": 5.95608909415013e-11
+    },
+    "glb_sha256": {
+      "truth": "4711f678d2df9dd859a266aba8b62a9b464d9c2f65f490b46f066059599bf0b2",
+      "prior": "0725abf6f2211aabd45785ebcdecc32c25c8335a01a6917d3c31c7cb8eac597f",
+      "completed": "52c776f2d4761f390380c0d592a087fcffdd6dcbaf9b40de1be783da5babe009"
+    },
+    "report_sha256": "250c619528b1343ffe393e7689ce90e3b8601c57231100012749d447bc835e5b",
+    "comparison_sha256": "e26d1584286e424d6a93ee7119a2e05039d6de7490b5cf0a4fb1dc26896a61f7",
+    "training_contract_sha256": "109d0969eedbdc8ebe77e2c7394b574f4d39e2cd376b9daf760cf34f6ee09f27",
+    "registration_contract_sha256": "6b9d4ed82dd49987811ee3156f3cbd4eb0375ebb046a9d8169349ee1dae4d8c7",
+    "registration_transform_sha256": "25df37e01ab1ce8c5a7d579c43d754a91e688baf1a8708f32275f7f9ab10616c",
+    "audit_sha256": "fdf475eeb725970ca2054b8099553d76cf84069d57dc5346159fb41cbb6ddbe3",
+    "provenance_sha256": "252e6250645b802ba3636b2ed5f237ab9b847fe107f05e8e7a79cbddc233a5d8",
+    "hairir_sha256": "c1da708a8353a12662adb925085c2559aaf5ddc2b340bc0147d032b3cae64aeb"
+  },
+  "native": {
+    "status": "PASS_SCOPED_NATIVE_REST",
+    "blender": "4.5.3 LTS",
+    "render_count": 12,
+    "curves_per_variant": 768,
+    "points_per_variant": 27648,
+    "tie_slots_per_variant": 424,
+    "max_reopen_coordinate_error_m": 7.4504260538788e-9,
+    "selected_blend_sha256": "2926a76158428486f5cba8b47e9d5cbedd40902460e7c0e20fea5fae9f29cd54",
+    "report_sha256": {
+      "truth": "047dc44dd01849044ff9d7891a800a0f0e28de4e602498ae3130ac6ec13715f4",
+      "prior": "fcc390870559042306131ab4eb4cd3c6a7ef1aab50812722ef86ea8b28853141",
+      "completed": "9f84c94efe13201bd0f3fe457d61bee2ef58a76fde27c28b083b07d0101365a3"
+    },
+    "comparison_sha256": "1251e51bb3ea724823405de7195b8db9a1252cb0413f6d6cfc51fd2168bd64fa",
+    "permanent_preview": {
+      "file": "native-comparison-thumb.webp",
+      "width": 320,
+      "height": 175,
+      "sha256": "54294ae098843f74212aec4b633cc0bf7d042ba16073a6a7214a6c48a54a5cf8",
+      "scope": "actual prior and completed native hero render side-by-side, same synthetic target and budget"
+    },
+    "visual_gate": "REVIEW_REQUIRED",
+    "native_tie_deformation": "NOT_TESTED",
+    "limitations": "pale shader, sparse front hairline, separated underlayer and tie; no density increase, clearance, self collision or live deformation proof"
+  },
+  "pending": [
+    "real calibrated multiview and reviewed hairline/correspondence",
+    "actual AAA body/scalp handoff and arbitrary nonconvex geometry",
+    "production density, appearance and flyaways",
+    "native dynamic ties and collision",
+    "GroomLab",
+    "hardware FPS/VRAM",
+    "independent AI Chat vs AI Agent",
+    "full permanent binary showcase, overview, Archify and official catalog"
+  ]
+}
