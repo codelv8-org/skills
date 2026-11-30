@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "source_commit": "e4f86abf069ef324699a618f3e36d91808ac1e06",
+  "run_id": 46411531522,
+  "artifact_id": 15374626648,
+  "bytes": 204717824,
+  "sha256": "1594e9a2a93ef14fc367225b9aa8a932326f9343dcc367530cafd6159d91d8fe",
+  "parts": [
+    {
+      "file": "dynamics.zip.part00",
+      "bytes": 73400320,
+      "sha256": "89960ad7b25699fc3cd95cc98f7e62348a45394cf82a2b3066744e835a9fe06d"
+    },
+    {
+      "file": "dynamics.zip.part01",
+      "bytes": 73400320,
+      "sha256": "7ed66b5685017ded67b31264521e63890f19ad608108bcb4f86f1579f33f67e1"
+    },
+    {
+      "file": "dynamics.zip.part02",
+      "bytes": 57917184,
+      "sha256": "bb906516885082b7a7c78b6b750f0bb0e0bc4713d384ba0cf145979b2e278c50"
+    }
+  ]
+}
