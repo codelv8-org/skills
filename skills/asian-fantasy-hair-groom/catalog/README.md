@@ -1,3 +1,3 @@
-# Catalog integration (v0.4.0 Alpha)
+# Catalog integration (v0.5.0 Alpha)
 
-Preserve PR #12 v0.3 history, source-pinned Archify graph, UIUX category, installer and existing CI. Commit exact skill source first, bind graph and compact workflow to that SHA, retain merge commits. Verify paths, graph parity, source lines, ZIP and CI before merge/Pages. Overview concept retained; public native strand fixture synthetic only. Private reference output is not bundled. 110 tests and retained v0.3 regression passed; real likeness, DCC and independent Agent NOT TESTED.
+Preserve PR #12 history, source-pinned Archify workflow, UIUX category, installer and CI. Commit exact skill source first, bind compact workflow and graph to that SHA; merge commit preserves revision. Labels shortened following v0.4 width failure. Verify CI before merge/Pages. Public v0.5 fixture synthetic only; retain concept illustration separately. 139 tests PASS; actual geometry/atlas/proxy diagnostics, no production certification.

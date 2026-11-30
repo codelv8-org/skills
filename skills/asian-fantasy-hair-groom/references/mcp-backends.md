@@ -37,3 +37,6 @@ Use the agent's own MCP client when available (do not launch another server unne
 
 ## v0.4 native fallback capabilities
 `strand_geometry` and `strand_glb_export` are distinct from `native_groom`, `scalp_attachment`, `glb_export` (general target), `atlas_bake` and `dynamics`. The bundled hosted Python probe uses a tiny two-fiber synthetic bound-root and reimport smoke; optional dependencies missing -> FAIL. Run exact candidate QA afterward. Never substitute tubes for a requested Blender/GroomLab master or game LOD. See [native-strands.md](native-strands.md).
+
+## v0.5 narrow native capabilities
+`projected_strand_atlas`, `strand_card_lods`, `guide_proxy_dynamics`, `reviewed_root_patch` route only after actual bundled synthetic smoke checks. These do not imply `atlas_bake`, `dynamics`, `native_groom`, native graph or engine fidelity. Require approved hosted location; do not silently satisfy a full DCC request with this diagnostic.

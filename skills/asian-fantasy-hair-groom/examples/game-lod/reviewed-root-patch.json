@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.5.0",
+  "approved": true,
+  "basis": "synthetic reviewed adjacent face, controlled diagnostic only",
+  "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef",
+  "approved_triangles_by_region": {
+    "curtain": [
+      6,
+      9,
+      10,
+      16,
+      17,
+      28,
+      49,
+      80,
+      88,
+      90,
+      325,
+      326,
+      352,
+      353,
+      376
+    ]
+  },
+  "operations": [
+    {
+      "op": "clone",
+      "guide_id": "curtain-00",
+      "new_id": "root-repair-diagnostic",
+      "triangle": 28,
+      "barycentric": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "max_shift_m": 0.04,
+      "blend_fraction": 0.25
+    }
+  ]
+}

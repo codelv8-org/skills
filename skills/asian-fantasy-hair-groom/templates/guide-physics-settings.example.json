@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.5.0",
+  "samples": 16,
+  "steps": 60,
+  "iterations": 80,
+  "dt_s": 0.008333333333333333,
+  "gravity_m_s2": [
+    0,
+    0,
+    -9.81
+  ],
+  "wind_m_s2": [
+    2,
+    0,
+    0
+  ],
+  "damping": 0.16,
+  "shape_stiffness_s2": 180,
+  "max_segment_relative_error": 0.12,
+  "proxy_ellipsoid": {
+    "scope": "authored_proxy_only",
+    "center_m": [
+      0,
+      0,
+      0.13
+    ],
+    "axes_m": [
+      0.075,
+      0.085,
+      0.1
+    ]
+  }
+}

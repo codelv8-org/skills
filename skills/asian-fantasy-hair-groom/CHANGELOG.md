@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.0 — 2026-11-30 — Alpha
+
+### Added
+- Source-verified swept cross-section projection from v0.4 centerlines/radii; deterministic padded basecolor/alpha and approximate local normal atlas, authored constant roughness/zero metallic; per-tile offline mip coverage measurements and candidate scales; two-plane cross projection preserving guide/region groups and explicit source vs projected fiber counts.
+- Three budgeted textured card LODs, exact GLB reimport with UV and embedded RGBA/normal/MR comparison. Actual four-view neutral CPU previews and visible hair mask IoU vs the same strand master.
+- Bounded guide proxy PBD stretch/rest force, fixed roots/ties, explicitly scoped analytic ellipsoid centerline collision and saved motion; approved region-local root move/clone with exact barycentric attachment, bounded displacement, retained tips and occupancy evidence.
+- Four distinct fail-closed native capabilities, actual smoke tests, new reference/settings, public synthetic fixture and version comparison. 139/139 tests PASS (110 retained + 29 new).
+
+### Changed / fixed
+- Parallel card projection trial had side IoU 0.037; alternating split subclumps reached 0.686; cross-project same fibers in two perpendicular planes reached 0.818 at LOD0 on the exact synthetic fixture. Not all views improve; retain before/after metrics and limitations. 53,760 strand triangles -> 840/392/168 card triangles. No breaking changes to HairIR or earlier geometry pipelines; no removals. Prior evidence retained.
+- Shorten workflow labels to address v0.4 Archify width validation failure; native Archify CI must be verified separately.
+
+### Limitations / pending
+- Cross planes duplicate projected instances and can increase overdraw; coarse LOD bends angularly, no curvature-aware decimation yet. Alpha scales are diagnostic, not injected mip chains. Normal is approximate; authored color and constant roughness are not lighting/physical bakes. AO NOT BAKED. Guide proxy is not dense simulation or anatomical/swept/self collision; no rig or animated GLB. Root occupancy is not crown visual coverage. Live DCC, full reference likeness, independent Agent, shader/engine performance, native graph interchange and learned segmentation/depth remain NOT TESTED/NOT IMPLEMENTED. Alpha; do not claim game-ready or visual parity. Public synthetic only, retained concept overview.
+
 ## 0.4.0 — 2026-11-30 — Alpha
 
 ### Added

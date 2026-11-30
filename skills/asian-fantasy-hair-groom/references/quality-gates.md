@@ -24,3 +24,8 @@ Typical failures: helmet hair -> break uniform lift/clump widths; spaghetti -> s
 
 ## v0.4 extra checks
 G1 stroke fit: verified mask hash, signed reviewed indexed samples, calibrated camera rank/condition, exact scalp root and residual; single-view prior explicitly inferred. G2 strand geometry: nonempty HairIR, exact scalp hash, same-triangle sibling binding, region and tie pins, budget, nondegenerate tubes and exact GLB reimport. Analytic proxy sample correction is not full collision. Visual fidelity still requires matched references; aliasing, gaps and weak crown distribution are FAIL/PARTIAL, not resolved by raw counts. Offline strand master is not a game LOD; preserve card path and run G3/G4 separately.
+
+## v0.5 extra checks
+- Reviewed root occupancy is not visual scalp coverage; require exact approved region/scalp, bounded barycentric edits, preserved tips/ties, re-groom and inspect. Mark UNKNOWN if no mask.
+- Projected swatch atlas: source centerlines/radii and bindings verified, unique fiber IDs vs projected duplicates, padded rectangles, zero-alpha gutters, exact embedded RGBA/normal/MR and UV reimport, strict descending LOD budgets. Approximate local normals, authored roughness, AO NOT_BAKED. Offline per-tile mip candidate scaling does not certify runtime mip chains. Compare actual matched-view strand vs LOD masks and angularity; REVIEW_REQUIRED when degraded.
+- Guide proxy: pin drift, maximum relative segment stretch and unpinned sampled ellipsoid projection; no claim of rod/dense/anatomical/swept/self collision. PASS_PROXY_ONLY is not full G2 motion.

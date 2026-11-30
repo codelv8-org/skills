@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.4.0 Alpha / reviewed guide fit and native strands",
+    "subtitle": "v0.5.0 Alpha / projected atlas, crossed LOD and guide proxy",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -60,9 +60,9 @@
       "lane": "main",
       "col": 0,
       "type": "security",
-      "label": "Runtime / backend router",
+      "label": "Runtime router",
       "sublabel": "MCP / CLI / CPU",
-      "explanation": "Discover verified capability, compute policy and distinct strand geometry vs native groom scope.",
+      "explanation": "Discover verified runtime and narrow capability, compute policy and resource budget.",
       "width": 168,
       "sources": [
         {
@@ -78,15 +78,15 @@
       "lane": "main",
       "col": 1,
       "type": "external",
-      "label": "Vision + reviewed guide fit",
-      "sublabel": "Single / multiview",
-      "explanation": "Review masks and signed strokes; calibrated same-index fit or explicit inferred prior; preserve unknowns in HairIR.",
+      "label": "Vision + scalp",
+      "sublabel": "Reviewed guides",
+      "explanation": "Review masks, stroke fit, unknown depth and exact scalp; apply only approved root patches.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 16,
-          "end_line": 24,
+          "end_line": 26,
           "label": "SKILL.md"
         }
       ]
@@ -96,15 +96,15 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "Strand master / grooming",
-      "sublabel": "G2 / root + clump",
-      "explanation": "Verify scalp and ties; build DCC groom or bounded CPU hierarchical fibers; preserve guide regions and actual geometry.",
+      "label": "Strand master",
+      "sublabel": "G2 / guide proxy",
+      "explanation": "Verify roots/ties; create native DCC or CPU strand master; optional pinned guide proxy with separate QA.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 26,
-          "end_line": 32,
+          "line": 28,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -114,15 +114,15 @@
       "lane": "main",
       "col": 3,
       "type": "backend",
-      "label": "Cards and atlas",
-      "sublabel": "G3 / game path",
-      "explanation": "Keep card handoff distinct from offline strand mesh; actual atlas and LOD require separate QA.",
+      "label": "Atlas + card LOD",
+      "sublabel": "G3 / projection",
+      "explanation": "Project actual strand swatches, fit crossed cards, check alpha gutters, mip drift and LOD budgets.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 34,
-          "end_line": 37,
+          "line": 36,
+          "end_line": 40,
           "label": "SKILL.md"
         }
       ]
@@ -132,15 +132,15 @@
       "lane": "main",
       "col": 4,
       "type": "messagebus",
-      "label": "Export and review",
+      "label": "Export + review",
       "sublabel": "G4 / exact file",
-      "explanation": "Save editable master, reimport GLB, inspect actual multi-view render and limits.",
+      "explanation": "Reimport GLB/materials, inspect matched camera mask and actual geometry; engine checks separate.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 39,
-          "end_line": 43,
+          "line": 42,
+          "end_line": 46,
           "label": "SKILL.md"
         }
       ]
@@ -150,15 +150,15 @@
       "lane": "main",
       "col": 5,
       "type": "frontend",
-      "label": "Evidence delivery",
-      "sublabel": "Showcase / package",
-      "explanation": "Retain actual geometry, matched-input version evidence and gate failures; independent Agent status explicit.",
+      "label": "QA + delivery",
+      "sublabel": "Evidence / package",
+      "explanation": "Retain failed trials, exact source and version evidence; independent Agent and visual gates explicit.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 45,
-          "end_line": 49,
+          "line": 48,
+          "end_line": 52,
           "label": "SKILL.md"
         }
       ]
@@ -168,9 +168,9 @@
       "lane": "exceptions",
       "col": 0,
       "type": "security",
-      "label": "Fallback / blocked",
-      "sublabel": "Verified fallback / stop",
-      "explanation": "If no allowed backend meets all required capabilities, report blocked; offer a separately labeled diagnostic or plan only.",
+      "label": "Fallback / stop",
+      "sublabel": "Blocked scope",
+      "explanation": "If no eligible backend, report blocked; offer separately labeled diagnostic or plan only.",
       "width": 168,
       "icon": "stop",
       "sources": [
@@ -188,15 +188,15 @@
       "col": 1,
       "type": "security",
       "label": "Repair evidence",
-      "sublabel": "Mask / stroke / camera",
-      "explanation": "Correct masks, signed samples, camera rank and prior provenance; keep missing depth unknown; do not invent correspondence.",
+      "sublabel": "Mask / camera",
+      "explanation": "Repair mask, signed samples, calibration or prior provenance; no invented correspondence.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 16,
-          "end_line": 24,
+          "end_line": 26,
           "label": "SKILL.md"
         }
       ]
@@ -207,15 +207,15 @@
       "col": 2,
       "type": "security",
       "label": "Repair guides",
-      "sublabel": "Root / clump / budget",
-      "explanation": "Repair root coverage, guide shape, tie and strand budget before detail; full collision and visual match remain separate gates.",
+      "sublabel": "Root / tie / shape",
+      "explanation": "Repair reviewed root coverage, guide flow, pin/tie and clump; rerun affected motion/visual gates.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 26,
-          "end_line": 32,
+          "line": 28,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -225,16 +225,16 @@
       "lane": "exceptions",
       "col": 3,
       "type": "security",
-      "label": "Repair cards/atlas",
-      "sublabel": "G3 fail",
-      "explanation": "Refit ribbon and correct bake/alpha/UV before export.",
+      "label": "Repair card LOD",
+      "sublabel": "Alpha / shape",
+      "explanation": "Repair projection orientation, budget, angularity and alpha drift; retain failed trials.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 34,
-          "end_line": 37,
+          "line": 36,
+          "end_line": 40,
           "label": "SKILL.md"
         }
       ]
@@ -245,15 +245,15 @@
       "col": 4,
       "type": "security",
       "label": "Repair export",
-      "sublabel": "G4 fail",
-      "explanation": "Fix evaluated representation, materials or export settings; reimport and verify.",
+      "sublabel": "UV / material",
+      "explanation": "Fix evaluated geometry, UV, embedded maps or export; reimport exact file.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 39,
-          "end_line": 43,
+          "line": 42,
+          "end_line": 46,
           "label": "SKILL.md"
         }
       ]
@@ -369,10 +369,10 @@
       "dot": "cyan",
       "title": "Evidence and limitations",
       "items": [
-        "Source is the exact v0.4.0 skill commit after integration; this is procedure, not live DCC execution.",
-        "110/110 tests pass; 14 calibrated synthetic guides to 280 offline fibers, 53,760 triangles, exact GLB reimport; retained v0.3 mesh/pixels unchanged.",
-        "Single view needs approved metric prior; no automatic learned segmentation/depth, correspondence or full real-image reconstruction.",
-        "Native Blender/GroomLab, real reference fidelity, atlas/physics/LOD, independent Agent and performance parity NOT TESTED. Concept overview illustrative only."
+        "Exact source revision bound at integration; procedure, not live DCC execution.",
+        "139/139 tests; synthetic 280 fibers -> 840/392/168 card triangles; exact GLB reimport.",
+        "Cross projection improves side coverage on synthetic fixture; mask IoU is not real reference accuracy.",
+        "AO not baked; proxy motion and mip scales not engine proof. Native DCC, independent Agent and runtime QA pending."
       ]
     }
   ]

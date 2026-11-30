@@ -1,0 +1,63 @@
+{
+  "status": "PASS_BINDING_ONLY",
+  "scope": "reviewed local edits; no automatic crown or visual match",
+  "changes": [
+    {
+      "op": "clone",
+      "source": "curtain-00",
+      "result": "root-repair-diagnostic",
+      "region": "curtain",
+      "from_triangle": 17,
+      "to_triangle": 28,
+      "root_shift_m": 0.006658948319141069,
+      "tip_shift_m": 0.0
+    }
+  ],
+  "before": {
+    "scope": "face occupancy and root spacing only; not visual hair coverage or automatic repair",
+    "regions": [
+      {
+        "region": "curtain",
+        "guide_count": 14,
+        "scalp_root_count": 14,
+        "tie_root_count": 0,
+        "occupied_triangles": 14,
+        "occupied_area_m2": 0.001012502555131783,
+        "target_coverage": "APPROVED_FACE_OCCUPANCY_ONLY",
+        "nearest_root_min_m": 0.011903042104689737,
+        "nearest_root_median_m": 0.012259305719610585,
+        "approved_face_count": 15,
+        "occupied_face_fraction": 0.9333333333333333,
+        "occupied_area_fraction": 0.9301027143417006,
+        "unoccupied_approved_faces": [
+          28
+        ],
+        "repair": "REVIEW_ROOT_DISTRIBUTION"
+      }
+    ]
+  },
+  "after": {
+    "scope": "face occupancy and root spacing only; not visual hair coverage or automatic repair",
+    "regions": [
+      {
+        "region": "curtain",
+        "guide_count": 15,
+        "scalp_root_count": 15,
+        "tie_root_count": 0,
+        "occupied_triangles": 15,
+        "occupied_area_m2": 0.0010885921947323878,
+        "target_coverage": "APPROVED_FACE_OCCUPANCY_ONLY",
+        "nearest_root_min_m": 0.006658948319141069,
+        "nearest_root_median_m": 0.012126068695815041,
+        "approved_face_count": 15,
+        "occupied_face_fraction": 1.0,
+        "occupied_area_fraction": 1.0,
+        "unoccupied_approved_faces": [],
+        "repair": "NO_EMPTY_APPROVED_TRIANGLE"
+      }
+    ]
+  },
+  "visual_review": "REQUIRED",
+  "collision": "NOT_TESTED",
+  "requires_regenerate_strand_master": true
+}

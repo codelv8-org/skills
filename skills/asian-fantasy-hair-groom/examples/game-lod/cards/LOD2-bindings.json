@@ -1,0 +1,254 @@
+[
+  {
+    "region": "curtain",
+    "guide_id": "curtain-00",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 0,
+    "first_triangle": 0,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-00",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 8,
+    "first_triangle": 6,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-01",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 16,
+    "first_triangle": 12,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-01",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 24,
+    "first_triangle": 18,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-02",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 32,
+    "first_triangle": 24,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-02",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 40,
+    "first_triangle": 30,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-03",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 48,
+    "first_triangle": 36,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-03",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 56,
+    "first_triangle": 42,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-04",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 64,
+    "first_triangle": 48,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-04",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 72,
+    "first_triangle": 54,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-05",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 80,
+    "first_triangle": 60,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-05",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 88,
+    "first_triangle": 66,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-06",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 96,
+    "first_triangle": 72,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-06",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 104,
+    "first_triangle": 78,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-07",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 112,
+    "first_triangle": 84,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-07",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 120,
+    "first_triangle": 90,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-08",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 128,
+    "first_triangle": 96,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-08",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 136,
+    "first_triangle": 102,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-09",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 144,
+    "first_triangle": 108,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-09",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 152,
+    "first_triangle": 114,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-10",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 160,
+    "first_triangle": 120,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-10",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 168,
+    "first_triangle": 126,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-11",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 176,
+    "first_triangle": 132,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-11",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 184,
+    "first_triangle": 138,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-12",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 192,
+    "first_triangle": 144,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-12",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 200,
+    "first_triangle": 150,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-13",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 208,
+    "first_triangle": 156,
+    "triangle_count": 6
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-13",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 216,
+    "first_triangle": 162,
+    "triangle_count": 6
+  }
+]

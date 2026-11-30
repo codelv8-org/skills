@@ -8,11 +8,12 @@ from pathlib import Path
 from card_core import compile_mesh
 
 ORDER = ('blender_mcp', 'blender_cli', 'groomlab_mcp', 'groomlab_cli', 'native_python')
-CAPS = {'guide_cards', 'native_groom', 'scalp_attachment', 'atlas_bake', 'dynamics', 'blend_export', 'groom_export', 'glb_export', 'visual_review', 'strand_geometry', 'strand_glb_export'}
+GAME_CAPS = {'projected_strand_atlas', 'strand_card_lods', 'guide_proxy_dynamics', 'reviewed_root_patch'}
+CAPS = GAME_CAPS | {'guide_cards', 'native_groom', 'scalp_attachment', 'atlas_bake', 'dynamics', 'blend_export', 'groom_export', 'glb_export', 'visual_review', 'strand_geometry', 'strand_glb_export'}
 SUPPORTED = {
-    'blender_mcp': CAPS - {'groom_export','strand_geometry','strand_glb_export'}, 'blender_cli': CAPS - {'groom_export','strand_geometry','strand_glb_export'},
-    'groomlab_mcp': CAPS - {'blend_export','strand_geometry','strand_glb_export'}, 'groomlab_cli': CAPS - {'blend_export','strand_geometry','strand_glb_export'},
-    'native_python': {'guide_cards','strand_geometry','strand_glb_export'},
+    'blender_mcp': CAPS - GAME_CAPS - {'groom_export','strand_geometry','strand_glb_export'}, 'blender_cli': CAPS - GAME_CAPS - {'groom_export','strand_geometry','strand_glb_export'},
+    'groomlab_mcp': CAPS - GAME_CAPS - {'blend_export','strand_geometry','strand_glb_export'}, 'groomlab_cli': CAPS - GAME_CAPS - {'blend_export','strand_geometry','strand_glb_export'},
+    'native_python': GAME_CAPS | {'guide_cards','strand_geometry','strand_glb_export'},
 }
 POLICIES = {'hosted_only', 'allow_local'}
 
@@ -40,6 +41,23 @@ def discover_local(location='unknown'):
         for k in ('strand_geometry','strand_glb_export'):caps[k]={'status':'PASS','evidence':evidence}
     except Exception as exc:
         for k in ('strand_geometry','strand_glb_export'):caps[k]={'status':'FAIL','evidence':type(exc).__name__}
+    # Narrow hosted capabilities: execute bundled synthetic fixtures, not a DCC certification.
+    try:
+        from game_smoke import smoke_cards
+        evidence=smoke_cards()
+        for k in ('projected_strand_atlas','strand_card_lods'):caps[k]={'status':'PASS','evidence':evidence}
+    except Exception as exc:
+        for k in ('projected_strand_atlas','strand_card_lods'):caps[k]={'status':'FAIL','evidence':type(exc).__name__}
+    try:
+        from game_smoke import smoke_physics
+        caps['guide_proxy_dynamics']={'status':'PASS','evidence':smoke_physics()}
+    except Exception as exc:
+        caps['guide_proxy_dynamics']={'status':'FAIL','evidence':type(exc).__name__}
+    try:
+        from game_smoke import smoke_root
+        caps['reviewed_root_patch']={'status':'PASS','evidence':smoke_root()}
+    except Exception as exc:
+        caps['reviewed_root_patch']={'status':'FAIL','evidence':type(exc).__name__}
     rows.append({'id':'native_python','location':location,'available':True,'approved':True,
                  'version':platform.python_version(),'capabilities':caps,'discovery':'bundled compiler'})
     return {'schema_version':'0.2','evidence_scope':'runtime discovery; external capabilities require real smoke tests','backends':rows}

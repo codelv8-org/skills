@@ -1,6 +1,6 @@
-# Asian Fantasy Hair Groom v0.4.0 — Alpha
+# Asian Fantasy Hair Groom v0.5.0 — Alpha
 
-Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, local orientation tracing and CPU strand geometry. Does NOT implement learned semantic segmentation, automatic dense depth, automatic 2D-to-full-groom reconstruction, automated native Hair Curves attachment, full PBR atlas baking, simulation or production rigging in this version.
+Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, CPU strand geometry, reviewed root patches, projected swatch atlas, crossed card LODs and guide-proxy PBD motion. No learned segmentation/depth, full automatic reconstruction, native Hair Curves graph, full physical atlas bake, dense dynamics, production rigging or game-ready certification.
 
 ## Install and run
 - Chat: import the single-skill ZIP where Skills upload is supported; use the prompt below. Capability checks determine actual available output. Without Blender, native .blend creation is blocked; hosted Python can run the diagnostic.
@@ -46,6 +46,18 @@ python scripts/backend_router.py --location hosted --require strand_geometry str
 
 **Measured synthetic fixture:** 14 fitted guides -> 280 fibers, 27,440 vertices, 53,760 triangles. Same-guide v0.3 card representation 840 vertices/1,064 triangles. Exact GLB reimport and verified generated rest roots; analytic reprojection is not real-image accuracy. See `examples/native-strands/`. 110/110 tests passed; Blender/GroomLab, independent Agent, real likeness, learned segmentation/depth, atlas, dynamics and engine performance not verified. Offline tube master may be much heavier than card mesh. No proprietary dependencies or model weights bundled.
 
+## Strand-to-game diagnostics (v0.5.0)
+
+Optional `scripts/requirements-game.txt` extends the approved hosted native stack with SciPy. See [game LOD contract](references/game-lod.md). Reuse the exact verified v0.4 master; do not claim physical PBR baking. Cross projection creates two perpendicular swatches/cards per guide (duplicate projected instances, unique fibers unchanged). Source-derived alpha and local cross-section normals, authored silver color/roughness, zero-alpha padding, per-tile offline mip coverage candidates. GLB exact material image and UV reimport. Guide proxy pins roots and ties; sampled ellipsoid collision only. Reviewed root edits require exact mask and approved targets.
+
+```sh
+python scripts/game_fixture.py new-game-fixture
+python scripts/backend_router.py --location hosted --require projected_strand_atlas strand_card_lods guide_proxy_dynamics reviewed_root_patch
+python -m unittest discover -s tests -v
+```
+
+Measured public synthetic fixture: 14 guides / 280 fibers / 53,760 master triangles to 28 crossed cards with LOD0/1/2 = 840/392/168 triangles; 512x512 atlas; all exact GLB/material reimports pass. Side mask IoU 0.037 (parallel trial) to 0.818 (crossed LOD0); not a real reference score. Guide proxy: 61 frames, zero pin error, max relative segment error 0.759%; reviewed root occupancy 14/15 to 15/15, no automatic crown repair. 139/139 tests passed (110 retained + 29 new). Public inputs synthetic only. Native DCC, independent Agent, dense dynamics, AO, target-engine mips, performance and visual reference fidelity NOT TESTED/NOT BAKED. See `examples/game-lod/` for actual models, image evidence, reports and test log.
+
 ## Backend routing
 
 ```sh
@@ -74,6 +86,7 @@ The v0.3 fixture runs one-view and two-view analysis, exact legacy HairIR round-
 See `examples/diagnostic/preview.png`, `cards.obj`, `cards.glb`, `guides.json`, `card_mesh.json`, `qa_evidence.json`, `test-log.txt`. 14 authored guides, 798 vertices, 1008 triangles; no degenerate triangles, UV bounds checked. OBJ/GLB reimport through trimesh with same counts. Dashed head outline is a schematic, no head mesh rendered. No textures, no native Blender curves, no true groom/skin, no full hairstyle. No independent agent execution. See [benchmark](references/benchmark.md) for controlled future comparison.
 
 ## File map
+- `scripts/strand_cards.py`, `guide_physics.py`, `root_repair.py`, `game_fixture.py`, `game_smoke.py`: projected swatches, budgeted LOD, guide proxy, reviewed root repair, reproducible diagnostic and narrow capability smoke tests.
 - `SKILL.md`: orchestrator and gates; `agents/openai.yaml`: agent metadata.
 - `references/`: research synthesis and linked sources, scalp, physics/cutting, pipeline, addon recipes, cards/export, QA, matched benchmark.
 - `scripts/card_core.py`: deterministic ribbon geometry with UV and budget report; `inspect_addon.py`: static archive and manifest inspection.
