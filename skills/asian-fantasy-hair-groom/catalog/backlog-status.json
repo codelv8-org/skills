@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "skill_id": "asian-fantasy-hair-groom",
-  "development_version": "0.9.0-alpha.1",
+  "development_version": "0.9.0-alpha.2",
   "public_version": "0.6.0",
   "status": "ALPHA_REVIEW_REQUIRED",
-  "roadmap": "HOLD_EXISTING_GATES",
+  "roadmap": "DEV2_AUTHORIZED_SCOPED_RELEASE_HOLD",
   "as_of": "2026-11-30",
   "gates": [
     {
@@ -87,14 +87,14 @@
     },
     {
       "id": "draft-catalog",
-      "state": "PASS_SCOPED",
-      "scope": "Native Archify 3.3.0 validate/deliver/check/browser-check PASS, 11 source references verified at 86aa3b7; 331 tracked skill files and showcase links checked. Draft only, public catalog unchanged.",
+      "state": "PENDING_QA",
+      "scope": "Previous native Archify passed; Dev2 draft inventory/diagram update requires revalidation.",
       "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402977224"
     },
     {
       "id": "groomlab",
       "state": "BLOCKED_UNVERIFIED_RUNTIME",
-      "scope": "Unmodified pinned 0.52.1 build failed on missing <stdexcept> in clone.cpp. Include-only patched hosted run 46402977324 had not completed at this audit; no CLI/MCP capability asserted.",
+      "scope": "Unmodified pinned build failed; compatibility-patched 0.52.1 CLI linked successfully but build/help step exited 1 and actual MCP smoke was skipped. Backend remains unverified.",
       "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402977324"
     },
     {
@@ -111,9 +111,9 @@
     },
     {
       "id": "physical-contact",
-      "state": "OPEN",
-      "scope": "Convex centerline and sampled rigid-body clearance only; tube radius, self/continuous contact and native live tie/deformation not established.",
-      "evidence": "NOT_TESTED"
+      "state": "PARTIAL_FAIL_SELF_CONTACT",
+      "scope": "Dev2 conservative scalp radius clearance PASS on 96 guide substeps and 25 dense frames; native integer playback PASS. Fixed 64-guide overlap sample increases 187 to max 261; full hair-hair solver, live free tie physics and continuous-time CCD NOT_TESTED.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46411531522"
     },
     {
       "id": "hardware",
@@ -130,8 +130,20 @@
     {
       "id": "stable-publication",
       "state": "BLOCKED",
-      "scope": "Real reference, human visual, live contact, target hardware, independent Agent gates remain; keep Draft PR and public 0.6.0.",
+      "scope": "Development Dev2 authorized, release remains blocked by real reference, human visual, self-contact, live ties/CCD, hardware and independent Agent.",
       "evidence": "https://github.com/codelv8-org/skills/pull/13"
+    },
+    {
+      "id": "v09-dynamics-bake",
+      "state": "PASS_SCOPED",
+      "scope": "25 exact dense cache frames, 768 simulated master guides, 6144 curves. Control rejected, stiff accepted. Cache byte exact local/CI; original HairIR and GLB immutable.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46411531522"
+    },
+    {
+      "id": "v09-native-playback",
+      "state": "PASS_SCOPED",
+      "scope": "Blender 4.5.3 LTS 25 evaluated frames after save/reopen, 5 Cycles renders; indexed shape-key playback only.",
+      "evidence": "https://github.com/codelv8-org/skills/actions/runs/46411531522"
     }
   ]
 }

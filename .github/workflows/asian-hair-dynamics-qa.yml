@@ -57,6 +57,9 @@ jobs:
           assert b['worst']['p95_segment_relative_error']<a['worst']['p95_segment_relative_error']
           assert b['source_hashes']==a['source_hashes']
           PY
+      - name: Render actual matched centerline preview and sample capsule overlaps
+        working-directory: skills/asian-fantasy-hair-groom
+        run: python scripts/dynamics_preview.py "$RUNNER_TEMP/density/fixture" examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-dynamics/selected" "$RUNNER_TEMP/hair-dynamics/preview"
       - name: Native Blender indexed shape-key playback, every frame readback and Cycles
         working-directory: skills/asian-fantasy-hair-groom
         run: |

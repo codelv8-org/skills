@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.9 Alpha draft / reference, native density and QA",
+    "subtitle": "v0.9 Alpha draft / reference, density, offline dynamics and QA",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -96,15 +96,15 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "Guide + density",
-      "sublabel": "HairIR / children",
-      "explanation": "Preserve roots and ties; fit reviewed guides, complete regional prior and infer offline children.",
+      "label": "Guide + bake",
+      "sublabel": "HairIR / XPBD",
+      "explanation": "Preserve roots and ties; fit guides, infer render children, optionally bake bounded motion and audit scalp clearance.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 64,
-          "end_line": 78,
+          "end_line": 82,
           "label": "SKILL.md"
         }
       ]
@@ -370,9 +370,9 @@
       "title": "Evidence and limitations",
       "items": [
         "Draft Alpha; source revision bound during native Archify QA.",
-        "Exact geometry and previous evidence retained; known-ID synthetic multiview and scoped body assembly only.",
-        "Render density and highlight repair are separate from runtime GLB; visual REVIEW_REQUIRED.",
-        "Do not begin new roadmap or promote while real reference, dynamics/contact, physical hardware or independent Agent gates remain."
+        "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
+        "Offline XPBD and indexed native playback pass sampled scalp clearance; hair-hair contact remains a failed sampled gate.",
+        "Live physics, continuous collision, real reference, target hardware, independent Agent and visual approval gate public release."
       ]
     }
   ]

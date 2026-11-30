@@ -1,6 +1,6 @@
 # Asian Fantasy Hair Groom v0.6.0 — Alpha
 
-> Current development: 0.9.0-alpha.1, unreleased. Roadmap HOLD pending [backlog closure and evidence](references/backlog-closure.md). Historical pending flags below are superseded by the current ledger only within their measured scopes. Public 0.6.0 stays Alpha.
+> Current development: 0.9.0-alpha.2, unreleased. Dev2 authorized: [offline dynamics and native playback](references/dynamics-development.md). Public release HOLD; [backlog closure and evidence](references/backlog-closure.md) still applies. Historical pending flags below are superseded by the current ledger only within their measured scopes. Public 0.6.0 stays Alpha.
 
 Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, CPU strand geometry, reviewed root patches, projected swatch atlas, crossed card LODs and guide-proxy PBD motion. No learned segmentation/depth, full automatic reconstruction, native Hair Curves graph, full physical atlas bake, dense dynamics, production rigging or game-ready certification.
 

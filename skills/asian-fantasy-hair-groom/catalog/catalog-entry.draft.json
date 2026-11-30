@@ -3,12 +3,12 @@
   "name": "Asian Fantasy Hair Groom",
   "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
   "category": "UIUX",
-  "version": "0.9.0-alpha.1",
+  "version": "0.9.0-alpha.2",
   "status": "Alpha",
   "phase": "Phase 1",
   "author": "CODELV8",
-  "summary": "Reviewed HairIR, CPU strand and card LOD pipeline with bounded calibrated mask refinement and curvature-aware equal-budget allocation.",
-  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates.",
+  "summary": "Reviewed HairIR and reference fitting, dense native grooming, offline XPBD bake with verified integer-frame native playback, separate card LOD and explicit diagnostic gates.",
+  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates. Dev2 includes scoped XPBD guide bake with conservative scalp radius clearance, dense transfer and native indexed playback; sampled hair-hair overlap regressed, no live or production physics claim.",
   "tags": [
     "Blender",
     "Hair Curves",
@@ -1215,6 +1215,11 @@
       "type": "reference"
     },
     {
+      "name": "references/dynamics-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/dynamics-development.md",
+      "type": "reference"
+    },
+    {
       "name": "references/fidelity-development.md",
       "path": "skills/asian-fantasy-hair-groom/references/fidelity-development.md",
       "type": "reference"
@@ -1357,6 +1362,21 @@
     {
       "name": "scripts/dense_native.py",
       "path": "skills/asian-fantasy-hair-groom/scripts/dense_native.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/dynamics_bake.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/dynamics_bake.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/dynamics_native.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/dynamics_native.py",
+      "type": "script"
+    },
+    {
+      "name": "scripts/dynamics_preview.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/dynamics_preview.py",
       "type": "script"
     },
     {
@@ -1675,6 +1695,11 @@
       "type": "script"
     },
     {
+      "name": "tests/test_dynamics_bake.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_dynamics_bake.py",
+      "type": "script"
+    },
+    {
       "name": "tests/test_fidelity.py",
       "path": "skills/asian-fantasy-hair-groom/tests/test_fidelity.py",
       "type": "script"
@@ -1760,7 +1785,8 @@
     "Scoped CC0 single-view tail trace fit, multi-scale axial field with rollback, synthetic calibrated multiview and registered regional completion.",
     "Offline 6144-curve render density with 768 immutable master guides and unchanged runtime GLB; native Blender rest QA.",
     "Scoped fixed-scene highlight repair and exact synthetic AAA v3.4 body handoff with 13 sampled rigid-head poses.",
-    "Actual historical evidence archives and explicit release gates; no production or independent Agent claim."
+    "Actual historical evidence archives and explicit release gates; no production or independent Agent claim.",
+    "25-frame offline XPBD guide bake, 6,144 dense curves, radius-aware scalp bound and verified Blender playback; sampled self-contact remains a failing gate."
   ],
   "examples": [
     {
@@ -1805,6 +1831,13 @@
       "htmlPath": "assets/examples/asian-fantasy-hair-groom/backlog/index.html",
       "markdownPath": "skills/asian-fantasy-hair-groom/references/backlog-closure.md",
       "image": "assets/examples/asian-fantasy-hair-groom/backlog/material-thumb.webp"
+    },
+    {
+      "title": "v0.9-dev2 — actual dynamics playback",
+      "description": "Actual Blender Cycles frames and matched rigid vs baked centerline comparison. Scoped scalp clearance and failed sampled hair-hair contact gate.",
+      "htmlPath": "assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/index.html",
+      "markdownPath": "skills/asian-fantasy-hair-groom/references/dynamics-development.md",
+      "image": "assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/native-thumb.webp"
     }
   ],
   "workflow": {
@@ -1832,12 +1865,12 @@
       },
       {
         "id": "groom",
-        "title": "Guide + density",
-        "subtitle": "HairIR / children",
-        "description": "Preserve roots and ties; fit reviewed guides, complete regional prior and infer offline children.",
+        "title": "Guide + bake",
+        "subtitle": "HairIR / XPBD",
+        "description": "Preserve roots and ties; fit guides, infer render children, optionally bake bounded motion and audit scalp clearance.",
         "kind": "backend",
         "line": 64,
-        "endLine": 78
+        "endLine": 82
       },
       {
         "id": "cards",
@@ -1931,9 +1964,9 @@
     ],
     "notes": [
       "Draft Alpha; source revision bound during native Archify QA.",
-      "Exact geometry and previous evidence retained; known-ID synthetic multiview and scoped body assembly only.",
-      "Render density and highlight repair are separate from runtime GLB; visual REVIEW_REQUIRED.",
-      "Do not begin new roadmap or promote while real reference, dynamics/contact, physical hardware or independent Agent gates remain."
+      "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
+      "Offline XPBD and indexed native playback pass sampled scalp clearance; hair-hair contact remains a failed sampled gate.",
+      "Live physics, continuous collision, real reference, target hardware, independent Agent and visual approval gate public release."
     ]
   },
   "publicationStatus": "DRAFT_REVIEW_REQUIRED",

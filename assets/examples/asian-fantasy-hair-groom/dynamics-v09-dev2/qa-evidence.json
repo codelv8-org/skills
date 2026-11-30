@@ -1,0 +1,110 @@
+{
+  "skill_id": "asian-fantasy-hair-groom",
+  "development": "0.9.0-alpha.2",
+  "source_commit": "e4f86abf069ef324699a618f3e36d91808ac1e06",
+  "public_version": "0.6.0",
+  "release_gate": "REVIEW_REQUIRED",
+  "scope": "retained synthetic half-up, offline XPBD, prescribed head-driven tie pins; no live or self-contact solver",
+  "prior": {
+    "density_run": 46395701809,
+    "material_run": 46401029621,
+    "master_sha256": "c1da708a8353a12662adb925085c2559aaf5ddc2b340bc0147d032b3cae64aeb",
+    "runtime_glb_sha256": "52c776f2d4761f390380c0d592a087fcffdd6dcbaf9b40de1be783da5babe009",
+    "scalp_sha256": "dce6eb734011a60de61839163e671412318594fb5035b5621a4a0e9770ae49ef"
+  },
+  "ci": {
+    "dynamics_run": 46411531522,
+    "artifact": 15374626648,
+    "artifact_bytes": 204717824,
+    "artifact_sha256": "1594e9a2a93ef14fc367225b9aa8a932326f9343dcc367530cafd6159d91d8fe",
+    "regression_run": 46411531699,
+    "tests": 276,
+    "passed": 276
+  },
+  "bake": {
+    "frames": 25,
+    "fps": 24,
+    "substeps": 96,
+    "guides": 768,
+    "curves": 6144,
+    "points": 221184,
+    "guide_tie_pins": 424,
+    "dense_tie_pins": 3146,
+    "control": {
+      "decision": "REVIEW_REQUIRED",
+      "p95_stretch": 0.12917265884132342,
+      "max_curve_error": 0.045926241786747424,
+      "cache_sha256": "96a851bf00de932db54cb26f572715b28cf190ead5c5ab613892f4d3f427e5ff"
+    },
+    "selected": {
+      "decision": "PASS_SCOPED_BAKE",
+      "p95_stretch": 0.06709446587285493,
+      "max_curve_error": 0.025628003977947955,
+      "max_segment_error": 2.288144342791386,
+      "max_dense_segment_absolute_m": 0.00033028565973208476,
+      "max_pin_error_m": 8.236150930916206e-9,
+      "min_conservative_gap_m": 2.941356600481143e-7,
+      "free_radius_contacts": 0,
+      "root_inward_segments": 0,
+      "peak_motion_m": 0.03266403153570759,
+      "local_seconds": 28.754,
+      "ci_seconds": 22.129,
+      "cache_sha256": "dce5628438047ae7941db9cbd83d8cc6ab620cef46e8f898fd8b9dfb9c031429"
+    },
+    "cache_exact_local_ci": true,
+    "master_unchanged": true,
+    "runtime_glb_unchanged": true
+  },
+  "native": {
+    "blender": "4.5.3 LTS",
+    "status": "PASS_SCOPED_NATIVE_PLAYBACK",
+    "frames": 25,
+    "rendered_frames": 5,
+    "shape_keys": 25,
+    "attributes_exact": true,
+    "max_local_error_m": 3.3527612686157227e-8,
+    "max_world_pin_error_m": 4.4269450194254746e-8,
+    "bytes": 65780779,
+    "blend_sha256": "373808a316610c8d1b80546774e0b96af79a2913e4c813fabe5e206cbcd86ee2",
+    "comparison_sha256": "c034663ad48d7e26f1a84713ec05e27658b8d080deec769ef22635df56e0e4eb"
+  },
+  "sampled_contact": {
+    "status": "FAIL_SCOPED_SAMPLE",
+    "guide_subset": 64,
+    "indices": "0,12,...,756",
+    "rest": 187,
+    "frames": [
+      1,
+      7,
+      13,
+      19,
+      25
+    ],
+    "overlap_pairs": [
+      187,
+      239,
+      261,
+      226,
+      225
+    ],
+    "max_overlap_m": 0.0005425462464007874,
+    "report_sha256": "9896527ce7facc7d74e178a5f13947764d690685db6f501fa6c68448fdcc2902"
+  },
+  "version_comparison": {
+    "scope": "actual cached centerlines with matched rigid head poses, scalp, camera and shader",
+    "sha256": "863b9ebdfee86f1ac3cd50bdae4c5827666ba1e903cf7fd43fa68d6bcf0719ff",
+    "gif_sha256": "c4ce83410409cc310c0716e9109855a41c7c2436d2fa01103df811adb15978c7"
+  },
+  "independent_agent": "NOT_TESTED",
+  "remaining": [
+    "short segment distortion",
+    "hair-hair response",
+    "free tie simulation",
+    "continuous CCD",
+    "live Blender physics",
+    "reference and visual approval",
+    "GroomLab runtime",
+    "target hardware",
+    "independent Agent"
+  ]
+}

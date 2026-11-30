@@ -1,6 +1,6 @@
 # Roadmap
 
-**HOLD:** close [existing gates](references/backlog-closure.md) before proceeding to any new roadmap milestone. Historical milestones below are retained; scoped tests are not production release approval.
+**Public release HOLD:** user authorized scoped Dev2 development; close [existing gates](references/backlog-closure.md) and the new sampled contact failure before promotion. Historical milestones below are retained; scoped tests are not production release approval.
 
 | Release | Scope | State |
 |---|---|---|
@@ -57,3 +57,7 @@ Added metric reference-to-scalp registration, approved regional barycentric root
 ## v0.9 development milestone 1 (unreleased)
 
 Implemented offline density sidecar, area-based child roots, same-region dominant-guide blending, bounded tail variation/flyaways, rest convex centerline guards and matched visible-cap coverage. 6144 local actual curves and 25.20 percentage-point mean coverage gain; guide master and runtime GLB retained. Optional native material comparison, real visual review and release gates require verified evidence. Next: native dynamics, contact and constraint validation.
+
+## v0.9-dev2 offline dynamics (unreleased)
+
+Scoped bake and native playback PASS; sampled hair-hair overlap regressed, native live ties, CCD, short-segment strain, nonconvex body clearance and visual gates remain open. See [dynamics development](references/dynamics-development.md). Prior blocked gates remain in the ledger. Do not promote public version.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased - 0.9.0-alpha.2 (2026-11-30)
+
+- Added bounded XPBD guide and dense child bake on exact prior synthetic scalp; rejected control and selected stiff trial retained. 25 frames, 96 guide substeps, zero conservative free-segment scalp violations. Original HairIR/runtime GLB unchanged.
+- Added native indexed shape-key playback with all 25 evaluated frames verified after save/reopen, 5 actual Cycles frames. 276/276 regression tests at core source commit e4f86abf.
+- Added actual rigid vs baked version comparison and sampled capsule audit; overlap increased 187 to 261, short span error and self-contact remain open. No live physics, free tie, CCD or independent Agent certification. No breaking schema or public promotion.
+
 ## Unreleased - 0.9.0-alpha.1 backlog closure (2026-11-30)
 
 - Reconciled historical QA and archived original development evidence on a dedicated branch.
