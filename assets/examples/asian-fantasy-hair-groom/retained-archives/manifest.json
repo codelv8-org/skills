@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "Original GitHub-hosted evidence bundles; actual diagnostic outputs, not production approval. Public synthetic fixtures and CC0 photo crop only. Code/version sources remain in original commits.",
   "archive_branch": "archive/asian-fantasy-hair-groom",
-  "bytes": 239917905,
+  "bytes": 313628208,
   "archives": [
     {
       "file": "v07-dev1-3-refinement-regression.zip",
@@ -147,6 +147,22 @@
       "bytes": 17002,
       "sha256": "a48e64795f45f469b6945fc80d605dc226716518b3268b7057ea83e5a0b8407a",
       "source_commit": "dbddb9a93f1a4ed98360589294e68ff723066fdf"
+    },
+    {
+      "file": "v09-dev3-first-failed.zip",
+      "run_id": 46414741185,
+      "artifact_id": 15375639322,
+      "bytes": 2629451,
+      "sha256": "daeb35145210b0afd14326cb044f8dc413f9c4a151c317d0a89ad2dd0f7376bb",
+      "source_commit": "62148e2e5d66c9f515586799ecffd9be26283448"
+    },
+    {
+      "file": "v09-dev3-visual-rollback.zip",
+      "run_id": 46415276202,
+      "artifact_id": 15376286450,
+      "bytes": 71080852,
+      "sha256": "7cabe6d5348af89906e3a552b8d31ccdf8373b2d5e5c67c8d6f6bdb8e7aec038",
+      "source_commit": "f1fb5ac1f378a66b9557a779dcbdc6beaf0397f7"
     }
   ]
 }
