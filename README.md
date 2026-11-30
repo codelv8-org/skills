@@ -118,7 +118,11 @@ python scripts/build-skill-zips.py
 
 ### Unreleased ocular refinement
 
-[Actual ocular showcase](assets/examples/fantasy-character/ocular-refinement/index.html) — 261 local tests, retained quad connectivity, 80,130 anterior samples over ten eye/pose cases zero inside; painted iris and opaque corneal-shaped proxy. New exact ocular CI pending; no character-specific acceptance or integration.
+[Actual ocular showcase](assets/examples/fantasy-character/ocular-refinement/index.html) — 261 local tests, retained quad connectivity, 80,130 anterior samples over ten eye/pose cases zero inside; painted iris and opaque corneal-shaped proxy. Exact isolated ocular CI passed at 0b2f9d1; no character-specific acceptance or integration.
+
+### Unreleased layered ocular diagnostic
+
+[Actual layered ocular showcase](assets/examples/fantasy-character/ocular-layers/index.html) — 289 local tests, 40,636 triangles, closed cornea and separate iris/pupil backing, 0.584 mm sampled internal gap, exact prior 80,130 samples. Required optical glTF extensions authored; new engine CI pending. No approved visual optics or master replacement.
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

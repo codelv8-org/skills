@@ -4106,8 +4106,8 @@
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "v3.4.2 Alpha; exact template CI passed. Unreleased ocular diagnostic, 261 local tests, 80,130 anterior samples zero inside; production gates open.",
-      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; exact v3.4.2 CI passed on 40f56208; PR #15 stale repair source recovered; all four CI suites PASS at 58b0331. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY. Unreleased head ROI landmark experiment; not a version upgrade or production acceptance. Numerical replay recovery implemented and locally validated: exact historical v3.4 selected GLB and all card/texture hashes, 218 tests, 39 maintenance LOD poses. Full v3.4.2 replay coverage and exact software engine CI passed on 58b0331. Unreleased authorized CC0 hm08 template route: 239/239 local tests, 17,246 skin quads, 38,972 total head triangles, 0.128 mm same-style L1/L2 P95 and 0.944 mm sampled anterior reference RMS. Optional pinned input only; not personal likeness, production acceptance or body/scalp replacement. Exact isolated anatomical reference CI passed at 6664785 (all three GLBs Khronos zero errors). Unreleased ocular route: preserved 17,246 skin quads, 38,972 total triangles, 14,390 protected vertices; bounded lid tilt, opaque corneal-shaped globe and painted iris/pupil, 261 local tests. Ten sampled eye/pose cases (80,130 samples), zero inside, sampled minimum gaps 0.305-0.401 mm. Exact new ocular CI pending; no physical optics or production approval.",
+      "summary": "v3.4.2 Alpha; exact ocular CI passed. Unreleased layered ocular diagnostic, 289 local tests; 80,130 prior eye/pose samples unchanged. Production gates open.",
+      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. Actual immutable v3.4.1 body/scalp and 227 guides/7,264 fibers; 681 swatches/2048 MASK atlas. Fixed-camera synthetic coverage 70.72→93.78%, all four views >=90%, exact reference raster label/RGB parity on final. 165 tests; all three LODs reassembled, 39 poses, 3,659,240 samples, zero penetration >1 mm. Guide proxy 1.02% stretch, zero pin displacement; no anatomical collider. Prior v3.4.1 Khronos/software Three.js CI passed; exact v3.4.2 CI passed on 40f56208; PR #15 stale repair source recovered; all four CI suites PASS at 58b0331. Natural groom/anatomy, artist topology/UV, dense PBR, facial/finger rig, continuous collision/dense motion, independent Agent, device and legal/free entitlement OPEN. Roadmap frozen; retained overview CONCEPT ONLY. Unreleased head ROI landmark experiment; not a version upgrade or production acceptance. Numerical replay recovery implemented and locally validated: exact historical v3.4 selected GLB and all card/texture hashes, 218 tests, 39 maintenance LOD poses. Full v3.4.2 replay coverage and exact software engine CI passed on 58b0331. Unreleased authorized CC0 hm08 template route: 239/239 local tests, 17,246 skin quads, 38,972 total head triangles, 0.128 mm same-style L1/L2 P95 and 0.944 mm sampled anterior reference RMS. Optional pinned input only; not personal likeness, production acceptance or body/scalp replacement. Exact isolated anatomical reference CI passed at 6664785 (all three GLBs Khronos zero errors). Unreleased ocular route: preserved 17,246 skin quads, 38,972 total triangles, 14,390 protected vertices; bounded lid tilt, opaque corneal-shaped globe and painted iris/pupil, 261 local tests. Ten sampled eye/pose cases (80,130 samples), zero inside, sampled minimum gaps 0.305-0.401 mm. Exact prior ocular CI passed at 0b2f9d1; no physical optics or production approval. Unreleased layered eye: four distinct nodes per eye, closed cornea and opaque backing, exact old exterior and all skin attributes, 40,636 total triangles, 289 local tests. Sampled internal gap 0.584 mm, prior 80,130 samples identical. Required transmission/IOR/volume authored; new engine CI pending, no physical optics or character acceptance.",
       "tags": [
         "3D",
         "Fantasy",
@@ -4251,7 +4251,10 @@
         "quad head cage",
         "ocular refinement",
         "eye lid clearance",
-        "ปรับรูปทรงตาและเปลือกตา 3D"
+        "ปรับรูปทรงตาและเปลือกตา 3D",
+        "layered ocular anatomy",
+        "cornea iris mesh",
+        "แยกชิ้นส่วนดวงตา 3D"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -5215,12 +5218,68 @@
           "name": "eye-comparison.jpg",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/eye-comparison.jpg"
+        },
+        {
+          "name": "ocular_layers.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/ocular_layers.py"
+        },
+        {
+          "name": "test_ocular_layers.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_ocular_layers.py"
+        },
+        {
+          "name": "ocular_browser_smoke.mjs",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/ocular_browser_smoke.mjs"
+        },
+        {
+          "name": "ocular-layers.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/ocular-layers.md"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/README.md"
+        },
+        {
+          "name": "report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/tests.txt"
+        },
+        {
+          "name": "comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/comparison.jpg"
+        },
+        {
+          "name": "parts.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/parts.jpg"
+        },
+        {
+          "name": "section.png",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/ocular-layers/section.png"
         }
       ],
       "examples": [
         {
+          "title": "Unreleased — layered ocular anatomy",
+          "description": "Actual exact GLB comparison, isolated sclera/iris/pupil/cornea and cross-section. 40,636 triangles, 289 local tests, 0.584 mm minimum sampled internal gap, 80,130 prior pose samples exact. No optical/production or independent Agent approval.",
+          "htmlPath": "assets/examples/fantasy-character/ocular-layers/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/ocular-layers/README.md"
+        },
+        {
           "title": "Unreleased — bounded ocular refinement",
-          "description": "Actual exact CI L1 baseline vs selected eye candidate: same 38,972 triangles, 80,130 anterior samples zero inside, 10 eye/pose cases, 261 local tests, opaque painted iris. No physical cornea, blink rig or independent Agent approval.",
+          "description": "Actual exact CI L1 baseline vs selected eye candidate: same 38,972 triangles, 80,130 anterior samples zero inside, 10 eye/pose cases, 261 local tests, opaque painted iris. No physical cornea, blink rig or independent Agent approval. Exact isolated ocular CI passed at 0b2f9d1.",
           "htmlPath": "assets/examples/fantasy-character/ocular-refinement/index.html",
           "markdownPath": "skills/aaa-fantasy-character-studio/examples/ocular-refinement/README.md"
         },
@@ -5306,12 +5365,13 @@
         "Unreleased diagnostic: bounded landmark fit, protected ROI, exact GLB reread and near-collinear repair; real-reference anatomy remains unapproved.",
         "Unreleased maintenance: synthetic-only numerical replay fingerprint and fresh exact-source collision repair; 218/218 tests, byte-identical recovered v3.4 GLB, 39 selected maintenance poses pass.",
         "Unreleased optional CC0 head-template route: source/rights pins, quad control cage, bounded stylization, reference/reduction gates, actual exact GLB and quad evidence; 239/239 local tests, no likeness or production approval.",
-        "Unreleased ocular refinement: actual closed globe fit, bounded protected lid deformation, embedded procedural iris/pupil, exact quad/triangle parity and ten sampled gaze cases; 261 local tests, no physical optics or production approval."
+        "Unreleased ocular refinement: actual closed globe fit, bounded protected lid deformation, embedded procedural iris/pupil, exact quad/triangle parity and ten sampled gaze cases; 261 local tests, no physical optics or production approval.",
+        "Unreleased layered ocular diagnostic: exact Fit A exterior/skin, closed cornea, separate iris/pupil, internal clearance trials, required glTF optical extensions and actual section. 289/289 local tests; no physical optics/production approval."
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "0071de1986b54725667cf43a821226d476f6d3bb",
+        "revision": "6bac34484e70cf2392859e044518fafa032b8b2c",
         "steps": [
           {
             "id": "capability",
@@ -5334,8 +5394,8 @@
           {
             "id": "anatomy",
             "title": "G2–G4 · Body & scalp",
-            "subtitle": "Scalp / template / ocular",
-            "description": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion; optional bounded ocular fit, sampled clearance/exposure and protected topology; no master promotion.",
+            "subtitle": "Scalp / anatomy / layered eye",
+            "description": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion; optional unreleased bounded head landmark diagnostic; reject visual defects.; optional licensed template head, bounded quad refinement and actual sampled surface gates, no production promotion; optional bounded ocular fit, sampled clearance/exposure and protected topology; no master promotion.; optional exact-exterior layered eye, internal clearance and required transmission export; no master promotion.",
             "kind": "backend",
             "line": 22,
             "endLine": 34
@@ -5444,7 +5504,8 @@
           "Unreleased head ROI landmark diagnostic: exact PR #15 CI GLB baseline, 16 synthetic anchors, 22 tests, 59,107 unchanged protected vertices; synthetic point fit is not production visual acceptance. Historical stale repair source recovered and full CI passed.",
           "Unreleased replay repair: same exact body/scalp/settings, canonical numerical fingerprint and fresh rest collision evidence; preserve original hash-bound recipe. Actual recovered v3.4 GLB byte-identical; 218 tests and 39 selected maintenance poses pass locally. Full replay CI passed at 58b0331.",
           "Unreleased optional pinned CC0 anatomical template head: 239 local tests; 17,246 skin quads, 38,972 total triangles, L1/L2 P95 0.128 mm; same-reference proximity only. Preserve master; exact reference CI passed at 6664785; character-specific visual review required.",
-          "Unreleased ocular diagnostic: 261 local tests; 14,390 protected vertices, unchanged 38,972 triangles, 80,130 anterior samples across 10 eye/pose cases zero inside. Opaque proxy, not physical iris/cornea or continuous collision. New ocular CI pending."
+          "Unreleased ocular diagnostic: 261 local tests; 14,390 protected vertices, unchanged 38,972 triangles, 80,130 anterior samples across 10 eye/pose cases zero inside. Opaque proxy, not physical iris/cornea or continuous collision. Exact prior ocular CI passed at 0b2f9d1.",
+          "Unreleased layered eye: exact skin and prior envelope, closed cornea shell and opaque backing, 289 local tests, 80,130 previous samples unchanged, 0.584 mm internal sampled gap. Required glTF optical extensions; new software engine CI pending; not physical optics or production approval."
         ]
       }
     },
