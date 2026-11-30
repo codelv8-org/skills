@@ -154,3 +154,7 @@ See [multiview development](references/multiview-development.md). Metric pinhole
 ### v0.8-dev4 scalp completion (unreleased)
 
 See [scalp completion development](references/scalp-completion-development.md). Proper metric registration, bounded barycentric root binding and same-region guide residual completion with per-knot method provenance and a synthetic withheld-guide benchmark. The real body/scalp handoff and visual approval remain unverified.
+
+### v0.9-dev1 render density (unreleased)
+
+See [production density development](references/production-density-development.md). Inferred offline render layer on exact synthetic Dev4 half-up, matched visible-cap diagnostic, optional native materialization, immutable guide master and runtime GLB. Native/real visual approval remains separate.

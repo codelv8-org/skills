@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - v0.9 development (2026-11-30)
+
+### Dev1 offline render density
+- Added inferred render layer with bounded same-region guide interpolation, exact barycentric roots, rest tie classes, tail detail, convex centerline guard, actual tube raster visible-cap coverage and optional native material trials. Local 6144 curves/221184 points, mean coverage gain .2520, zero crossings, immutable master HairIR and runtime GLB. Native results require verification; real visual, physical clearance and hardware untested. No breaking HairIR change or public release promotion.
+
 ## Unreleased — v0.8 development (2026-11-30)
 
 ### Dev4 metric scalp registration and completion

@@ -51,3 +51,7 @@ Added metric perspective calibration, robust sparse guide correspondence triangu
 ## v0.8 development milestone 4 (unreleased)
 
 Added metric reference-to-scalp registration, approved regional barycentric root snapping and supported regional completion on the exact dev6 half-up prior. Preserve unsupported regions and tie slots; record per-knot provenance and exact GLB/optional native evidence. 257 local tests PASS after adding 13 tests. Real multi-view, arbitrary/AAA body scalp handoff and visual density remain pending; native hosted results require verification. Next: production visual density and native dynamics, without promoting public release.
+
+## v0.9 development milestone 1 (unreleased)
+
+Implemented offline density sidecar, area-based child roots, same-region dominant-guide blending, bounded tail variation/flyaways, rest convex centerline guards and matched visible-cap coverage. 6144 local actual curves and 25.20 percentage-point mean coverage gain; guide master and runtime GLB retained. Optional native material comparison, real visual review and release gates require verified evidence. Next: native dynamics, contact and constraint validation.
