@@ -4102,12 +4102,12 @@
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Free-only body/hair GLB assembly, exact hair swap, animated root binding and sampled collision QA; 125 passing tests.",
-      "description": "Free-only hosted CPU cross-skill diagnostic: default bald body, explicit assembly with actual compatible Asian Fantasy Hair Groom hair_ir.py/card_core.py (HairIR 0.3.0). Preserve 35,586-triangle body master, crown revision and 20-joint skin/4 clips. Two opaque card styles, 13 sampled poses each, 1,169,922 distance samples; 0 samples penetrating >1 mm, max root/tie error 0.080 µm. A→B→A byte-exact swap; stale bindings rejected. 125/125 tests PASS. Full scalp/hairline, production anatomy, natural strand material, hair dynamics, continuous collision, independent Agent, engine and provider entitlement NOT_TESTED/REVIEW_REQUIRED/UNVERIFIED. Previous concept overview retained pending refresh.",
+      "summary": "Free-only body and expanded scalp, actual companion strand-derived MASK atlas, bounded collision repair, and measured visual feedback; 143 passing tests. Alpha partial.",
+      "description": "Free-only hosted CPU body/hair-ready diagnostic. Expanded authored synthetic scalp disk 2,127→4,733 faces, seven regions, harmonic attachment UV with zero overlap, revision 2→3; exact welded body geometry and 20 body poses unchanged. Explicit companion assembly only: 224 guides, 7,168 fibers, 672 swatches, 2048² MASK atlas and three hair LODs. Actual LOD0 assembly 91,138 total triangles, 13 poses, 2,556,736 sampled distances; zero >1 mm after bounded guide repair. 143/143 tests. Same-camera scalp coverage mean 37.15→70.72%, back regresses, front 46.47%; visual REVIEW_REQUIRED. Not approved anatomy/hairline or natural production groom. Artist topology, dense bake, motion, independent Agent, engine and free entitlement remain unverified. Previous concept overview retained pending refresh.",
       "tags": [
         "3D",
         "Fantasy",
@@ -4141,7 +4141,12 @@
         "Hair swap",
         "Animated root binding",
         "Sampled collision",
-        "Companion card compiler"
+        "Companion card compiler",
+        "Scalp revision",
+        "Harmonic UV",
+        "Strand atlas",
+        "Alpha MASK",
+        "Hair LOD"
       ],
       "supportedAgents": [
         "antigravity",
@@ -4211,7 +4216,15 @@
         "groom binding",
         "stale scalp revision",
         "sampled hair collision",
-        "v3.3 assembly"
+        "v3.3 assembly",
+        "scalp expansion",
+        "hairline revision",
+        "strand atlas integration",
+        "alpha hair cards",
+        "matched scalp coverage",
+        "v3.4 visual fidelity",
+        "ปรับ scalp",
+        "ตรวจ hairline"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -4670,9 +4683,135 @@
           "name": "version-comparison.jpg",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/assembly-v33/version-comparison.jpg"
+        },
+        {
+          "name": "visual-fidelity.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/visual-fidelity.md"
+        },
+        {
+          "name": "visual-v34-repair.example.json",
+          "type": "template",
+          "path": "skills/aaa-fantasy-character-studio/assets/visual-v34-repair.example.json"
+        },
+        {
+          "name": "scalp_refinement.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/scalp_refinement.py"
+        },
+        {
+          "name": "strand_assembly_fixture.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/strand_assembly_fixture.py"
+        },
+        {
+          "name": "textured_assembly.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/textured_assembly.py"
+        },
+        {
+          "name": "groom_repair.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/groom_repair.py"
+        },
+        {
+          "name": "render_masked.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/render_masked.py"
+        },
+        {
+          "name": "visual_gap_qa.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/visual_gap_qa.py"
+        },
+        {
+          "name": "test_visual_v34.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_visual_v34.py"
+        },
+        {
+          "name": "requirements-visual.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/scripts/requirements-visual.txt"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/README.md"
+        },
+        {
+          "name": "atlas-sheet.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/atlas-sheet.jpg"
+        },
+        {
+          "name": "body-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/body-qa.json"
+        },
+        {
+          "name": "card-lod-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/card-lod-report.json"
+        },
+        {
+          "name": "repair-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/repair-comparison.jpg"
+        },
+        {
+          "name": "repair-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/repair-report.json"
+        },
+        {
+          "name": "runtime-license.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/runtime-license.json"
+        },
+        {
+          "name": "scalp-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/scalp-comparison.jpg"
+        },
+        {
+          "name": "scalp-refinement.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/scalp-refinement.json"
+        },
+        {
+          "name": "selected-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/selected-qa.json"
+        },
+        {
+          "name": "selection-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/selection-report.json"
+        },
+        {
+          "name": "strand-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/strand-report.json"
+        },
+        {
+          "name": "tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/tests.txt"
+        },
+        {
+          "name": "version-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/version-comparison.jpg"
         }
       ],
       "examples": [
+        {
+          "title": "v3.4 Visual Fidelity — actual revisioned scalp, strand atlas, collision repair and coverage",
+          "description": "Chat-hosted CPU, same actual body, fixed cameras. 4,733 scalp faces, 7,168 fibers, 3 hair LODs, exact MASK GLB. 13 poses / 2,556,736 sampled distances / zero >1 mm. 143/143 tests; mean scalp coverage 37.15→70.72%, front insufficient and back regresses. Alpha PARTIAL, independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/visual-v34/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/visual-v34/README.md"
+        },
         {
           "title": "v3.3 Character Assembly — actual companion cards, hair swap and sampled collision QA",
           "description": "Chat-hosted CPU; same v3.2 body and camera. Two actual compiled styles, exact A→B→A hash, 13 poses/style and 1,169,922 distance samples; zero >1 mm penetrations in selected candidates. 125/125 tests. Crown-only opaque ribbon diagnostic; independent Agent NOT_TESTED.",
@@ -4711,16 +4850,16 @@
         }
       ],
       "highlights": [
-        "Free-only / STRICT_AGENT_CLOUD; default bald body, explicit assembly delegates hair cards to actual compatible companion; no paid external API",
-        "Preserve exact original body binary/descriptors, all 27 master files, crown hash/revision and shared 20-joint skin/4 clips",
-        "Two authored HairIR card styles: compact 11,008 and flowing 14,336 hair triangles; exact GLB root/tie attachment",
-        "13 poses/style, 1,169,922 distance samples; zero >1 mm penetrations after repair; reject adverse and stale candidates; not continuous collision or physics",
-        "A→B→A byte-exact rebuild; 125/125 tests PASS. Production anatomy, full hairline, material/dynamics, independent Agent and target engine remain unverified"
+        "Free-only / STRICT_AGENT_CLOUD; default bald body, actual compatible companion owns strands/cards/atlas; no paid external API",
+        "Expanded authored scalp: 4,733 faces / 7 regions / revision 3; zero attachment UV overlaps, stale binding rejected and exact welded body/20 poses unchanged",
+        "7,168 actual fibers / 224 guides / 672 swatches / 2048² MASK atlas; three companion LODs, LOD0 exact shared-skin append with verified texture bytes",
+        "143/143 tests; selected LOD0 2,556,736 samples over 13 poses, zero >1 mm; local guide repair preserves root/tip and master",
+        "Mean same-camera scalp coverage 37.15→70.72%; back regresses and front insufficient. PARTIAL milestone; production anatomy, hairline, natural groom, dynamics, independent Agent, engine unverified"
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "e97170e2babfba8877aaf0c0723c3d24ffa3180f",
+        "revision": "b39370909843fb51fee4dc859ee2bce020349b35",
         "steps": [
           {
             "id": "capability",
@@ -4742,39 +4881,39 @@
           },
           {
             "id": "anatomy",
-            "title": "G2–G4 · Continuous body",
-            "subtitle": "Implicit mesh / scalp",
-            "description": "สร้าง continuous prototype; fixed-camera ROI feedback; preserve immutable master/crown และ HairIR handoff; ไม่สร้าง scalp hair",
+            "title": "G2–G4 · Body & scalp",
+            "subtitle": "Revisioned scalp disk",
+            "description": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion",
             "kind": "backend",
             "line": 22,
-            "endLine": 32
+            "endLine": 34
           },
           {
             "id": "surface",
             "title": "G5–G8 · Surface",
             "subtitle": "Reduce / atlas / maps",
-            "description": "รักษา exact crown; ลด body triangles, ตรวจ sampled distance และ welded topology, float32 UV repair, sampled high normals/AO, explicit tangents; ไม่อ้าง quad retopo หรือ dense bake",
+            "description": "รักษา exact head; ลด body triangles, ตรวจ sampled distance/welded topology, float32 UV, sampled maps, tangent; ไม่อ้าง quad retopo หรือ dense bake",
             "kind": "backend",
-            "line": 34,
-            "endLine": 45
+            "line": 36,
+            "endLine": 47
           },
           {
             "id": "runtime",
             "title": "G9–G10 · Rig & assembly",
-            "subtitle": "Shared skin / hair swap",
-            "description": "20-joint diagnostic rig; explicit companion assembly only; preserve master, reject stale bindings, evaluate exact GLB roots/ties and sampled body collision, A→B→A hash; no dynamics claim",
+            "subtitle": "Shared skin / MASK atlas",
+            "description": "20-joint diagnostic rig; actual companion strand/card compiler, verify embedded PNGs, root pose, sampled collision, bounded guide repair; no dynamics claim",
             "kind": "messagebus",
-            "line": 47,
-            "endLine": 53
+            "line": 49,
+            "endLine": 57
           },
           {
             "id": "release",
             "title": "G11 · Evidence",
-            "subtitle": "Body + assembly QA ZIP",
-            "description": "ส่ง editable master/runtime, exact GLB, companion HairIR, actual renders, QA และ cost/license; แยก diagnostic จาก production",
+            "subtitle": "Actual render / QA ZIP",
+            "description": "ส่ง editable master/runtime, exact GLB, HairIR/strand/atlas, matched-camera coverage และ evidence; visual gate REVIEW_REQUIRED จนกว่าจะผ่าน production review",
             "kind": "frontend",
-            "line": 55,
-            "endLine": 56
+            "line": 59,
+            "endLine": 62
           }
         ],
         "branches": [
@@ -4804,12 +4943,12 @@
             "from": "anatomy",
             "id": "shape-repair",
             "title": "Repair / rollback",
-            "subtitle": "Bounded feedback",
-            "description": "ตรวจ actual clay, topology, ROI metrics; ปฏิเสธ regression หรือ scalp revision เก่า; เก็บ master",
+            "subtitle": "Scalp revision + feedback",
+            "description": "ตรวจ geometry, topology, scalp disk และ ROI; เก็บ baseline; increment revision และ reject stale bindings; ไม่อ้าง anatomical hairline",
             "condition": "Anatomy / feedback failed",
             "returnTo": "anatomy",
             "line": 23,
-            "endLine": 32
+            "endLine": 34
           },
           {
             "from": "surface",
@@ -4819,37 +4958,37 @@
             "description": "แก้ reduction, UV overlap, bake หรือ weight regression; เก็บ baseline และรายงาน extreme faces; ไม่มี capability ให้ NOT_TESTED",
             "condition": "Surface QA failed",
             "returnTo": "surface",
-            "line": 34,
-            "endLine": 48
+            "line": 36,
+            "endLine": 50
           },
           {
             "from": "release",
             "id": "review-required",
             "title": "Review required",
-            "subtitle": "No AAA certification",
-            "description": "ถ้าหลักฐานไม่ครบ รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
+            "subtitle": "Visual acceptance",
+            "description": "coverage ไม่ใช่ likeness; anatomy/artist topology/dense bake/motion/engine/independent Agent ที่ยังไม่ผ่านให้คง Alpha PARTIAL",
             "condition": "QA incomplete",
             "returnTo": null,
-            "line": 55,
-            "endLine": 56
+            "line": 59,
+            "endLine": 62
           },
           {
             "from": "runtime",
             "id": "assembly-repair",
             "title": "Reject / rebind",
-            "subtitle": "Stale or collision",
-            "description": "ปฏิเสธ stale scalp revision/hash หรือ penetration เกินเกณฑ์ sample; เก็บ candidate ที่ไม่ผ่านและแก้เฉพาะผม; ไม่แก้ body master",
+            "subtitle": "Stale / collision repair",
+            "description": "ปฏิเสธ stale scalp revision/hash; repair เฉพาะ guide แบบ bounded, preserve root/tip, recompile actual companion แล้วตรวจ sampled collision; เก็บ rejects",
             "condition": "Binding / collision failed",
             "returnTo": "runtime",
-            "line": 53,
-            "endLine": 53
+            "line": 55,
+            "endLine": 57
           }
         ],
         "notes": [
-          "FREE_ONLY and STRICT_AGENT_CLOUD; verified free runtime only. Provider free entitlement unverified.",
-          "Preserve exact crown, body binary/descriptors and all 27 master files. Default bald body; explicit assembly delegates card generation to actual compatible Hair Groom modules.",
-          "125/125 hosted tests, two opaque card styles, 13 poses/style and 1,169,922 sampled distances; no >1 mm penetration in selected candidates. Byte-exact A→B→A.",
-          "Conservative crown only; no full hairline, natural strand/atlas, dynamics, continuous collision or production anatomy claim. Independent Agent and engine NOT_TESTED. Previous concept overview retained pending refresh."
+          "FREE_ONLY and STRICT_AGENT_CLOUD; verified free hosted CPU; provider free entitlement unverified.",
+          "Default bald; authored expanded synthetic scalp disk revision 3, seven regions, zero UV overlap; exact welded body/20 sampled poses unchanged; stale binding rejected.",
+          "143/143 hosted tests, actual companion 7,168 fibers and 3 hair LODs; LOD0 2,556,736 samples across 13 poses, zero >1 mm after bounded guide repair.",
+          "Mean matched coverage 37.15→70.72%; insufficient front and back regresses. Alpha PARTIAL, no anatomical likeness/production hair/dynamics/engine claim. Independent Agent NOT_TESTED, concept overview refresh pending."
         ]
       }
     },

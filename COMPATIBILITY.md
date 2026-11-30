@@ -104,9 +104,9 @@ skills/<skill-name>/
 - **Dynamic Catalog Search API**: เพิ่ม REST/JSON Endpoint สำหรับการดึงข้อมูล Skill แบบอัตโนมัติ
 
 
-## AAA Fantasy Character Studio — v3.3.0 Alpha
+## AAA Fantasy Character Studio — v3.4.0 Alpha
 
-Portable two-field Agent Skills frontmatter and native Python 3.10+ compiler/adapter. Optional hosted CPU surface and assembly route tested on Python 3.13 with pinned NumPy/SciPy/scikit-image/VTK/Pillow. FREE_ONLY / STRICT_AGENT_CLOUD; verify free entitlement per run. Actual companion hair_ir.py and card_core.py matched v0.6.0 Git blob hashes; not a certificate of the full companion release. Chat-hosted 125/125 tests PASS; exact GLB body, shared skin, rigid-root attachment, sampled collision and byte-exact hair swap verified. Antigravity, Claude Code and Codex compatible by design with verified hosted tools; independent Agent NOT_TESTED. Full scalp, anatomy, groom material/dynamics, continuous collision, DCC and target engine remain unverified. [Assembly](skills/aaa-fantasy-character-studio/references/character-assembly.md) · [Free-only policy](skills/aaa-fantasy-character-studio/references/free-only.md) · [Handoff contract](skills/aaa-fantasy-character-studio/references/body-hair.md).
+Portable two-field Agent Skills frontmatter and native Python 3.10+ compiler/adapter. Optional hosted CPU route tested on Python 3.13 with pinned NumPy/SciPy/scikit-image/VTK/Pillow/trimesh. FREE_ONLY / STRICT_AGENT_CLOUD; verify free entitlement per run. Actual companion hair_ir.py, card_core.py, native_strands.py and strand_cards.py matched v0.6.0 Git blob hashes; not full companion release certification. Chat-hosted 143/143 tests PASS; revisioned scalp, welded/pose parity, embedded MASK/atlas bytes, exact shared skin and sampled collision repair verified. Antigravity, Claude Code and Codex compatible by design with verified hosted tools; independent Agent NOT_TESTED. Production anatomy/hairline, artist topology, dense bake, natural coverage, dynamics, continuous collision, DCC and engine unverified. [Visual fidelity](skills/aaa-fantasy-character-studio/references/visual-fidelity.md) · [Free-only policy](skills/aaa-fantasy-character-studio/references/free-only.md) · [Handoff contract](skills/aaa-fantasy-character-studio/references/body-hair.md).
 
 ## Asian Fantasy Hair Groom — v0.6.0 Alpha
 

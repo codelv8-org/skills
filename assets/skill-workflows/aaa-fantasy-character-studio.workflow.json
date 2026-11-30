@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.3.0 Alpha / Cross-skill assembly + sampled collision",
+    "subtitle": "v3.4.0 Alpha / Revisioned scalp + strand atlas + visual review",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "e97170e2babfba8877aaf0c0723c3d24ffa3180f",
+      "revision": "b39370909843fb51fee4dc859ee2bce020349b35",
       "provider": "github"
     },
     "legend": {
@@ -96,15 +96,15 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "G2–G4 · Continuous body",
-      "sublabel": "Implicit mesh / scalp",
-      "explanation": "สร้าง continuous prototype; fixed-camera ROI feedback; preserve immutable master/crown และ HairIR handoff; ไม่สร้าง scalp hair",
+      "label": "G2–G4 · Body & scalp",
+      "sublabel": "Revisioned scalp disk",
+      "explanation": "สร้าง body prototype; reviewed scalp สำหรับงานจริง; diagnostic disk 7 regions, harmonic UV, revision increment, exact body parity; ห้ามสร้างผมแทน companion",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 22,
-          "end_line": 32,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -116,13 +116,13 @@
       "type": "backend",
       "label": "G5–G8 · Surface",
       "sublabel": "Reduce / atlas / maps",
-      "explanation": "รักษา exact crown; ลด body triangles, ตรวจ sampled distance และ welded topology, float32 UV repair, sampled high normals/AO, explicit tangents; ไม่อ้าง quad retopo หรือ dense bake",
+      "explanation": "รักษา exact head; ลด body triangles, ตรวจ sampled distance/welded topology, float32 UV, sampled maps, tangent; ไม่อ้าง quad retopo หรือ dense bake",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 34,
-          "end_line": 45,
+          "line": 36,
+          "end_line": 47,
           "label": "SKILL.md"
         }
       ]
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Rig & assembly",
-      "sublabel": "Shared skin / hair swap",
-      "explanation": "20-joint diagnostic rig; explicit companion assembly only; preserve master, reject stale bindings, evaluate exact GLB roots/ties and sampled body collision, A→B→A hash; no dynamics claim",
+      "sublabel": "Shared skin / MASK atlas",
+      "explanation": "20-joint diagnostic rig; actual companion strand/card compiler, verify embedded PNGs, root pose, sampled collision, bounded guide repair; no dynamics claim",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 47,
-          "end_line": 53,
+          "line": 49,
+          "end_line": 57,
           "label": "SKILL.md"
         }
       ]
@@ -151,14 +151,14 @@
       "col": 5,
       "type": "frontend",
       "label": "G11 · Evidence",
-      "sublabel": "Body + assembly QA ZIP",
-      "explanation": "ส่ง editable master/runtime, exact GLB, companion HairIR, actual renders, QA และ cost/license; แยก diagnostic จาก production",
+      "sublabel": "Actual render / QA ZIP",
+      "explanation": "ส่ง editable master/runtime, exact GLB, HairIR/strand/atlas, matched-camera coverage และ evidence; visual gate REVIEW_REQUIRED จนกว่าจะผ่าน production review",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 55,
-          "end_line": 56,
+          "line": 59,
+          "end_line": 62,
           "label": "SKILL.md"
         }
       ]
@@ -207,15 +207,15 @@
       "col": 2,
       "type": "security",
       "label": "Repair / rollback",
-      "sublabel": "Bounded feedback",
-      "explanation": "ตรวจ actual clay, topology, ROI metrics; ปฏิเสธ regression หรือ scalp revision เก่า; เก็บ master",
+      "sublabel": "Scalp revision + feedback",
+      "explanation": "ตรวจ geometry, topology, scalp disk และ ROI; เก็บ baseline; increment revision และ reject stale bindings; ไม่อ้าง anatomical hairline",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 23,
-          "end_line": 32,
+          "end_line": 34,
           "label": "SKILL.md"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 34,
-          "end_line": 48,
+          "line": 36,
+          "end_line": 50,
           "label": "SKILL.md"
         }
       ]
@@ -245,15 +245,15 @@
       "col": 5,
       "type": "security",
       "label": "Review required",
-      "sublabel": "No AAA certification",
-      "explanation": "ถ้าหลักฐานไม่ครบ รายงาน BLOCKED/PROTOTYPE/REVIEW_REQUIRED; ไม่ผ่าน stable gate",
+      "sublabel": "Visual acceptance",
+      "explanation": "coverage ไม่ใช่ likeness; anatomy/artist topology/dense bake/motion/engine/independent Agent ที่ยังไม่ผ่านให้คง Alpha PARTIAL",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 55,
-          "end_line": 56,
+          "line": 59,
+          "end_line": 62,
           "label": "SKILL.md"
         }
       ]
@@ -264,15 +264,15 @@
       "col": 4,
       "type": "security",
       "label": "Reject / rebind",
-      "sublabel": "Stale or collision",
-      "explanation": "ปฏิเสธ stale scalp revision/hash หรือ penetration เกินเกณฑ์ sample; เก็บ candidate ที่ไม่ผ่านและแก้เฉพาะผม; ไม่แก้ body master",
+      "sublabel": "Stale / collision repair",
+      "explanation": "ปฏิเสธ stale scalp revision/hash; repair เฉพาะ guide แบบ bounded, preserve root/tip, recompile actual companion แล้วตรวจ sampled collision; เก็บ rejects",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 53,
-          "end_line": 53,
+          "line": 55,
+          "end_line": 57,
           "label": "SKILL.md"
         }
       ]
@@ -396,10 +396,10 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "FREE_ONLY and STRICT_AGENT_CLOUD; verified free runtime only. Provider free entitlement unverified.",
-        "Preserve exact crown, body binary/descriptors and all 27 master files. Default bald body; explicit assembly delegates card generation to actual compatible Hair Groom modules.",
-        "125/125 hosted tests, two opaque card styles, 13 poses/style and 1,169,922 sampled distances; no >1 mm penetration in selected candidates. Byte-exact A→B→A.",
-        "Conservative crown only; no full hairline, natural strand/atlas, dynamics, continuous collision or production anatomy claim. Independent Agent and engine NOT_TESTED. Previous concept overview retained pending refresh."
+        "FREE_ONLY and STRICT_AGENT_CLOUD; verified free hosted CPU; provider free entitlement unverified.",
+        "Default bald; authored expanded synthetic scalp disk revision 3, seven regions, zero UV overlap; exact welded body/20 sampled poses unchanged; stale binding rejected.",
+        "143/143 hosted tests, actual companion 7,168 fibers and 3 hair LODs; LOD0 2,556,736 samples across 13 poses, zero >1 mm after bounded guide repair.",
+        "Mean matched coverage 37.15→70.72%; insufficient front and back regresses. Alpha PARTIAL, no anatomical likeness/production hair/dynamics/engine claim. Independent Agent NOT_TESTED, concept overview refresh pending."
       ]
     }
   ]
