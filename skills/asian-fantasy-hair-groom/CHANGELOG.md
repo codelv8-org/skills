@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.8 development (2026-11-30)
 
+### Dev4 metric scalp registration and completion
+- Added proper metric similarity registration with disjoint holdout, reviewed region root binding, bounded local guide residual completion and explicit unknown/short-gap/neighbor/prior provenance. Same-budget synthetic half-up benchmark: 64 sparse training guides, 80 audit guides, 768 curves, 424 preserved ties, zero convex centerline crossings. 13 new tests (257 local PASS). Real multi-view, actual body handoff, native dynamics and visual approval remain unverified; native CI pending. No breaking HairIR changes or public release change.
+
 ### Dev3 calibrated multi-view guides
 - Added normalized metric pinhole calibration, disjoint calibration holdout, robust corresponding-knot triangulation with unknown/rejected/missing evidence, withheld guide-camera audit, exact matched-budget GLB and optional native materialization. 11 new tests (244 local PASS). Synthetic known prior only; no real-view, automatic correspondence, scalp binding or visual approval. No breaking HairIR changes. Hosted native verification pending.
 

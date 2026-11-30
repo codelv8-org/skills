@@ -47,3 +47,7 @@ Added exact visible tube tangent map, guarded within-photo train/holdout split, 
 ## v0.8 development milestone 3 (unreleased)
 
 Added metric perspective calibration, robust sparse guide correspondence triangulation, unknown-knot handling, independent synthetic guide-view audit and matched actual GLB/native diagnostic routes. 244 local tests PASS. Native hosted result requires verification. Real multi-view capture and reviewed matching, scalp binding, dense reconstruction and remaining release gates pending. Next: reference-to-scalp registration and complete hairstyle only with reviewed source evidence.
+
+## v0.8 development milestone 4 (unreleased)
+
+Added metric reference-to-scalp registration, approved regional barycentric root snapping and supported regional completion on the exact dev6 half-up prior. Preserve unsupported regions and tie slots; record per-knot provenance and exact GLB/optional native evidence. 257 local tests PASS after adding 13 tests. Real multi-view, arbitrary/AAA body scalp handoff and visual density remain pending; native hosted results require verification. Next: production visual density and native dynamics, without promoting public release.

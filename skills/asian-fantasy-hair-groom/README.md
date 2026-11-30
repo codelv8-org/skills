@@ -150,3 +150,7 @@ See [photo-flow development](references/photo-flow-development.md). Exact pinned
 ### v0.8-dev3 calibrated multi-view (unreleased)
 
 See [multiview development](references/multiview-development.md). Metric pinhole calibration, robust corresponding-knot triangulation, withheld guide-camera audit and exact GLB comparison on a synthetic known prior. Optional native materialization is diagnostic only. Real multi-view matching and full scalp integration pending.
+
+### v0.8-dev4 scalp completion (unreleased)
+
+See [scalp completion development](references/scalp-completion-development.md). Proper metric registration, bounded barycentric root binding and same-region guide residual completion with per-knot method provenance and a synthetic withheld-guide benchmark. The real body/scalp handoff and visual approval remain unverified.

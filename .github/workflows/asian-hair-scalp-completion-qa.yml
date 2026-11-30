@@ -1,0 +1,72 @@
+name: Asian Hair Scalp Completion QA
+on:
+  pull_request:
+    paths:
+      - 'skills/asian-fantasy-hair-groom/**'
+      - '.github/workflows/asian-hair-scalp-completion-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scalp-completion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: mkdir -p "$RUNNER_TEMP/hair-scalp-completion"
+      - run: python -m pip install --no-cache-dir bpy==4.5.3 -r skills/asian-fantasy-hair-groom/scripts/requirements-game.txt
+      - name: Metric registration, scoped regional completion and matched GLB QA
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          python scripts/scalp_completion.py "$RUNNER_TEMP/hair-scalp-completion/fixture"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-scalp-completion/fixture'
+          r=json.loads((p/'report.json').read_text())
+          assert r['decision']=='ACCEPT_SCOPED_COMPLETION'
+          assert r['training_guides']==r['retained_snaps']==64 and r['audit_guides']==80 and r['unknown_knots']==342
+          assert r['region_audit']['nape']['candidate_unchanged'] and r['registration']['holdout_rms_m']<.002
+          for v in r['variants'].values():
+              assert v['curves']==768 and v['points']==27648 and v['triangles']==221184 and v['tie_slots']==424 and v['crossing_segments']==0
+          a=np.load(p/'prior/curves.npz',allow_pickle=False)['points_m']
+          b=np.load(p/'completed/curves.npz',allow_pickle=False)['points_m']
+          meta=json.loads((p/'prior/bindings.json').read_text())
+          tie=np.array([m['tie_index'] is not None for m in meta])
+          assert np.array_equal(a[tie,18],b[tie,18])
+          assert r['real_multiview']=='NOT_TESTED' and r['visual_gate']=='REVIEW_REQUIRED'
+          PY
+      - name: Actual native attached hair curves and matched Cycles renders
+        working-directory: skills/asian-fantasy-hair-groom
+        run: |
+          for variant in truth prior completed; do
+            python scripts/regional_native.py "$RUNNER_TEMP/hair-scalp-completion/fixture/$variant" examples/native-strands/inputs/scalp.json "$RUNNER_TEMP/hair-scalp-completion/native/$variant"
+          done
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'hair-scalp-completion/native'
+          for name in ('truth','prior','completed'):
+              r=json.loads((p/name/'native-report.json').read_text())
+              assert r['status']=='PASS_SCOPED_NATIVE_REST'
+              assert r['curves']==768 and r['points']==27648 and r['tied']==424
+              assert r['reopen_max_coordinate_error_m']<1e-6 and len(r['renders'])==4
+              assert r['visual_gate']=='REVIEW_REQUIRED' and r['native_tie_deformation']=='NOT_TESTED'
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hair-v08-dev4-scalp-completion
+          retention-days: 14
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/hair-scalp-completion/
