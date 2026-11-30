@@ -76,8 +76,8 @@
     {
       "id": "historical-archives",
       "state": "PASS",
-      "scope": "13 original CI ZIPs, 157976926 bytes, exact hash/CRC and archive branch commit verified.",
-      "evidence": "https://github.com/codelv8-org/skills/commit/6e7df6c1e3de1e1b4d7d065de096c43db75bd755"
+      "scope": "16 exact original and current repair/body CI ZIPs, 239647564 bytes; SHA-256/CRC verified, append-only archive branch.",
+      "evidence": "https://github.com/codelv8-org/skills/commit/6439d72101cb7edd91b2ab066eafa37d5776c5d4"
     },
     {
       "id": "concept-overview",
@@ -94,7 +94,7 @@
     {
       "id": "groomlab",
       "state": "PENDING_QA",
-      "scope": "Pinned 0.52.1 Linux core/MCP custom retained-guide smoke initiated; no claim until output checked.",
+      "scope": "Unmodified pinned 0.52.1 Linux build failed (missing <stdexcept> in clone.cpp); single include-only compatibility patch being verified, no capability PASS yet.",
       "evidence": "https://github.com/codelv8-org/skills/actions/runs/46402153340"
     },
     {

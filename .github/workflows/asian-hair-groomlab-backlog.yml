@@ -42,6 +42,16 @@ jobs:
           mkdir -p "$RUNNER_TEMP/hair-groomlab-logs"
           test "$(git rev-parse HEAD)" = "4e5d38b69de23efebe858c45c13358ff9105b26f"
           cp LICENSE NOTICE THIRD_PARTY_NOTICES.txt "$RUNNER_TEMP/hair-groomlab-logs/"
+          # First pinned unmodified build failed on missing std::invalid_argument declaration.
+          # Single include-only compatibility fix in disposable external checkout; no upstream write.
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("engine/core/src/clone.cpp");s=p.read_text()
+          assert "#include <stdexcept>" not in s and s.count("#include <set>\n")==1
+          p.write_text(s.replace("#include <set>\n","#include <set>\n#include <stdexcept>\n"))
+          PY
+          git diff -- engine/core/src/clone.cpp > "$RUNNER_TEMP/hair-groomlab-logs/compatibility.patch"
+          test "$(git diff --name-only)" = "engine/core/src/clone.cpp"
           cmake --preset linux-core -DCMAKE_BUILD_TYPE=Release -DGROOMLAB_BUILD_TESTS=OFF -DGROOMLAB_BUILD_PYTHON=OFF -DGROOMLAB_BUILD_CAPI=OFF -DGROOMLAB_BUILD_BLENDER_HELPER=OFF -DGROOMLAB_BUILD_ARNOLD=OFF -DGROOMLAB_BUILD_PROCEDURAL=OFF -DGROOMLAB_BUILD_VRAY=OFF -DGROOMLAB_BUILD_RENDERMAN=OFF 2>&1 | tee "$RUNNER_TEMP/hair-groomlab-logs/configure.txt"
           cmake --build --preset linux-core --target groomlab-cli --parallel 2 2>&1 | tee "$RUNNER_TEMP/hair-groomlab-logs/build.txt"
           EXE="$(find "$PWD/build/linux-core" -type f -name groomlab-cli -perm -111 | head -n 1)"
