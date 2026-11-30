@@ -1,6 +1,6 @@
 # Roadmap
 
-**Public release HOLD:** user authorized scoped Dev3 development; close [existing gates](references/backlog-closure.md) and the new sampled contact failure before promotion. Historical milestones below are retained; scoped tests are not production release approval.
+**Public release HOLD:** user authorized scoped Dev4 development; close [existing gates](references/backlog-closure.md) and the new sampled contact failure before promotion. Historical milestones below are retained; scoped tests are not production release approval.
 
 | Release | Scope | State |
 |---|---|---|
@@ -65,3 +65,7 @@ Scoped bake and native playback PASS; sampled hair-hair overlap regressed, nativ
 ## v0.9-dev3 material and visual refinement (unreleased)
 
 Region-limited scalp pigment and six native material trials on the immutable Dev2 animated baseline executed. First socket defect fixed, 282/282 regression. One candidate passes fit, fails held-out moving-pose relighting; retain prior exact material. Geometric hairline/clump, real-reference and contact remain open; performance milestone remains planned, public release HOLD. See [visual refinement development](references/visual-refinement-development.md).
+
+## v0.9-dev4 indexed playback cache (unreleased)
+
+Lossless frame-indexed sidecar on exact Dev2 bake; hosted CPU random-access acceptance and bit-exact all-frame/static validation, actual matched raster comparison. Native engine integration, RSS/VRAM, target hardware, physical contact and visual approval remain open. See [playback cache development](references/playback-cache-development.md). Public release HOLD.

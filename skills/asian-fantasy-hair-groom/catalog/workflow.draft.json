@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.9 Alpha draft / reference, density, bake, appearance and rollback",
+    "subtitle": "v0.9 Alpha draft / reference, bake, appearance and cache",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -373,7 +373,8 @@
         "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
         "Offline bake/native playback pass sampled scalp clearance; sampled hair-hair contact remains failing.",
         "Dev3 native appearance evaluated, failed held-out cap gate and rolled back; no physical or geometric fidelity claim.",
-        "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release."
+        "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release.",
+        "Dev4 optional indexed cache: exact bitwise readback and CPU performance guard; retain original."
       ]
     }
   ]

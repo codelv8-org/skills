@@ -28,7 +28,7 @@ jobs:
           import json,os,subprocess,re
           from pathlib import Path
           root=Path('skills/asian-fantasy-hair-groom');d=json.loads((root/'catalog/catalog-entry.draft.json').read_text());g=json.loads((root/'catalog/workflow.draft.json').read_text());rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-          assert d['publicationStatus']=='DRAFT_REVIEW_REQUIRED' and d['version']=='0.9.0-alpha.3'
+          assert d['publicationStatus']=='DRAFT_REVIEW_REQUIRED' and d['version']=='0.9.0-alpha.4'
           tracked=set(subprocess.check_output(['git','ls-files',str(root)],text=True).splitlines())
           assert {x['path'] for x in d['assets']}==tracked
           assert all(Path(x['path']).is_file() for x in d['assets']) and Path(d['overviewImage']).is_file()
@@ -42,7 +42,7 @@ jobs:
               assert actual['label']==n['title'] and actual['sublabel']==n['subtitle'] and actual['explanation']==n['description']
               assert 0<=actual['col']<=5 and 1<=n['line']<=n['endLine']<=len(lines)
               assert actual['sources']==[{'path':str(root/'SKILL.md'),'line':n['line'],'end_line':n['endLine'],'label':'SKILL.md'}]
-          for page in [Path('assets/examples/asian-fantasy-hair-groom/backlog/index.html'),Path('assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/index.html'),Path('assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/index.html')]:
+          for page in [Path('assets/examples/asian-fantasy-hair-groom/backlog/index.html'),Path('assets/examples/asian-fantasy-hair-groom/dynamics-v09-dev2/index.html'),Path('assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/index.html'),Path('assets/examples/asian-fantasy-hair-groom/playback-v09-dev4/index.html')]:
               for link in re.findall(r'(?:src|href)="([^"]+)"',page.read_text()):
                   if not link.startswith('https://'):assert (page.parent/link).is_file(),link
           g['meta']['repository']['revision']=rev;d['workflow']['revision']=rev

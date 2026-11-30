@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "skill_id": "asian-fantasy-hair-groom",
-  "development_version": "0.9.0-alpha.3",
+  "development_version": "0.9.0-alpha.4",
   "public_version": "0.6.0",
   "status": "ALPHA_REVIEW_REQUIRED",
   "roadmap": "DEV3_AUTHORIZED_SCOPED_RELEASE_HOLD",
@@ -150,6 +150,12 @@
       "state": "OPEN_ROLLBACK",
       "scope": "Native material evaluation executes; zero pigment on excluded faces; first socket failure repaired; six candidates tested, one passes fit but held-out cap drop mean 4.085 below 10. Original Dev2 retained.",
       "evidence": "https://github.com/codelv8-org/skills/actions/runs/46415276202"
+    },
+    {
+      "id": "v09-indexed-cache",
+      "state": "PASS_SCOPED_CPU",
+      "scope": "Local hosted all 25 frames/static arrays bit-exact; 17.88% smaller, logical per-frame payload -96%; native integration, physical hardware and RSS not tested. Existing contact/visual gates unchanged.",
+      "evidence": "examples/playback-cache/qa-evidence.json"
     }
   ]
 }

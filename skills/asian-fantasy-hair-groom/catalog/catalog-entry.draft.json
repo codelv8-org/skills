@@ -3,12 +3,12 @@
   "name": "Asian Fantasy Hair Groom",
   "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
   "category": "UIUX",
-  "version": "0.9.0-alpha.3",
+  "version": "0.9.0-alpha.4",
   "status": "Alpha",
   "phase": "Phase 1",
   "author": "CODELV8",
-  "summary": "HairIR, reference fitting, dense native grooming, offline XPBD and native playback, region-safe appearance trial/rollback, separate card LOD and measured diagnostic gates.",
-  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates. Dev2 includes scoped XPBD guide bake with conservative scalp radius clearance, dense transfer and native indexed playback; sampled hair-hair overlap regressed, no live or production physics claim. Dev3 evaluates region-limited scalp pigment and native shader trials under held-out poses/relighting; the candidate failed audit and rolled back, no geometry or production improvement claimed.",
+  "summary": "HairIR, reference fitting, dense native grooming, offline XPBD and native playback, region-safe appearance trial/rollback, separate card LOD and measured diagnostic gates. Optional lossless indexed animation cache.",
+  "description": "Build, repair, groom and validate editable Asian fantasy hair with verified hosted native or diagnostic backends, explicit HairIR 0.3.0, reference evidence, registered guides, regional completion, render density and separate runtime cards. Real multiview, native dynamics, physical hardware, independent Agent and human visual approval remain gates. Dev2 includes scoped XPBD guide bake with conservative scalp radius clearance, dense transfer and native indexed playback; sampled hair-hair overlap regressed, no live or production physics claim. Dev3 evaluates region-limited scalp pigment and native shader trials under held-out poses/relighting; the candidate failed audit and rolled back, no geometry or production improvement claimed. Dev4 CPU indexed cache benchmark retains exact Dev2 arrays; no native runtime or physical hardware claim.",
   "tags": [
     "Blender",
     "Hair Curves",
@@ -94,7 +94,9 @@
     "ปรับ LOD ตามความโค้ง",
     "เทียบ silhouette",
     "bounded visual feedback",
-    "adaptive hair card LOD"
+    "adaptive hair card LOD",
+    "lossless animation cache",
+    "ลดขนาด animation cache"
   ],
   "path": "skills/asian-fantasy-hair-groom",
   "entryFile": "skills/asian-fantasy-hair-groom/SKILL.md",
@@ -765,6 +767,21 @@
       "type": "reference"
     },
     {
+      "name": "examples/playback-cache/README.md",
+      "path": "skills/asian-fantasy-hair-groom/examples/playback-cache/README.md",
+      "type": "reference"
+    },
+    {
+      "name": "examples/playback-cache/comparison.webp",
+      "path": "skills/asian-fantasy-hair-groom/examples/playback-cache/comparison.webp",
+      "type": "resource"
+    },
+    {
+      "name": "examples/playback-cache/qa-evidence.json",
+      "path": "skills/asian-fantasy-hair-groom/examples/playback-cache/qa-evidence.json",
+      "type": "resource"
+    },
+    {
       "name": "examples/runtime-validation/README.md",
       "path": "skills/asian-fantasy-hair-groom/examples/runtime-validation/README.md",
       "type": "reference"
@@ -1270,6 +1287,11 @@
       "path": "skills/asian-fantasy-hair-groom/references/pipeline.md"
     },
     {
+      "name": "references/playback-cache-development.md",
+      "path": "skills/asian-fantasy-hair-groom/references/playback-cache-development.md",
+      "type": "reference"
+    },
+    {
       "name": "references/production-density-development.md",
       "path": "skills/asian-fantasy-hair-groom/references/production-density-development.md",
       "type": "reference"
@@ -1525,6 +1547,11 @@
       "type": "script"
     },
     {
+      "name": "scripts/playback_cache.py",
+      "path": "skills/asian-fantasy-hair-groom/scripts/playback_cache.py",
+      "type": "script"
+    },
+    {
       "name": "scripts/production_density.py",
       "path": "skills/asian-fantasy-hair-groom/scripts/production_density.py",
       "type": "script"
@@ -1750,6 +1777,11 @@
       "type": "script"
     },
     {
+      "name": "tests/test_playback_cache.py",
+      "path": "skills/asian-fantasy-hair-groom/tests/test_playback_cache.py",
+      "type": "resource"
+    },
+    {
       "name": "tests/test_production_density.py",
       "path": "skills/asian-fantasy-hair-groom/tests/test_production_density.py",
       "type": "script"
@@ -1802,7 +1834,8 @@
     "Scoped fixed-scene highlight repair and exact synthetic AAA v3.4 body handoff with 13 sampled rigid-head poses.",
     "Actual historical evidence archives and explicit release gates; no production or independent Agent claim.",
     "25-frame offline XPBD guide bake, 6,144 dense curves, radius-aware scalp bound and verified Blender playback; sampled self-contact remains a failing gate.",
-    "Region-limited scalp appearance mask, native shader trials and held-out relighting QA on exact 25-frame bake; visual candidate rolled back."
+    "Region-limited scalp appearance mask, native shader trials and held-out relighting QA on exact 25-frame bake; visual candidate rolled back.",
+    "Lossless frame-indexed cache: all 25 frames bit-exact, hosted CPU random access, measured archive and payload tradeoffs; no physical GPU/RSS claim."
   ],
   "examples": [
     {
@@ -1861,6 +1894,13 @@
       "htmlPath": "assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/index.html",
       "markdownPath": "skills/asian-fantasy-hair-groom/references/visual-refinement-development.md",
       "image": "assets/examples/asian-fantasy-hair-groom/visual-v09-dev3/rejected-thumb.webp"
+    },
+    {
+      "title": "v0.9-dev4 — actual indexed cache comparison",
+      "description": "Exact 25-frame array readback, bit-identical centerline raster, 17.88% smaller cache; CPU random access only.",
+      "htmlPath": "assets/examples/asian-fantasy-hair-groom/playback-v09-dev4/index.html",
+      "markdownPath": "skills/asian-fantasy-hair-groom/references/playback-cache-development.md",
+      "image": "skills/asian-fantasy-hair-groom/examples/playback-cache/comparison.webp"
     }
   ],
   "workflow": {
@@ -1990,7 +2030,8 @@
       "Exact geometry and historical evidence retained; synthetic reference/body diagnostics only.",
       "Offline bake/native playback pass sampled scalp clearance; sampled hair-hair contact remains failing.",
       "Dev3 native appearance evaluated, failed held-out cap gate and rolled back; no physical or geometric fidelity claim.",
-      "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release."
+      "Real reference, visual, live/continuous collision, hardware and independent Agent gate public release.",
+      "Dev4 optional indexed cache: exact bitwise readback and CPU performance guard; retain original."
     ]
   },
   "publicationStatus": "DRAFT_REVIEW_REQUIRED",

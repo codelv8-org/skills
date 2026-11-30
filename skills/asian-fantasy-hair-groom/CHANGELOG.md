@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased - 0.9.0-alpha.4 (2026-11-30)
+
+- Added optional byte-shuffled DEFLATE indexed frame cache, strict integrity and readback checks, deterministic benchmark and actual matched centerline diagnostic. Exact 25-frame Dev2 cache retained; 17.88% smaller sidecar and 96% lower logical dynamic payload per frame, hosted random-reload median 3.62225 -> 0.11023 s. Already-loaded NPZ remains faster. 292/292 local tests across completed module groups; ten new. Native indexed integration, RSS/VRAM, hardware, visual/contact, GroomLab and independent Agent remain open. No breaking change, removal or public promotion.
+
 ## Unreleased - 0.9.0-alpha.3 (2026-11-30)
 
 - Added region-safe metric scalp pigment field, native material candidates, separate visible cap/protected scalp/hair metrics, held-out pose/relighting audit, six unit tests and immutable animated-geometry readback gate.
