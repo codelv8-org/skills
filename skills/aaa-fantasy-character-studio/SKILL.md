@@ -100,3 +100,6 @@ For the exact v3.4 dense synthetic CI benchmark only, use [groom reproducibility
 
 ## Unreleased licensed anatomical-template experiment
 For explicitly authorized template-based head diagnostics, consult [anatomical template](references/anatomical-template.md). Use the pinned CC0 mesh data only, preserve source/quad maps and exact prior GLB, reject excessive deformation, choose resolution by measured reference and same-style surface gates, re-read exact geometry and render actual flat/smooth/quad evidence. This is optional, not default external-asset use or likeness reconstruction. Do not replace the old body/scalp/groom without independent character-reference and integration acceptance.
+
+## Unreleased ocular refinement experiment
+For optional template-based eye refinement, consult [ocular refinement](references/ocular-refinement.md). Require exact selected licensed L1 GLB/MeshIR/quad-cage provenance. Preserve protected skin and all topology, fit bounded opaque eye envelopes and procedural iris, reject sampled overlap or excessive gap/visibility changes, then re-read exact GLB and retest all gaze samples. Keep `REVIEW_REQUIRED`: no physical optics, oral structures, blink/gaze rig, whole-socket clearance or master replacement.

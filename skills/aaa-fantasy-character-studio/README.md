@@ -61,3 +61,6 @@ See [workflow](references/groom-reproducibility.md) and [actual evidence](exampl
 
 ## Unreleased licensed head-template route
 [Optional CC0 anatomical-template workflow](references/anatomical-template.md) and [actual evidence](examples/anatomical-template/README.md): 239/239 local tests, exact-source geometry, 17,246 selected skin quads and 38,972 total triangles including eyes. Same-style L1/L2 P95 0.128 mm, template proximity RMS 0.944 mm; not likeness or aesthetic certification. Prior replay recovery CI 4/4 PASS at `58b0331`, including full v3.4.2 coverage and Khronos/Three.js. New optional benchmark requires exact branch CI. No replacement of body/scalp/HairIR, no production acceptance or release advancement.
+
+## Unreleased ocular refinement
+[Actual ocular evidence](examples/ocular-refinement/README.md) and [workflow](references/ocular-refinement.md): exact licensed L1 baseline, bounded lid tilt, closed opaque corneal-shaped eye envelope with procedural iris/pupil, unchanged quad connectivity. 261/261 local tests; 80,130 anterior skin samples over ten eye/pose cases, zero inside, minimum gaps 0.305-0.401 mm. New isolated exact-candidate CI required; not physical optics or production anatomy.

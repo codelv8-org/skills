@@ -60,6 +60,18 @@ jobs:
           python scripts/reference_head.py "$D/base.obj" "$D/LICENSE.ASSETS.md" "$D/prior-fit/$SEL/head.glb" "$D/prior-fit/report.json" "$D/output"
           python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="TEMPLATE_DIAGNOSTIC_PASS" and r["selected"]=="stylized_l1" and r["selected_triangles"]==38972 and r["same_style_l1_to_l2_reduction"]["pass"] and r["selected_reference_distance"]["p95_mm"]<=5 and r["input_unchanged"] and not r["trials"]["adverse"]["eligible"] and r["production_visual"]=="REVIEW_REQUIRED"' "$D/output/report.json"
           python -m pip freeze > "$D/dependencies.txt"
+      - name: Reproduce bounded ocular refinement on exact licensed template
+        working-directory: skills/aaa-fantasy-character-studio
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/anatomical-reference"
+          python -m unittest discover -s scripts -p 'test_ocular_refine.py' -v 2>&1 | tee "$D/ocular-tests.txt"
+          ! grep -q 'skipped=' "$D/ocular-tests.txt"
+          python scripts/ocular_refine.py "$D/output/stylized_l1/head.glb" "$D/output/stylized_l1/head.meshir.json" "$D/output/report.json" "$D/output/selected-quad-cage.obj" "$D/output/ocular"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["status"]=="OCULAR_DIAGNOSTIC_PASS" and r["production_visual"]=="REVIEW_REQUIRED" and r["selected"]=="fit_a" and r["selected_triangles"]==38972 and r["selected_skin_quads"]==17246 and r["skin_deformation"]["protected_vertices"]==14390 and r["skin_deformation"]["protected_exact"] and r["baseline_unchanged"] and r["exact_total_samples"]==80130 and len(r["exact_pose_rows"])==10 and all(x["pass"] and x["inside_samples"]==0 and .10<=x["min_mm"]<=.80 and .90<=x["visible_ratio"]<=1.12 for x in r["exact_pose_rows"]) and all(not r["trials"][x]["eligible"] for x in ("oversized","too_shallow","near_contact","deep_gap"))' "$D/output/ocular/report.json"
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -74,7 +86,7 @@ jobs:
           import {createRequire} from 'node:module';
           const validator=createRequire(import.meta.url)('gltf-validator');
           const root=process.argv[2];const records={};
-          for(const name of ['reference','stylized_l1','stylized_l2']){
+          for(const name of ['reference','stylized_l1','stylized_l2','ocular/fit_a']){
             const f=path.join(root,name,'head.glb'),bytes=await fs.readFile(f);
             const report=await validator.validateBytes(new Uint8Array(bytes),{uri:name+'/head.glb'});
             records[name]={sha256:createHash('sha256').update(bytes).digest('hex'),report};
