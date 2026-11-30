@@ -8,7 +8,8 @@ from pathlib import Path
 from card_core import compile_mesh
 
 ORDER = ('blender_mcp', 'blender_cli', 'groomlab_mcp', 'groomlab_cli', 'native_python')
-GAME_CAPS = {'projected_strand_atlas', 'strand_card_lods', 'guide_proxy_dynamics', 'reviewed_root_patch'}
+FEEDBACK_CAPS = {'adaptive_card_lods','bounded_mask_refinement'}
+GAME_CAPS = FEEDBACK_CAPS | {'projected_strand_atlas', 'strand_card_lods', 'guide_proxy_dynamics', 'reviewed_root_patch'}
 CAPS = GAME_CAPS | {'guide_cards', 'native_groom', 'scalp_attachment', 'atlas_bake', 'dynamics', 'blend_export', 'groom_export', 'glb_export', 'visual_review', 'strand_geometry', 'strand_glb_export'}
 SUPPORTED = {
     'blender_mcp': CAPS - GAME_CAPS - {'groom_export','strand_geometry','strand_glb_export'}, 'blender_cli': CAPS - GAME_CAPS - {'groom_export','strand_geometry','strand_glb_export'},
@@ -58,6 +59,12 @@ def discover_local(location='unknown'):
         caps['reviewed_root_patch']={'status':'PASS','evidence':smoke_root()}
     except Exception as exc:
         caps['reviewed_root_patch']={'status':'FAIL','evidence':type(exc).__name__}
+    for name,fn in [('adaptive_card_lods','smoke_adaptive'),('bounded_mask_refinement','smoke_feedback')]:
+        try:
+            import feedback_smoke
+            caps[name]={'status':'PASS','evidence':getattr(feedback_smoke,fn)()}
+        except Exception as exc:
+            caps[name]={'status':'FAIL','evidence':type(exc).__name__}
     rows.append({'id':'native_python','location':location,'available':True,'approved':True,
                  'version':platform.python_version(),'capabilities':caps,'discovery':'bundled compiler'})
     return {'schema_version':'0.2','evidence_scope':'runtime discovery; external capabilities require real smoke tests','backends':rows}

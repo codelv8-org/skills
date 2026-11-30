@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.5.0 Alpha / projected atlas, crossed LOD and guide proxy",
+    "subtitle": "v0.6.0 Alpha / bounded feedback and adaptive LOD",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -97,14 +97,14 @@
       "col": 2,
       "type": "backend",
       "label": "Strand master",
-      "sublabel": "G2 / guide proxy",
-      "explanation": "Verify roots/ties; create native DCC or CPU strand master; optional pinned guide proxy with separate QA.",
+      "sublabel": "G2 / feedback",
+      "explanation": "Create verified strand master and optional guide proxy. Run bounded calibrated mask search; pin roots/ties and reject regression.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 28,
-          "end_line": 34,
+          "end_line": 36,
           "label": "SKILL.md"
         }
       ]
@@ -115,14 +115,14 @@
       "col": 3,
       "type": "backend",
       "label": "Atlas + card LOD",
-      "sublabel": "G3 / projection",
-      "explanation": "Project actual strand swatches, fit crossed cards, check alpha gutters, mip drift and LOD budgets.",
+      "sublabel": "G3 / adaptive",
+      "explanation": "Project actual swatches; allocate equal-budget curvature knots, compare actual GLBs and retain uniform on regression.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 36,
-          "end_line": 40,
+          "line": 38,
+          "end_line": 43,
           "label": "SKILL.md"
         }
       ]
@@ -134,13 +134,13 @@
       "type": "messagebus",
       "label": "Export + review",
       "sublabel": "G4 / exact file",
-      "explanation": "Reimport GLB/materials, inspect matched camera mask and actual geometry; engine checks separate.",
+      "explanation": "Reimport exact geometry and textures; check all-view mask metrics, absolute target and human approval separately.",
       "width": 168,
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 42,
-          "end_line": 46,
+          "line": 45,
+          "end_line": 49,
           "label": "SKILL.md"
         }
       ]
@@ -157,8 +157,8 @@
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 48,
-          "end_line": 52,
+          "line": 51,
+          "end_line": 55,
           "label": "SKILL.md"
         }
       ]
@@ -208,14 +208,14 @@
       "type": "security",
       "label": "Repair guides",
       "sublabel": "Root / tie / shape",
-      "explanation": "Repair reviewed root coverage, guide flow, pin/tie and clump; rerun affected motion/visual gates.",
+      "explanation": "Apply reviewed root patch or bounded offsets; regenerate strand master, compare exact masks and roll back failed trials.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
           "line": 28,
-          "end_line": 34,
+          "end_line": 36,
           "label": "SKILL.md"
         }
       ]
@@ -227,14 +227,14 @@
       "type": "security",
       "label": "Repair card LOD",
       "sublabel": "Alpha / shape",
-      "explanation": "Repair projection orientation, budget, angularity and alpha drift; retain failed trials.",
+      "explanation": "Compare uniform/adaptive same-master LOD; enforce budget and view guard, preserve failures and select exact SHA.",
       "width": 168,
       "icon": "decision",
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 36,
-          "end_line": 40,
+          "line": 38,
+          "end_line": 43,
           "label": "SKILL.md"
         }
       ]
@@ -252,8 +252,8 @@
       "sources": [
         {
           "path": "skills/asian-fantasy-hair-groom/SKILL.md",
-          "line": 42,
-          "end_line": 46,
+          "line": 45,
+          "end_line": 49,
           "label": "SKILL.md"
         }
       ]
@@ -370,9 +370,9 @@
       "title": "Evidence and limitations",
       "items": [
         "Exact source revision bound at integration; procedure, not live DCC execution.",
-        "139/139 tests; synthetic 280 fibers -> 840/392/168 card triangles; exact GLB reimport.",
-        "Cross projection improves side coverage on synthetic fixture; mask IoU is not real reference accuracy.",
-        "AO not baked; proxy motion and mip scales not engine proof. Native DCC, independent Agent and runtime QA pending."
+        "158 tests; synthetic bounded search objective improves but target REVIEW_REQUIRED. Retain rejected trials.",
+        "Equal-budget adaptive LOD uses sampled edge deviation and actual all-view selection; uniform SHA preserved.",
+        "Human approval, real reference, native DCC, independent Agent and engine QA remain pending."
       ]
     }
   ]

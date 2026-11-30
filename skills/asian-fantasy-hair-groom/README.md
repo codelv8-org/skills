@@ -1,4 +1,4 @@
-# Asian Fantasy Hair Groom v0.5.0 — Alpha
+# Asian Fantasy Hair Groom v0.6.0 — Alpha
 
 Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, CPU strand geometry, reviewed root patches, projected swatch atlas, crossed card LODs and guide-proxy PBD motion. No learned segmentation/depth, full automatic reconstruction, native Hair Curves graph, full physical atlas bake, dense dynamics, production rigging or game-ready certification.
 
@@ -30,7 +30,7 @@ python scripts/card_core.py guides-for-cards.json output-cards
 python scripts/vision_fixture.py new-vision-fixture
 ```
 
-Both image modes require a reviewed binary mask or explicitly reviewed polygon. Unknown rear/depth remains unknown. Measured axial orientation is modulo pi; signed direction and dense depth are NOT implemented. Sparse 3D point fitting only for manually matched calibrated orthographic views. Keep the reference files alongside the hashed report and use `references/vision-reference.md` and `references/hairir.md`. Analysis-only (zero guides) cannot export cards. Native cross-backend graph/attachment parity is NOT TESTED. See `examples/vision-hairir/vision-evidence.webp`, `qa_evidence.json`, `hairir.json`, `version-comparison.webp` and `test-log.txt` for actual synthetic results. No user reference images are packaged.
+Both image modes require a reviewed binary mask or explicitly reviewed polygon. Unknown rear/depth remains unknown. Measured axial orientation is modulo pi; automatic signed direction and dense depth are NOT implemented. Sparse 3D point fitting only for manually matched calibrated orthographic views. Keep the reference files alongside the hashed report and use `references/vision-reference.md` and `references/hairir.md`. Analysis-only (zero guides) cannot export cards. Native cross-backend graph/attachment parity is NOT TESTED. See `examples/vision-hairir/vision-evidence.webp`, `qa_evidence.json`, `hairir.json`, `version-comparison.webp` and `test-log.txt` for actual synthetic results. No user reference images are packaged.
 
 ## Reviewed stroke fitting and native strand master (v0.4.0)
 
@@ -57,6 +57,15 @@ python -m unittest discover -s tests -v
 ```
 
 Measured public synthetic fixture: 14 guides / 280 fibers / 53,760 master triangles to 28 crossed cards with LOD0/1/2 = 840/392/168 triangles; 512x512 atlas; all exact GLB/material reimports pass. Side mask IoU 0.037 (parallel trial) to 0.818 (crossed LOD0); not a real reference score. Guide proxy: 61 frames, zero pin error, max relative segment error 0.759%; reviewed root occupancy 14/15 to 15/15, no automatic crown repair. 139/139 tests passed (110 retained + 29 new). Public inputs synthetic only. Native DCC, independent Agent, dense dynamics, AO, target-engine mips, performance and visual reference fidelity NOT TESTED/NOT BAKED. See `examples/game-lod/` for actual models, image evidence, reports and test log.
+
+## Visual feedback and adaptive LOD (v0.6.0)
+
+See [visual-feedback contract](references/visual-feedback.md). Bounded reviewed calibrated multiview masks, region-local smooth guide offset proposals, exact regenerated GLB render/score, strict rollback, fixed roots/ties. Single or uncalibrated reference remains blocked for optimizer. Adaptive swept-edge allocation preserves global sample/triangle budget; select using matched-view offline mask comparison. Human visual approval still required. 158/158 tests PASS; narrow search rolls back; wider synthetic search improves objective 0.389 -> 0.550, still REVIEW_REQUIRED. Equal-budget synthetic LOD selection uniform/uniform/adaptive; seven v0.5 uniform assets SHA-identical. No actual-reference match, engine or independent Agent certification.
+
+```sh
+python scripts/feedback_fixture.py new-feedback-fixture
+python scripts/backend_router.py --location hosted --require adaptive_card_lods bounded_mask_refinement
+```
 
 ## Backend routing
 

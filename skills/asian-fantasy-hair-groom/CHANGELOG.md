@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.0 — 2026-11-30 — Alpha
+
+### Added
+- Reviewed calibrated multiview feedback contract, visible-mask and contour objective, residual boards, bounded region-local guide search, exact regenerated/reimported GLB, rollback and human approval gate. Narrow objective/constraint smoke, actual synthetic end-to-end fixture.
+- Equal-budget sampled swept-edge adaptive LOD, recorded per-card knots and exact exported GLB comparison/selection with per-view guard and SHA-verified copies. No new dependencies. 158/158 automated tests PASS (139 retained + 19 new).
+
+### Changed / fixed
+- Original uniform remains default; all seven retained uniform GLB/map hashes match exactly. Source fixture, HairIR 0.3.0 and native strand semantics preserved; no breaking changes or removed files. Narrow search rejected 8/8 proposals; wider 12-trial search accepted one and raised objective 0.38936 -> 0.55034, worst IoU 0.17982 -> 0.32519, still REVIEW_REQUIRED. Public synthetic adaptive LOD0/1 rolled back to uniform, LOD2 selected at same budget. v0.5 CI verified success; v0.6 native Archify/CI pending.
+
+### Known limitations / pending
+- Reviewed mask/camera flags are provenance assertions, not automatic calibration. No single-view or uncalibrated image optimizer, global convergence, learned depth/segmentation, anatomical/self collision, appearance/material optimization or automatic crown repair. Thin fibers alias at low resolution. Adaptive allocation may reduce chord error yet worsen IoU; roll back per-view. AO, target-engine mipmaps, tangents, overdraw, FPS/VRAM, live DCC and independent Agent NOT TESTED. Alpha; full production benchmark remains pending. Retained concept overview; new visual comparisons are actual synthetic geometry, not fabricated likeness.
+
 ## 0.5.0 — 2026-11-30 — Alpha
 
 ### Added

@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.4.0",
+  "fibers_per_guide": 20,
+  "subclumps": 4,
+  "samples": 24,
+  "sides": 4,
+  "radius_m": 0.00022,
+  "bundle_spread_m": 0.006,
+  "root_spread": 0.65,
+  "tip_clump": 0.5,
+  "micro_wave_m": 0.00035,
+  "parent_blend": 0.12,
+  "max_triangles": 120000,
+  "proxy_ellipsoid": {
+    "scope": "authored_proxy_only",
+    "center_m": [
+      0,
+      0,
+      0.13
+    ],
+    "axes_m": [
+      0.075,
+      0.085,
+      0.1
+    ]
+  }
+}

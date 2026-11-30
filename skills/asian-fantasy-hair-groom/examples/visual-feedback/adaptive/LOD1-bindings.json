@@ -1,0 +1,534 @@
+[
+  {
+    "region": "curtain",
+    "guide_id": "curtain-00",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 0,
+    "first_triangle": 0,
+    "triangle_count": 18,
+    "longitudinal_knots": [
+      0.0,
+      0.041613705040194154,
+      0.12948849827112086,
+      0.21476315545108265,
+      0.30066545861124333,
+      0.3866461201705171,
+      0.5164607485931553,
+      0.7352263195033494,
+      0.8673412164642258,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-00",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 20,
+    "first_triangle": 18,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08568016036355695,
+      0.17214486044910998,
+      0.30066545861124333,
+      0.42977316127001347,
+      0.7352263195033494,
+      0.8673412164642258,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-01",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 36,
+    "first_triangle": 32,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.1293161900488721,
+      0.258623059456974,
+      0.3877230997543335,
+      0.5176364862719822,
+      0.6923464899197279,
+      0.8239753083531431,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-01",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 52,
+    "first_triangle": 46,
+    "triangle_count": 12,
+    "longitudinal_knots": [
+      0.0,
+      0.1293161900488721,
+      0.258623059456974,
+      0.3877230997543335,
+      0.5611960217074715,
+      0.7362140928937554,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-02",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 66,
+    "first_triangle": 58,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.13182470393639792,
+      0.2627208755261961,
+      0.3501388497404477,
+      0.480994415575875,
+      0.6979000486280528,
+      0.827451778641685,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-02",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 82,
+    "first_triangle": 72,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08802604795828745,
+      0.2627208755261961,
+      0.3938040989922681,
+      0.5679698563599442,
+      0.6979000486280528,
+      0.827451778641685,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-03",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 98,
+    "first_triangle": 86,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08630970139154014,
+      0.25843756539728713,
+      0.3872862589318804,
+      0.5611188750093151,
+      0.6925179882752693,
+      0.8241633155098854,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-03",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 114,
+    "first_triangle": 100,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.1295008777409393,
+      0.25843756539728713,
+      0.3442288760252215,
+      0.5611188750093151,
+      0.6925179882752693,
+      0.8241633155098854,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-04",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 130,
+    "first_triangle": 114,
+    "triangle_count": 12,
+    "longitudinal_knots": [
+      0.0,
+      0.08632159826993949,
+      0.2583356223487561,
+      0.3441878552214447,
+      0.5613804728752868,
+      0.6927734247169381,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-04",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 144,
+    "first_triangle": 126,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08632159826993949,
+      0.21547834021745912,
+      0.3441878552214447,
+      0.517672300548539,
+      0.6489396523689231,
+      0.7804885750012717,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-05",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 160,
+    "first_triangle": 140,
+    "triangle_count": 12,
+    "longitudinal_knots": [
+      0.0,
+      0.21481828207319295,
+      0.30217170675044547,
+      0.5203037476063062,
+      0.6502658455070662,
+      0.7806551929442287,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-05",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 174,
+    "first_triangle": 152,
+    "triangle_count": 12,
+    "longitudinal_knots": [
+      0.0,
+      0.21481828207319295,
+      0.3459593364604701,
+      0.5203037476063062,
+      0.6502658455070662,
+      0.7806551929442287,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-06",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 188,
+    "first_triangle": 164,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.04360270889711336,
+      0.1953125,
+      0.30687510475791324,
+      0.48192664855656375,
+      0.6116314086530774,
+      0.7409066319724092,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-06",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 204,
+    "first_triangle": 178,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.04360270889711336,
+      0.21869230750238292,
+      0.30687510475791324,
+      0.48192664855656375,
+      0.6116314086530774,
+      0.7409066319724092,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-07",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 220,
+    "first_triangle": 192,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.04335329911292515,
+      0.17485712519862753,
+      0.2621196013865204,
+      0.3931284539880716,
+      0.5670507364218633,
+      0.6969554829781891,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-07",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 236,
+    "first_triangle": 206,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.04335329911292515,
+      0.17485712519862753,
+      0.2621196013865204,
+      0.3931284539880716,
+      0.5670507364218633,
+      0.6969554829781891,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-08",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 252,
+    "first_triangle": 220,
+    "triangle_count": 16,
+    "longitudinal_knots": [
+      0.0,
+      0.04363644880146887,
+      0.17513982682636298,
+      0.26227584004100013,
+      0.48061364774816334,
+      0.5677771425262893,
+      0.6980010995259918,
+      0.8708191272289485,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-08",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 270,
+    "first_triangle": 236,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.04363644880146887,
+      0.21869806905792158,
+      0.305902909926548,
+      0.5242131313001195,
+      0.6980010995259918,
+      0.8708191272289485,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-09",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 286,
+    "first_triangle": 250,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.21502789901650265,
+      0.3012381517253341,
+      0.43194096891827555,
+      0.5195110673891893,
+      0.6508739391867711,
+      0.8690450289965971,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-09",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 302,
+    "first_triangle": 264,
+    "triangle_count": 12,
+    "longitudinal_knots": [
+      0.0,
+      0.21502789901650265,
+      0.34465278731707927,
+      0.5195110673891893,
+      0.6508739391867711,
+      0.8690450289965971,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-10",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 316,
+    "first_triangle": 276,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.12889049394773577,
+      0.21557164867432957,
+      0.43329040341528635,
+      0.5201782842523597,
+      0.6505463442187299,
+      0.824977955621193,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-10",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 332,
+    "first_triangle": 290,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.12889049394773577,
+      0.21557164867432957,
+      0.38980790699644846,
+      0.5201782842523597,
+      0.6505463442187299,
+      0.824977955621193,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-11",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 348,
+    "first_triangle": 304,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.1278651068747342,
+      0.21340399094526977,
+      0.3859532536645223,
+      0.5160138717242261,
+      0.6032053506473957,
+      0.8227890986648722,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-11",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 364,
+    "first_triangle": 318,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.0851030485941041,
+      0.21340399094526977,
+      0.3859532536645223,
+      0.5160138717242261,
+      0.6032053506473957,
+      0.8227890986648722,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-12",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 380,
+    "first_triangle": 332,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08652132623484673,
+      0.17349789288214215,
+      0.3460364450462082,
+      0.475067282266127,
+      0.604747207574133,
+      0.8235765110454146,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-12",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 396,
+    "first_triangle": 346,
+    "triangle_count": 14,
+    "longitudinal_knots": [
+      0.0,
+      0.08652132623484673,
+      0.17349789288214215,
+      0.3460364450462082,
+      0.475067282266127,
+      0.604747207574133,
+      0.8235765110454146,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-13",
+    "subcluster": 0,
+    "source_fiber_count": 20,
+    "first_vertex": 412,
+    "first_triangle": 360,
+    "triangle_count": 16,
+    "longitudinal_knots": [
+      0.0,
+      0.0855570303673271,
+      0.17434834394827933,
+      0.21746023832814662,
+      0.34801897806610976,
+      0.4781438291610978,
+      0.5649042793593717,
+      0.7823290090279109,
+      1.0
+    ]
+  },
+  {
+    "region": "curtain",
+    "guide_id": "curtain-13",
+    "subcluster": 1,
+    "source_fiber_count": 20,
+    "first_vertex": 430,
+    "first_triangle": 376,
+    "triangle_count": 16,
+    "longitudinal_knots": [
+      0.0,
+      0.0855570303673271,
+      0.17434834394827933,
+      0.21746023832814662,
+      0.3914322768060281,
+      0.4781438291610978,
+      0.5649042793593717,
+      0.7823290090279109,
+      1.0
+    ]
+  }
+]

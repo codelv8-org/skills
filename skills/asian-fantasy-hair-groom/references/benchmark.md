@@ -12,3 +12,7 @@ Compare the same retained v0.2 guide payload through HairIR migration and legacy
 
 ## v0.4 matched representation fixture
 Public synthetic known-camera guide fit: use the exact same fitted 14 guides and scalp for v0.3 ribbons and v0.4 tubes, matched cameras and neutral rasterizer. Compare counts/shape and scope, not performance parity (different geometry targets). See `examples/native-strands/qa_evidence.json` and `version-comparison.webp`. AI Chat actual geometry only; independent Agent and live native DCC NOT_TESTED. No user reference included.
+
+## v0.6 paired evidence
+
+Retain v0.5 uniform GLBs/maps, same exact unmodified strand master, scalp, renderer, camera and sampling for adaptive comparisons. Separate perturbed-guide synthetic recovery from same-master LOD metrics. Archive all failed proposals/metrics/IR/masks and selected exact GLB, source/mask hashes and limits. Independent Agent mode NOT TESTED; no fabricated paired image. Full real-reference benchmark needs actual calibrated source and target DCC/engine evidence.

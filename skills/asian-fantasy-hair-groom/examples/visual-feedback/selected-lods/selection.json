@@ -1,0 +1,23 @@
+{
+  "scope": "offline same-master mask selection; no game certification",
+  "lods": {
+    "LOD0": {
+      "source": "uniform",
+      "sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+      "source_sha256": "4cf2ad014224ad9d3ad85f23ca7fe173e580170e00ccb40e1efb0c688bdb03fd",
+      "visual_approval": "REVIEW_REQUIRED"
+    },
+    "LOD1": {
+      "source": "uniform",
+      "sha256": "c2accc10091a8f0d46d35777671b9e0eb51632f242d701351e050d790cc19666",
+      "source_sha256": "c2accc10091a8f0d46d35777671b9e0eb51632f242d701351e050d790cc19666",
+      "visual_approval": "REVIEW_REQUIRED"
+    },
+    "LOD2": {
+      "source": "adaptive",
+      "sha256": "74300f4a6b4dc5b47db0a9b9d9151778aee05ee31283e281eefbbcacce835e50",
+      "source_sha256": "74300f4a6b4dc5b47db0a9b9d9151778aee05ee31283e281eefbbcacce835e50",
+      "visual_approval": "REVIEW_REQUIRED"
+    }
+  }
+}
