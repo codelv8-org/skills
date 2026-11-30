@@ -8,11 +8,11 @@ from pathlib import Path
 from card_core import compile_mesh
 
 ORDER = ('blender_mcp', 'blender_cli', 'groomlab_mcp', 'groomlab_cli', 'native_python')
-CAPS = {'guide_cards', 'native_groom', 'scalp_attachment', 'atlas_bake', 'dynamics', 'blend_export', 'groom_export', 'glb_export', 'visual_review'}
+CAPS = {'guide_cards', 'native_groom', 'scalp_attachment', 'atlas_bake', 'dynamics', 'blend_export', 'groom_export', 'glb_export', 'visual_review', 'strand_geometry', 'strand_glb_export'}
 SUPPORTED = {
-    'blender_mcp': CAPS - {'groom_export'}, 'blender_cli': CAPS - {'groom_export'},
-    'groomlab_mcp': CAPS - {'blend_export'}, 'groomlab_cli': CAPS - {'blend_export'},
-    'native_python': {'guide_cards'},
+    'blender_mcp': CAPS - {'groom_export','strand_geometry','strand_glb_export'}, 'blender_cli': CAPS - {'groom_export','strand_geometry','strand_glb_export'},
+    'groomlab_mcp': CAPS - {'blend_export','strand_geometry','strand_glb_export'}, 'groomlab_cli': CAPS - {'blend_export','strand_geometry','strand_glb_export'},
+    'native_python': {'guide_cards','strand_geometry','strand_glb_export'},
 }
 POLICIES = {'hosted_only', 'allow_local'}
 
@@ -34,6 +34,12 @@ def discover_local(location='unknown'):
         caps={'guide_cards':{'status':'PASS','evidence':'in-process smoke: four triangles'}}
     except Exception as exc:
         caps={'guide_cards':{'status':'FAIL','evidence':type(exc).__name__}}
+    try:
+        from native_strands import smoke
+        evidence=smoke()
+        for k in ('strand_geometry','strand_glb_export'):caps[k]={'status':'PASS','evidence':evidence}
+    except Exception as exc:
+        for k in ('strand_geometry','strand_glb_export'):caps[k]={'status':'FAIL','evidence':type(exc).__name__}
     rows.append({'id':'native_python','location':location,'available':True,'approved':True,
                  'version':platform.python_version(),'capabilities':caps,'discovery':'bundled compiler'})
     return {'schema_version':'0.2','evidence_scope':'runtime discovery; external capabilities require real smoke tests','backends':rows}

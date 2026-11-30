@@ -1,0 +1,188 @@
+{
+  "status": "PASS_FIT_ONLY",
+  "scope": "reviewed sparse indexed strokes; not a full reference reconstruction",
+  "guides": [
+    {
+      "guide_id": "curtain-00",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 3.273069708340169e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-01",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 4.0194366942304644e-14,
+      "pre_pin_root_error_m": 1.5515838457795457e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-02",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 1.5515838457795457e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-03",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 5.637184056103667e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-04",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 3.179800655392251e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-05",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 6.938893903907228e-18,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-06",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 5.684341886080802e-14,
+      "pre_pin_root_error_m": 5.745575946153046e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-07",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 5.684341886080802e-14,
+      "pre_pin_root_error_m": 5.745575946153046e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-08",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 6.938893903907228e-18,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-09",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 3.179800655392251e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-10",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 5.637184056103667e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-11",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 1.5515838457795457e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-12",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 1.962615573354719e-17,
+      "condition": 1.4142135623730951
+    },
+    {
+      "guide_id": "curtain-13",
+      "status": "observed_projection",
+      "samples": 20,
+      "max_reprojection_px": 2.842170943040401e-14,
+      "pre_pin_root_error_m": 3.273069708340169e-17,
+      "condition": 1.4142135623730951
+    }
+  ],
+  "scalp_bindings": {
+    "status": "PASS",
+    "scope": "rest-pose scalp barycentric root distances only",
+    "tolerance_m": 0.0005,
+    "distances": [
+      {
+        "guide_id": "curtain-00",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-01",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-02",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-03",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-04",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-05",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-06",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-07",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-08",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-09",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-10",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-11",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-12",
+        "distance_m": 0.0
+      },
+      {
+        "guide_id": "curtain-13",
+        "distance_m": 0.0
+      }
+    ],
+    "unverified_guides": [],
+    "collision": "NOT_TESTED",
+    "deformation": "NOT_TESTED"
+  },
+  "unknown_hidden_geometry": true,
+  "automatic_matching": "NOT_IMPLEMENTED",
+  "automatic_depth": "NOT_IMPLEMENTED",
+  "automatic_segmentation": "NOT_IMPLEMENTED"
+}

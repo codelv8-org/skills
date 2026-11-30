@@ -1,6 +1,6 @@
-# Asian Fantasy Hair Groom v0.3.0 — Alpha
+# Asian Fantasy Hair Groom v0.4.0 — Alpha
 
-Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Does NOT implement learned semantic segmentation, automatic dense depth, automatic 2D-to-full-groom reconstruction, automated native Hair Curves attachment, full PBR atlas baking, simulation or production rigging in this version.
+Multi-backend, Blender-native-first grooming skill for Xianxia/Wuxia/fantasy long hair, editable strand masters and game hair cards. Includes reviewed-mask vision analysis for single images and blueprints, canonical HairIR with loss-aware legacy card adapter, fail-closed backend router, opt-in MCP inventory, Blender/GroomLab recipes, research-based production and addon selection guidance, deterministic guide-to-ribbon compiler, static addon inspector, untested Blender handoff, schemas, fixture and test evidence. Adds reviewed-stroke fitting, local orientation tracing and CPU strand geometry. Does NOT implement learned semantic segmentation, automatic dense depth, automatic 2D-to-full-groom reconstruction, automated native Hair Curves attachment, full PBR atlas baking, simulation or production rigging in this version.
 
 ## Install and run
 - Chat: import the single-skill ZIP where Skills upload is supported; use the prompt below. Capability checks determine actual available output. Without Blender, native .blend creation is blocked; hosted Python can run the diagnostic.
@@ -15,7 +15,7 @@ blender --background --factory-startup --python scripts/blender_probe.py
 blender --background --factory-startup --python scripts/blender_import.py -- output-fixture/guides.json output-fixture/card_mesh.json handoff.blend
 ```
 
-## Vision analysis and HairIR (new)
+## Vision analysis and HairIR (retained)
 
 Use a preinstalled/approved isolated environment for the optional vision stack; install `scripts/requirements-vision.txt` only with permission. Full tests use NumPy, OpenCV, Pillow, Matplotlib, trimesh and jsonschema. The portable HairIR validator remains stdlib-only. The existing 35 router/core tests can be run separately without the new vision dependencies.
 
@@ -31,6 +31,20 @@ python scripts/vision_fixture.py new-vision-fixture
 ```
 
 Both image modes require a reviewed binary mask or explicitly reviewed polygon. Unknown rear/depth remains unknown. Measured axial orientation is modulo pi; signed direction and dense depth are NOT implemented. Sparse 3D point fitting only for manually matched calibrated orthographic views. Keep the reference files alongside the hashed report and use `references/vision-reference.md` and `references/hairir.md`. Analysis-only (zero guides) cannot export cards. Native cross-backend graph/attachment parity is NOT TESTED. See `examples/vision-hairir/vision-evidence.webp`, `qa_evidence.json`, `hairir.json`, `version-comparison.webp` and `test-log.txt` for actual synthetic results. No user reference images are packaged.
+
+## Reviewed stroke fitting and native strand master (v0.4.0)
+
+Use [native strand reference](references/native-strands.md) and the two new schemas. Optional native stack requires NumPy/trimesh; `scripts/requirements-native.txt` also includes the existing vision and Numba preview stack. Install only in approved disposable environment. Reuse exact scalp and HairIR 0.3.0, with reviewed signed strokes, confirmed indexed samples, calibrated orthographic views or explicit single-view normal-coordinate prior. Uncalibrated images remain authored/analysis-only. Native Python is not a DCC or production groom. Outputs `strands.npz`, binding manifest, settings, exact reimported GLB and geometry QA. Separate game cards path stays unchanged.
+
+```sh
+python scripts/guide_reconstruction.py fit examples/native-strands/fit-multi.json output-fit
+python scripts/native_strands.py output-fit/fitted.hairir.json examples/native-strands/inputs/scalp.json examples/native-strands/strand-settings.json output-strands
+python scripts/strand_preview.py output-strands/strands.glb examples/native-strands/inputs/scalp.json output-preview --origin 0 .025 .09 --extent .43
+python scripts/strand_fixture.py new-native-fixture
+python scripts/backend_router.py --location hosted --require strand_geometry strand_glb_export
+```
+
+**Measured synthetic fixture:** 14 fitted guides -> 280 fibers, 27,440 vertices, 53,760 triangles. Same-guide v0.3 card representation 840 vertices/1,064 triangles. Exact GLB reimport and verified generated rest roots; analytic reprojection is not real-image accuracy. See `examples/native-strands/`. 110/110 tests passed; Blender/GroomLab, independent Agent, real likeness, learned segmentation/depth, atlas, dynamics and engine performance not verified. Offline tube master may be much heavier than card mesh. No proprietary dependencies or model weights bundled.
 
 ## Backend routing
 
@@ -65,6 +79,7 @@ See `examples/diagnostic/preview.png`, `cards.obj`, `cards.glb`, `guides.json`, 
 - `scripts/card_core.py`: deterministic ribbon geometry with UV and budget report; `inspect_addon.py`: static archive and manifest inspection.
 - `scripts/fixture.py`: synthetic guide generation + real mesh preview and OBJ/GLB reimport; `blender_probe.py`, `blender_import.py`: untested runtime probes/handoff (editable ordinary splines, not native scalp-bound hair curves).
 - `scripts/vision_reference.py`, `hair_ir.py`, `vision_fixture.py`: deterministic image evidence, canonical interchange and synthetic regression.
+- `scripts/guide_reconstruction.py`, `native_strands.py`, `strand_preview.py`, `strand_fixture.py`: reviewed stroke tracing/fitting, deterministic region-local fiber expansion, exact GLB validation, CPU preview and benchmark.
 - `templates/`: vision/HairIR schemas, legacy schema, guide input and atlas/QA examples; `tests/`: regression tests; `examples/diagnostic/`: actual output.
 - `catalog/`: candidate metadata/workflow draft, not deployed. Source revision must be bound to an actual repo commit; native Archify rendering pending.
 

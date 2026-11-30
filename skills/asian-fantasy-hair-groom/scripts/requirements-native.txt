@@ -1,0 +1,3 @@
+# Existing reviewed-mask and HairIR dependencies plus CPU preview renderer.
+-r requirements-vision.txt
+numba>=0.61,<1

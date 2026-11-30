@@ -1,4 +1,4 @@
-# Vision reference evidence (v0.3.0)
+# Vision reference evidence (0.3.0 contract retained in v0.4)
 
 ## Scope and research basis
 Use image understanding to author an explicit evidence manifest; do not substitute a guessed 3D groom for input geometry. HairStep (CVPR 2023) uses directional strand and depth representations, NeuralHDHair (CVPR 2022) predicts volumetric occupancy/orientation, and Im2Haircut (ICCV 2025) combines a trained hair prior with local optimization. These demonstrate why segmentation, 2D direction, depth and priors must be distinguished. This release implements a deterministic, reviewed-mask **axial texture** field and calibrated sparse correspondence fitting. It does not reproduce any of those learned methods, ship pretrained weights, or estimate dense depth automatically. Treat data/model licensing separately from code licensing; opt-in only after checking the exact artifact, commercial restrictions, compute location, memory and reproducible version. Never download or send images to a remote model without permission.
@@ -30,3 +30,6 @@ Outputs: source crops, reviewed masks, overlays, orientation preview PNG, orient
 
 ## Transfer and repair
 Store `reference-analysis.json` in HairIR as a hashed report and preserve all referenced files. Analysis-only HairIR deliberately contains zero guides; card export must fail. Author/fit guide points against actual scalp/head geometry and only bind observed projections where measured. Use [hairir.md](hairir.md). Correct crop/mask/landmarks, verify camera and scalp, then iterate primary guide silhouette before dense grooming. Native adapters must read actual backend schemas and preserve source HairIR; use loss manifest for unsupported properties. If an image-only request asks for planning, return 2D evidence; if geometry is requested but no backend/scalp, report PARTIAL/BLOCKED and offer explicitly labeled diagnostic, not a production hairstyle. Do not publish user images or derivatives without authorization; public showcase uses synthetic input only.
+
+## v0.4 reviewed stroke extension
+Use [native-strands.md](native-strands.md) for signed local trace suggestions and confirmed indexed calibrated stroke fitting. A fitted guide with an explicit single-view prior is inferred; automatic matching, learned depth and full hair recovery are not implemented.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Asian Fantasy Hair Groom"
-  short_description: "Vision reference analysis, HairIR, multi-backend hair grooming"
-  default_prompt: "Build an editable fantasy hairstyle from a single reference image or multiview blueprint, preserve uncertain views in HairIR, using verified Blender MCP/CLI or GroomLab fallback, with measured QA."
+  short_description: "Reviewed image-to-guide fit, HairIR, native strands and multi-backend grooming"
+  default_prompt: "Build an editable fantasy hairstyle from a single reference image or multiview blueprint, preserve uncertain views in HairIR, using verified Blender MCP/CLI or GroomLab fallback, or CPU strand geometry, with measured QA."

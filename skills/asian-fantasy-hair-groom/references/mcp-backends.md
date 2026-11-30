@@ -34,3 +34,6 @@ Use the agent's own MCP client when available (do not launch another server unne
 
 ## Interchange contract boundary
 0.2 retains authored guide JSON schema 0.1 (meters, named groups, points, width, UV); no full HairIR or automatic bidirectional translator yet. Store master native file, coordinate transform/units, scalp mesh topology hash, region mask sources, guide IDs and tie dependencies, export format and any loss separately. On reroute verify same scale, roots, flow, guide count, silhouette, material/atlas and rig before claiming preserved quality. 0.3 is the dedicated unified HairIR milestone.
+
+## v0.4 native fallback capabilities
+`strand_geometry` and `strand_glb_export` are distinct from `native_groom`, `scalp_attachment`, `glb_export` (general target), `atlas_bake` and `dynamics`. The bundled hosted Python probe uses a tiny two-fiber synthetic bound-root and reimport smoke; optional dependencies missing -> FAIL. Run exact candidate QA afterward. Never substitute tubes for a requested Blender/GroomLab master or game LOD. See [native-strands.md](native-strands.md).

@@ -9,3 +9,6 @@ Use identical scalp, authored guides, seed, output budget and calibrated cameras
 
 ## 0.3 vision and HairIR benchmark
 Compare the same retained v0.2 guide payload through HairIR migration and legacy adapter, then compile/render with unchanged parameters. Check exact guide JSON, mesh SHA and image pixels; this measures non-regression only. Run analytic stripe angles and known-camera sparse landmarks separately. For reference intake use single view and multiview of same source, report mask provenance, orientation valid fraction, unknown regions and camera status. No measured 3D fidelity without calibrated real reference/head. Preserve low-coverage and blocked results. See examples/vision-hairir. Independent Agent mode remains NOT_TESTED; publish real preview only for actually executed Chat fixture. Never publish private reference derivatives.
+
+## v0.4 matched representation fixture
+Public synthetic known-camera guide fit: use the exact same fitted 14 guides and scalp for v0.3 ribbons and v0.4 tubes, matched cameras and neutral rasterizer. Compare counts/shape and scope, not performance parity (different geometry targets). See `examples/native-strands/qa_evidence.json` and `version-comparison.webp`. AI Chat actual geometry only; independent Agent and live native DCC NOT_TESTED. No user reference included.

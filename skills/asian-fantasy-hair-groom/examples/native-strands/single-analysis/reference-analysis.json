@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.3.0",
+  "mode": "single",
+  "sparse_landmark_estimates": [],
+  "scope": "reviewed 2D evidence; no automatic 3D reconstruction",
+  "view_count": 1,
+  "views": [
+    {
+      "id": "front",
+      "label": "front",
+      "source_sha256": "4f0948c5eacb8583c6306768a887ef9e21c55c5fea3ed394c8d722dcf97db83a",
+      "source_size_px": [
+        400,
+        400
+      ],
+      "crop_px": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "crop_size_px": [
+        400,
+        400
+      ],
+      "mask_method": "synthetic_ground_truth",
+      "mask_sha256": "bf4c65d64191fcef5e5c29adcc56ce2bf5af0d62e67fdf57ed389714192f43a2",
+      "mask_file": "front-mask.png",
+      "hair_pixels": 38409,
+      "mask_bbox_px": [
+        110,
+        96,
+        290,
+        365
+      ],
+      "landmarks": [],
+      "camera": {
+        "kind": "orthographic_affine_px",
+        "status": "calibrated",
+        "basis": "synthetic exact camera",
+        "matrix": [
+          [
+            1000,
+            0,
+            0,
+            200
+          ],
+          [
+            0,
+            0,
+            -1000,
+            285
+          ]
+        ]
+      },
+      "orientation": {
+        "kind": "axial_mod_pi",
+        "method": "structure_tensor",
+        "sigma_px": 1.7,
+        "coherence_min": 0.35,
+        "energy_min": 1e-05,
+        "file": "front-orientation.npz",
+        "sha256": "4eb1eeb7e41a7c2bcfebdba77220c24f0664da286fc21bcd431860946c595f35",
+        "valid_pixels": 24814,
+        "valid_fraction_of_mask": 0.646046499518342,
+        "coverage_status": "MEASURED_2D",
+        "mean_coherence_valid": 0.923651397228241,
+        "signed_root_to_tip": "NOT_INFERRED"
+      },
+      "depth": {
+        "status": "unknown",
+        "reason": "No measured or approved depth supplied"
+      }
+    }
+  ],
+  "unobserved": [
+    "hidden fibers and actual human hair anatomy"
+  ],
+  "calibrated_view_count": 1,
+  "hidden_geometry": "UNKNOWN_OR_INFERRED_NOT_CERTIFIED",
+  "g1_status": "PARTIAL",
+  "full_hairstyle_match": "NOT_TESTED",
+  "automatic_segmentation": "NOT_IMPLEMENTED",
+  "automatic_depth": "NOT_IMPLEMENTED"
+}

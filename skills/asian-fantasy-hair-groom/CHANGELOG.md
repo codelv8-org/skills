@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.0 — 2026-11-30 — Alpha
+
+### Added
+- Reviewed root-to-tip stroke tracing from axial field, checked mask hashes/segments, calibrated indexed multiview least-squares fit, approved explicit single-view normal-coordinate prior, bound scalp root and reprojection QA; preserves unknown hidden geometry.
+- CPU Native Strand Engine: region-local hierarchical subclumps, exact barycentric sibling roots, tie pinning, arc-length resampling, parallel-transport tube rings, fiber taper and deterministic budgeted GLB export/reimport; optional labeled analytic proxy centerline correction.
+- Separate router capabilities `strand_geometry` and `strand_glb_export` with executable synthetic smoke; no promotion to native DCC groom. New schemas, CLI, native preview and actual matched-guide public benchmark.
+
+### Changed / fixed
+- Preserve HairIR schema 0.3.0 and legacy card compiler. G1 separates calibrated stroke fit from inferred prior; G2 differentiates offline strand master from game cards. Explicit block on missing prior, invalid camera, mask crossing, nonfinite geometry and over-budget mesh. CPU renderer scalarized after high-resolution run exceeded time budget.
+- 110/110 tests pass (77 retained + 33 new). Synthetic fixture: 14 guides, 280 fibers, 27,440 vertices, 53,760 triangles; exact GLB reimport; v0.3 card baseline 1,064 triangles using same guide set. Analytic correspondence only; no reference-match score. No breaking HairIR changes, no removed functionality.
+
+### Known limitations / pending
+- No learned segmentation/depth adapter, automatic cross-view correspondence, full real-image reconstruction, region-wide geodesic root distribution or actual anatomical collision solver. Reviewed strokes required; single-view metric prior is inferred. Thin fibers may alias; root coverage depends on source guides; offline triangle mesh is far larger than game cards. No PBR atlas, physics, engine performance or live Blender/GroomLab graph integration. Independent AI Agent and matched production reference visual benchmark NOT TESTED. Overview concept retained; public examples synthetic only. Alpha, not AAA/game-ready.
+
 ## 0.3.0 — 2026-11-30 — Alpha
 
 ### Added

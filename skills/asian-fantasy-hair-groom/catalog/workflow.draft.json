@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "Asian Fantasy Hair Groom - Workflow",
-    "subtitle": "v0.3.0 Alpha / Vision and HairIR",
+    "subtitle": "v0.4.0 Alpha / reviewed guide fit and native strands",
     "output": "assets/skill-workflows/asian-fantasy-hair-groom.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -61,8 +61,8 @@
       "col": 0,
       "type": "security",
       "label": "Runtime / backend router",
-      "sublabel": "MCP / CLI / native",
-      "explanation": "Discover verified runtime capabilities, compute policy, and required scope.",
+      "sublabel": "MCP / CLI / CPU",
+      "explanation": "Discover verified capability, compute policy and distinct strand geometry vs native groom scope.",
       "width": 168,
       "sources": [
         {
@@ -78,9 +78,9 @@
       "lane": "main",
       "col": 1,
       "type": "external",
-      "label": "Vision evidence + HairIR",
+      "label": "Vision + reviewed guide fit",
       "sublabel": "Single / multiview",
-      "explanation": "Review masks, axial fields, calibrated landmarks and unknowns; preserve reference evidence, scalp and guide design in HairIR.",
+      "explanation": "Review masks and signed strokes; calibrated same-index fit or explicit inferred prior; preserve unknowns in HairIR.",
       "width": 168,
       "sources": [
         {
@@ -96,9 +96,9 @@
       "lane": "main",
       "col": 2,
       "type": "backend",
-      "label": "Editable groom",
-      "sublabel": "G2 / guide flow",
-      "explanation": "Use actual scalp and HairIR guide data; preserve regions, tie, root binding, strand flow and verified native interchange.",
+      "label": "Strand master / grooming",
+      "sublabel": "G2 / root + clump",
+      "explanation": "Verify scalp and ties; build DCC groom or bounded CPU hierarchical fibers; preserve guide regions and actual geometry.",
       "width": 168,
       "sources": [
         {
@@ -115,8 +115,8 @@
       "col": 3,
       "type": "backend",
       "label": "Cards and atlas",
-      "sublabel": "G3 / loss report",
-      "explanation": "Convert validated authored guides using loss-aware card handoff; verify UV, alpha and budgets.",
+      "sublabel": "G3 / game path",
+      "explanation": "Keep card handoff distinct from offline strand mesh; actual atlas and LOD require separate QA.",
       "width": 168,
       "sources": [
         {
@@ -134,7 +134,7 @@
       "type": "messagebus",
       "label": "Export and review",
       "sublabel": "G4 / exact file",
-      "explanation": "Save native master when verified; validate exact export, reference masks, materials and target viewer.",
+      "explanation": "Save editable master, reimport GLB, inspect actual multi-view render and limits.",
       "width": 168,
       "sources": [
         {
@@ -151,8 +151,8 @@
       "col": 5,
       "type": "frontend",
       "label": "Evidence delivery",
-      "sublabel": "Diagnostics / package",
-      "explanation": "Retain actual geometry, image evidence, comparison and QA; distinguish diagnostic from full production.",
+      "sublabel": "Showcase / package",
+      "explanation": "Retain actual geometry, matched-input version evidence and gate failures; independent Agent status explicit.",
       "width": 168,
       "sources": [
         {
@@ -188,8 +188,8 @@
       "col": 1,
       "type": "security",
       "label": "Repair evidence",
-      "sublabel": "Mask / camera / unknowns",
-      "explanation": "Correct reviewed masks or camera/landmark correspondence; retain unobservable regions and low coverage, never certify 3D match from 2D alone.",
+      "sublabel": "Mask / stroke / camera",
+      "explanation": "Correct masks, signed samples, camera rank and prior provenance; keep missing depth unknown; do not invent correspondence.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -207,8 +207,8 @@
       "col": 2,
       "type": "security",
       "label": "Repair guides",
-      "sublabel": "G1/G2 fail",
-      "explanation": "Correct root binding, region flow, shape and collision; revalidate HairIR and visual evidence before detail.",
+      "sublabel": "Root / clump / budget",
+      "explanation": "Repair root coverage, guide shape, tie and strand budget before detail; full collision and visual match remain separate gates.",
       "width": 168,
       "icon": "decision",
       "sources": [
@@ -369,10 +369,10 @@
       "dot": "cyan",
       "title": "Evidence and limitations",
       "items": [
-        "Source is the exact v0.3.0 skill commit after integration; procedure, not live execution.",
-        "77/77 tests passed. Single and multiview synthetic 2D evidence, sparse calibrated correspondence and exact legacy HairIR/card round-trip verified.",
-        "No automatic learned segmentation, dense depth or full image-to-guide; low orientation coverage and unknowns are preserved.",
-        "Native Blender/GroomLab, PBR/dynamics, independent Agent and performance parity NOT TESTED. Concept overview is illustrative only."
+        "Source is the exact v0.4.0 skill commit after integration; this is procedure, not live DCC execution.",
+        "110/110 tests pass; 14 calibrated synthetic guides to 280 offline fibers, 53,760 triangles, exact GLB reimport; retained v0.3 mesh/pixels unchanged.",
+        "Single view needs approved metric prior; no automatic learned segmentation/depth, correspondence or full real-image reconstruction.",
+        "Native Blender/GroomLab, real reference fidelity, atlas/physics/LOD, independent Agent and performance parity NOT TESTED. Concept overview illustrative only."
       ]
     }
   ]

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "ribbon geometry only",
+  "guide_count": 14,
+  "vertices": 840,
+  "triangles": 1064,
+  "triangle_budget": null,
+  "degenerate_triangles": 0,
+  "uv_in_unit_square": true,
+  "mesh_sha256": "e7c3dad499d0890158a9ce887d2ef39ef4288ec09b2ceebb2f9b639813444073",
+  "not_tested": [
+    "scalp attachment",
+    "likeness",
+    "texture bake",
+    "Blender",
+    "rig",
+    "engine performance"
+  ]
+}
