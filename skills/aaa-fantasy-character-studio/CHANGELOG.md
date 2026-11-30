@@ -130,3 +130,7 @@ Agent-native cloud MeshIR compiler, native GLB export, CPU clay renderer, exact-
 
 ## 1.0.0 — initial release (historical)
 Fantasy character workflow with independent quality gates and G1 diagnostic prototype. See repository history for original records and evidence.
+
+## Unreleased - synthetic groom replay recovery (maintenance only)
+- Added synthetic-fixture-only numerical replay fingerprint, exact collision evidence gate and new hash-bound repair candidate without modifying the historical recipe. Recovered exact historical selected v3.4 GLB and all three card GLBs/textures. 21 new tests; 218/218 body tests PASS; selected maintenance LODs pass 39 sampled poses. Full v3.4.2 CI still required; no promotion.
+- Corrected the Archify source-reference mismatch without changing the existing schema.

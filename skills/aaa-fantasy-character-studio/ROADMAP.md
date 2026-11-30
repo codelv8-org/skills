@@ -52,3 +52,7 @@ Independent matched Chat vs Agent benchmarks, actual previous/current comparison
 
 ## Long-term
 Modular adult body, face, scalp and costume assets; interchangeable hair via versioned handoff; repair loops for morphology, topology, UV, skinning and LOD. Remain platform-agnostic and require actual execution.
+
+## Unreleased replay recovery - no roadmap advance
+- Actual failed-CI variant recovered to the byte-identical historical v3.4 selected GLB. 218/218 local tests; 39 selected maintenance LOD poses and 3,610,880 samples PASS. See [evidence](examples/groom-replay/README.md).
+- Keep v3.5/v4.0 frozen: full downstream v3.4.2 CI, real-reference face/body anatomy, natural hairline/groom, production topology/UV/PBR, facial/finger rig, continuous/dense motion, independent Agent and target-device acceptance remain required.
