@@ -2,6 +2,9 @@
 
 ## Unreleased — v0.8 development (2026-11-30)
 
+### Dev2 photo-flow and appearance
+- Added exact-GLB visible tangent field, guarded same-photo training/holdout, bounded geometry and clump-wave trials and fixed-scene Cycles material fitting/rollback. Four local flow candidates rolled back for insufficient gain; original geometry preserved. 8 new tests (233 local PASS). Native results require CI verification. No material or visual approval claim.
+
 ### Dev1 photo-tail
 - Added public CC0 photo provenance and draft visible-tail section trace, disjoint within-photo holdout, same-budget bounded parametric geometry and exact GLB CPU rendering gate, optional native rest materialization. 8 new tests (225 local PASS). No calibrated camera, hidden depth, scalp-bound HairIR or real visual approval; public release unchanged.
 

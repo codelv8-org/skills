@@ -39,3 +39,7 @@ New synthetic full hair-cap half-up fixture with five disjoint scalp regions, ar
 ## v0.8 development milestone 1 (unreleased)
 
 Added first public-photo visible-tail draft trace, fit/holdout isolation, bounded same-budget parametric geometry, exact GLB/render selection and optional native rest materializer. 225 local tests pass. Real-reference multi-view calibrated head and hairline reconstruction, reviewed annotation, material/visual approval and all remaining native/engine/independent Agent release gates remain open.
+
+## v0.8 development milestone 2 (unreleased)
+
+Added exact visible tube tangent map, guarded within-photo train/holdout split, bounded flow and clump-wave candidates, rollback and native fixed-scene appearance trials. All four local geometry proposals rolled back for insufficient training gain; Dev1 selected geometry retained. 233 local regression tests PASS. Native material results require verified hosted execution. Real-reference calibration, flyaways, physical material/dynamics and release gates remain pending.

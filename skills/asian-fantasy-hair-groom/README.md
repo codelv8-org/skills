@@ -142,3 +142,7 @@ See [regional development](references/regional-development.md). A new authored s
 ### v0.8-dev1 photo-tail benchmark (unreleased)
 
 See [photo-tail development](references/photo-tail-development.md). First public-photo draft trace, exact geometry and held-out section diagnostic. Does not reconstruct hidden depth, full hairstyle or calibrated head; public version unchanged.
+
+### v0.8-dev2 photo-flow and appearance (unreleased)
+
+See [photo-flow development](references/photo-flow-development.md). Exact pinned photo crop, guarded within-photo orientation field and bounded actual geometry/material trials; preserve baseline when a gate fails. Single view and uncalibrated lighting; no real material or visual approval.
