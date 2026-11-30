@@ -19,7 +19,7 @@ permissions:
 jobs:
   validate-and-package:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     env:
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -89,10 +89,27 @@ jobs:
           python scripts/render_masked.py "$D/v34-fixed-assembly/character.glb" "$D/render-v34"
           python scripts/visual_gap_qa.py "$D/v34-body" "$D/v34-visual-qa" --previous "$D/v32-selected" --renders "$D/render-v33" "$D/render-v34"
           python -c 'import json,sys; q=json.load(open(sys.argv[1])); v=json.load(open(sys.argv[2])); assert q["status"]=="DIAGNOSTIC_PASS" and q["body_prefix_exact"] and q["qa"]["penetrating_samples"]==0 and q["qa"]["pose_count"]==13 and v["body_parity"]["status"]=="PASS" and v["coverage"]["render-v34"]["mean_coverage"]>v["coverage"]["render-v33"]["mean_coverage"]' "$D/v34-fixed-assembly/qa.json" "$D/v34-visual-qa/visual-gap-report.json"
+      - name: Reproduce maintenance elbow repair and all assembled LODs
+        working-directory: skills/aaa-fantasy-character-studio
+        run: |
+          D="$RUNNER_TEMP/fantasy-body-delivery"
+          H="../asian-fantasy-hair-groom"
+          python scripts/maintenance_lods.py "$D/v34-body" "$D/v34-fixed" "$D/v341-maintenance" --hair-skill "$H"
+          python "$H/scripts/guide_physics.py" "$D/v34-fixed/groom.hairir.json" "$D/v341-maintenance/body/scalp/scalp.json" examples/maintenance-v341/motion-settings.json "$D/v341-motion-initial"
+          python "$H/scripts/guide_physics.py" "$D/v34-fixed/groom.hairir.json" "$D/v341-maintenance/body/scalp/scalp.json" examples/maintenance-v341/motion-refined-settings.json "$D/v341-motion-refined"
+          python -c 'import json,sys; a,b=[json.load(open(p)) for p in sys.argv[1:]]; assert a["status"]=="FAIL_PROXY" and b["status"]=="PASS_PROXY_ONLY" and b["max_pin_error_m"]==0' "$D/v341-motion-initial/physics-report.json" "$D/v341-motion-refined/physics-report.json"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install independent export and browser QA tools
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright-core@1.56.1 gltf-validator@2.0.0-dev.3.10
+      - name: Validate exact GLBs and exercise software Three.js renderer
+        run: node scripts/fantasy-browser-smoke.mjs "$RUNNER_TEMP/fantasy-body-delivery/v341-maintenance" "$RUNNER_TEMP/fantasy-body-delivery/v341-engine"
       - name: Upload exact skill and generated QA evidence
+        if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: fantasy-body-v34-skill-and-evidence
+          name: fantasy-body-v341-skill-and-evidence
           retention-days: 14
           if-no-files-found: error
           path: ${{ runner.temp }}/fantasy-body-delivery/

@@ -4098,16 +4098,16 @@
     },
     {
       "id": "aaa-fantasy-character-studio",
-      "overviewImage": "assets/skill-overviews/aaa-fantasy-character-studio.svg",
+      "overviewImage": "assets/skill-overviews/aaa-fantasy-character-studio-v341-concept.webp",
       "name": "AAA Fantasy Character Studio",
       "nameTh": "สตูดิโอสร้างตัวละครแฟนตาซี 3D ระดับ AAA",
       "category": "UIUX",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "Personal Library",
-      "summary": "Free-only body and expanded scalp, actual companion strand-derived MASK atlas, bounded collision repair, and measured visual feedback; 143 passing tests. Alpha partial.",
-      "description": "Free-only hosted CPU body/hair-ready diagnostic. Expanded authored synthetic scalp disk 2,127→4,733 faces, seven regions, harmonic attachment UV with zero overlap, revision 2→3; exact welded body geometry and 20 body poses unchanged. Explicit companion assembly only: 224 guides, 7,168 fibers, 672 swatches, 2048² MASK atlas and three hair LODs. Actual LOD0 assembly 91,138 total triangles, 13 poses, 2,556,736 sampled distances; zero >1 mm after bounded guide repair. 143/143 tests. Same-camera scalp coverage mean 37.15→70.72%, back regresses, front 46.47%; visual REVIEW_REQUIRED. Not approved anatomy/hairline or natural production groom. Artist topology, dense bake, motion, independent Agent, engine and free entitlement remain unverified. Previous concept overview retained pending refresh.",
+      "summary": "Alpha maintenance: exact elbow repair, all three sampled LODs, proxy motion, companion regression fix; roadmap frozen.",
+      "description": "Free-only hosted CPU body/hair-ready maintenance; default bald, companion owns hair. 153 body + 159 companion tests. Elbow weight repair 3→0 extreme faces, unchanged rest geometry/UV/maps/scalp/clip data. All 3 LODs assembled: 39 sampled poses / 3,610,880 distances / zero >1 mm. Adaptive LOD2 4,928 hair triangles. Guide proxy stretch 31.18→3.48%, zero pin displacement; no anatomical collider or dense motion. Production visual coverage, approved anatomy/hairline, artist topology, dense PBR, facial/finger rig, continuous collision, dense dynamics, independent Agent, target device and free entitlement remain OPEN. Roadmap frozen. Overview CONCEPT ONLY; actual renders separately labeled.",
       "tags": [
         "3D",
         "Fantasy",
@@ -4146,7 +4146,11 @@
         "Harmonic UV",
         "Strand atlas",
         "Alpha MASK",
-        "Hair LOD"
+        "Hair LOD",
+        "Maintenance",
+        "Adaptive LOD",
+        "Elbow weight repair",
+        "Guide proxy"
       ],
       "supportedAgents": [
         "antigravity",
@@ -4224,7 +4228,10 @@
         "matched scalp coverage",
         "v3.4 visual fidelity",
         "ปรับ scalp",
-        "ตรวจ hairline"
+        "ตรวจ hairline",
+        "แก้งานค้าง",
+        "repair elbow weights",
+        "adaptive LOD2"
       ],
       "path": "skills/aaa-fantasy-character-studio",
       "entryFile": "skills/aaa-fantasy-character-studio/SKILL.md",
@@ -4803,9 +4810,125 @@
           "name": "version-comparison.jpg",
           "type": "reference",
           "path": "skills/aaa-fantasy-character-studio/examples/visual-v34/version-comparison.jpg"
+        },
+        {
+          "name": "README.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/README.md"
+        },
+        {
+          "name": "adaptive-card-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/adaptive-card-report.json"
+        },
+        {
+          "name": "body-tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/body-tests.txt"
+        },
+        {
+          "name": "dependency-inventory.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/dependency-inventory.json"
+        },
+        {
+          "name": "elbow-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/elbow-comparison.jpg"
+        },
+        {
+          "name": "hair-tests.txt",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/hair-tests.txt"
+        },
+        {
+          "name": "lod0-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod0-qa.json"
+        },
+        {
+          "name": "lod1-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod1-qa.json"
+        },
+        {
+          "name": "lod2-adaptive12-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-adaptive12-qa.json"
+        },
+        {
+          "name": "lod2-comparison.jpg",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-comparison.jpg"
+        },
+        {
+          "name": "lod2-uniform10-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-uniform10-qa.json"
+        },
+        {
+          "name": "lod2-uniform12-qa.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/lod2-uniform12-qa.json"
+        },
+        {
+          "name": "maintenance-summary.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/maintenance-summary.json"
+        },
+        {
+          "name": "motion-initial.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-initial.json"
+        },
+        {
+          "name": "motion-refined-settings.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-refined-settings.json"
+        },
+        {
+          "name": "motion-refined.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-refined.json"
+        },
+        {
+          "name": "motion-settings.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/motion-settings.json"
+        },
+        {
+          "name": "weight-repair-report.json",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/weight-repair-report.json"
+        },
+        {
+          "name": "maintenance.md",
+          "type": "reference",
+          "path": "skills/aaa-fantasy-character-studio/references/maintenance.md"
+        },
+        {
+          "name": "maintenance_lods.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/maintenance_lods.py"
+        },
+        {
+          "name": "repair_elbow_weights.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/repair_elbow_weights.py"
+        },
+        {
+          "name": "test_maintenance.py",
+          "type": "script",
+          "path": "skills/aaa-fantasy-character-studio/scripts/test_maintenance.py"
         }
       ],
       "examples": [
+        {
+          "title": "v3.4.1 Maintenance — actual elbow and adaptive LOD QA",
+          "description": "Actual same-body/groom technical comparison. 153+159 tests, 20 body samples, 39 LOD poses, zero penetration samples >1 mm; proxy motion only. Production visual gates OPEN, roadmap frozen. Independent Agent NOT_TESTED.",
+          "htmlPath": "assets/examples/fantasy-character/maintenance-v341/index.html",
+          "markdownPath": "skills/aaa-fantasy-character-studio/examples/maintenance-v341/README.md"
+        },
         {
           "title": "v3.4 Visual Fidelity — actual revisioned scalp, strand atlas, collision repair and coverage",
           "description": "Chat-hosted CPU, same actual body, fixed cameras. 4,733 scalp faces, 7,168 fibers, 3 hair LODs, exact MASK GLB. 13 poses / 2,556,736 sampled distances / zero >1 mm. 143/143 tests; mean scalp coverage 37.15→70.72%, front insufficient and back regresses. Alpha PARTIAL, independent Agent NOT_TESTED.",
@@ -4850,16 +4973,16 @@
         }
       ],
       "highlights": [
-        "Free-only / STRICT_AGENT_CLOUD; default bald body, actual compatible companion owns strands/cards/atlas; no paid external API",
-        "Expanded authored scalp: 4,733 faces / 7 regions / revision 3; zero attachment UV overlaps, stale binding rejected and exact welded body/20 poses unchanged",
-        "7,168 actual fibers / 224 guides / 672 swatches / 2048² MASK atlas; three companion LODs, LOD0 exact shared-skin append with verified texture bytes",
-        "143/143 tests; selected LOD0 2,556,736 samples over 13 poses, zero >1 mm; local guide repair preserves root/tip and master",
-        "Mean same-camera scalp coverage 37.15→70.72%; back regresses and front insufficient. PARTIAL milestone; production anatomy, hairline, natural groom, dynamics, independent Agent, engine unverified"
+        "Free-only / STRICT_AGENT_CLOUD; immutable body and groom, unchanged HairIR 0.3.0",
+        "153 body + 159 companion tests locally; numeric assertion fix preserves root validator",
+        "Exact GLB elbow repair: 1,505 weight rows, 3→0 extreme faces; 20 poses, rest geometry/UV/maps/scalp/clips unchanged",
+        "Three assembled LODs: 39 poses, 3,610,880 samples, zero >1 mm; adaptive LOD2 within 5,000 triangle budget",
+        "Proxy motion 31.18→3.48% stretch; 224 pinned roots; no dense dynamics. Visual/production acceptance OPEN; roadmap frozen"
       ],
       "workflow": {
         "sourcePath": "assets/skill-workflows/aaa-fantasy-character-studio.workflow.json",
         "htmlPath": "assets/skill-workflows/aaa-fantasy-character-studio.html",
-        "revision": "b39370909843fb51fee4dc859ee2bce020349b35",
+        "revision": "0111e453cae68da912a3802277eec99f125d0181",
         "steps": [
           {
             "id": "capability",
@@ -4900,20 +5023,20 @@
           {
             "id": "runtime",
             "title": "G9–G10 · Rig & assembly",
-            "subtitle": "Shared skin / MASK atlas",
-            "description": "20-joint diagnostic rig; actual companion strand/card compiler, verify embedded PNGs, root pose, sampled collision, bounded guide repair; no dynamics claim",
+            "subtitle": "Weight / LOD repair",
+            "description": "ตรวจ exact elbow weights, shared skin, actual companion MASK cards, adaptive knots และ 3 LOD sampled collisions; preserve master",
             "kind": "messagebus",
             "line": 49,
-            "endLine": 57
+            "endLine": 59
           },
           {
             "id": "release",
             "title": "G11 · Evidence",
-            "subtitle": "Actual render / QA ZIP",
-            "description": "ส่ง editable master/runtime, exact GLB, HairIR/strand/atlas, matched-camera coverage และ evidence; visual gate REVIEW_REQUIRED จนกว่าจะผ่าน production review",
+            "subtitle": "Closure ledger / QA ZIP",
+            "description": "ส่ง editable master/runtime, exact GLB, actual renders, accepted/rejected evidence; ไม่เริ่ม milestone ถัดไปจนกว่า release-critical gaps ปิด",
             "kind": "frontend",
-            "line": 59,
-            "endLine": 62
+            "line": 61,
+            "endLine": 64
           }
         ],
         "branches": [
@@ -4965,30 +5088,30 @@
             "from": "release",
             "id": "review-required",
             "title": "Review required",
-            "subtitle": "Visual acceptance",
-            "description": "coverage ไม่ใช่ likeness; anatomy/artist topology/dense bake/motion/engine/independent Agent ที่ยังไม่ผ่านให้คง Alpha PARTIAL",
+            "subtitle": "Roadmap frozen",
+            "description": "visual coverage ไม่ใช่ likeness; anatomy/topology/dense bake/motion/continuous collision/independent Agent/device ยังไม่ผ่าน ให้คง Alpha PARTIAL",
             "condition": "QA incomplete",
             "returnTo": null,
             "line": 59,
-            "endLine": 62
+            "endLine": 64
           },
           {
             "from": "runtime",
             "id": "assembly-repair",
-            "title": "Reject / rebind",
-            "subtitle": "Stale / collision repair",
-            "description": "ปฏิเสธ stale scalp revision/hash; repair เฉพาะ guide แบบ bounded, preserve root/tip, recompile actual companion แล้วตรวจ sampled collision; เก็บ rejects",
+            "title": "Reject / repair",
+            "subtitle": "Binding / adaptive LOD",
+            "description": "ปฏิเสธ stale bindings, extreme weight faces และ collision; bounded repair แล้วตรวจ exact GLB ซ้ำ",
             "condition": "Binding / collision failed",
             "returnTo": "runtime",
             "line": 55,
-            "endLine": 57
+            "endLine": 59
           }
         ],
         "notes": [
-          "FREE_ONLY and STRICT_AGENT_CLOUD; verified free hosted CPU; provider free entitlement unverified.",
-          "Default bald; authored expanded synthetic scalp disk revision 3, seven regions, zero UV overlap; exact welded body/20 sampled poses unchanged; stale binding rejected.",
-          "143/143 hosted tests, actual companion 7,168 fibers and 3 hair LODs; LOD0 2,556,736 samples across 13 poses, zero >1 mm after bounded guide repair.",
-          "Mean matched coverage 37.15→70.72%; insufficient front and back regresses. Alpha PARTIAL, no anatomical likeness/production hair/dynamics/engine claim. Independent Agent NOT_TESTED, concept overview refresh pending."
+          "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
+          "Exact elbow repair 3→0 extreme faces; rest geometry/scalp preserved.",
+          "153 body + 159 companion tests; 39 selected LOD poses, 3,610,880 samples, zero >1 mm. Proxy guide motion only.",
+          "Visual and production gates remain open; independent Agent and target device NOT_TESTED. Roadmap frozen; ImageGen overview concept only."
         ]
       }
     },

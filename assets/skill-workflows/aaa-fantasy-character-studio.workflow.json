@@ -3,7 +3,7 @@
   "diagram_type": "workflow",
   "meta": {
     "title": "AAA Fantasy Character Studio · Workflow",
-    "subtitle": "v3.4.0 Alpha / Revisioned scalp + strand atlas + visual review",
+    "subtitle": "v3.4.1 Alpha / Maintenance closure — roadmap frozen",
     "output": "assets/skill-workflows/aaa-fantasy-character-studio.html",
     "visual_preset": "signal-flow",
     "quality_profile": "showcase",
@@ -11,7 +11,7 @@
     "feedback_links": false,
     "repository": {
       "url": "https://github.com/codelv8-org/skills",
-      "revision": "b39370909843fb51fee4dc859ee2bce020349b35",
+      "revision": "0111e453cae68da912a3802277eec99f125d0181",
       "provider": "github"
     },
     "legend": {
@@ -133,14 +133,14 @@
       "col": 4,
       "type": "messagebus",
       "label": "G9–G10 · Rig & assembly",
-      "sublabel": "Shared skin / MASK atlas",
-      "explanation": "20-joint diagnostic rig; actual companion strand/card compiler, verify embedded PNGs, root pose, sampled collision, bounded guide repair; no dynamics claim",
+      "sublabel": "Weight / LOD repair",
+      "explanation": "ตรวจ exact elbow weights, shared skin, actual companion MASK cards, adaptive knots และ 3 LOD sampled collisions; preserve master",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 49,
-          "end_line": 57,
+          "end_line": 59,
           "label": "SKILL.md"
         }
       ]
@@ -151,14 +151,14 @@
       "col": 5,
       "type": "frontend",
       "label": "G11 · Evidence",
-      "sublabel": "Actual render / QA ZIP",
-      "explanation": "ส่ง editable master/runtime, exact GLB, HairIR/strand/atlas, matched-camera coverage และ evidence; visual gate REVIEW_REQUIRED จนกว่าจะผ่าน production review",
+      "sublabel": "Closure ledger / QA ZIP",
+      "explanation": "ส่ง editable master/runtime, exact GLB, actual renders, accepted/rejected evidence; ไม่เริ่ม milestone ถัดไปจนกว่า release-critical gaps ปิด",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
-          "line": 59,
-          "end_line": 62,
+          "line": 61,
+          "end_line": 64,
           "label": "SKILL.md"
         }
       ]
@@ -245,15 +245,15 @@
       "col": 5,
       "type": "security",
       "label": "Review required",
-      "sublabel": "Visual acceptance",
-      "explanation": "coverage ไม่ใช่ likeness; anatomy/artist topology/dense bake/motion/engine/independent Agent ที่ยังไม่ผ่านให้คง Alpha PARTIAL",
+      "sublabel": "Roadmap frozen",
+      "explanation": "visual coverage ไม่ใช่ likeness; anatomy/topology/dense bake/motion/continuous collision/independent Agent/device ยังไม่ผ่าน ให้คง Alpha PARTIAL",
       "icon": "stop",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 59,
-          "end_line": 62,
+          "end_line": 64,
           "label": "SKILL.md"
         }
       ]
@@ -263,16 +263,16 @@
       "lane": "exceptions",
       "col": 4,
       "type": "security",
-      "label": "Reject / rebind",
-      "sublabel": "Stale / collision repair",
-      "explanation": "ปฏิเสธ stale scalp revision/hash; repair เฉพาะ guide แบบ bounded, preserve root/tip, recompile actual companion แล้วตรวจ sampled collision; เก็บ rejects",
+      "label": "Reject / repair",
+      "sublabel": "Binding / adaptive LOD",
+      "explanation": "ปฏิเสธ stale bindings, extreme weight faces และ collision; bounded repair แล้วตรวจ exact GLB ซ้ำ",
       "icon": "decision",
       "width": 168,
       "sources": [
         {
           "path": "skills/aaa-fantasy-character-studio/SKILL.md",
           "line": 55,
-          "end_line": 57,
+          "end_line": 59,
           "label": "SKILL.md"
         }
       ]
@@ -396,10 +396,10 @@
       "dot": "cyan",
       "title": "Workflow notes",
       "items": [
-        "FREE_ONLY and STRICT_AGENT_CLOUD; verified free hosted CPU; provider free entitlement unverified.",
-        "Default bald; authored expanded synthetic scalp disk revision 3, seven regions, zero UV overlap; exact welded body/20 sampled poses unchanged; stale binding rejected.",
-        "143/143 hosted tests, actual companion 7,168 fibers and 3 hair LODs; LOD0 2,556,736 samples across 13 poses, zero >1 mm after bounded guide repair.",
-        "Mean matched coverage 37.15→70.72%; insufficient front and back regresses. Alpha PARTIAL, no anatomical likeness/production hair/dynamics/engine claim. Independent Agent NOT_TESTED, concept overview refresh pending."
+        "FREE_ONLY and STRICT_AGENT_CLOUD; provider free entitlement unverified.",
+        "Exact elbow repair 3→0 extreme faces; rest geometry/scalp preserved.",
+        "153 body + 159 companion tests; 39 selected LOD poses, 3,610,880 samples, zero >1 mm. Proxy guide motion only.",
+        "Visual and production gates remain open; independent Agent and target device NOT_TESTED. Roadmap frozen; ImageGen overview concept only."
       ]
     }
   ]

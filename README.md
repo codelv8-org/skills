@@ -110,7 +110,7 @@ python scripts/build-skill-zips.py
 
 ## Fantasy Character Production
 
-[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.4.0 Alpha, partial) — Free-only body/hair-ready studio, revisioned expanded synthetic scalp, actual companion strand atlas, sampled collision repair and visual coverage. 143/143 tests; 7,168 fibers and 2,556,736 selected samples; zero >1 mm. Coverage 37.15→70.72% mean; production visual REVIEW_REQUIRED. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual diagnostic](assets/examples/fantasy-character/visual-v34/index.html).
+[AAA Fantasy Character Studio](skills/aaa-fantasy-character-studio/SKILL.md) (v3.4.1 Alpha, maintenance partial) — Exact elbow repair, 153 body + 159 companion tests, three assembled LODs, 3,610,880 selected samples and zero penetration >1 mm. Guide proxy only. Production visual acceptance OPEN; roadmap frozen. [Usage](skills/aaa-fantasy-character-studio/README.md) · [Changelog](skills/aaa-fantasy-character-studio/CHANGELOG.md) · [Roadmap](skills/aaa-fantasy-character-studio/ROADMAP.md) · [Actual evidence](assets/examples/fantasy-character/maintenance-v341/index.html).
 
 ### v2 native compiler fixture — COMPILED_ONLY
 

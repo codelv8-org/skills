@@ -104,9 +104,9 @@ skills/<skill-name>/
 - **Dynamic Catalog Search API**: เพิ่ม REST/JSON Endpoint สำหรับการดึงข้อมูล Skill แบบอัตโนมัติ
 
 
-## AAA Fantasy Character Studio — v3.4.0 Alpha
+## AAA Fantasy Character Studio — v3.4.1 Alpha
 
-Portable two-field Agent Skills frontmatter and native Python 3.10+ compiler/adapter. Optional hosted CPU route tested on Python 3.13 with pinned NumPy/SciPy/scikit-image/VTK/Pillow/trimesh. FREE_ONLY / STRICT_AGENT_CLOUD; verify free entitlement per run. Actual companion hair_ir.py, card_core.py, native_strands.py and strand_cards.py matched v0.6.0 Git blob hashes; not full companion release certification. Chat-hosted 143/143 tests PASS; revisioned scalp, welded/pose parity, embedded MASK/atlas bytes, exact shared skin and sampled collision repair verified. Antigravity, Claude Code and Codex compatible by design with verified hosted tools; independent Agent NOT_TESTED. Production anatomy/hairline, artist topology, dense bake, natural coverage, dynamics, continuous collision, DCC and engine unverified. [Visual fidelity](skills/aaa-fantasy-character-studio/references/visual-fidelity.md) · [Free-only policy](skills/aaa-fantasy-character-studio/references/free-only.md) · [Handoff contract](skills/aaa-fantasy-character-studio/references/body-hair.md).
+Portable two-field Agent Skills frontmatter and Python 3.10+ compiler/adapter; optional hosted Python 3.13 CPU route with pinned NumPy/SciPy/scikit-image/VTK/Pillow/trimesh. FREE_ONLY / STRICT_AGENT_CLOUD; provider free entitlement unverified. Companion modules (including adaptive_lod.py) verified by Git blob hash. Chat-hosted 153 body and 159 companion tests; exact elbow repair, three assembled sampled LODs and guide proxy tested. Antigravity, Claude Code and Codex compatible by design; independent Agent NOT_TESTED. Production anatomy/hairline, visual coverage, artist topology, dense bake/dynamics, continuous collision, legal audit and target device OPEN. Independent export and software browser smoke CI pending. [Maintenance](skills/aaa-fantasy-character-studio/references/maintenance.md).
 
 ## Asian Fantasy Hair Groom — v0.6.0 Alpha
 
