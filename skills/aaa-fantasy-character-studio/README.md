@@ -64,3 +64,6 @@ See [workflow](references/groom-reproducibility.md) and [actual evidence](exampl
 
 ## Unreleased ocular refinement
 [Actual ocular evidence](examples/ocular-refinement/README.md) and [workflow](references/ocular-refinement.md): exact licensed L1 baseline, bounded lid tilt, closed opaque corneal-shaped eye envelope with procedural iris/pupil, unchanged quad connectivity. 261/261 local tests; 80,130 anterior skin samples over ten eye/pose cases, zero inside, minimum gaps 0.305-0.401 mm. New isolated exact-candidate CI required; not physical optics or production anatomy.
+
+## Unreleased layered ocular diagnostic
+[Actual results](examples/ocular-layers/README.md) and [workflow](references/ocular-layers.md): exact prior Fit A CI passed. Separate sclera, iris annulus, pupil backing and closed cornea, 40,636 triangles, exact outer envelope and prior 80,130 sampled clearance rows; 289 local tests PASS. Required glTF optical material extensions authored; new engine CI pending, CPU images not physical optics. Preserve body/scalp/HairIR and keep visual REVIEW_REQUIRED.

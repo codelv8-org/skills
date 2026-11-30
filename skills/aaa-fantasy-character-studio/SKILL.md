@@ -103,3 +103,6 @@ For explicitly authorized template-based head diagnostics, consult [anatomical t
 
 ## Unreleased ocular refinement experiment
 For optional template-based eye refinement, consult [ocular refinement](references/ocular-refinement.md). Require exact selected licensed L1 GLB/MeshIR/quad-cage provenance. Preserve protected skin and all topology, fit bounded opaque eye envelopes and procedural iris, reject sampled overlap or excessive gap/visibility changes, then re-read exact GLB and retest all gaze samples. Keep `REVIEW_REQUIRED`: no physical optics, oral structures, blink/gaze rig, whole-socket clearance or master replacement.
+
+## Unreleased layered ocular experiment
+For the exact verified Fit A candidate only, read [ocular layers](references/ocular-layers.md). Preserve the skin/quad and exterior envelope byte-for-byte by triangle identity, separate sclera, iris, pupil backing and closed cornea shell; require sampled internal clearance, exact export reread and unchanged prior sampled eye poses. Export required glTF transmission/IOR/volume extensions via the specialized script; block unsupported viewers. CPU pictures are non-refractive diagnostics. No optics/anatomy approval, oral/tearline/blink rig or master promotion.

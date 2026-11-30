@@ -142,3 +142,7 @@ Fantasy character workflow with independent quality gates and G1 diagnostic prot
 
 ## Unreleased - ocular refinement diagnostic
 - Added optional hash-bound L1 eye/lid refinement, fixed anterior sample correspondence, sampled eye rotations, depth-tested exposure gate, opaque iris color atlas, exact GLB and quad-cage export. 22 new tests; 261/261 local tests pass. Actual selected candidate: 38,972 triangles, 14,390 protected vertices, 80,130 samples zero inside; prior template CI and Khronos passed. New ocular CI pending; no production promotion or change to accepted body/scalp/hair.
+
+## Unreleased - layered ocular anatomy diagnostic
+- Added optional exact Fit A replay, 5-depth trial, separate 8 eye parts, closed cornea shell and exact outer-envelope recovery, opaque backing manifold, internal signed-distance and exposure gates. 40,636 total triangles; 17,248 skin vertices, normals, indices and UV unchanged; all previous 80,130 samples exact. 28 new tests; 289/289 local PASS.
+- Added actual CPU renders/part isolation/section, required transmission/IOR/volume export, optional software Three.js material smoke. Previous ocular CI PASS; new exact engine CI pending. No production approval; actual optics, tearline, oral structures, rig, body integration and independent Agent remain open.
