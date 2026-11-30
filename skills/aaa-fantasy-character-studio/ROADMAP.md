@@ -8,14 +8,19 @@
 - Protected-head triangle reduction, float32 overlap repair, sampled normal/AO and procedural skin maps, explicit 20-joint skeleton, continuous weights and exact GLB pose checks. Previous master and scalp bytes preserved.
 - Still REVIEW_REQUIRED: independently reviewed head/eye/hand/foot anatomy, artist quad loops and UV packing, subpixel islands, dense bake, facial/finger rig, residual extreme arm-flex triangles, collision and native/engine acceptance. Do not interpret technical prototype as completed production gates.
 
-## Current — 3.3.0 Alpha: Cross-skill Character Assembly diagnostic
+## Previous — 3.3.0 Alpha: Cross-skill Character Assembly diagnostic
 - Exact companion HairIR 0.3.0 validation and card compilation; frozen character/scalp revision/hash/groom manifest, immutable 27-file runtime, native shared-skin assembly of two distinct card assets, A-B-A byte-identical restoration and stale rejection.
 - 125/125 unit tests, 13 fixed pose samples per style; all selected sample penetrations <=1 mm, exact animated roots/ties <=1 um. Baseline and adverse collision candidates rejected. Actual matched version, repair, swap and pose renders retained.
 - PARTIAL: existing conservative crown only, no full anatomical hairline. Stiff planar ribbons/poor side coverage, no native strands, alpha atlas or hair dynamics, no continuous collision. Body anatomy and remaining v3.2 deformation remain review-required. No production gate waiver.
 
-## Next — 3.4: Production gap closure and calibrated integration
-- Independently reviewed actual anatomy and full hairline/nape selection with calibrated reference, preserve original baseline and explicitly rebind both grooms to a new scalp revision. Improve face, eyelids, ears, fingers and feet before surface/rig work.
-- Repair residual arm-flex deformation; artist/deformation-aware topology and UV, dense bake and skin lookdev. Use companion's verified native strands/cards and atlas rather than opaque ribbons; add actual secondary motion, body/hair collision and hair-hair clearance using verified free backend. Benchmark exact source/exports and render matched real-reference views. Block if free hosted capabilities or independent review unavailable.
+## Current — 3.4.0 Alpha: Visual fidelity and production gap closure (PARTIAL)
+- Authored expanded synthetic scalp disk, seven regions, revision 3; exact legacy attachment verification and immutable welded geometry/pose parity. Actual companion fibers, projected MASK atlas and three hair LODs; exact LOD0 assembly, source/texture checks, sampled collision repair and fixed-camera coverage comparison.
+- Technical diagnostic candidate selected, production visual gate remains REVIEW_REQUIRED. Front/side hair coverage improves but back regresses; insufficient front coverage and stylized card appearance. No approved anatomical hairline or real-reference likeness.
+
+## Next — 3.5: Reference-driven anatomy, scalp and motion acceptance
+- Independently review actual reference-driven body/face/eyes/ears/hands/feet and anatomical hairline; repair earliest failed anatomy gate before surface/rig. Keep source master and all old scalp revisions, explicitly rebind on accepted change.
+- Artist/deformation-aware quad loops, UV, dense bake and skin lookdev; resolve three residual arm-flex faces and test facial/finger motion. Companion owns improved clump structure and strand/card materials; improve front coverage without hiding regressions. Evaluate true secondary motion and continuous body/hair and hair-hair clearance using a verified free backend. Keep blocked gates honest.
+- Use actual matched real-reference renders and independent review; test target-engine alpha/mips, animation, LOD and performance if available. Do not promote on synthetic coverage alone.
 
 ## 4.0: Production candidate
 - Matched actual AI Chat vs independent AI Agent on same input/camera and real reference; compare actual engine load, LOD, frame time and resource use. Preserve matched previous/current evidence. No Stable without all production gates.

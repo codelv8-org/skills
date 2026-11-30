@@ -23,3 +23,6 @@ If any source bytes, selected triangles, scalp hash or metadata differ, verify f
 
 ## Diagnostic reproduction
 `python scripts/body_fixture.py NEW_DIR --hair-skill PATH_TO_COMPANION` generates an analytic A-pose mannequin, synthetic crown cap, real GLB, CPU clay views and 12 rest-pose binding probes (not a hairstyle). Run export check above on its output. It is not a reference-based sculpt, anatomical body, production topology, UV/PBR or rig benchmark. The synthetic crown region omits full hairline/nape. The fixture intentionally has interpenetrating modular seams and simplified face/hands/feet. Use only for contract regression. Source/exports are reproducible with standard library.
+
+## v3.4 expanded scalp candidate
+Use [visual-fidelity.md](visual-fidelity.md) for the synthetic revision-3 disk and restricted textured companion integration. Revision/hash changes require explicit rebind; the old crown remains valid only for its prior master. No anatomical hairline certification or hair ownership transfer.

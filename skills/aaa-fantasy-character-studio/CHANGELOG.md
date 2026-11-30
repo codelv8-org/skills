@@ -1,5 +1,21 @@
 # Changelog
 
+## 3.4.0 — 2026-11-30 — Alpha (partial milestone)
+
+### Added
+- Optional synthetic expanded scalp disk with harmonic attachment UV, seven semantic regions, explicit revision increment and immutable prior body. Exact 2,127 -> 4,733 scalp triangles; +127.7% area, zero overlap, revision 2 -> 3; old binding rejected. Exact welded body geometry and zero posed delta across 20 samples.
+- Restricted textured GLB assembly using actual pinned companion strand/card compilers, embedded PNG and source membership checks, tangent verification, explicit MASK, shared rigid head skin. 224 authored guides / 7,168 generated fibers; 672 swatches / 2048-square atlas; three actual hair LODs, LOD0 assembled (55,552 hair triangles). 13 sampled poses, 2,556,736 selected samples, zero deeper than 1 mm, max root residual 8.8621e-8 m.
+- Bounded guide-only collision repair and alpha-aware matched-camera coverage. 18 new tests, 143/143 PASS (no skips). Exact body binary/descriptor prefix retained; previous v3.3 evidence and commands preserved.
+
+### Changed / Fixed
+- Initial 975 deep samples -> 0 with root lift/spread adjustments; dense layer 13 -> 0 after local wrap-004 repair with fixed endpoints. No threshold relaxation. Maximum selected penetration 0.622 mm. Coverage 37.15% -> 70.72% mean; back regresses, front insufficient. Preserve rejected candidates and review-required visual gate.
+
+### Removed / Breaking changes
+- No schema changes to MeshIR v1 or HairIR 0.3.0. New scalp revision explicitly invalidates old hair bindings; do not silently rebind. Textured route accepts only tested companion asset schema and pins, not arbitrary GLB.
+
+### Known limitations
+- Partial milestone: authored synthetic scalp, no approved anatomy or real-reference hairline; no artist topology/dense bake, residual arm-flex defects, facial/finger motion, natural hair coverage, secondary dynamics, continuous/self/hair-hair collision, target engine or independent Agent. Provider free entitlement/transitive license audit unverified. Keep Alpha; new overview concept pending. CI/Archify and publication require verification.
+
 ## 3.3.0 — 2026-11-30 — Alpha (candidate)
 
 ### Added

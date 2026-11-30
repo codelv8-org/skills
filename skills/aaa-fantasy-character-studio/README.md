@@ -1,6 +1,8 @@
-# AAA Fantasy Character Studio v3.3.0 Alpha
+# AAA Fantasy Character Studio v3.4.0 Alpha
 
 Free-only, cloud-first Xianxia/Donghua body and scalp authoring with a deterministic MeshIR-to-HairIR attachment adapter. This alpha retains the protected body runtime mesh, sampled PBR and body rig, and adds explicit companion HairIR/card assembly, immutable shared-skeleton GLB append, animated root/tie tests, sampled collision rejection and deterministic hair swapping. Default remains a bald body; only assemble hair on explicit request. It does not implement automatic production-quality reconstruction, quad retopology, dense baking or full grooming. The prior native compiler and evidence gates remain available.
+
+v3.4 adds a revisioned expanded synthetic scalp disk, actual companion strand-derived MASK atlas/LOD integration, bounded guide repair and matched-camera scalp coverage. Default stays bald. Visual quality remains REVIEW_REQUIRED; see [actual evidence](examples/visual-v34/README.md) and [reproduction](references/visual-fidelity.md).
 
 ## Install and activate
 Install this complete skill directory using the catalog installer for your supported agent, or import `skill.zip` on a compatible skill host. Start at `SKILL.md`. The v3.0 compiler/adapter requires Python 3.10+ standard library; v3.1 continuous surface backend uses optional NumPy/SciPy/scikit-image tested on Python 3.13.5 in a verified hosted runtime; optional Asian Fantasy Hair Groom 0.6.0 for cross-checks. Native DCC use is opt-in, free only, and capability-gated. No paid API or external model-weight download is needed for the diagnostic. Platform free-tier access itself is not certified.
@@ -8,6 +10,7 @@ Install this complete skill directory using the catalog installer for your suppo
 English: “Create a bald adult stylized Xianxia body in A-pose, hair-ready, export editable MeshIR and GLB.” Thai: “สร้างบอดี้ตัวละครเทพเซียนแบบไม่มีผม พร้อม scalp สำหรับ Asian Fantasy Hair Groom.” Direct: `@AAA Fantasy Character Studio`. Activate on body/face reference, turnaround, MeshIR, or authorized body mesh. Do not activate for hair-only, image-only, tactical, or low-poly-only requests.
 
 ## Included implementation
+- `scripts/scalp_refinement.py`, `strand_assembly_fixture.py`, `textured_assembly.py`, `groom_repair.py`, `render_masked.py`, `visual_gap_qa.py`, `test_visual_v34.py`: optional revisioned scalp, actual companion texture/card integration, sampled collision/repair and alpha-aware diagnostic coverage. `scripts/requirements-visual.txt`; [visual fidelity](references/visual-fidelity.md).
 - `scripts/assemble_character.py`, `assembly_fixture.py`, `assembly_benchmark.py`, `test_assembly.py`, `templates/groom-binding.schema.json`: real pinned companion card compiler, explicit immutable groom binding, native append, pose/collision diagnostics and A-B-A swap; [assembly reference](references/character-assembly.md).
 - `scripts/surface_pipeline.py`, `surface_atlas.py`, `surface_bake.py`, `body_rig.py`, `compare_deformation.py`: protected-head triangle reduction, exact float32 UV QA, sampled maps, explicit skinning and same-pose candidate comparison. Optional CPU dependencies in `scripts/requirements-surface.txt`; [surface/deformation reference](references/surface-deformation.md).
 - `scripts/anatomical_body.py`: bounded smooth implicit surface, one connected closed oriented mesh, short-edge repair and exact GLB/crown checks; prototype only.

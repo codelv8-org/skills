@@ -1,0 +1,41 @@
+{
+  "blender": "UNAVAILABLE",
+  "companion": {
+    "artifact_id": 15365258887,
+    "artifact_run": 46394397523,
+    "module_pins": {
+      "card_core.py": {
+        "git_blob": "a20a567f795b2de89ad76ae77a038c529b9e8664",
+        "sha256": "c981827e7b467efe601138e0f317bee7f3afc4e46d0a2d5789b292d21ac54a54"
+      },
+      "hair_ir.py": {
+        "git_blob": "8b4d5f83517f8e1e54c940d987c774abbafb4d8d",
+        "sha256": "7d0a1d4ecc193033969df9ef0b275e1380b019500c7e6ec48489d875f14a1db6"
+      },
+      "native_strands.py": {
+        "git_blob": "eb1b1dcdb8b322e382dba415a1dd4acdc8ee055d",
+        "sha256": "fe61da0ea8f7d99755fffa7ccb36fc1b069ede0367d6ebeeb34f23cacf595923"
+      },
+      "strand_cards.py": {
+        "git_blob": "360674708a5cf235972b24e99f6f8f8fc81b9006",
+        "sha256": "09e03aeda6b4bc68154b0a35deb12215437df42f24b9cb6e9ae227225cccb0a5"
+      }
+    },
+    "version": "0.6.0"
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pillow": "12.3.0",
+    "scikit-image": "0.26.0",
+    "scipy": "1.17.0",
+    "trimesh": "4.11.1",
+    "vtk": "9.6.2"
+  },
+  "engine": "NOT_TESTED",
+  "independent_agent": "NOT_TESTED",
+  "mode": "AI Chat hosted CPU",
+  "paid_external_api_calls": 0,
+  "provider_free_entitlement": "UNVERIFIED",
+  "python": "3.13.5",
+  "transitive_license_audit": "NOT_TESTED"
+}
