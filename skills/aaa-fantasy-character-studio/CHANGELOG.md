@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.3.0 — 2026-11-30 — Alpha (candidate)
+
+### Added
+- Restricted native GLB body + actual companion HairIR card assembly, explicit groom binding schema, SHA-pinned companion converter/compiler, exact output position/indices and shared head skin checks. `assemble-character` and `hair-swap` are explicit scopes; default stays bald.
+- Sampled rigid-head root/tie and body signed-distance QA, immutable master hash audit, stale revision/hash rejection, A-B-A byte-identical restore. Synthetic compact and flowing guide inputs, initial/refined/adverse candidates, actual matched view renders and evidence.
+- 27 new unit tests; 125/125 total PASS, no skips. 35,586 body triangles + 11,008 compact / 14,336 flowing hair triangles; 112 scalp roots + 18 ties / 128 scalp roots; 13 fixed poses each. Combined 1,169,922 samples, zero >1 mm penetration for selected candidates. Max root/tie residual 7.963e-8 m. 27 master files unchanged; 20 shared joints and four original clips.
+
+### Changed / Fixed
+- Keep old GLB byte buffer and descriptors unchanged, append one separate hair mesh/material. Explicit binding manifest blocks stale character/revision/hash even when an old HairIR is syntactically valid.
+- Matched guide/triangle/sample counts per comparison. Compact max sampled penetration 15.046 -> 0.198 mm; long flowing 5.608 -> 0.272 mm. Adverse 70.369 mm rejected. Edge midpoint checks caught additional failure after vertex/centroid tests; adjust guide lift, posterior clearance and root width without changing body or thresholds.
+
+### Removed / Breaking changes
+- No required changes to MeshIR v1 or HairIR 0.3.0; old body-only commands unchanged. New assembly path requires explicit manifest and exact tested companion modules, not general external GLB or arbitrary hair curves.
+
+### Known limitations
+- Crown only (2,127 triangles, revision 2), no full reviewed hairline, poor crown silhouette/side coverage and stiff opaque cards; no native groom strand density, alpha atlas, material or hair dynamics certification. Point samples at discrete poses only; no continuous triangle/time, hair-hair, cloth or body self-intersection certification. Previous anatomy, UV/bake and three arm-flex faces remain review-required. Full glTF validator, native DCC, independent Agent, engine and provider free entitlement NOT_TESTED/UNVERIFIED. New overview illustration and CI/Pages publication pending. Retain Alpha; schedule explicit gap closure before production candidate.
+
+
 ## 3.2.0 — 2026-11-30 — Alpha (candidate)
 
 ### Added
