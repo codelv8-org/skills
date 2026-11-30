@@ -2847,12 +2847,12 @@
       "name": "Asian Fantasy Hair Groom",
       "nameTh": "วิเคราะห์ภาพและสร้างทรงผมแฟนตาซีเอเชีย 3D",
       "category": "UIUX",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "status": "Alpha",
       "phase": "Phase 1",
       "author": "CODELV8",
-      "summary": "Reviewed signed-stroke guide reconstruction, deterministic native strand geometry and HairIR with Blender/GroomLab MCP/CLI fallback.",
-      "description": "Single/multiview reviewed masks and signed strokes; calibrated indexed guide fitting, explicit inferred single-view depth prior, HairIR 0.3.0, region-local hierarchical strand geometry and budgeted GLB reimport. 110/110 tests; 14 synthetic guides to 280 fibers and 53,760 triangles. Legacy geometry regression passes; no learned segmentation/depth, full image reconstruction, game atlas/LOD, live DCC or independent Agent certification.",
+      "summary": "Reviewed image-to-guide HairIR, CPU strands, projected fiber atlas, crossed LOD cards and pinned guide-proxy motion with verified DCC fallback.",
+      "description": "Single/multiview evidence, reviewed calibrated guide fit, HairIR 0.3.0, bounded native strand master, reviewed root edits, actual swept fiber alpha/local normals, crossed card LOD and PBD guide proxy. 139/139 tests; synthetic 280 fibers / 53,760 strand triangles -> 840/392/168 card triangles. Exact GLB image/UV/geometry reimport. No physical PBR/AO bake, engine mips/performance, dense dynamics, live DCC, independent Agent or real reference certification.",
       "tags": [
         "Blender",
         "Hair Curves",
@@ -2872,7 +2872,11 @@
         "Orientation Field",
         "Image-to-Guide",
         "Native Strands",
-        "Hierarchical Clumps"
+        "Hierarchical Clumps",
+        "Strand-to-Card",
+        "LOD",
+        "Alpha Atlas",
+        "Guide Proxy Physics"
       ],
       "supportedAgents": [
         "antigravity",
@@ -2919,7 +2923,13 @@
         "สร้างเส้นผมจาก guide",
         "native strand geometry",
         "reviewed signed stroke fitting",
-        "สร้างเส้นผมโดยไม่ใช้ Blender"
+        "สร้างเส้นผมโดยไม่ใช้ Blender",
+        "สร้าง hair cards จาก strand master",
+        "ลด polygon เส้นผม",
+        "hair LOD",
+        "strand atlas",
+        "guide proxy physics",
+        "แก้รากผม"
       ],
       "path": "skills/asian-fantasy-hair-groom",
       "entryFile": "skills/asian-fantasy-hair-groom/SKILL.md",
@@ -3043,6 +3053,236 @@
           "name": "examples/diagnostic/test-log.txt",
           "type": "resource",
           "path": "skills/asian-fantasy-hair-groom/examples/diagnostic/test-log.txt"
+        },
+        {
+          "name": "examples/game-lod/README.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/README.md"
+        },
+        {
+          "name": "examples/game-lod/atlas.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/atlas.webp"
+        },
+        {
+          "name": "examples/game-lod/card-settings.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/card-settings.json"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD0-bindings.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD0-bindings.json"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD0.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD0.glb"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD1-bindings.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD1-bindings.json"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD1.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD1.glb"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD2-bindings.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD2-bindings.json"
+        },
+        {
+          "name": "examples/game-lod/cards/LOD2.glb",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/LOD2.glb"
+        },
+        {
+          "name": "examples/game-lod/cards/alpha.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/alpha.png"
+        },
+        {
+          "name": "examples/game-lod/cards/atlas-manifest.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/atlas-manifest.json"
+        },
+        {
+          "name": "examples/game-lod/cards/basecolor-alpha.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/basecolor-alpha.png"
+        },
+        {
+          "name": "examples/game-lod/cards/card-lod-report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/card-lod-report.json"
+        },
+        {
+          "name": "examples/game-lod/cards/metallic-roughness.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/metallic-roughness.png"
+        },
+        {
+          "name": "examples/game-lod/cards/normal.png",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/cards/normal.png"
+        },
+        {
+          "name": "examples/game-lod/motion.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/motion.webp"
+        },
+        {
+          "name": "examples/game-lod/orthogonal-split-trial.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/orthogonal-split-trial.webp"
+        },
+        {
+          "name": "examples/game-lod/parallel-trial.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/parallel-trial.webp"
+        },
+        {
+          "name": "examples/game-lod/patched.hairir.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/patched.hairir.json"
+        },
+        {
+          "name": "examples/game-lod/physics/guide-motion.npz",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics/guide-motion.npz"
+        },
+        {
+          "name": "examples/game-lod/physics/physics-report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics/physics-report.json"
+        },
+        {
+          "name": "examples/game-lod/physics/root-distribution.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics/root-distribution.json"
+        },
+        {
+          "name": "examples/game-lod/physics-settings.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/physics-settings.json"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD0-back.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD0-back.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD0-front.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD0-front.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD0-hero.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD0-hero.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD0-side.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD0-side.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD1-back.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD1-back.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD1-front.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD1-front.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD1-hero.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD1-hero.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD1-side.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD1-side.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD2-back.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD2-back.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD2-front.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD2-front.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD2-hero.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD2-hero.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/LOD2-side.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/LOD2-side.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/mask-comparison.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/mask-comparison.json"
+        },
+        {
+          "name": "examples/game-lod/preview/v04-strands-back.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/v04-strands-back.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/v04-strands-front.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/v04-strands-front.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/v04-strands-hero.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/v04-strands-hero.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/v04-strands-side.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/v04-strands-side.webp"
+        },
+        {
+          "name": "examples/game-lod/preview/version-lod-comparison.webp",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/preview/version-lod-comparison.webp"
+        },
+        {
+          "name": "examples/game-lod/projection-repair.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/projection-repair.json"
+        },
+        {
+          "name": "examples/game-lod/qa_evidence.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/qa_evidence.json"
+        },
+        {
+          "name": "examples/game-lod/reviewed-root-patch.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/reviewed-root-patch.json"
+        },
+        {
+          "name": "examples/game-lod/root-repair-report.json",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/root-repair-report.json"
+        },
+        {
+          "name": "examples/game-lod/test-log.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/examples/game-lod/test-log.txt"
         },
         {
           "name": "examples/native-strands/README.md",
@@ -3515,6 +3755,11 @@
           "path": "skills/asian-fantasy-hair-groom/references/cards-and-export.md"
         },
         {
+          "name": "references/game-lod.md",
+          "type": "reference",
+          "path": "skills/asian-fantasy-hair-groom/references/game-lod.md"
+        },
+        {
           "name": "references/hairir.md",
           "type": "reference",
           "path": "skills/asian-fantasy-hair-groom/references/hairir.md"
@@ -3585,6 +3830,21 @@
           "path": "skills/asian-fantasy-hair-groom/scripts/fixture.py"
         },
         {
+          "name": "scripts/game_fixture.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/game_fixture.py"
+        },
+        {
+          "name": "scripts/game_smoke.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/game_smoke.py"
+        },
+        {
+          "name": "scripts/guide_physics.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/guide_physics.py"
+        },
+        {
           "name": "scripts/guide_reconstruction.py",
           "type": "script",
           "path": "skills/asian-fantasy-hair-groom/scripts/guide_reconstruction.py"
@@ -3610,6 +3870,11 @@
           "path": "skills/asian-fantasy-hair-groom/scripts/native_strands.py"
         },
         {
+          "name": "scripts/requirements-game.txt",
+          "type": "resource",
+          "path": "skills/asian-fantasy-hair-groom/scripts/requirements-game.txt"
+        },
+        {
           "name": "scripts/requirements-native.txt",
           "type": "resource",
           "path": "skills/asian-fantasy-hair-groom/scripts/requirements-native.txt"
@@ -3618,6 +3883,16 @@
           "name": "scripts/requirements-vision.txt",
           "type": "resource",
           "path": "skills/asian-fantasy-hair-groom/scripts/requirements-vision.txt"
+        },
+        {
+          "name": "scripts/root_repair.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/root_repair.py"
+        },
+        {
+          "name": "scripts/strand_cards.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/scripts/strand_cards.py"
         },
         {
           "name": "scripts/strand_fixture.py",
@@ -3650,6 +3925,11 @@
           "path": "skills/asian-fantasy-hair-groom/templates/backend-manifest.example.json"
         },
         {
+          "name": "templates/card-lod-settings.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/card-lod-settings.example.json"
+        },
+        {
           "name": "templates/example-guides.json",
           "type": "template",
           "path": "skills/asian-fantasy-hair-groom/templates/example-guides.json"
@@ -3663,6 +3943,11 @@
           "name": "templates/guide-fit.schema.json",
           "type": "template",
           "path": "skills/asian-fantasy-hair-groom/templates/guide-fit.schema.json"
+        },
+        {
+          "name": "templates/guide-physics-settings.example.json",
+          "type": "template",
+          "path": "skills/asian-fantasy-hair-groom/templates/guide-physics-settings.example.json"
         },
         {
           "name": "templates/hairir.schema.json",
@@ -3690,6 +3975,11 @@
           "path": "skills/asian-fantasy-hair-groom/tests/test_core.py"
         },
         {
+          "name": "tests/test_game_lod.py",
+          "type": "script",
+          "path": "skills/asian-fantasy-hair-groom/tests/test_game_lod.py"
+        },
+        {
           "name": "tests/test_native_strands.py",
           "type": "script",
           "path": "skills/asian-fantasy-hair-groom/tests/test_native_strands.py"
@@ -3706,13 +3996,20 @@
         }
       ],
       "highlights": [
-        "Reviewed signed local axial traces and calibrated same-index stroke fitting; explicit single-view prior stays inferred",
-        "Canonical HairIR 0.3.0 retained; exact scalp barycentric sibling roots, region-local hierarchical subclumps and pinned ties",
-        "CPU native strand mesh and GLB reimport with explicit offline triangle budget; separate card path unchanged",
-        "110/110 tests PASS; actual public 14-guide synthetic fixture -> 280 fibers / 53,760 triangles; v0.3 same-guide ribbon baseline 1,064 triangles",
-        "Native DCC, real likeness, learned segmentation/depth, atlas/physics/LOD and independent AI Agent remain untested or unimplemented"
+        "Reviewed reference evidence, signed guide fit and canonical HairIR; unknown depth remains explicit",
+        "Exact strand source and scalp binding; reviewed region-local root patches and occupancy QA",
+        "Actual projected fiber alpha/local cross-section normal swatches with padding and offline mip coverage tests",
+        "Crossed card LODs with exact GLB reimport, unique fibers vs projected instances, explicit budgets",
+        "Guide proxy PBD with root/tie pins and sampled analytic ellipsoid; not dense simulation",
+        "139/139 tests; synthetic same-master 53,760 -> 840/392/168 tris, side IoU 0.037 -> 0.818; independent Agent/real visual/engine gates pending"
       ],
       "examples": [
+        {
+          "title": "v0.5 actual strand-to-card LOD, atlas and motion (synthetic)",
+          "description": "Same 280 fibers; 53,760 offline triangles to 840/392/168, 28 crossed cards, projected alpha/local normals and exact GLB reimport. Proxy motion and reviewed root patch; no game-ready or real-reference claim.",
+          "htmlPath": "assets/examples/asian-fantasy-hair-groom/index.html#game",
+          "markdownPath": "skills/asian-fantasy-hair-groom/examples/game-lod/README.md"
+        },
         {
           "title": "v0.4 native strand engine (actual synthetic fixture)",
           "description": "Reviewed calibrated stroke fit and explicit single-view prior, 14 guides to 280 fibers; 53,760 triangles, GLB reimport passed. Same-guide v0.3 ribbon baseline, not game parity or real reference accuracy.",
@@ -3741,69 +4038,69 @@
       "workflow": {
         "sourcePath": "assets/skill-workflows/asian-fantasy-hair-groom.workflow.json",
         "htmlPath": "assets/skill-workflows/asian-fantasy-hair-groom.html",
-        "revision": "da735d406dffb850a34e7b1ee16f0d8988290251",
+        "revision": "9e52db7a7e9cafa8ac341f44c109a31706e9ee25",
         "steps": [
           {
             "id": "runtime",
-            "title": "Runtime / backend router",
+            "title": "Runtime router",
             "subtitle": "MCP / CLI / CPU",
-            "description": "Discover verified capability, compute policy and distinct strand geometry vs native groom scope.",
+            "description": "Discover verified runtime and narrow capability, compute policy and resource budget.",
             "kind": "security",
             "line": 8,
             "endLine": 14
           },
           {
             "id": "scalp",
-            "title": "Vision + reviewed guide fit",
-            "subtitle": "Single / multiview",
-            "description": "Review masks and signed strokes; calibrated same-index fit or explicit inferred prior; preserve unknowns in HairIR.",
+            "title": "Vision + scalp",
+            "subtitle": "Reviewed guides",
+            "description": "Review masks, stroke fit, unknown depth and exact scalp; apply only approved root patches.",
             "kind": "external",
             "line": 16,
-            "endLine": 24
+            "endLine": 26
           },
           {
             "id": "groom",
-            "title": "Strand master / grooming",
-            "subtitle": "G2 / root + clump",
-            "description": "Verify scalp and ties; build DCC groom or bounded CPU hierarchical fibers; preserve guide regions and actual geometry.",
+            "title": "Strand master",
+            "subtitle": "G2 / guide proxy",
+            "description": "Verify roots/ties; create native DCC or CPU strand master; optional pinned guide proxy with separate QA.",
             "kind": "backend",
-            "line": 26,
-            "endLine": 32
+            "line": 28,
+            "endLine": 34
           },
           {
             "id": "cards",
-            "title": "Cards and atlas",
-            "subtitle": "G3 / game path",
-            "description": "Keep card handoff distinct from offline strand mesh; actual atlas and LOD require separate QA.",
+            "title": "Atlas + card LOD",
+            "subtitle": "G3 / projection",
+            "description": "Project actual strand swatches, fit crossed cards, check alpha gutters, mip drift and LOD budgets.",
             "kind": "backend",
-            "line": 34,
-            "endLine": 37
+            "line": 36,
+            "endLine": 40
           },
           {
             "id": "export",
-            "title": "Export and review",
+            "title": "Export + review",
             "subtitle": "G4 / exact file",
-            "description": "Save editable master, reimport GLB, inspect actual multi-view render and limits.",
+            "description": "Reimport GLB/materials, inspect matched camera mask and actual geometry; engine checks separate.",
             "kind": "messagebus",
-            "line": 39,
-            "endLine": 43
+            "line": 42,
+            "endLine": 46
           },
           {
             "id": "deliver",
-            "title": "Evidence delivery",
-            "subtitle": "Showcase / package",
-            "description": "Retain actual geometry, matched-input version evidence and gate failures; independent Agent status explicit.",
+            "title": "QA + delivery",
+            "subtitle": "Evidence / package",
+            "description": "Retain failed trials, exact source and version evidence; independent Agent and visual gates explicit.",
             "kind": "frontend",
-            "line": 45,
-            "endLine": 49
+            "line": 48,
+            "endLine": 52
           }
         ],
         "branches": [
           {
             "id": "fallback",
-            "title": "Fallback / blocked",
-            "subtitle": "Verified fallback / stop",
-            "description": "If no allowed backend meets all required capabilities, report blocked; offer a separately labeled diagnostic or plan only.",
+            "title": "Fallback / stop",
+            "subtitle": "Blocked scope",
+            "description": "If no eligible backend, report blocked; offer separately labeled diagnostic or plan only.",
             "kind": "security",
             "line": 8,
             "endLine": 14,
@@ -3814,11 +4111,11 @@
           {
             "id": "vision-repair",
             "title": "Repair evidence",
-            "subtitle": "Mask / stroke / camera",
-            "description": "Correct masks, signed samples, camera rank and prior provenance; keep missing depth unknown; do not invent correspondence.",
+            "subtitle": "Mask / camera",
+            "description": "Repair mask, signed samples, calibration or prior provenance; no invented correspondence.",
             "kind": "security",
             "line": 16,
-            "endLine": 24,
+            "endLine": 26,
             "condition": "Evidence insufficient",
             "returnTo": "scalp",
             "from": "scalp"
@@ -3826,23 +4123,23 @@
           {
             "id": "shape-repair",
             "title": "Repair guides",
-            "subtitle": "Root / clump / budget",
-            "description": "Repair root coverage, guide shape, tie and strand budget before detail; full collision and visual match remain separate gates.",
+            "subtitle": "Root / tie / shape",
+            "description": "Repair reviewed root coverage, guide flow, pin/tie and clump; rerun affected motion/visual gates.",
             "kind": "security",
-            "line": 26,
-            "endLine": 32,
+            "line": 28,
+            "endLine": 34,
             "condition": "Visual gate fails",
             "returnTo": "scalp",
             "from": "groom"
           },
           {
             "id": "atlas-repair",
-            "title": "Repair cards/atlas",
-            "subtitle": "G3 fail",
-            "description": "Refit ribbon and correct bake/alpha/UV before export.",
+            "title": "Repair card LOD",
+            "subtitle": "Alpha / shape",
+            "description": "Repair projection orientation, budget, angularity and alpha drift; retain failed trials.",
             "kind": "security",
-            "line": 34,
-            "endLine": 37,
+            "line": 36,
+            "endLine": 40,
             "condition": "Card gate fails",
             "returnTo": "cards",
             "from": "cards"
@@ -3850,25 +4147,25 @@
           {
             "id": "export-repair",
             "title": "Repair export",
-            "subtitle": "G4 fail",
-            "description": "Fix evaluated representation, materials or export settings; reimport and verify.",
+            "subtitle": "UV / material",
+            "description": "Fix evaluated geometry, UV, embedded maps or export; reimport exact file.",
             "kind": "security",
-            "line": 39,
-            "endLine": 43,
+            "line": 42,
+            "endLine": 46,
             "condition": "Export gate fails",
             "returnTo": "cards",
             "from": "export"
           }
         ],
         "notes": [
-          "Source is the exact v0.4.0 skill commit after integration; this is procedure, not live DCC execution.",
-          "110/110 tests pass; 14 calibrated synthetic guides to 280 offline fibers, 53,760 triangles, exact GLB reimport; retained v0.3 mesh/pixels unchanged.",
-          "Single view needs approved metric prior; no automatic learned segmentation/depth, correspondence or full real-image reconstruction.",
-          "Native Blender/GroomLab, real reference fidelity, atlas/physics/LOD, independent Agent and performance parity NOT TESTED. Concept overview illustrative only."
+          "Exact source revision bound at integration; procedure, not live DCC execution.",
+          "139/139 tests; synthetic 280 fibers -> 840/392/168 card triangles; exact GLB reimport.",
+          "Cross projection improves side coverage on synthetic fixture; mask IoU is not real reference accuracy.",
+          "AO not baked; proxy motion and mip scales not engine proof. Native DCC, independent Agent and runtime QA pending."
         ]
       },
       "overviewImage": "assets/skill-overviews/asian-fantasy-hair-groom.webp",
-      "overviewImageNote": "Retained v0.2 AI-generated concept overview; target illustration only, not geometry. Updated actual v0.4 showcase separate.",
+      "overviewImageNote": "Retained AI-generated concept illustration only; actual v0.5 geometry, atlas and motion diagnostics separate.",
       "installCommand": {
         "windows": "Copy-Item -Path \".\\skills\\asian-fantasy-hair-groom\" -Destination \"$env:USERPROFILE\\.gemini\\config\\skills\\\" -Recurse",
         "posix": "cp -r ./skills/asian-fantasy-hair-groom ~/.gemini/config/skills/",
