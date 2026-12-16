@@ -45,6 +45,7 @@ try{
  await selects.nth(1).selectOption(catalog.skills[1].id);
  assert.match(await page.locator('#skillInsightsDashboard .si-result').textContent(),/Community rating/);
  await page.evaluate(id=>window.openDetailModal(id),skill.id);
+ await page.locator('#detailTabs [data-detail-tab="reviews"]').click();
  await page.waitForSelector('#modalReviews .sr-review');
  assert.match(await page.locator('#modalReviews .sr-review').textContent(),/synthetic browser fixture/);
  assert.match(await page.locator('#modalReviews .sr-vote').textContent(),/7/);

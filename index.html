@@ -3,1607 +3,710 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal AI Skill Library - Catalog</title>
-  <meta name="description" content="Personal AI Skill Library - คลังรวบรวมและระบบค้นหา AI Agent Skills สำหรับ Antigravity, Gemini CLI, Claude และ AI Coding Assistants">
+  <title>AI Skill Library · Agent Skills Showcase</title>
+  <meta name="description" content="ห้องจัดแสดง Agent Skills ส่วนตัว ดูผลงานจริงของแต่ละ Skill แล้วติดตั้งลง Claude Code, Codex หรือ Google Antigravity ได้ในคำสั่งเดียว">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="theme-color" content="#141a33">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://codelv8-org.github.io/skills/">
-  <meta property="og:title" content="Personal AI Skill Library - Catalog">
-  <meta property="og:description" content="คลังรวบรวม AI Agent Skills ส่วนตัว พร้อม Interactive Web Catalog ค้นหาและคัดลอกคำสั่งติดตั้งได้ทันที">
+  <meta property="og:title" content="AI Skill Library · Agent Skills Showcase">
+  <meta property="og:description" content="ดูผลงานจริงของแต่ละ Agent Skill แล้วติดตั้งลง Claude Code, Codex หรือ Google Antigravity ได้ในคำสั่งเดียว">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://codelv8-org.github.io/skills/">
-  <meta property="twitter:title" content="Personal AI Skill Library - Catalog">
-  <meta property="twitter:description" content="คลังรวบรวม AI Agent Skills ส่วนตัว พร้อม Interactive Web Catalog ค้นหาและคัดลอกคำสั่งติดตั้งได้ทันที">
+  <meta property="twitter:title" content="AI Skill Library · Agent Skills Showcase">
+  <meta property="twitter:description" content="ดูผลงานจริงของแต่ละ Agent Skill แล้วติดตั้งลง Claude Code, Codex หรือ Google Antigravity ได้ในคำสั่งเดียว">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
+    /* ------------------------------------------------------------------
+       Design tokens: "exhibition wall" — cool grey wall, ink-indigo console,
+       cobalt for action, marigold only for selection and ratings.
+       ------------------------------------------------------------------ */
     :root {
-      --primary: #3b82f6;
-      --primary-hover: #2563eb;
-      --primary-light: #eff6ff;
-      --primary-glow: rgba(59, 130, 246, 0.15);
-      --bg-page: #f8fafc;
-      --bg-card: #ffffff;
-      --bg-subtle: #f1f5f9;
-      --border: #e2e8f0;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --text-sub: #475569;
-      --success: #10b981;
-      --success-light: #ecfdf5;
-      --radius-sm: 6px;
-      --radius-md: 12px;
-      --radius-lg: 18px;
-      --radius-bento: 24px;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
-      --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.06), 0 8px 10px -6px rgba(0,0,0,0.04);
-      --shadow-hover: 0 20px 30px -10px rgba(59, 130, 246, 0.15);
-      --shadow-bento: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 3px 0 rgba(15, 23, 42, 0.03);
-      --shadow-bento-hover: 0 20px 35px -10px rgba(59, 130, 246, 0.12), 0 1px 3px rgba(59, 130, 246, 0.08);
-      --primary-glow-subtle: rgba(59, 130, 246, 0.06);
-      --bento-terminal-bg: #0b1120;
-      --font-family: 'Prompt', -apple-system, BlinkMacSystemFont, sans-serif;
+      --wall: #e9ecf2;
+      --surface: #ffffff;
+      --surface-2: #f4f6fa;
+      --ink: #141a33;
+      --ink-2: #1d2547;
+      --text: #141a33;
+      --muted: #5a6280;
+      --line: #d3d8e4;
+      --cobalt: #3347e0;
+      --cobalt-hover: #2536c4;
+      --cobalt-soft: #e5e8fd;
+      --marigold: #f2a900;
+      --marigold-soft: #fff3d1;
+      --ok: #148a5b;
+
+      /* legacy names used by skill-reviews.css / skill-insights.js */
+      --primary: var(--cobalt);
+      --primary-light: var(--cobalt-soft);
+      --bg-page: var(--wall);
+      --bg-card: var(--surface);
+      --bg-subtle: var(--surface-2);
+      --border: var(--line);
+      --text-main: var(--text);
+      --text-muted: var(--muted);
+      --text-sub: #3d4566;
+
+      --font-display: 'Chakra Petch', 'Anuphan', system-ui, sans-serif;
+      --font-body: 'Anuphan', 'Leelawadee UI', 'Noto Sans Thai', system-ui, sans-serif;
+      --font-code: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+      --r-piece: 12px;
+      --r-panel: 18px;
+      --r-ctrl: 8px;
+      --gutter: clamp(16px, 4vw, 48px);
+      --max: 1240px;
     }
 
     [data-theme="dark"] {
-      --primary: #60a5fa;
-      --primary-hover: #3b82f6;
-      --primary-light: #1e293b;
-      --primary-glow: rgba(96, 165, 250, 0.2);
-      --bg-page: #0b0f19;
-      --bg-card: #131b2e;
-      --bg-subtle: #1e293b;
-      --border: #26334d;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-sub: #cbd5e1;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-      --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.4);
-      --shadow-bento: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
-      --shadow-bento-hover: 0 20px 35px -10px rgba(96, 165, 250, 0.2);
-      --primary-glow-subtle: rgba(96, 165, 250, 0.08);
-      --bento-terminal-bg: #070c18;
+      --wall: #0f1324;
+      --surface: #181d33;
+      --surface-2: #1f2541;
+      --ink: #0a0e1d;
+      --ink-2: #141a33;
+      --text: #e9ecf7;
+      --muted: #9aa3c2;
+      --line: #2a3150;
+      --cobalt: #8c9bff;
+      --cobalt-hover: #a9b4ff;
+      --cobalt-soft: #232b55;
+      --marigold: #f5bc46;
+      --marigold-soft: #3a3118;
+      --ok: #4fd1a0;
+      --text-sub: #c3c9e0;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
     body {
-      font-family: var(--font-family);
-      background: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.6;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      background: var(--wall);
+      color: var(--text);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
+      -webkit-font-smoothing: antialiased;
     }
+    img { max-width: 100%; display: block; }
+    a { color: var(--cobalt); }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--marigold); outline-offset: 3px; border-radius: 4px; }
+    .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+    code, .code { font-family: var(--font-code); font-size: .86em; }
 
-    /* Header */
-    .header {
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(10px);
+    /* ---------- Top bar ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--ink);
+      color: #e9ecf7;
+      border-bottom: 1px solid rgba(255,255,255,.08);
     }
-    .header-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+    .topbar-inner { display: flex; align-items: center; gap: 20px; height: 60px; }
+    .brand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; margin-right: auto; }
+    .brand-mark { width: 30px; height: 30px; }
+    .brand-name { white-space: nowrap; font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; letter-spacing: .01em; }
+    .topnav { display: flex; gap: 4px; }
+    .topnav a, .top-btn {
+      color: #c9cfe6; text-decoration: none; font-size: .9rem;
+      padding: 7px 12px; border-radius: var(--r-ctrl); border: 0; background: none; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: inherit;
-    }
-    .brand-icon {
-      font-size: 1.8rem;
-      background: var(--primary-light);
-      width: 44px;
-      height: 44px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-    }
-    .brand-text h1 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-    .brand-text p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .theme-toggle-btn {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-main);
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.85rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
-    .theme-toggle-btn:hover {
-      background: var(--border);
-    }
+    .topnav a:hover, .top-btn:hover { color: #fff; background: rgba(255,255,255,.08); }
+    .top-btn svg { width: 16px; height: 16px; }
 
-    /* Bento UI Hero Section */
-    .hero-bento-section {
-      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-page) 100%);
-      padding: 32px 24px 28px;
-      border-bottom: 1px solid var(--border);
+    /* ---------- Hero: headline + install console ---------- */
+    .hero { background: var(--ink); color: #e9ecf7; padding: clamp(40px, 7vw, 88px) 0 clamp(48px, 7vw, 96px); position: relative; overflow: hidden; }
+    .hero::after { /* faint skill-module grid, the only decoration on the page */
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: linear-gradient(rgba(140,155,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(140,155,255,.07) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 55%, #000 100%);
     }
-    .bento-hero-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 18px;
-      max-width: 1280px;
-      margin: 0 auto;
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+    .hero h1 {
+      font-family: var(--font-display); font-weight: 700;
+      font-size: clamp(2.1rem, 4.4vw, 3.5rem); line-height: 1.15; letter-spacing: -.01em;
+      max-width: 15ch; text-wrap: balance;
     }
-    .bento-tile {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-bento);
-      padding: 24px;
-      box-shadow: var(--shadow-bento);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .bento-tile:hover {
-      box-shadow: var(--shadow-bento-hover);
-      border-color: color-mix(in srgb, var(--primary) 40%, var(--border));
-    }
-    .bento-tile-main {
-      grid-column: span 7;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      background: linear-gradient(135deg, var(--bg-card) 0%, var(--primary-glow-subtle) 100%);
-    }
-    .bento-badge-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-    .bento-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-    }
-    .bento-badge.primary {
-      background: var(--primary-light);
-      color: var(--primary);
-    }
-    .bento-badge.success {
-      background: var(--success-light);
-      color: var(--success);
-      border-color: rgba(16, 185, 129, 0.25);
-    }
-    .bento-title {
-      font-size: 1.85rem;
-      font-weight: 700;
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-      color: var(--text-main);
-    }
-    .bento-desc {
-      color: var(--text-sub);
-      font-size: 0.94rem;
-      line-height: 1.6;
-    }
-    .bento-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 4px;
-      align-items: center;
-    }
-    .bento-btn-primary {
-      background: var(--primary);
-      color: #ffffff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: var(--radius-md);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 12px -2px var(--primary-glow);
-    }
-    .bento-btn-primary:hover {
-      background: var(--primary-hover);
-      transform: translateY(-1px);
-    }
-    .bento-btn-secondary {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-main);
-      padding: 10px 18px;
-      border-radius: var(--radius-md);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 500;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.2s ease;
-    }
-    .bento-btn-secondary:hover {
-      background: var(--border);
-    }
+    .hero-lead { margin-top: 20px; font-size: 1.08rem; color: #c3c9e0; max-width: 46ch; }
+    .hero-facts { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 28px; color: #c3c9e0; font-size: .95rem; }
+    .hero-facts b { font-family: var(--font-display); font-size: 1.6rem; color: #fff; font-weight: 600; margin-right: 6px; }
+    .hero-agents { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .hero-agents span { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border-radius: 999px; background: rgba(255,255,255,.07); font-size: .86rem; color: #dfe3f3; }
+    .hero-agents img { width: 20px; height: 20px; border-radius: 5px; background: #fff; padding: 2px; }
 
-    .bento-tile-ecosystem {
-      grid-column: span 5;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+    .console {
+      background: var(--ink-2);
+      border: 1px solid rgba(140,155,255,.22);
+      border-radius: var(--r-panel);
+      padding: clamp(18px, 2.4vw, 28px);
+      box-shadow: 0 30px 60px -30px rgba(0,0,0,.6);
     }
-    .bento-tile-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 4px;
+    [data-theme="dark"] .console { background: #161c38; }
+    .console h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; color: #fff; }
+    .console-sub { color: #9aa3c2; font-size: .88rem; margin-top: 2px; }
+    .console-step { margin-top: 18px; }
+    .console-step-label { display: flex; align-items: center; gap: 10px; font-size: .9rem; color: #dfe3f3; margin-bottom: 8px; }
+    .console-step-label .n {
+      width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+      font-family: var(--font-display); font-size: .78rem; font-weight: 700;
+      background: rgba(242,169,0,.16); color: #f5bc46;
     }
-    .bento-tile-header-left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    .seg { display: flex; flex-wrap: wrap; gap: 6px; }
+    .seg button {
+      border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.04); color: #dfe3f3;
+      border-radius: var(--r-ctrl); padding: 8px 12px; cursor: pointer; font-size: .88rem;
+      display: inline-flex; align-items: center; gap: 8px; transition: background .15s, border-color .15s;
     }
-    .bento-tile-icon {
-      font-size: 1.15rem;
+    .seg button:hover { border-color: rgba(255,255,255,.32); }
+    .seg button[aria-pressed="true"] { background: #f2a900; border-color: #f2a900; color: #141a33; font-weight: 600; }
+    .seg img { width: 18px; height: 18px; border-radius: 4px; background: #fff; padding: 1px; }
+    .console select {
+      width: 100%; appearance: none; cursor: pointer;
+      background: rgba(255,255,255,.04) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c3c9e0' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center;
+      border: 1px solid rgba(255,255,255,.14); color: #fff; border-radius: var(--r-ctrl); padding: 10px 40px 10px 12px; font-size: .92rem;
     }
-    .bento-tile-label {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text-main);
+    .console select option { color: #141a33; }
+    .cmd {
+      margin-top: 20px; display: flex; gap: 10px; align-items: stretch;
+      background: #070a17; border-radius: 12px; padding: 6px 6px 6px 16px;
+      border: 1px solid rgba(255,255,255,.06);
     }
-    .bento-pill-mini {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      font-weight: 600;
-      background: var(--primary-light);
-      color: var(--primary);
-      padding: 2px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
+    .cmd code { flex: 1; min-width: 0; color: #e9ecf7; font-size: .84rem; line-height: 1.6; padding: 10px 0; overflow-wrap: anywhere; }
+    .cmd code::before { content: "$ "; color: #f5bc46; }
+    .cmd.flash code { animation: cmdflash .5s ease-out; }
+    @keyframes cmdflash { from { color: #f5bc46; } to { color: #e9ecf7; } }
+    .btn-copy-cmd {
+      flex: none; align-self: center; border: 0; border-radius: var(--r-ctrl); padding: 10px 16px; cursor: pointer;
+      background: #3347e0; color: #fff; font-weight: 600; font-size: .88rem;
     }
-    .agent-matrix-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .agent-matrix-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 9px 12px;
-      transition: all 0.2s ease;
-    }
-    .agent-matrix-item:hover {
-      border-color: var(--primary);
-      background: var(--bg-card);
-    }
-    .agent-matrix-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .agent-matrix-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-    }
-    /* Shared AI agent brand assets */
-    .agent-logo {
-      display: inline-block;
-      width: 18px;
-      height: 18px;
-      flex: 0 0 auto;
-      object-fit: contain;
-      vertical-align: middle;
-    }
-    .agent-matrix-icon { flex-shrink: 0; }
-    .agent-matrix-icon .agent-logo { width: 22px; height: 22px; }
-    .agent-badge .agent-logo { width: 14px; height: 14px; }
-    #agentFilterContainer .filter-pill { display: inline-flex; align-items: center; gap: 5px; }
-    [data-theme="dark"] .agent-logo-openai { filter: invert(1); }
-    #agentFilterContainer .filter-pill.active .agent-logo,
-    #modalAgentTabs .tab-btn.active .agent-logo {
-      background: #fff;
-      border-radius: 4px;
-      padding: 2px;
-      filter: none;
-    }
+    .btn-copy-cmd:hover { background: #4a5cf0; }
+    .console-note { margin-top: 12px; font-size: .82rem; color: #9aa3c2; }
+    .console-note code { color: #dfe3f3; }
 
-    .agent-antigravity-bg { background: rgba(59, 130, 246, 0.12); }
-    .agent-claude-bg { background: rgba(249, 115, 22, 0.12); }
-    .agent-codex-bg { background: rgba(16, 185, 129, 0.12); }
-    .agent-matrix-info strong {
-      font-size: 0.86rem;
-      display: block;
-      line-height: 1.3;
-    }
-    .agent-matrix-info span {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      font-family: 'JetBrains Mono', monospace;
-    }
-    .agent-status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.72rem;
-      font-weight: 500;
-      color: var(--success);
-      background: var(--success-light);
-      padding: 3px 8px;
-      border-radius: 999px;
-    }
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      background: var(--success);
-      border-radius: 50%;
-      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
-      animation: pulseAnim 2s infinite;
-    }
-    @keyframes pulseAnim {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.3); opacity: 0.7; }
-    }
+    /* ---------- Section headings ---------- */
+    main { flex: 1; }
+    .section { padding: clamp(40px, 6vw, 72px) 0 0; }
+    .section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 22px; }
+    .section-head h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; }
+    .section-head p { color: var(--muted); max-width: 60ch; }
 
-    .bento-tile-stats {
-      grid-column: span 4;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .bento-stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      height: 100%;
-    }
-    .bento-stat-item {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      transition: all 0.2s ease;
-    }
-    .bento-stat-item:hover {
-      background: var(--bg-card);
-      border-color: var(--primary);
-    }
-    .bento-stat-val {
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: var(--primary);
-      line-height: 1.1;
-      font-family: 'JetBrains Mono', monospace;
-    }
-    .bento-stat-name {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-      font-weight: 500;
-    }
-
-    .bento-tile-terminal {
-      grid-column: span 8;
-      background: var(--bento-terminal-bg);
-      color: #f8fafc;
-      border-color: #334155;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .terminal-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 8px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-    .terminal-dots {
-      display: flex;
-      gap: 6px;
-    }
-    .terminal-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-    }
-    .terminal-dot.red { background: #ef4444; }
-    .terminal-dot.yellow { background: #f59e0b; }
-    .terminal-dot.green { background: #10b981; }
-    .terminal-title {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: #94a3b8;
-    }
-    .terminal-copy-btn {
-      background: #1e293b;
-      color: #e2e8f0;
-      border: 1px solid #475569;
-      padding: 4px 10px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-size: 0.75rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.2s;
-    }
-    .terminal-copy-btn:hover {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #ffffff;
-    }
-    .terminal-code {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      line-height: 1.6;
-      background: rgba(0, 0, 0, 0.25);
-      border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      overflow-x: auto;
-    }
-    .terminal-prompt {
-      color: #38bdf8;
-      font-weight: 600;
-      user-select: none;
-      white-space: nowrap;
-    }
-    .terminal-code code {
-      color: #f1f5f9;
-      white-space: nowrap;
-    }
-    .terminal-footer {
-      font-size: 0.75rem;
-      color: #94a3b8;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    /* Main Container */
-    .container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 30px 24px 80px;
-      width: 100%;
-      flex: 1;
-    }
-
-    /* Controls Bar */
-    .controls-panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px 20px;
-      margin-bottom: 28px;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .search-row {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .search-wrapper {
-      flex: 1;
-      min-width: 260px;
-      position: relative;
-    }
+    /* ---------- Catalog controls ---------- */
+    .controls { display: grid; gap: 14px; padding: 16px; background: var(--surface); border-radius: var(--r-panel); border: 1px solid var(--line); }
+    .controls-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .search { position: relative; flex: 1 1 280px; }
+    .search svg { position: absolute; left: 14px; top: 50%; translate: 0 -50%; width: 18px; height: 18px; color: var(--muted); }
     .search-input {
-      width: 100%;
-      padding: 10px 14px 10px 38px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 0.92rem;
-      transition: all 0.2s ease;
+      width: 100%; padding: 11px 14px 11px 42px; border-radius: var(--r-ctrl);
+      border: 1px solid var(--line); background: var(--surface-2); font-size: .95rem;
     }
-    .search-input:focus {
-      outline: none;
-      border-color: var(--primary);
-      background: var(--bg-card);
-      box-shadow: 0 0 0 3px var(--primary-glow);
-    }
-    .search-icon {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-muted);
-      pointer-events: none;
-    }
-
-    .view-switcher {
-      display: flex;
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 3px;
-      gap: 2px;
-    }
-    .view-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      padding: 6px 14px;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-    }
-    .view-btn:hover {
-      color: var(--text-main);
-    }
-    .view-btn.active {
-      background: var(--bg-card);
-      color: var(--primary);
-      font-weight: 600;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-    .filter-label {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 500;
-      margin-right: 4px;
-    }
+    .search-input:focus { outline: none; border-color: var(--cobalt); box-shadow: 0 0 0 3px var(--cobalt-soft); background: var(--surface); }
+    .sr-controls { margin: 0 !important; }
+    .sr-controls label { font-weight: 500 !important; color: var(--muted); }
+    .view-switcher { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
+    .view-btn { border: 0; background: none; padding: 7px 14px; border-radius: 7px; cursor: pointer; font-size: .88rem; color: var(--muted); }
+    .view-btn:hover { color: var(--text); }
+    .view-btn.active { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: 0 1px 2px rgba(20,26,51,.12); }
+    [data-theme="dark"] .view-btn.active { background: var(--cobalt-soft); }
+    .filter-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .filter-label { font-size: .86rem; color: var(--muted); margin-right: 6px; min-width: 64px; }
     .filter-pill {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      cursor: pointer;
-      transition: all 0.15s ease;
+      border: 1px solid var(--line); background: var(--surface); padding: 5px 12px; border-radius: 999px;
+      cursor: pointer; font-size: .86rem; display: inline-flex; align-items: center; gap: 6px; color: var(--text-sub);
     }
-    .filter-pill:hover {
-      border-color: var(--primary);
-      color: var(--text-main);
-    }
-    .filter-pill.active {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-      font-weight: 500;
-    }
+    .filter-pill:hover { border-color: var(--cobalt); color: var(--cobalt); }
+    .filter-pill.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+    [data-theme="dark"] .filter-pill.active { background: var(--cobalt); border-color: var(--cobalt); color: #0f1324; }
+    .filter-pill img, .agent-logo { width: 16px; height: 16px; }
+    .agent-logo-openai { border-radius: 3px; }
+    [data-theme="dark"] .agent-logo-openai { background: #fff; padding: 1px; }
+    .result-count { font-size: .86rem; color: var(--muted); }
 
-    /* View Modes */
+    #skillInsightsDashboard { margin: 22px 0 0; }
+    #viewContainer { margin-top: 28px; }
 
-    /* 0. Bento Box Grid View (Flagship) */
-    .skills-bento-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 22px;
+    /* ---------- Showcase (bento) view: rooms of exhibits ---------- */
+    .room + .room { margin-top: clamp(40px, 5vw, 64px); }
+    .room-head { display: flex; align-items: baseline; gap: 14px; padding-bottom: 12px; margin-bottom: 22px; border-bottom: 2px solid var(--text); }
+    .room-head h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; }
+    .room-head span { color: var(--muted); font-size: .9rem; }
+    .room-head .room-count { margin-left: auto; }
+    .exhibits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 40px) clamp(16px, 2.4vw, 32px); }
+    .exhibit { display: flex; flex-direction: column; min-width: 0; }
+    .exhibit.lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: clamp(18px, 2.4vw, 32px); align-items: center; }
+    .exhibit.lead .exhibit-label { padding-top: 0; gap: 8px; }
+    .exhibit.lead .exhibit-foot { margin-top: 10px; }
+    .exhibit-frame {
+      display: block; position: relative; border: 0; padding: 0; cursor: pointer; width: 100%;
+      border-radius: var(--r-piece); overflow: hidden; background: var(--ink-2);
+      aspect-ratio: 16 / 9; box-shadow: 0 1px 0 rgba(20,26,51,.06), 0 14px 30px -18px rgba(20,26,51,.45);
     }
-    .bento-skill-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-bento);
-      overflow: hidden;
-      box-shadow: var(--shadow-bento);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
-      position: relative;
-    }
-    .bento-skill-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-bento-hover);
-      border-color: var(--primary);
-    }
-    .bento-col-12 { grid-column: span 12; }
-    .bento-col-7  { grid-column: span 7; }
-    .bento-col-6  { grid-column: span 6; }
-    .bento-col-5  { grid-column: span 5; }
+    .exhibit-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+    .exhibit-frame:hover img { transform: scale(1.025); }
+    .exhibit-frame .no-image { display: grid; place-items: center; height: 100%; color: #9aa3c2; font-family: var(--font-display); font-size: 1.2rem; }
+    .exhibit-label { padding: 14px 2px 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .exhibit-title { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.3; }
+    .exhibit.lead .exhibit-title { font-size: clamp(1.35rem, 2.2vw, 1.7rem); }
+    .exhibit-title button { all: unset; cursor: pointer; }
+    .exhibit-title button:hover { color: var(--cobalt); }
+    .exhibit-title button:focus-visible { outline: 2px solid var(--marigold); outline-offset: 3px; border-radius: 4px; }
+    .exhibit-meta { font-size: .84rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+    .exhibit-meta .sr-badge { margin: 0; }
+    .exhibit-desc { font-size: .92rem; color: var(--text-sub); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; max-width: 68ch; }
+    .exhibit.lead .exhibit-desc { -webkit-line-clamp: 6; font-size: 1rem; }
+    .exhibit-foot { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .agent-row { display: inline-flex; gap: 4px; margin-right: auto; }
+    .agent-row img { width: 22px; height: 22px; padding: 3px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); }
 
-    .bento-media-wrap {
-      position: relative;
-      overflow: hidden;
-      background: var(--bg-subtle);
+    /* ---------- Buttons ---------- */
+    .btn, .btn-detail, .btn-quick-copy, .u004-btn {
+      display: inline-flex; align-items: center; gap: 6px; border-radius: var(--r-ctrl);
+      font-size: .86rem; font-weight: 500; line-height: 1.2; padding: 8px 12px; cursor: pointer; text-decoration: none;
+      border: 1px solid var(--line); background: var(--surface); color: var(--text); transition: background .15s, border-color .15s, color .15s;
     }
-    .bento-media-wrap .skill-overview {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      display: block;
-      transition: transform 0.35s ease;
-      object-fit: cover;
-    }
-    .bento-skill-card:hover .bento-media-wrap .skill-overview {
-      transform: scale(1.025);
-    }
-    .bento-floating-badges {
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      z-index: 2;
-    }
-    .bento-card-body {
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-    .bento-card-header {
-      margin-bottom: 8px;
-    }
-    .bento-card-title {
-      font-size: 1.24rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 4px;
-      line-height: 1.3;
-    }
-    .bento-card-sub {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .bento-card-desc {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      line-height: 1.55;
-      margin-bottom: 14px;
-      flex: 1;
-    }
-    .bento-card-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 16px;
-    }
-    .bento-card-footer {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      margin-top: auto;
-    }
+    .btn-detail { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+    [data-theme="dark"] .btn-detail { color: #0f1324; }
+    .btn-detail:hover { background: var(--cobalt-hover); border-color: var(--cobalt-hover); }
+    .btn-quick-copy:hover, .u004-btn:hover, .btn:hover { border-color: var(--cobalt); color: var(--cobalt); }
+    .btn svg, .btn-quick-copy svg, .u004-btn svg { width: 16px; height: 16px; flex: none; }
+    .u004-btn .u004-arw { display: inline-flex; }
+    .u004-btn svg path, .btn-quick-copy svg path, .btn svg path { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-btn { padding: 8px; }
 
-    /* Horizontal Bento Layout */
-    .bento-card-horizontal-inner {
-      display: grid;
-      grid-template-columns: 42% 58%;
-      height: 100%;
-    }
-    .bento-card-media-col {
-      position: relative;
-      background: var(--bg-subtle);
-      overflow: hidden;
-    }
-    .bento-card-media-col .skill-overview {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease;
-    }
-    .bento-skill-card:hover .bento-card-media-col .skill-overview {
-      transform: scale(1.025);
-    }
-    .bento-card-content-col {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
+    /* ---------- Card view ---------- */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+    .skill-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-piece); overflow: hidden; display: flex; flex-direction: column; }
+    .skill-card .skill-overview { aspect-ratio: 16 / 9; width: 100%; height: auto; object-fit: cover; }
+    .skill-card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .skill-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; line-height: 1.3; }
+    .skill-card .exhibit-desc { -webkit-line-clamp: 2; font-size: .88rem; }
 
-    /* 1. Card View (Grid) */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 24px;
-    }
-    .skill-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-sm);
-      transition: all 0.25s ease;
-      position: relative;
-    }
-    .skill-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-hover);
-      border-color: var(--primary);
-    }
-    .skill-overview {
-      display: block;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      border-radius: var(--radius-sm);
-      background: var(--bg-subtle);
-    }
-    .skill-card .skill-overview {
-      width: 100%;
-      margin-bottom: 16px;
-      border-radius: var(--radius-md);
-    }
-    .skill-list-item .skill-overview {
-      width: 112px;
-      flex-shrink: 0;
-    }
-    .skills-table .skill-overview {
-      width: 80px;
-      margin-bottom: 6px;
-    }
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-    .category-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: var(--primary-light);
-      color: var(--primary);
-      border: 1px solid var(--border);
-    }
-    .version-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      background: var(--bg-subtle);
-      padding: 2px 8px;
-      border-radius: var(--radius-sm);
-    }
-    .card-title {
-      font-size: 1.2rem;
-      font-weight: 600;
-      margin-bottom: 4px;
-      color: var(--text-main);
-    }
-    .card-sub {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-    .card-desc {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      margin-bottom: 16px;
-      flex: 1;
-      line-height: 1.5;
-    }
-    .card-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 20px;
-    }
-    .tag {
-      font-size: 0.74rem;
-      background: var(--bg-subtle);
-      color: var(--text-muted);
-      padding: 2px 8px;
-      border-radius: 4px;
-      border: 1px solid var(--border);
-    }
-    .card-footer {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      gap: 10px;
-    }
-    .btn-detail {
-      background: var(--primary);
-      color: #ffffff;
-      border: none;
-      padding: 8px 16px;
-      border-radius: var(--radius-md);
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: background 0.2s;
-    }
-    .btn-detail:hover { background: var(--primary-hover); }
-    .btn-quick-copy {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-sub);
-      padding: 8px 14px;
-      border-radius: var(--radius-md);
-      font-family: inherit;
-      font-size: 0.82rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.2s;
-    }
-    .btn-quick-copy:hover {
-      background: var(--border);
-      color: var(--text-main);
-    }
+    /* ---------- List view ---------- */
+    .skills-list { display: grid; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-panel); overflow: hidden; }
+    .skill-list-item { display: grid; grid-template-columns: 148px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 14px 16px; }
+    .skill-list-item + .skill-list-item { border-top: 1px solid var(--line); }
+    .skill-list-item .skill-overview { width: 148px; height: 84px; object-fit: cover; border-radius: 8px; }
+    .list-title { font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; }
+    .list-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 
-    /* Lucian UX/UI Prompt #004 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#004 */
-    .u004-btn {
-      --ux-ink: var(--text-main);
-      --ux-page: var(--bg-page);
-      --ux-accent: var(--primary);
-      --ux-spring: cubic-bezier(.34,1.45,.64,1);
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      min-height: 40px;
-      padding: 4px 11px 4px 5px;
-      border-radius: 999px;
-      background: var(--ux-ink);
-      color: var(--ux-page);
-      font: inherit;
-      font-size: 0.82rem;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: transform .5s var(--ux-spring);
-    }
-    .u004-btn:hover { transform: translateY(-2px); }
-    .u004-btn:active { transform: scale(.97); }
-    .u004-btn:focus-visible { outline: 2px solid var(--ux-accent); outline-offset: 4px; }
-    .u004-btn .u004-arw {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: color-mix(in srgb, var(--ux-page) 14%, transparent);
-    }
-    .u004-btn .u004-arw svg {
-      width: 16px;
-      height: 16px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 2.3;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .u004-btn { transition: none; }
-      .u004-btn:hover, .u004-btn:active { transform: none; }
-    }
+    /* ---------- Table view ---------- */
+    .skills-table-wrapper { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-panel); }
+    .skills-table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 860px; }
+    .skills-table th { text-align: left; font-weight: 600; color: var(--muted); padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--surface-2); white-space: nowrap; }
+    .skills-table td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .skills-table tr:last-child td { border-bottom: 0; }
+    .skills-table .skill-overview { width: 96px; height: 54px; object-fit: cover; border-radius: 6px; margin-bottom: 6px; }
+    .skills-table td:last-child { white-space: nowrap; }
+    .skills-table td:last-child > * + * { margin-left: 6px; }
+    .id-code { font-family: var(--font-code); font-size: .76rem; color: var(--muted); }
 
-    /* 2. List View */
-    .skills-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .skill-list-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 16px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      transition: all 0.2s ease;
-    }
-    .skill-list-item:hover {
-      border-color: var(--primary);
-      box-shadow: var(--shadow-sm);
-      transform: translateX(4px);
-    }
-    .list-info {
-      flex: 1;
-      min-width: 0;
-    }
-    .list-title-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 4px;
-      flex-wrap: wrap;
-    }
-    .list-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
-    .list-desc {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 700px;
-    }
-    .list-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .chip { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); color: var(--text-sub); border: 1px solid var(--line); white-space: nowrap; }
+    .chip .dot, .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--cobalt)); display: inline-block; flex: none; }
+    .category-badge, .phase-badge { font-size: .78rem; }
+    .version-tag { font-size: .8rem; color: var(--muted); }
 
-    /* 3. Table View */
-    .skills-table-wrapper {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow-x: auto;
-      box-shadow: var(--shadow-sm);
-    }
-    .skills-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.88rem;
-    }
-    .skills-table th {
-      background: var(--bg-subtle);
-      padding: 14px 18px;
-      font-weight: 600;
-      color: var(--text-main);
-      border-bottom: 1px solid var(--border);
-    }
-    .skills-table td {
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-      color: var(--text-sub);
-    }
-    .skills-table tr:last-child td { border-bottom: none; }
-    .skills-table tr:hover td { background: var(--primary-light); }
+    .empty-state { text-align: center; padding: 64px 20px; background: var(--surface); border: 1px dashed var(--line); border-radius: var(--r-panel); }
+    .empty-state h3 { font-family: var(--font-display); font-size: 1.2rem; margin-bottom: 6px; }
+    .empty-state p { color: var(--muted); }
+    .empty-state button { margin-top: 16px; }
 
-    /* Empty state */
-    .empty-state {
-      text-align: center;
-      padding: 60px 20px;
-      color: var(--text-muted);
-    }
-    .empty-state-icon { font-size: 3rem; margin-bottom: 12px; }
-
-    /* Modal / Drawer */
+    /* ---------- Detail sheet (modal) ---------- */
     .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.6);
-      backdrop-filter: blur(4px);
-      z-index: 100;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
+      position: fixed; inset: 0; z-index: 100; background: rgba(10,14,29,.55);
+      display: flex; justify-content: flex-end;
+      opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility 0s linear .2s;
     }
-    .modal-overlay.open { display: flex; }
+    .modal-overlay.open { opacity: 1; visibility: visible; transition: opacity .2s ease; }
     .modal-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      max-width: 780px;
-      width: 100%;
-      max-height: 90vh;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-md);
-      overflow: hidden;
-      animation: modalSlide 0.25s ease-out;
+      width: min(820px, 100%); height: 100%; background: var(--wall); overflow-y: auto; overscroll-behavior: contain;
+      transform: translateX(24px); transition: transform .25s ease; display: flex; flex-direction: column;
     }
-    @keyframes modalSlide {
-      from { transform: translateY(20px); opacity: 0; }
-      to { transform: translateY(0); opacity: 1; }
-    }
-    .modal-header {
-      padding: 20px 24px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .modal-body {
-      padding: 24px;
-      overflow-y: auto;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .modal-bento-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-    }
-    .modal-bento-title {
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--text-main);
-    }
+    .modal-overlay.open .modal-card { transform: none; }
+    .modal-card > * { min-width: 0; flex-shrink: 0; }
+    .modal-card { overflow-x: hidden; }
+    .modal-hero { position: relative; background: var(--ink); }
+    .modal-hero img { height: auto; }
+    .modal-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; max-height: min(36vh, 300px); }
     .modal-close-btn {
-      background: transparent;
-      border: none;
-      font-size: 1.4rem;
-      cursor: pointer;
-      color: var(--text-muted);
-      border-radius: 50%;
-      width: 32px;
-      height: 32px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      position: sticky; top: 4px; margin: 12px 12px -56px auto; z-index: 3;
+      width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+      background: rgba(10,14,29,.72); color: #fff; font-size: 1.5rem; line-height: 1; display: grid; place-items: center;
     }
-    .modal-close-btn:hover { background: var(--bg-subtle); color: var(--text-main); }
-    
-    .code-box {
-      background: #0f172a;
-      color: #f8fafc;
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      overflow-x: auto;
-      position: relative;
+    .modal-close-btn:hover { background: #0a0e1d; }
+    .modal-header { padding: 22px clamp(18px, 4vw, 36px) 18px; background: var(--surface); border-bottom: 1px solid var(--line); }
+    .modal-header h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; margin-top: 8px; }
+    .modal-sub { color: var(--muted); font-size: .92rem; margin-top: 2px; }
+    .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .modal-header-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+    .modal-body { padding: 20px clamp(18px, 4vw, 36px) 40px; display: grid; gap: 16px; }
+    .detail-tabs {
+      position: sticky; top: 0; z-index: 2; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+      padding: 0 64px 0 clamp(18px, 4vw, 36px); background: var(--surface); border-bottom: 1px solid var(--line);
+      box-shadow: 0 6px 14px -12px rgba(10,14,29,.5);
     }
-    .btn-copy-code {
-      background: #334155;
-      color: #ffffff;
-      border: none;
-      padding: 6px 12px;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      font-size: 0.78rem;
-      white-space: nowrap;
+    .detail-tabs::-webkit-scrollbar { display: none; }
+    .detail-tab {
+      flex: none; border: 0; background: none; color: var(--muted); cursor: pointer; white-space: nowrap;
+      font: inherit; font-size: .92rem; font-weight: 500; padding: 14px 12px 12px; border-bottom: 3px solid transparent;
+      display: inline-flex; align-items: center; gap: 6px;
     }
-    .btn-copy-code:hover { background: var(--primary); }
+    .detail-tab:hover { color: var(--text); }
+    .detail-tab[aria-selected="true"] { color: var(--text); font-weight: 600; border-bottom-color: var(--marigold); }
+    .detail-tab:focus-visible { outline: 2px solid var(--cobalt); outline-offset: -4px; border-radius: 6px; }
+    .detail-tab-count { font-size: .72rem; font-weight: 600; min-width: 20px; padding: 1px 6px; border-radius: 999px; background: var(--surface-2); color: var(--muted); text-align: center; }
+    .detail-tab-count:empty { display: none; }
+    .detail-panel { display: grid; gap: 16px; min-width: 0; }
+    .detail-panel[hidden] { display: none; }
+    .detail-panel:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 4px; border-radius: 14px; }
+    .modal-bento-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; min-width: 0; }
+    .modal-bento-title { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin-bottom: 10px; }
+    .modal-text { font-size: .95rem; color: var(--text-sub); max-width: 72ch; }
+    .modal-list { margin-left: 20px; font-size: .92rem; color: var(--text-sub); display: grid; gap: 4px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .trigger { font-size: .82rem; padding: 3px 10px; border-radius: 999px; background: var(--marigold-soft); color: var(--text); }
+    .file-badge-list { display: grid; gap: 6px; }
+    .file-badge-item { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 9px 12px; border-radius: 8px; background: var(--surface-2); font-size: .88rem; }
+    .file-badge-item .path { font-family: var(--font-code); font-size: .76rem; color: var(--muted); overflow-wrap: anywhere; }
+    .example-item { padding: 12px 14px; border-radius: 10px; background: var(--surface-2); display: grid; gap: 6px; }
+    .example-item p { font-size: .85rem; color: var(--muted); }
+    .example-links { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tabs-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab-btn { border: 1px solid var(--line); background: var(--surface); border-radius: var(--r-ctrl); padding: 7px 12px; cursor: pointer; font-size: .86rem; display: inline-flex; align-items: center; gap: 8px; }
+    .tab-btn:hover { border-color: var(--cobalt); }
+    .tab-btn.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+    [data-theme="dark"] .tab-btn.active { background: var(--cobalt); border-color: var(--cobalt); color: #0f1324; }
+    .step-label { font-size: .86rem; color: var(--muted); margin: 12px 0 6px; }
+    .step-label:first-of-type { margin-top: 0; }
+    .code-box { display: flex; gap: 10px; align-items: center; margin-top: 12px; background: #0a0e1d; color: #e9ecf7; border-radius: 10px; padding: 8px 8px 8px 14px; }
+    .code-box span { flex: 1; min-width: 0; font-family: var(--font-code); font-size: .8rem; overflow-wrap: anywhere; }
+    .btn-copy-code { flex: none; border: 0; border-radius: var(--r-ctrl); background: var(--cobalt); color: #fff; padding: 8px 14px; cursor: pointer; font-weight: 600; font-size: .84rem; }
+    [data-theme="dark"] .btn-copy-code { color: #0f1324; }
+    .hint { font-size: .8rem; color: var(--muted); margin-top: 8px; }
 
-    .file-badge-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .file-badge-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      padding: 8px 12px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-    }
-
-    /* Footer */
-    .footer {
-      background: var(--bg-card);
-      border-top: 1px solid var(--border);
-      padding: 24px;
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: auto;
-    }
-
-    /* Agent & Phase Badges */
-    .agent-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 8px;
-      margin-bottom: 12px;
-    }
-    .agent-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.72rem;
-      font-weight: 500;
-      padding: 2px 7px;
-      border-radius: 4px;
-      border: 1px solid var(--border);
-    }
-    .agent-antigravity { background: rgba(59, 130, 246, 0.1); color: #2563eb; border-color: rgba(59, 130, 246, 0.25); }
-    .agent-claude { background: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.25); }
-    .agent-codex { background: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.25); }
-    .phase-badge {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      font-weight: 600;
-      padding: 2px 6px;
-      border-radius: 4px;
-      background: var(--bg-subtle);
-      color: var(--primary);
-      border: 1px solid var(--border);
-    }
-
-    /* Modal Tabs */
-    .tabs-nav {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: 8px;
-    }
-    .tab-btn {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-sub);
-      padding: 6px 12px;
-      border-radius: var(--radius-sm);
-      font-size: 0.82rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.2s;
-      font-family: inherit;
-    }
-    .tab-btn:hover {
-      background: var(--border);
-      color: var(--text-main);
-    }
-    .tab-btn.active {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-      font-weight: 500;
-    }
-
-    @media (max-width: 1024px) {
-      .bento-tile-main { grid-column: span 12; }
-      .bento-tile-ecosystem { grid-column: span 12; }
-      .bento-tile-stats { grid-column: span 12; }
-      .bento-tile-terminal { grid-column: span 12; }
-      .bento-col-7, .bento-col-5, .bento-col-6, .bento-col-4 { grid-column: span 6; }
-      .bento-card-horizontal-inner { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 768px) {
-      .bento-hero-grid { grid-template-columns: 1fr; gap: 14px; }
-      .bento-tile { grid-column: span 1 !important; padding: 18px; }
-      .bento-title { font-size: 1.45rem; }
-      .skills-bento-grid { grid-template-columns: 1fr; gap: 16px; }
-      .bento-skill-card { grid-column: span 1 !important; }
-      .bento-card-horizontal-inner { grid-template-columns: 1fr; }
-      .bento-stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .search-row { flex-direction: column; align-items: stretch; }
-      .skills-grid { grid-template-columns: 1fr; }
-      .skill-list-item { flex-wrap: wrap; }
-      .skill-list-item .skill-overview { width: 88px; }
-      .list-actions { flex-basis: 100%; justify-content: flex-end; }
-    }
-  
-    /* Workflow diagrams: accessible compact path + native Archify viewer. */
+    /* Workflow diagram (layout kept, recoloured to tokens) */
     .workflow-card { min-width:0; }
-    .workflow-lead { color:var(--text-muted);font-size:.82rem;line-height:1.6;margin-bottom:12px; }
+    .workflow-lead { color:var(--muted);font-size:.86rem;margin-bottom:12px; }
     .workflow-toolbar { display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0; }
-    .workflow-toolbar a,.workflow-toolbar button { font:inherit;font-size:.76rem;line-height:1.3;cursor:pointer;text-decoration:none;border:1px solid var(--border);background:var(--bg-card);color:var(--text-main);border-radius:8px;padding:7px 11px; }
-    .workflow-toolbar a:hover,.workflow-toolbar button:hover { border-color:var(--primary);color:var(--primary); }
-    .workflow-board { background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:14px; }
+    .workflow-toolbar a,.workflow-toolbar button { font:inherit;font-size:.8rem;line-height:1.3;cursor:pointer;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--text-sub);background:var(--surface); }
+    .workflow-toolbar a:hover,.workflow-toolbar button:hover { border-color:var(--cobalt);color:var(--cobalt); }
+    .workflow-board { background:var(--surface-2);border-radius:12px;padding:14px; }
     .workflow-rows { display:grid;gap:0; }
     .workflow-row { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:start;gap:24px;position:relative; }
     .workflow-main { min-width:0;position:relative;padding-bottom:23px; }
     .workflow-row:last-child .workflow-main { padding-bottom:0; }
-    .workflow-row:not(:last-child) .workflow-main::after { content:"";position:absolute;left:25px;bottom:0;width:2px;height:23px;background:var(--primary);opacity:.58; }
-    .workflow-row:not(:last-child) .workflow-main::before { content:"";position:absolute;left:21px;bottom:1px;width:8px;height:8px;border-right:2px solid var(--primary);border-bottom:2px solid var(--primary);transform:rotate(45deg);z-index:1; }
-    .workflow-node { border:1px solid var(--border);border-left:3px solid var(--primary);border-radius:10px;background:var(--bg-subtle);padding:10px 12px;min-width:0;width:100%;color:var(--text-main);text-align:left;display:flex;gap:10px;align-items:flex-start;cursor:pointer;font:inherit; }
-    .workflow-node:hover,.workflow-node[aria-pressed="true"] { border-color:var(--primary);background:var(--primary-light); }
-    .workflow-node:focus-visible,.workflow-toolbar button:focus-visible { outline:2px solid var(--primary);outline-offset:3px; }
+    .workflow-row:not(:last-child) .workflow-main::after { content:"";position:absolute;left:25px;bottom:0;width:2px;height:23px;background:var(--cobalt); }
+    .workflow-node { width:100%;text-align:left;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-left:3px solid var(--cobalt);border-radius:10px;background:var(--surface);padding:10px 12px;cursor:pointer; }
+    .workflow-node:hover,.workflow-node[aria-pressed="true"] { border-color:var(--cobalt);background:var(--cobalt-soft); }
     .workflow-node[data-kind="security"] { border-left-color:#d97706; }
-    .workflow-node[data-kind="frontend"] { border-left-color:#10b981; }
-    .workflow-node-index { background:var(--primary-light);color:var(--primary);font-size:.73rem;font-weight:650;display:flex;align-items:center;justify-content:center;width:24px;height:24px;flex:0 0 24px;border-radius:7px; }
+    .workflow-node[data-kind="frontend"] { border-left-color:var(--ok); }
+    .workflow-node-index { flex:none;width:28px;height:28px;border-radius:7px;background:var(--cobalt-soft);color:var(--cobalt);font-family:var(--font-display);font-size:.76rem;font-weight:700;display:flex;align-items:center;justify-content:center; }
     .workflow-node-label { min-width:0;display:flex;flex-direction:column;gap:2px; }
-    .workflow-node-label strong { font-size:.82rem;line-height:1.4;overflow-wrap:anywhere; }
-    .workflow-node-label small { font-size:.73rem;color:var(--text-sub);line-height:1.45;overflow-wrap:anywhere; }
+    .workflow-node-label strong { font-size:.85rem;line-height:1.4;overflow-wrap:anywhere; }
+    .workflow-node-label small { font-size:.76rem;color:var(--text-sub);line-height:1.45;overflow-wrap:anywhere; }
     .workflow-branches { display:flex;flex-direction:column;gap:9px;min-width:0; }
-    .workflow-branch { position:relative;min-width:0;border:1px dashed #d97706;border-radius:9px;padding:8px 10px;background:var(--bg-card);font-size:.76rem;text-align:left;color:var(--text-main);cursor:pointer;font-family:inherit; }
+    .workflow-branch { position:relative;min-width:0;text-align:left;border:1px dashed #d97706;border-radius:9px;padding:8px 10px;background:var(--surface);font-size:.78rem;cursor:pointer; }
     .workflow-branch::before { content:"";position:absolute;left:-25px;top:24px;width:23px;border-top:1px dashed #d97706; }
-    .workflow-branch[aria-pressed="true"],.workflow-branch:hover { background:var(--bg-subtle);border-style:solid; }
-    .workflow-condition { color:var(--text-muted);font-size:.68rem;font-weight:600;display:block;margin-bottom:2px; }
-    .workflow-branch strong { display:block;font-size:.78rem;line-height:1.45;overflow-wrap:anywhere; }
-    .workflow-return { display:block;font-size:.67rem;color:var(--text-muted);margin-top:4px;overflow-wrap:anywhere; }
-    .workflow-inspector { margin-top:14px;padding:12px 14px;background:var(--bg-subtle);border:1px solid var(--border);border-radius:10px; }
-    .workflow-inspector strong { font-size:.86rem;color:var(--text-main); }
-    .workflow-inspector p { font-size:.8rem;line-height:1.65;color:var(--text-sub);margin-top:5px; }
-    .workflow-inspector a { color:var(--primary);font-size:.73rem;display:inline-block;margin-top:8px; }
-    .workflow-note-list { margin:10px 0 0 18px;color:var(--text-sub);font-size:.76rem;line-height:1.65; }
-    .workflow-native { width:100%;height:620px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);display:block; }
-    .workflow-status { font-size:.72rem;color:var(--text-muted);margin-top:6px; }
-    [hidden] { display:none !important; }
-    @media(max-width:560px) {
-      .workflow-board { padding:9px; }
-      .workflow-row { grid-template-columns:minmax(0,1fr);gap:0; }
-      .workflow-row .workflow-main { padding-bottom:18px; }
-      .workflow-row:not(:last-child) .workflow-main::after { height:18px; }
-      .workflow-branches:not(:empty) { margin:0 0 12px 33px; }
-      .workflow-branch::before { left:-18px;width:16px; }
-      .workflow-native { height:520px; }
+    .workflow-branch[aria-pressed="true"],.workflow-branch:hover { border-style:solid; }
+    .workflow-condition { color:var(--muted);font-size:.7rem;font-weight:600;display:block;margin-bottom:2px; }
+    .workflow-branch strong { display:block;font-size:.8rem;line-height:1.45;overflow-wrap:anywhere; }
+    .workflow-return { display:block;font-size:.7rem;color:var(--muted);margin-top:4px;overflow-wrap:anywhere; }
+    .workflow-inspector { margin-top:14px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:10px; }
+    .workflow-inspector strong { font-size:.9rem; }
+    .workflow-inspector p { font-size:.85rem;color:var(--text-sub);margin-top:5px; }
+    .workflow-inspector a { font-size:.78rem;display:inline-block;margin-top:8px; }
+    .workflow-note-list { margin:10px 0 0 18px;color:var(--text-sub);font-size:.8rem; }
+    .workflow-native { width:100%;height:620px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:block; }
+    .workflow-status { font-size:.76rem;color:var(--muted);margin-top:6px; }
+
+    /* Review / insight widgets sit on our surfaces */
+    .sr-insights-dashboard { border-radius: var(--r-panel) !important; }
+    .si-disclosure > summary .si-title { font-family: var(--font-display); font-weight: 600; }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed; left: 50%; bottom: 24px; z-index: 200; translate: -50% 16px; opacity: 0; pointer-events: none;
+      background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 12px; font-size: .9rem; max-width: min(92vw, 560px);
+      box-shadow: 0 12px 30px -10px rgba(0,0,0,.45); transition: opacity .2s, translate .2s;
+    }
+    .toast.show { opacity: 1; translate: -50% 0; }
+    .toast code { display: block; margin-top: 4px; color: #f5bc46; overflow-wrap: anywhere; font-size: .78rem; }
+
+    /* ---------- Footer ---------- */
+    .footer { margin-top: clamp(56px, 8vw, 96px); padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+    .footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero h1 { max-width: 18ch; }
+      .exhibits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .exhibit.lead { grid-template-columns: 1fr; }
+      .exhibit.lead .exhibit-label { padding-top: 14px; }
+    }
+    @media (max-width: 720px) {
+      .topnav { display: none; }
+      .top-gh-label { display: none; }
+      .topbar-inner { gap: 8px; }
+      .exhibits { grid-template-columns: 1fr; }
+
+      .skill-list-item { grid-template-columns: 96px minmax(0, 1fr); }
+      .skill-list-item .skill-overview { width: 96px; height: 54px; }
+      .list-actions { grid-column: 1 / -1; justify-content: flex-start; }
+      .workflow-row { grid-template-columns: minmax(0,1fr); gap: 0; }
+      .workflow-branches:not(:empty) { margin: 0 0 12px 33px; }
+      .workflow-branch::before { left: -18px; width: 16px; }
+      .workflow-native { height: 520px; }
+      .cmd { flex-direction: column; padding: 6px 6px 6px 14px; }
+      .btn-copy-cmd { align-self: stretch; margin: 0 0 2px; }
+      .filter-label { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     }
   </style>
   <link rel="stylesheet" href="assets/css/skill-reviews.css">
 </head>
 <body>
+  <a class="visually-hidden" href="#showcase">ข้ามไปยังห้องจัดแสดง</a>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="header-inner">
-      <a href="#" class="brand">
-        <div class="brand-icon">🧠</div>
-        <div class="brand-text">
-          <h1>AI Skill Library</h1>
-          <p>Personal Curated Agent Skills</p>
-        </div>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#" class="brand" aria-label="AI Skill Library หน้าแรก">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="12" height="12" rx="3" fill="#3347e0"/>
+          <rect x="18" y="2" width="12" height="12" rx="3" fill="#8c9bff"/>
+          <rect x="2" y="18" width="12" height="12" rx="3" fill="#8c9bff"/>
+          <rect x="18" y="18" width="12" height="12" rx="3" fill="#f2a900"/>
+        </svg>
+        <span class="brand-name">AI Skill Library</span>
       </a>
-      <div class="header-actions">
-        <a href="https://github.com/codelv8-org/skills" target="_blank" rel="noopener noreferrer" class="theme-toggle-btn" style="text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
-          <svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
-          </svg>
-          GitHub
-        </a>
-        <button class="theme-toggle-btn" id="themeBtn">🌓 โหมดสี</button>
-      </div>
+      <nav class="topnav" aria-label="ส่วนของหน้า">
+        <a href="#install">ติดตั้ง</a>
+        <a href="#showcase">ห้องจัดแสดง</a>
+        <a href="#compare">เปรียบเทียบ</a>
+      </nav>
+      <a class="top-btn" href="https://github.com/codelv8-org/skills" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span class="top-gh-label">GitHub</span>
+      </a>
+      <button class="top-btn" id="themeBtn" type="button" aria-label="สลับโหมดสี">โหมดมืด</button>
     </div>
   </header>
 
-  <!-- Bento Hero Section -->
-  <section class="hero-bento-section">
-    <div class="bento-hero-grid">
-      <!-- Tile 1: Flagship Mission & Multi-Agent Standard (Col span 7) -->
-      <div class="bento-tile bento-tile-main">
-        <div>
-          <div class="bento-badge-group">
-            <span class="bento-badge primary">📦 Personal AI Skill Library</span>
-            <span class="bento-badge success">⚡ Phase 1 Multi-Agent Standard</span>
-          </div>
-          <h2 class="bento-title" style="margin-top: 12px;">คลังรวบรวมและจัดการ Skill สำหรับ AI Coding Assistants</h2>
-          <p class="bento-desc" style="margin-top: 10px;">
-            ศูนย์กลางรวบรวมทักษะเฉพาะทาง (Curated Agent Skills) ยกระดับขีดความสามารถของ AI Coding Assistants ชั้นนำ พร้อมสถาปัตยกรรม Phase 1 ที่ทำงานร่วมกับ <strong>Google Antigravity</strong>, <strong>Anthropic Claude Code</strong>, และ <strong>OpenAI Codex</strong> ได้อย่างไร้รอยต่อ
-          </p>
-        </div>
-        <div class="bento-actions">
-          <button class="bento-btn-primary" id="btnHeroCopyAll" onclick="quickCopyAllAgents()">
-            <span>🚀 ติดตั้งทุก Skill (All Agents)</span>
-          </button>
-          <a href="https://github.com/codelv8-org/skills" target="_blank" rel="noopener noreferrer" class="bento-btn-secondary">
-            <span>📖 ดู Repository บน GitHub</span>
-          </a>
+  <section class="hero" id="install" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">สอนงานเฉพาะทางให้ AI Agent ของคุณ</h1>
+        <p class="hero-lead">แต่ละ Skill คือคู่มือการทำงานพร้อมเทมเพลตและสคริปต์ ที่ Agent อ่านแล้วทำงานนั้นได้ทันที เลือกดูผลงานจริงด้านล่าง หรือสร้างคำสั่งติดตั้งได้ในแผง "สร้างคำสั่งติดตั้ง"</p>
+        <p class="hero-facts">
+          <span><b id="statTotalSkills">12</b>Skill พร้อมติดตั้ง</span>
+          <span><b id="statTotalCategories">5</b>หมวดงาน</span>
+          <span><b>3</b>Agent ที่รองรับ</span>
+        </p>
+        <div class="hero-agents" aria-label="Agent ที่รองรับ">
+          <span><img src="assets/agent-logos/claude-color.svg" alt="" width="20" height="20">Claude Code</span>
+          <span><img src="assets/agent-logos/openai.svg" alt="" width="20" height="20">OpenAI Codex</span>
+          <span><img src="assets/agent-logos/antigravity-color.svg" alt="" width="20" height="20">Google Antigravity</span>
         </div>
       </div>
 
-      <!-- Tile 2: Ecosystem Matrix (Col span 5) -->
-      <div class="bento-tile bento-tile-ecosystem">
-        <div class="bento-tile-header">
-          <div class="bento-tile-header-left">
-            <span class="bento-tile-icon">🤖</span>
-            <span class="bento-tile-label">Multi-Agent Ecosystem</span>
-          </div>
-          <span class="bento-pill-mini">Phase 1 Standard</span>
-        </div>
-        <div class="agent-matrix-list">
-          <div class="agent-matrix-item">
-            <div class="agent-matrix-left">
-              <div class="agent-matrix-icon agent-antigravity-bg"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="18" height="18"></div>
-              <div class="agent-matrix-info">
-                <strong>Google Antigravity</strong>
-                <span>~/.gemini/config/skills/ &bull; .agent/skills/</span>
-              </div>
-            </div>
-            <span class="agent-status-badge"><span class="pulse-dot"></span> Ready</span>
-          </div>
-          <div class="agent-matrix-item">
-            <div class="agent-matrix-left">
-              <div class="agent-matrix-icon agent-claude-bg"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="18" height="18"></div>
-              <div class="agent-matrix-info">
-                <strong>Anthropic Claude Code</strong>
-                <span>~/.claude/skills/ &bull; CLAUDE.md</span>
-              </div>
-            </div>
-            <span class="agent-status-badge"><span class="pulse-dot"></span> Ready</span>
-          </div>
-          <div class="agent-matrix-item">
-            <div class="agent-matrix-left">
-              <div class="agent-matrix-icon agent-codex-bg"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="18" height="18"></div>
-              <div class="agent-matrix-info">
-                <strong>OpenAI Codex</strong>
-                <span>~/.codex/skills/ &bull; AGENTS.md</span>
-              </div>
-            </div>
-            <span class="agent-status-badge"><span class="pulse-dot"></span> Ready</span>
-          </div>
-        </div>
-      </div>
+      <div class="console" aria-labelledby="consoleTitle">
+        <h2 id="consoleTitle">สร้างคำสั่งติดตั้ง</h2>
+        <p class="console-sub">รันจากโฟลเดอร์ของคลังนี้หลัง clone แล้ว</p>
 
-      <!-- Tile 3: Stats Compartment (Col span 4) -->
-      <div class="bento-tile bento-tile-stats">
-        <div class="bento-tile-header">
-          <div class="bento-tile-header-left">
-            <span class="bento-tile-icon">📊</span>
-            <span class="bento-tile-label">Library Metrics</span>
-          </div>
-          <span class="bento-pill-mini">Live</span>
-        </div>
-        <div class="bento-stats-grid">
-          <div class="bento-stat-item">
-            <span class="bento-stat-val" id="statTotalSkills">5</span>
-            <span class="bento-stat-name">Curated Skills</span>
-          </div>
-          <div class="bento-stat-item">
-            <span class="bento-stat-val" id="statTotalCategories">5</span>
-            <span class="bento-stat-name">Categories</span>
-          </div>
-          <div class="bento-stat-item">
-            <span class="bento-stat-val">100%</span>
-            <span class="bento-stat-name">Offline Ready</span>
-          </div>
-          <div class="bento-stat-item">
-            <span class="bento-stat-val">Zero</span>
-            <span class="bento-stat-name">External Deps</span>
+        <div class="console-step">
+          <div class="console-step-label" id="lblAgent"><span class="n">1</span>เลือก Agent</div>
+          <div class="seg" role="group" aria-labelledby="lblAgent" id="consoleAgents">
+            <button type="button" data-agent="all" aria-pressed="true">ทุก Agent</button>
+            <button type="button" data-agent="claude" aria-pressed="false"><img src="assets/agent-logos/claude-color.svg" alt="" width="18" height="18">Claude Code</button>
+            <button type="button" data-agent="codex" aria-pressed="false"><img src="assets/agent-logos/openai.svg" alt="" width="18" height="18">Codex</button>
+            <button type="button" data-agent="antigravity" aria-pressed="false"><img src="assets/agent-logos/antigravity-color.svg" alt="" width="18" height="18">Antigravity</button>
           </div>
         </div>
-      </div>
 
-      <!-- Tile 4: Universal Installer Terminal (Col span 8) -->
-      <div class="bento-tile bento-tile-terminal">
-        <div class="terminal-bar">
-          <div class="terminal-dots">
-            <span class="terminal-dot red"></span>
-            <span class="terminal-dot yellow"></span>
-            <span class="terminal-dot green"></span>
-          </div>
-          <span class="terminal-title">powershell &bull; Universal Multi-Agent Installer</span>
-          <button class="terminal-copy-btn" id="btnCopyTerminal" onclick="copyUniversalScript(this)">
-            📋 Copy CLI
-          </button>
+        <div class="console-step">
+          <label class="console-step-label" for="consoleSkill"><span class="n">2</span>เลือก Skill</label>
+          <select id="consoleSkill"><option value="all">ทุก Skill ในคลัง</option></select>
         </div>
-        <div class="terminal-code">
-          <span class="terminal-prompt">PS D:\Projects\skills&gt;</span>
+
+        <div class="console-step">
+          <div class="console-step-label" id="lblScope"><span class="n">3</span>เลือกเครื่องและขอบเขต</div>
+          <div class="seg" role="group" aria-labelledby="lblScope" id="consoleScopes">
+            <button type="button" data-scope="windows" aria-pressed="true">Windows ทั้งเครื่อง</button>
+            <button type="button" data-scope="posix" aria-pressed="false">macOS / Linux ทั้งเครื่อง</button>
+            <button type="button" data-scope="workspace" aria-pressed="false">เฉพาะโปรเจกต์นี้</button>
+          </div>
+        </div>
+
+        <div class="cmd" id="consoleCmd">
           <code id="terminalInstallCode">powershell -ExecutionPolicy Bypass -File .\scripts\install-skill.ps1 -Skill all -Agent all</code>
+          <button class="btn-copy-cmd" id="btnCopyTerminal" type="button">คัดลอก</button>
         </div>
-        <div class="terminal-footer">
-          💡 สคริปต์ตรวจจับและติดตั้ง Skill ทั้งหมดลง Antigravity, Claude Code, และ Codex ในคำสั่งเดียว
-        </div>
+        <p class="console-note" id="consoleNote">ติดตั้งลง <code>~/.claude/skills</code>, <code>~/.codex/skills</code> และ <code>~/.gemini/config/skills</code></p>
       </div>
     </div>
   </section>
 
-  <!-- Main Body -->
-  <main class="container">
+  <main>
+    <section class="section wrap" id="showcase" aria-labelledby="showcaseTitle">
+      <div class="section-head">
+        <h2 id="showcaseTitle">ห้องจัดแสดง Skill</h2>
+        <p>ภาพทุกชิ้นมาจากผลลัพธ์ของ Skill นั้น เปิดดูรายละเอียดเพื่อเห็นขั้นตอนการทำงาน ไฟล์ภายใน ตัวอย่าง และรีวิว</p>
+      </div>
 
-    <!-- Controls Panel -->
-    <section class="controls-panel">
-      <!-- Search & View Mode -->
-      <div class="search-row">
-        <div class="search-wrapper">
-          <span class="search-icon">🔍</span>
-          <input type="text" id="searchInput" class="search-input" placeholder="ค้นหาตามชื่อ Skill, คำอธิบาย, คีย์เวิร์ด หรือแท็ก...">
+      <div class="controls" role="search">
+        <div class="controls-row">
+          <div class="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <label class="visually-hidden" for="searchInput">ค้นหา Skill</label>
+            <input type="search" id="searchInput" class="search-input" placeholder="ค้นหาด้วยชื่อ งานที่ต้องการ หรือแท็ก เช่น คู่มือ, 3D, PDF">
+          </div>
+          <div class="sr-controls"><label for="skillSort">เรียงตาม</label>
+            <select id="skillSort"><option value="default">หมวดงาน</option><option value="rated">คะแนนสูงสุด</option><option value="reviewed">รีวิวมากที่สุด</option><option value="updated">อัปเดตล่าสุด</option></select>
+            <span id="skillReviewStatus" role="status"></span></div>
+          <div class="view-switcher" role="group" aria-label="รูปแบบการแสดงผล">
+            <button class="view-btn active" data-view="bento" id="btnViewBento" type="button" aria-pressed="true">จัดแสดง</button>
+            <button class="view-btn" data-view="card" id="btnViewCard" type="button" aria-pressed="false">การ์ด</button>
+            <button class="view-btn" data-view="list" id="btnViewList" type="button" aria-pressed="false">รายการ</button>
+            <button class="view-btn" data-view="table" id="btnViewTable" type="button" aria-pressed="false">ตาราง</button>
+          </div>
         </div>
-        <div class="view-switcher">
-          <button class="view-btn active" data-view="bento" id="btnViewBento">🍱 Bento</button>
-          <button class="view-btn" data-view="card" id="btnViewCard">🎴 Cards</button>
-          <button class="view-btn" data-view="list" id="btnViewList">📋 List</button>
-          <button class="view-btn" data-view="table" id="btnViewTable">📊 Table</button>
+
+        <div class="filter-pills" id="categoryFilterContainer">
+          <span class="filter-label">หมวดงาน</span>
+          <button class="filter-pill active" data-cat="all" type="button">ทั้งหมด</button>
+        </div>
+
+        <div class="filter-pills" id="agentFilterContainer">
+          <span class="filter-label">Agent</span>
+          <button class="filter-pill active" data-agent="all" type="button">ทุก Agent</button>
+          <button class="filter-pill" data-agent="claude-code" type="button"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="16" height="16">Claude Code</button>
+          <button class="filter-pill" data-agent="codex" type="button"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="16" height="16">Codex</button>
+          <button class="filter-pill" data-agent="antigravity" type="button"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="16" height="16">Antigravity</button>
+          <span class="result-count" id="resultCount" role="status" style="margin-left:auto"></span>
         </div>
       </div>
 
-      <div class="sr-controls"><label for="skillSort">จัดเรียง Skill</label>
-        <select id="skillSort"><option value="default">ตามหมวดหมู่เดิม</option><option value="rated">คะแนนสูงสุด</option><option value="reviewed">รีวิวมากที่สุด</option><option value="updated">อัปเดตล่าสุด</option></select>
-        <span id="skillReviewStatus" role="status"></span></div>
-
-      <!-- Category Filter Pills -->
-      <div class="filter-pills" id="categoryFilterContainer">
-        <span class="filter-label">หมวดหมู่:</span>
-        <button class="filter-pill active" data-cat="all">ทั้งหมด (All)</button>
-        <!-- Categories injected via JS -->
-      </div>
-
-      <!-- Agent Filter Pills -->
-      <div class="filter-pills" id="agentFilterContainer" style="margin-top: 10px;">
-        <span class="filter-label">AI Agent:</span>
-        <button class="filter-pill active" data-agent="all">🤖 ทุก Agent</button>
-        <button class="filter-pill" data-agent="antigravity"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="18" height="18"> Antigravity</button>
-        <button class="filter-pill" data-agent="claude-code"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="18" height="18"> Claude Code</button>
-        <button class="filter-pill" data-agent="codex"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="18" height="18"> Codex</button>
-      </div>
+      <div id="viewContainer"></div>
     </section>
 
-    <section id="skillInsightsDashboard" class="sr-insights-dashboard" aria-label="Skill comparison and quality analytics"></section>
-
-    <!-- Content Displays -->
-    <div id="viewContainer">
-      <!-- Injected via JavaScript depending on active view -->
-    </div>
-
+    <section class="section wrap" id="compare" aria-label="เปรียบเทียบคุณภาพ Skill">
+      <section id="skillInsightsDashboard" class="sr-insights-dashboard" aria-label="Skill comparison and quality analytics"></section>
+    </section>
   </main>
 
-  <!-- Detail Modal -->
-  <div class="modal-overlay" id="detailModal">
-    <div class="modal-card">
+  <!-- Detail sheet -->
+  <div class="modal-overlay" id="detailModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button class="modal-close-btn" id="modalCloseBtn" type="button" aria-label="ปิดรายละเอียด">&times;</button>
+      <div class="modal-hero" id="modalHero"></div>
       <div class="modal-header">
-        <div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span class="category-badge" id="modalCategoryBadge">Category</span>
-            <span class="phase-badge" id="modalPhaseBadge">Phase 1</span>
-          </div>
-          <h3 style="font-size:1.3rem; margin-top:6px;" id="modalTitle">Skill Title</h3>
-          <p style="font-size:0.85rem; color:var(--text-muted);" id="modalSub">Sub Title</p>
-          <div class="agent-badges" id="modalAgentBadges" style="margin-top:6px; margin-bottom:0;"></div>
+        <div class="modal-tags">
+          <span class="chip category-badge" id="modalCategoryBadge">Category</span>
+          <span class="chip phase-badge" id="modalPhaseBadge">Phase 1</span>
         </div>
-        <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+        <h3 id="modalTitle">Skill</h3>
+        <p class="modal-sub" id="modalSub"></p>
+        <div class="modal-header-actions">
+          <div class="agent-badges" id="modalAgentBadges"></div>
+          <div id="modalDownload"></div>
+        </div>
+      </div>
+      <div class="detail-tabs" id="detailTabs" role="tablist" aria-label="หัวข้อรายละเอียด Skill">
+        <button class="detail-tab" type="button" role="tab" id="detailTab-intro" data-detail-tab="intro" aria-controls="detailPanel-intro" aria-selected="true">Intro</button>
+        <button class="detail-tab" type="button" role="tab" id="detailTab-install" data-detail-tab="install" aria-controls="detailPanel-install" aria-selected="false" tabindex="-1">วิธีติดตั้ง</button>
+        <button class="detail-tab" type="button" role="tab" id="detailTab-workflow" data-detail-tab="workflow" aria-controls="detailPanel-workflow" aria-selected="false" tabindex="-1">การทำงาน</button>
+        <button class="detail-tab" type="button" role="tab" id="detailTab-examples" data-detail-tab="examples" aria-controls="detailPanel-examples" aria-selected="false" tabindex="-1">ตัวอย่างผลลัพธ์<span class="detail-tab-count" id="detailTabExamplesCount"></span></button>
+        <button class="detail-tab" type="button" role="tab" id="detailTab-reviews" data-detail-tab="reviews" aria-controls="detailPanel-reviews" aria-selected="false" tabindex="-1">คะแนนและรีวิว</button>
       </div>
       <div class="modal-body">
-        <div id="modalDownload"></div>
-        
-        <div class="modal-bento-card">
-          <h4 class="modal-bento-title">📝 คำอธิบายรายละเอียด (Description)</h4>
-          <p style="font-size:0.9rem; color:var(--text-sub); line-height:1.6;" id="modalDescription"></p>
-        </div>
-
-        <section id="modalReviews" class="modal-bento-card sr-panel" aria-labelledby="srHeading"></section>
-        <section id="modalInsights" class="modal-bento-card sr-panel" aria-labelledby="siHeading"></section>
-
-        <section id="modalWorkflowSection" class="modal-bento-card workflow-card" hidden aria-labelledby="modalWorkflowTitle">
-          <h4 class="modal-bento-title" id="modalWorkflowTitle">Workflow Diagram · ขั้นตอนการทำงาน</h4>
-          <p class="workflow-lead">แผนภาพจาก SKILL.md ของ Skill นี้ · เลือกแต่ละขั้นเพื่อดูรายละเอียด จุดตัดสินใจ และแหล่งอ้างอิง</p>
-          <div class="workflow-toolbar">
-            <button type="button" id="workflowToggle" aria-expanded="false" aria-controls="workflowViewer" hidden>เปิด Archify Interactive</button>
-            <a id="workflowOpen" target="_blank" rel="noopener noreferrer" hidden>เปิดเต็มจอ ↗</a>
-            <a id="workflowSource" target="_blank" rel="noopener noreferrer">Archify JSON</a>
-            <a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">About Archify</a>
+        <div class="detail-panel" id="detailPanel-intro" role="tabpanel" aria-labelledby="detailTab-intro" tabindex="0">
+          <div class="modal-bento-card">
+            <h4 class="modal-bento-title">Skill นี้ทำอะไร</h4>
+            <p class="modal-text" id="modalDescription"></p>
           </div>
-          <div id="workflowViewer" hidden></div>
-          <div class="workflow-board" id="workflowBoard"></div>
-          <p class="workflow-status" id="workflowStatus" role="status"></p>
-        </section>
-
-        <div class="modal-bento-card">
-          <h4 class="modal-bento-title">✨ จุดเด่นและฟีเจอร์สำคัญ (Highlights)</h4>
-          <ul id="modalHighlights" style="margin-left: 20px; font-size:0.88rem; color:var(--text-sub); display:flex; flex-direction:column; gap:4px;"></ul>
-        </div>
-
-        <div class="modal-bento-card">
-          <h4 class="modal-bento-title">🎯 คีย์เวิร์ดกระตุ้นการทำงาน (Activation Triggers)</h4>
-          <div id="modalTriggers" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
-        </div>
-
-        <div class="modal-bento-card">
-          <h4 class="modal-bento-title">📂 ไฟล์และเทมเพลตภายใน (Included Files)</h4>
-          <div id="modalAssets" class="file-badge-list"></div>
-        </div>
-
-        <div id="modalExamplesSection" class="modal-bento-card">
-          <h4 class="modal-bento-title">💡 ตัวอย่างผลลัพธ์จริง (Examples)</h4>
-          <div id="modalExamples" class="file-badge-list"></div>
-        </div>
-
-        <div class="modal-bento-card">
-          <h4 class="modal-bento-title">🚀 ติดตั้งไปยัง AI Agent (Install Command - Phase 1)</h4>
-
-          <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:6px;">1. เลือก AI Agent เป้าหมาย:</div>
-          <div class="tabs-nav" id="modalAgentTabs">
-            <button class="tab-btn active" data-modal-agent="antigravity"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="18" height="18"> Google Antigravity</button>
-            <button class="tab-btn" data-modal-agent="claudeCode"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="18" height="18"> Anthropic Claude Code</button>
-            <button class="tab-btn" data-modal-agent="codex"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="18" height="18"> OpenAI Codex</button>
+          <div class="modal-bento-card">
+            <h4 class="modal-bento-title">จุดเด่น</h4>
+            <ul id="modalHighlights" class="modal-list"></ul>
           </div>
-
-          <div style="font-size:0.8rem; color:var(--text-muted); margin-top:10px; margin-bottom:6px;">2. เลือกระบบปฏิบัติการหรือขอบเขต (OS / Scope):</div>
-          <div class="tabs-nav" id="modalPlatformTabs">
-            <button class="tab-btn active" data-modal-platform="windows">🪟 Windows (Global)</button>
-            <button class="tab-btn" data-modal-platform="posix">🐧 macOS / Linux (Global)</button>
-            <button class="tab-btn" data-modal-platform="workspace">💼 Workspace (Project)</button>
+          <div class="modal-bento-card">
+            <h4 class="modal-bento-title">คำที่ทำให้ Agent เรียกใช้ Skill นี้</h4>
+            <div id="modalTriggers" class="tag-list"></div>
           </div>
-
-          <div class="code-box" style="margin-top:10px;">
-            <span id="modalInstallCode" style="word-break: break-all;"></span>
-            <button class="btn-copy-code" id="btnCopyInstall">Copy</button>
-          </div>
-          <div style="font-size:0.75rem; color:var(--text-muted); margin-top:6px;" id="modalInstallHint">
-            💡 สคริปต์อัตโนมัติ: <code>.\scripts\install-skill.ps1 -Skill &lt;name&gt; -Agent all</code>
+          <div class="modal-bento-card">
+            <h4 class="modal-bento-title">ไฟล์ภายใน Skill</h4>
+            <div id="modalAssets" class="file-badge-list"></div>
           </div>
         </div>
-
+        <div class="detail-panel" id="detailPanel-install" role="tabpanel" aria-labelledby="detailTab-install" tabindex="0" hidden>
+          <div class="modal-bento-card">
+            <h4 class="modal-bento-title">ติดตั้ง Skill นี้</h4>
+            <p class="step-label">1. เลือก Agent</p>
+            <div class="tabs-nav" id="modalAgentTabs">
+              <button class="tab-btn" data-modal-agent="claudeCode" type="button"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="16" height="16">Claude Code</button>
+              <button class="tab-btn" data-modal-agent="codex" type="button"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="16" height="16">Codex</button>
+              <button class="tab-btn active" data-modal-agent="antigravity" type="button"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="16" height="16">Antigravity</button>
+            </div>
+            <p class="step-label">2. เลือกเครื่องและขอบเขต</p>
+            <div class="tabs-nav" id="modalPlatformTabs">
+              <button class="tab-btn active" data-modal-platform="windows" type="button">Windows ทั้งเครื่อง</button>
+              <button class="tab-btn" data-modal-platform="posix" type="button">macOS / Linux ทั้งเครื่อง</button>
+              <button class="tab-btn" data-modal-platform="workspace" type="button">เฉพาะโปรเจกต์</button>
+            </div>
+            <div class="code-box">
+              <span id="modalInstallCode"></span>
+              <button class="btn-copy-code" id="btnCopyInstall" type="button">คัดลอก</button>
+            </div>
+            <p class="hint" id="modalInstallHint">ติดตั้งทุก Agent พร้อมกัน: <code>.\scripts\install-skill.ps1 -Skill &lt;name&gt; -Agent all</code></p>
+          </div>
+        </div>
+        <div class="detail-panel" id="detailPanel-workflow" role="tabpanel" aria-labelledby="detailTab-workflow" tabindex="0" hidden>
+          <section id="modalWorkflowSection" class="modal-bento-card workflow-card" hidden aria-labelledby="modalWorkflowTitle">
+            <h4 class="modal-bento-title" id="modalWorkflowTitle">ขั้นตอนการทำงาน</h4>
+            <p class="workflow-lead">แผนภาพจาก SKILL.md เลือกแต่ละขั้นเพื่อดูรายละเอียด จุดตัดสินใจ และบรรทัดอ้างอิง</p>
+            <div class="workflow-toolbar">
+              <button type="button" id="workflowToggle" aria-expanded="false" aria-controls="workflowViewer" hidden>เปิด Archify Interactive</button>
+              <a id="workflowOpen" target="_blank" rel="noopener noreferrer" hidden>เปิดเต็มจอ</a>
+              <a id="workflowSource" target="_blank" rel="noopener noreferrer">Archify JSON</a>
+              <a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">เกี่ยวกับ Archify</a>
+            </div>
+            <div id="workflowViewer" hidden></div>
+            <div class="workflow-board" id="workflowBoard"></div>
+            <p class="workflow-status" id="workflowStatus" role="status"></p>
+          </section>
+        </div>
+        <div class="detail-panel" id="detailPanel-examples" role="tabpanel" aria-labelledby="detailTab-examples" tabindex="0" hidden>
+          <div id="modalExamplesSection" class="modal-bento-card">
+            <h4 class="modal-bento-title">ตัวอย่างผลลัพธ์จริง</h4>
+            <div id="modalExamples" class="file-badge-list"></div>
+          </div>
+        </div>
+        <div class="detail-panel" id="detailPanel-reviews" role="tabpanel" aria-labelledby="detailTab-reviews" tabindex="0" hidden>
+          <section id="modalReviews" class="modal-bento-card sr-panel" aria-labelledby="srHeading"></section>
+          <section id="modalInsights" class="modal-bento-card sr-panel" aria-labelledby="siHeading"></section>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Footer -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <footer class="footer">
-    Personal AI Skill Library &copy; 2026 &bull; Designed for Antigravity, Gemini & Claude Assistants
+    <div class="wrap">
+      <span>AI Skill Library &copy; 2026 คลัง Agent Skills ส่วนตัว</span>
+      <span>รองรับ Claude Code, OpenAI Codex และ Google Antigravity</span>
+    </div>
   </footer>
 
   <script src="assets/js/skill-insights.js"></script>
@@ -7210,8 +6313,21 @@
     let searchQuery = '';
 
     let modalActiveSkill = null;
-    let modalSelectedAgent = 'antigravity';
+    let modalSelectedAgent = 'claudeCode';
     let modalSelectedPlatform = 'windows';
+    let lastFocus = null;
+
+    const consoleState = { agent: 'all', skill: 'all', scope: 'windows' };
+    const CATEGORY_COLORS = ['#3347e0', '#f2a900', '#148a5b', '#c2417a', '#6b4de6', '#0e8fb3'];
+    const AGENT_INFO = {
+      'claude-code': { name: 'Claude Code', logo: 'assets/agent-logos/claude-color.svg', dir: '~/.claude/skills' },
+      'codex': { name: 'OpenAI Codex', logo: 'assets/agent-logos/openai.svg', dir: '~/.codex/skills' },
+      'antigravity': { name: 'Google Antigravity', logo: 'assets/agent-logos/antigravity-color.svg', dir: '~/.gemini/config/skills' }
+    };
+    const WORKSPACE_DIRS = { claude: '.claude/skills', codex: '.codex/skills', antigravity: '.agent/skills' };
+
+    const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const ICON_COPY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h10v10H9zM5 15V5h10"/></svg>';
 
     // Fetch live data if served over HTTP/HTTPS, otherwise use embedded
     async function initData() {
@@ -7231,28 +6347,43 @@
       renderCategoryFilters();
       renderAgentFilters();
       renderStats();
+      setupConsole();
       renderSkills();
       setupModalTabs();
+      openFromHash();
     }
 
     function renderStats() {
       document.getElementById('statTotalSkills').textContent = appData.skills.length;
-      document.getElementById('statTotalCategories').textContent = appData.categories.length;
+      const used = new Set(appData.skills.map(s => s.category));
+      document.getElementById('statTotalCategories').textContent = appData.categories.filter(c => used.has(c.id)).length || appData.categories.length;
+    }
+
+    function categoryOf(id) {
+      const index = appData.categories.findIndex(c => c.id === id);
+      const cat = appData.categories[index] || { id, name: id, nameTh: id };
+      return { ...cat, color: CATEGORY_COLORS[(index < 0 ? 0 : index) % CATEGORY_COLORS.length] };
+    }
+
+    function categoryChip(skill) {
+      const cat = categoryOf(skill.category);
+      return `<span class="chip category-badge"><span class="dot" style="--c:${cat.color}"></span>${esc(cat.nameTh || cat.name)}</span>`;
     }
 
     function renderCategoryFilters() {
       const container = document.getElementById('categoryFilterContainer');
-      const pillsHtml = appData.categories.map(cat => `
-        <button class="filter-pill ${currentCategory === cat.id ? 'active' : ''}" data-cat="${cat.id}">
-          ${cat.icon} ${cat.nameTh || cat.name}
-        </button>
-      `).join('');
+      const used = new Set(appData.skills.map(s => s.category));
+      const pillsHtml = appData.categories.filter(cat => used.has(cat.id)).map(cat => {
+        const count = appData.skills.filter(s => s.category === cat.id).length;
+        return `<button class="filter-pill ${currentCategory === cat.id ? 'active' : ''}" data-cat="${esc(cat.id)}" type="button">
+          <span class="dot" style="--c:${categoryOf(cat.id).color}"></span>${esc(cat.nameTh || cat.name)} (${count})
+        </button>`;
+      }).join('');
       container.innerHTML = `
-        <span class="filter-label">หมวดหมู่:</span>
-        <button class="filter-pill ${currentCategory === 'all' ? 'active' : ''}" data-cat="all">ทั้งหมด (All)</button>
+        <span class="filter-label">หมวดงาน</span>
+        <button class="filter-pill ${currentCategory === 'all' ? 'active' : ''}" data-cat="all" type="button">ทั้งหมด</button>
         ${pillsHtml}
       `;
-
       container.querySelectorAll('.filter-pill').forEach(btn => {
         btn.addEventListener('click', () => {
           container.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
@@ -7296,23 +6427,38 @@
       });
     }
 
+    function resetFilters() {
+      searchQuery = '';
+      document.getElementById('searchInput').value = '';
+      currentCategory = 'all';
+      currentAgent = 'all';
+      document.querySelectorAll('#categoryFilterContainer .filter-pill, #agentFilterContainer .filter-pill').forEach(b => {
+        b.classList.toggle('active', b.dataset.cat === 'all' || b.dataset.agent === 'all');
+      });
+      renderSkills();
+    }
+    window.resetFilters = resetFilters;
+
     function renderSkills() {
-      const items = SkillReviews.sort(getFilteredSkills(), document.getElementById("skillSort").value);
+      const sort = document.getElementById("skillSort").value;
+      const items = SkillReviews.sort(getFilteredSkills(), sort);
       const container = document.getElementById('viewContainer');
+      const count = document.getElementById('resultCount');
+      count.textContent = items.length === appData.skills.length ? `แสดงทั้งหมด ${items.length} Skill` : `พบ ${items.length} จาก ${appData.skills.length} Skill`;
 
       if (items.length === 0) {
         container.innerHTML = `
           <div class="empty-state">
-            <div class="empty-state-icon">🔍</div>
-            <h3>ไม่พบ Skill ที่ตรงกับเงื่อนไขการค้นหา</h3>
-            <p>ลองปรับคำค้นหา หรือเปลี่ยนตัวกรองหมวดหมู่และ AI Agent</p>
+            <h3>ไม่มี Skill ที่ตรงกับคำค้นนี้</h3>
+            <p>ลองใช้คำที่สั้นลง หรือเลือกหมวดงานและ Agent เป็น "ทั้งหมด"</p>
+            <button class="btn" type="button" onclick="resetFilters()">ล้างตัวกรอง</button>
           </div>
         `;
         return;
       }
 
       if (currentView === 'bento') {
-        renderBentoView(items, container);
+        renderBentoView(items, container, sort);
       } else if (currentView === 'card') {
         renderCardView(items, container);
       } else if (currentView === 'list') {
@@ -7324,26 +6470,19 @@
 
     function renderAgentBadgesHtml(skill) {
       const agents = skill.supportedAgents || ['antigravity', 'claude-code', 'codex'];
-      let html = '<div class="agent-badges">';
-      if (agents.includes('antigravity')) {
-        html += '<span class="agent-badge agent-antigravity" title="Google Antigravity"><img class="agent-logo" src="assets/agent-logos/antigravity-color.svg" alt="" width="18" height="18"> Antigravity</span>';
-      }
-      if (agents.includes('claude-code')) {
-        html += '<span class="agent-badge agent-claude" title="Anthropic Claude Code"><img class="agent-logo" src="assets/agent-logos/claude-color.svg" alt="" width="18" height="18"> Claude</span>';
-      }
-      if (agents.includes('codex')) {
-        html += '<span class="agent-badge agent-codex" title="OpenAI Codex"><img class="agent-logo agent-logo-openai" src="assets/agent-logos/openai.svg" alt="" width="18" height="18"> Codex</span>';
-      }
-      html += '</div>';
-      return html;
+      const order = ['claude-code', 'codex', 'antigravity'].filter(a => agents.includes(a));
+      return `<span class="agent-row agent-badges">${order.map(a => {
+        const info = AGENT_INFO[a];
+        return `<img src="${info.logo}" alt="${info.name}" title="${info.name}" width="22" height="22">`;
+      }).join('')}</span>`;
     }
 
-    function renderOverviewImage(skill) {
+    function renderOverviewImage(skill, loading = 'lazy') {
       const path = skill.overviewImage;
       if (typeof path !== 'string' || !/^assets\/skill-overviews\/[a-z0-9-]+\.(?:webp|svg)$/.test(path)) {
         return '';
       }
-      return `<img class="skill-overview" src="${path}" width="960" height="540" alt="" decoding="async">`;
+      return `<img class="skill-overview" src="${path}" width="960" height="540" alt="" decoding="async" loading="${loading}">`;
     }
 
     function renderDownloadLink(skill) {
@@ -7351,145 +6490,83 @@
       const filename = `${skill.id}.zip`;
       return `<a class="u004-btn" href="downloads/${filename}" download="${filename}" aria-label="ดาวน์โหลด ZIP ${skill.id}">
         <span class="u004-arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4.5v11M7 11l5 5 5-5M5 19.5h14"/></svg></span>
-        <b>ดาวน์โหลด ZIP</b>
+        <b>ZIP</b>
       </a>`;
     }
 
-    function renderBentoView(items, container) {
-      const total = items.length;
-      const cardsHtml = items.map((skill, index) => {
-        let spanClass = 'bento-col-6';
-        let isHorizontal = false;
+    function copyButton(skill, label = '') {
+      return `<button class="btn-quick-copy ${label ? '' : 'icon-btn'}" type="button" onclick="quickCopyInstall('${skill.id}')" aria-label="คัดลอกคำสั่งติดตั้ง ${esc(skill.name)}" title="คัดลอกคำสั่งติดตั้งทุก Agent">${ICON_COPY}${label}</button>`;
+    }
 
-        if (total === 1) {
-          spanClass = 'bento-col-12';
-        } else if (total === 2) {
-          spanClass = 'bento-col-6';
-        } else if (total === 3) {
-          if (index === 0) {
-            spanClass = 'bento-col-7';
-          } else if (index === 1) {
-            spanClass = 'bento-col-5';
-          } else {
-            spanClass = 'bento-col-12';
-            isHorizontal = true;
-          }
-        } else {
-          const mod = index % 4;
-          if (mod === 0) spanClass = 'bento-col-7';
-          else if (mod === 1) spanClass = 'bento-col-5';
-          else if (mod === 2) spanClass = 'bento-col-6';
-          else spanClass = 'bento-col-6';
-        }
-
-        if (isHorizontal) {
-          return `
-            <div class="bento-skill-card ${spanClass}">
-              <div class="bento-card-horizontal-inner">
-                <div class="bento-card-media-col">
-                  ${renderOverviewImage(skill)}
-                  <div class="bento-floating-badges">
-                    <span class="category-badge">📁 ${skill.category}</span>
-                    <span class="phase-badge">${skill.phase || 'Phase 1'}</span>
-                  </div>
-                </div>
-                <div class="bento-card-content-col">
-                  <div>
-                    <div class="bento-card-header">
-                      <h3 class="bento-card-title">${skill.nameTh || skill.name}</h3>
-                      <div class="bento-card-sub">${skill.name} • <span class="version-tag">v${skill.version}</span></div>
-                      ${SkillReviews.badge(skill)}
-                    </div>
-                    <p class="bento-card-desc">${skill.summary || skill.description}</p>
-                    ${renderAgentBadgesHtml(skill)}
-                    <div class="bento-card-tags">
-                      ${(skill.tags || []).map(t => `<span class="tag">#${t}</span>`).join('')}
-                    </div>
-                  </div>
-                  <div class="bento-card-footer">
-                    <button class="btn-detail" onclick="openDetailModal('${skill.id}')">
-                      📖 ดูรายละเอียด
-                    </button>
-                    <button class="btn-quick-copy" onclick="quickCopyInstall('${skill.id}')">
-                      📋 Copy CLI
-                    </button>
-                    ${renderDownloadLink(skill)}
-                  </div>
-                </div>
-              </div>
+    function exhibitHtml(skill, lead) {
+      const title = esc(skill.nameTh || skill.name);
+      const image = renderOverviewImage(skill, lead ? 'eager' : 'lazy') || `<span class="no-image">${esc(skill.name)}</span>`;
+      return `
+        <article class="exhibit ${lead ? 'lead' : ''}">
+          <button class="exhibit-frame" type="button" onclick="openDetailModal('${skill.id}')" aria-label="ดูรายละเอียด ${title}" tabindex="-1">${image}</button>
+          <div class="exhibit-label">
+            <h4 class="exhibit-title"><button type="button" onclick="openDetailModal('${skill.id}')">${title}</button></h4>
+            <div class="exhibit-meta">
+              <span>${esc(skill.name)} v${esc(skill.version)}</span>
+              ${SkillReviews.badge(skill)}
             </div>
-          `;
-        }
-
-        return `
-          <div class="bento-skill-card ${spanClass}">
-            <div class="bento-media-wrap">
-              ${renderOverviewImage(skill)}
-              <div class="bento-floating-badges">
-                <span class="category-badge">📁 ${skill.category}</span>
-                <span class="phase-badge">${skill.phase || 'Phase 1'}</span>
-              </div>
-            </div>
-            <div class="bento-card-body">
-              <div class="bento-card-header">
-                <h3 class="bento-card-title">${skill.nameTh || skill.name}</h3>
-                <div class="bento-card-sub">${skill.name} • <span class="version-tag">v${skill.version}</span></div>
-                      ${SkillReviews.badge(skill)}
-              </div>
-              <p class="bento-card-desc">${skill.summary || skill.description}</p>
+            <p class="exhibit-desc">${esc(skill.summary || skill.description)}</p>
+            <div class="exhibit-foot">
               ${renderAgentBadgesHtml(skill)}
-              <div class="bento-card-tags">
-                ${(skill.tags || []).map(t => `<span class="tag">#${t}</span>`).join('')}
-              </div>
-              <div class="bento-card-footer">
-                <button class="btn-detail" onclick="openDetailModal('${skill.id}')">
-                  📖 ดูรายละเอียด
-                </button>
-                <button class="btn-quick-copy" onclick="quickCopyInstall('${skill.id}')">
-                  📋 Copy CLI
-                </button>
-                ${renderDownloadLink(skill)}
-              </div>
+              <button class="btn-detail" type="button" onclick="openDetailModal('${skill.id}')">ดูรายละเอียด</button>
+              ${copyButton(skill)}
+              ${renderDownloadLink(skill)}
             </div>
           </div>
-        `;
-      }).join('');
+        </article>`;
+    }
 
-      container.innerHTML = `
-        <div class="skills-bento-grid">
-          ${cardsHtml}
-        </div>
-      `;
+    // Showcase view: one "room" per category when sorted by category, otherwise a single ranked wall.
+    function renderBentoView(items, container, sort = 'default') {
+      if (sort !== 'default') {
+        container.innerHTML = `<div class="exhibits">${items.map((s, i) => exhibitHtml(s, i === 0 && items.length > 3)).join('')}</div>`;
+        return;
+      }
+      const groups = [];
+      items.forEach(skill => {
+        let g = groups.find(x => x.id === skill.category);
+        if (!g) { g = { id: skill.category, items: [] }; groups.push(g); }
+        g.items.push(skill);
+      });
+      groups.sort((a, b) => appData.categories.findIndex(c => c.id === a.id) - appData.categories.findIndex(c => c.id === b.id));
+      container.innerHTML = groups.map(g => {
+        const cat = categoryOf(g.id);
+        return `
+          <section class="room" aria-label="${esc(cat.nameTh || cat.name)}">
+            <header class="room-head">
+              <span class="dot" style="--c:${cat.color}"></span>
+              <h3>${esc(cat.nameTh || cat.name)}</h3>
+              <span>${esc(cat.name)}</span>
+              <span class="room-count">${g.items.length} Skill</span>
+            </header>
+            <div class="exhibits">${g.items.map((s, i) => exhibitHtml(s, i === 0 && g.items.length > 3)).join('')}</div>
+          </section>`;
+      }).join('');
     }
 
     function renderCardView(items, container) {
       container.innerHTML = `
         <div class="skills-grid">
           ${items.map(skill => `
-            <div class="skill-card">
+            <article class="skill-card">
               ${renderOverviewImage(skill)}
-              <div class="card-top">
-                <span class="category-badge">📁 ${skill.category}</span>
-                <span class="phase-badge">${skill.phase || 'Phase 1'}</span>
+              <div class="skill-card-body">
+                <div class="modal-tags">${categoryChip(skill)}<span class="version-tag">v${esc(skill.version)}</span></div>
+                <h3>${esc(skill.nameTh || skill.name)}</h3>
+                ${SkillReviews.badge(skill)}
+                <p class="exhibit-desc">${esc(skill.summary || skill.description)}</p>
+                <div class="exhibit-foot">
+                  ${renderAgentBadgesHtml(skill)}
+                  <button class="btn-detail" type="button" onclick="openDetailModal('${skill.id}')">ดูรายละเอียด</button>
+                  ${copyButton(skill)}
+                </div>
               </div>
-              <h3 class="card-title">${skill.nameTh || skill.name}</h3>
-              <div class="card-sub">${skill.name} • v${skill.version}</div>
-              ${SkillReviews.badge(skill)}
-              <p class="card-desc">${skill.summary || skill.description}</p>
-              ${renderAgentBadgesHtml(skill)}
-              <div class="card-tags">
-                ${(skill.tags || []).map(t => `<span class="tag">#${t}</span>`).join('')}
-              </div>
-              <div class="card-footer">
-                <button class="btn-detail" onclick="openDetailModal('${skill.id}')">
-                  📖 ดูรายละเอียด
-                </button>
-                <button class="btn-quick-copy" onclick="quickCopyInstall('${skill.id}')">
-                  📋 Copy
-                </button>
-                ${renderDownloadLink(skill)}
-              </div>
-            </div>
+            </article>
           `).join('')}
         </div>
       `;
@@ -7502,19 +6579,14 @@
             <div class="skill-list-item">
               ${renderOverviewImage(skill)}
               <div class="list-info">
-                <div class="list-title-row">
-                  <span class="category-badge">📁 ${skill.category}</span>
-                  <span class="phase-badge">${skill.phase || 'Phase 1'}</span>
-                  <span class="list-title">${skill.nameTh || skill.name}</span>
-                  <span class="version-tag">v${skill.version}</span>
-                </div>
+                <div class="modal-tags">${categoryChip(skill)}<span class="list-title">${esc(skill.nameTh || skill.name)}</span><span class="version-tag">v${esc(skill.version)}</span></div>
                 ${SkillReviews.badge(skill)}
-                <div class="list-desc">${skill.summary || skill.description}</div>
-                <div style="margin-top:6px;">${renderAgentBadgesHtml(skill)}</div>
+                <p class="exhibit-desc" style="-webkit-line-clamp:2;font-size:.88rem">${esc(skill.summary || skill.description)}</p>
               </div>
               <div class="list-actions">
-                <button class="btn-quick-copy" onclick="quickCopyInstall('${skill.id}')">📋 Copy</button>
-                <button class="btn-detail" onclick="openDetailModal('${skill.id}')">📖 รายละเอียด</button>
+                ${renderAgentBadgesHtml(skill)}
+                <button class="btn-detail" type="button" onclick="openDetailModal('${skill.id}')">รายละเอียด</button>
+                ${copyButton(skill)}
                 ${renderDownloadLink(skill)}
               </div>
             </div>
@@ -7529,13 +6601,13 @@
           <table class="skills-table">
             <thead>
               <tr>
-                <th>ชื่อ Skill</th>
-                <th>หมวดหมู่</th>
-                <th>เฟส / เวอร์ชัน</th>
-                <th>AI Agent ที่รองรับ</th>
-                <th>คะแนน / รีวิว</th>
-                <th>คำอธิบายย่อ</th>
-                <th style="text-align: right;">การจัดการ</th>
+                <th scope="col">Skill</th>
+                <th scope="col">หมวดงาน</th>
+                <th scope="col">เวอร์ชัน</th>
+                <th scope="col">Agent</th>
+                <th scope="col">คะแนน</th>
+                <th scope="col">ทำอะไร</th>
+                <th scope="col"><span class="visually-hidden">การจัดการ</span></th>
               </tr>
             </thead>
             <tbody>
@@ -7543,23 +6615,16 @@
                 <tr>
                   <td>
                     ${renderOverviewImage(skill)}
-                    <strong>${skill.nameTh || skill.name}</strong><br>
-                    <small style="color:var(--text-muted); font-family:'JetBrains Mono';">${skill.id}</small>
+                    <strong>${esc(skill.nameTh || skill.name)}</strong><br>
+                    <span class="id-code">${esc(skill.id)}</span>
                   </td>
-                  <td><span class="category-badge">${skill.category}</span></td>
-                  <td>
-                    <span class="phase-badge">${skill.phase || 'Phase 1'}</span>
-                    <span class="version-tag">v${skill.version}</span>
-                  </td>
-                  <td>
-                    ${renderAgentBadgesHtml(skill)}
-                  </td>
+                  <td>${categoryChip(skill)}</td>
+                  <td><span class="version-tag">v${esc(skill.version)}</span><br><span class="version-tag">${esc(skill.phase || 'Phase 1')}</span></td>
+                  <td>${renderAgentBadgesHtml(skill)}</td>
                   <td>${SkillReviews.badge(skill)}</td>
-                  <td style="max-width: 280px;">${skill.summary || skill.description}</td>
-                  <td style="text-align: right;">
-                    <button class="btn-detail" style="padding:4px 10px; font-size:0.8rem;" onclick="openDetailModal('${skill.id}')">
-                      ดูรายละเอียด
-                    </button>
+                  <td style="max-width: 320px;">${esc(skill.summary || skill.description)}</td>
+                  <td>
+                    <button class="btn-detail" type="button" onclick="openDetailModal('${skill.id}')">รายละเอียด</button>
                     ${renderDownloadLink(skill)}
                   </td>
                 </tr>
@@ -7570,22 +6635,79 @@
       `;
     }
 
-    // Modal Details Logic
+    // ---------- Hero install console ----------
+    function consoleCommand() {
+      const { agent, skill, scope } = consoleState;
+      if (scope === 'posix') return `bash scripts/install-skill.sh --skill ${skill} --agent ${agent} --scope global`;
+      if (scope === 'workspace') return `powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skill.ps1 -Skill ${skill} -Agent ${agent} -Scope workspace`;
+      return `powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skill.ps1 -Skill ${skill} -Agent ${agent}`;
+    }
+
+    function updateConsole() {
+      const code = document.getElementById('terminalInstallCode');
+      const box = document.getElementById('consoleCmd');
+      code.textContent = consoleCommand();
+      box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash');
+      const keys = consoleState.agent === 'all' ? ['claude', 'codex', 'antigravity'] : [consoleState.agent];
+      const globalDirs = { claude: AGENT_INFO['claude-code'].dir, codex: AGENT_INFO.codex.dir, antigravity: AGENT_INFO.antigravity.dir };
+      const dirs = keys.map(k => `<code>${consoleState.scope === 'workspace' ? WORKSPACE_DIRS[k] : globalDirs[k]}</code>`);
+      const what = consoleState.skill === 'all' ? `ทุก Skill (${appData.skills.length})` : 'Skill ที่เลือก';
+      document.getElementById('consoleNote').innerHTML = `ติดตั้ง ${what} ลงใน ${dirs.join(', ')}`;
+    }
+
+    function setupConsole() {
+      const select = document.getElementById('consoleSkill');
+      select.innerHTML = `<option value="all">ทุก Skill ในคลัง (${appData.skills.length})</option>` +
+        appData.skills.map(s => `<option value="${esc(s.id)}">${esc(s.nameTh || s.name)}</option>`).join('');
+      select.addEventListener('change', () => { consoleState.skill = select.value; updateConsole(); });
+      const bindSeg = (id, key, attr) => {
+        const buttons = document.querySelectorAll(`#${id} button`);
+        buttons.forEach(btn => btn.addEventListener('click', () => {
+          buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          consoleState[key] = btn.dataset[attr];
+          updateConsole();
+        }));
+      };
+      bindSeg('consoleAgents', 'agent', 'agent');
+      bindSeg('consoleScopes', 'scope', 'scope');
+      document.getElementById('btnCopyTerminal').addEventListener('click', e => copyUniversalScript(e.currentTarget));
+      document.getElementById('terminalInstallCode').textContent = consoleCommand();
+      updateConsole();
+      document.getElementById('consoleCmd').classList.remove('flash');
+    }
+
+    // ---------- Detail sheet ----------
     const modal = document.getElementById('detailModal');
     const modalCloseBtn = document.getElementById('modalCloseBtn');
     function closeSkillModal() {
+      if (!modal.classList.contains('open')) return;
       workflowRenderToken++;
       document.getElementById('workflowViewer').replaceChildren();
       modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (location.hash.startsWith('#skill=')) history.replaceState(null, '', location.pathname + location.search);
+      if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
     }
     modalCloseBtn.addEventListener('click', closeSkillModal);
     modal.addEventListener('click', (e) => {
       if (e.target === modal) closeSkillModal();
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeSkillModal();
+      if (e.key === 'Tab' && modal.classList.contains('open')) {
+        const nodes = [...modal.querySelectorAll('a[href], button:not([hidden]), select, input, textarea, iframe, [tabindex]:not([tabindex="-1"])')].filter(n => n.offsetParent !== null);
+        if (!nodes.length) return;
+        const first = nodes[0], last = nodes[nodes.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
 
     function setupModalTabs() {
       const agentTabs = document.querySelectorAll('#modalAgentTabs .tab-btn');
       agentTabs.forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-modal-agent') === modalSelectedAgent);
         btn.addEventListener('click', () => {
           agentTabs.forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
@@ -7643,6 +6765,7 @@
       }
 
       document.getElementById('modalInstallCode').textContent = cmd;
+      document.getElementById('modalInstallHint').innerHTML = `ติดตั้งทุก Agent พร้อมกัน: <code>.\\scripts\\install-skill.ps1 -Skill ${esc(skill.id)} -Agent all</code>`;
     }
 
 
@@ -7689,7 +6812,7 @@
         allButtons.forEach(btn => btn.setAttribute('aria-pressed',String(btn===button)));
         const title = make('strong',null,node.title+' · '+node.subtitle);
         const detail = make('p',null,node.description);
-        const link = make('a',null,'SKILL.md · L'+node.line+'–'+node.endLine+' ↗');
+        const link = make('a',null,'ดูใน SKILL.md บรรทัด '+node.line+'–'+node.endLine);
         link.href = skillDoc + '#L' + Number(node.line) + '-L' + Number(node.endLine);
         link.target='_blank'; link.rel='noopener noreferrer';
         inspector.replaceChildren(title,detail,link);
@@ -7701,14 +6824,14 @@
         btn.type='button'; btn.dataset.kind=step.kind; btn.setAttribute('aria-pressed','false');
         const text=make('span','workflow-node-label');
         text.append(make('strong',null,step.title),make('small',null,step.subtitle));
-        btn.append(make('span','workflow-node-index',String(index+1).padStart(2,'0')),text);
+        btn.append(make('span','workflow-node-index',String(index+1)),text);
         allButtons.push(btn); btn.addEventListener('click',()=>select(step,btn));main.append(btn);
         const aside=make('div','workflow-branches');
         branches.filter(x=>x.from===step.id).forEach(branch=>{
           const el=make('button','workflow-branch');el.type='button';el.setAttribute('aria-pressed','false');
           el.append(make('span','workflow-condition',branch.condition),make('strong',null,branch.subtitle));
           const target=steps.find(s=>s.id===branch.returnTo);
-          if(target) el.append(make('span','workflow-return','↩ '+target.title));
+          if(target) el.append(make('span','workflow-return','กลับไปที่ '+target.title));
           allButtons.push(el);el.addEventListener('click',()=>select(branch,el));aside.append(el);
         });
         row.append(main,aside);rows.append(row);
@@ -7720,15 +6843,14 @@
       }
       if(allButtons.length) select(steps[0],allButtons[0]);
       // Do not show a dead full-screen link if the native renderer has not been built.
-      // Local file mode offers the source and a full interactive compact path immediately.
       const activate=()=>{
         if(token!==workflowRenderToken)return;
         full.hidden=false;toggle.hidden=false;
-        status.textContent='Archify Interactive · native HTML พร้อมใช้งาน';
+        status.textContent='Archify Interactive พร้อมใช้งาน';
         toggle.onclick=()=>{
           if(viewer.hidden){
             const frame=document.createElement('iframe');
-            frame.className='workflow-native';frame.title=skill.name+' — Archify workflow';
+            frame.className='workflow-native';frame.title=skill.name+' workflow (Archify)';
             frame.loading='lazy';frame.src=nativePath;
             frame.setAttribute('referrerpolicy','no-referrer');
             viewer.replaceChildren(frame);viewer.hidden=false;
@@ -7740,132 +6862,191 @@
         };
       };
       if(location.protocol==='file:') {
-        // Offline source checkout may not yet contain native build files; no fetch(file://).
-        status.textContent='เปิดจากไฟล์ในเครื่อง · ใช้ Flow ที่ฝังไว้ได้ทันที; สร้าง Archify HTML ตาม README เมื่อต้องการตัวดูเต็มรูปแบบ';
+        status.textContent='เปิดจากไฟล์ในเครื่อง ใช้แผนภาพด้านบนได้ทันที สร้าง Archify HTML ตาม README เมื่อต้องการตัวดูเต็มรูปแบบ';
         return;
       }
-      status.textContent='Flow พร้อมใช้งาน · กำลังตรวจไฟล์ Archify HTML';
+      status.textContent='กำลังตรวจไฟล์ Archify HTML';
       fetch(nativePath,{method:'HEAD',cache:'no-cache'}).then(response=>{
         if(token!==workflowRenderToken)return;
         if(response.ok && (response.headers.get('content-type')||'').includes('text/html'))activate();
-        else status.textContent='Flow พร้อมใช้งาน · Archify HTML ยังไม่เผยแพร่ (ดู JSON หรือ Build ตาม README)';
-      }).catch(()=>{if(token===workflowRenderToken)status.textContent='Flow พร้อมใช้งาน · ไม่สามารถตรวจไฟล์ Archify HTML ได้';});
+        else status.textContent='Archify HTML ยังไม่ได้เผยแพร่ ดูไฟล์ JSON หรือสร้างตาม README';
+      }).catch(()=>{if(token===workflowRenderToken)status.textContent='ตรวจไฟล์ Archify HTML ไม่ได้ แผนภาพด้านบนยังใช้งานได้';});
     }
 
-    window.openDetailModal = function(id) {
+    window.openDetailModal = function(id, tab) {
       const skill = appData.skills.find(s => s.id === id);
       if (!skill) return;
       modalActiveSkill = skill;
+      if (!modal.classList.contains('open')) lastFocus = document.activeElement;
 
-      document.getElementById('modalCategoryBadge').textContent = '📁 ' + skill.category;
+      const cat = categoryOf(skill.category);
+      document.getElementById('modalHero').innerHTML = renderOverviewImage(skill, 'eager');
+      document.getElementById('modalCategoryBadge').innerHTML = `<span class="dot" style="--c:${cat.color}"></span>${esc(cat.nameTh || cat.name)}`;
       document.getElementById('modalPhaseBadge').textContent = skill.phase || 'Phase 1';
       document.getElementById('modalTitle').textContent = skill.nameTh || skill.name;
-      document.getElementById('modalSub').textContent = `${skill.name} • v${skill.version}`;
+      document.getElementById('modalSub').textContent = `${skill.name} เวอร์ชัน ${skill.version}`;
       document.getElementById('modalDescription').textContent = skill.description;
       SkillReviews.render(skill, document.getElementById("modalReviews"));
       SkillInsights.render(skill, document.getElementById("modalInsights"));
       renderSkillWorkflow(skill);
       document.getElementById('modalDownload').innerHTML = renderDownloadLink(skill);
+      document.getElementById('modalAgentBadges').innerHTML = renderAgentBadgesHtml(skill);
 
-      // Agent Badges
-      const agContainer = document.getElementById('modalAgentBadges');
-      agContainer.innerHTML = renderAgentBadgesHtml(skill);
-
-      // Highlights
-      const hlContainer = document.getElementById('modalHighlights');
-      hlContainer.innerHTML = (skill.highlights || []).map(h => `<li>${h}</li>`).join('');
-
-      // Triggers
-      const trContainer = document.getElementById('modalTriggers');
-      trContainer.innerHTML = (skill.triggers || []).map(t => `<span class="tag" style="background:var(--primary-light); color:var(--primary);">🎯 ${t}</span>`).join('');
-
-      // Assets
-      const asContainer = document.getElementById('modalAssets');
-      asContainer.innerHTML = (skill.assets || []).map(a => `
+      document.getElementById('modalHighlights').innerHTML = (skill.highlights || []).map(h => `<li>${esc(h)}</li>`).join('');
+      document.getElementById('modalTriggers').innerHTML = (skill.triggers || []).map(t => `<span class="trigger">${esc(t)}</span>`).join('');
+      document.getElementById('modalAssets').innerHTML = (skill.assets || []).map(a => `
         <div class="file-badge-item">
-          <span>📄 <strong>${a.name}</strong> <small style="color:var(--text-muted);">(${a.type})</small></span>
-          <span style="font-family:'JetBrains Mono'; font-size:0.75rem; color:var(--text-muted);">${a.path}</span>
+          <span><strong>${esc(a.name)}</strong> <small style="color:var(--muted);">${esc(a.type)}</small></span>
+          <span class="path">${esc(a.path)}</span>
         </div>
       `).join('');
 
-      // Examples
       const exContainer = document.getElementById('modalExamples');
       const exSection = document.getElementById('modalExamplesSection');
       if (skill.examples && skill.examples.length > 0) {
         exSection.style.display = 'block';
         exContainer.innerHTML = skill.examples.map(ex => `
-          <div class="file-badge-item" style="flex-direction:column; align-items:flex-start; gap:6px;">
-            <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
-              <strong>🌟 ${ex.title}</strong>
-              <div style="display:flex; gap:6px;">
-                ${ex.htmlPath ? `<a href="${ex.htmlPath}" target="_blank" class="btn-detail" style="padding:2px 8px; font-size:0.75rem; text-decoration:none;">🌐 ดูหน้า HTML</a>` : ''}
-                ${ex.pdfPath ? `<a href="${ex.pdfPath}" target="_blank" class="btn-detail" style="padding:2px 8px; font-size:0.75rem; text-decoration:none; background:#dc2626;">📕 ดู PDF</a>` : ''}
-                ${ex.markdownPath ? `<a href="${ex.markdownPath}" target="_blank" class="btn-quick-copy" style="padding:2px 8px; font-size:0.75rem; text-decoration:none;">📄 ดู Markdown</a>` : ''}
-              </div>
+          <div class="example-item">
+            <strong>${esc(ex.title)}</strong>
+            <p>${esc(ex.description)}</p>
+            <div class="example-links">
+              ${ex.htmlPath ? `<a href="${esc(ex.htmlPath)}" target="_blank" rel="noopener" class="btn-detail">เปิดหน้า HTML</a>` : ''}
+              ${ex.pdfPath ? `<a href="${esc(ex.pdfPath)}" target="_blank" rel="noopener" class="btn">เปิด PDF</a>` : ''}
+              ${ex.markdownPath ? `<a href="${esc(ex.markdownPath)}" target="_blank" rel="noopener" class="btn">เปิด Markdown</a>` : ''}
             </div>
-            <p style="font-size:0.8rem; color:var(--text-muted); margin:0;">${ex.description}</p>
           </div>
         `).join('');
       } else {
         exSection.style.display = 'none';
       }
+      const exampleCount = (skill.examples || []).length;
+      document.getElementById('detailTabExamplesCount').textContent = exampleCount > 1 ? exampleCount : '';
+      document.getElementById('detailTab-examples').hidden = exampleCount === 0;
+      document.getElementById('detailTab-workflow').hidden = document.getElementById('modalWorkflowSection').hidden;
 
       updateModalInstallCommand();
       modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      const card = modal.querySelector('.modal-card');
+      card.scrollTop = 0;
+      setDetailTab(tab, { scroll: false });
+      requestAnimationFrame(() => modalCloseBtn.focus({ preventScroll: true }));
     };
+
+    function openFromHash() {
+      const m = location.hash.match(/^#skill=([a-z0-9-]+)(?:&tab=([a-z]+))?$/);
+      if (m) window.openDetailModal(m[1], m[2]);
+    }
+
+    // Detail sheet tabs (WAI-ARIA tabs: click, arrow keys, Home/End; current tab is kept in the #skill= link)
+    const detailTabs = Array.from(document.querySelectorAll('#detailTabs .detail-tab'));
+    function setDetailTab(name, opts = {}) {
+      const usable = detailTabs.filter(t => !t.hidden);
+      const target = usable.find(t => t.dataset.detailTab === name) || usable[0];
+      detailTabs.forEach(t => {
+        const on = t === target;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      const key = target.dataset.detailTab;
+      if (modalActiveSkill) history.replaceState(null, '', '#skill=' + modalActiveSkill.id + (key === 'intro' ? '' : '&tab=' + key));
+      if (opts.scroll !== false) {
+        const card = modal.querySelector('.modal-card');
+        const tabBar = document.getElementById('detailTabs');
+        const gap = card.querySelector('.modal-body').getBoundingClientRect().top - tabBar.getBoundingClientRect().bottom;
+        if (gap < 0) card.scrollTop += gap;
+      }
+      if (opts.focus) target.focus();
+      const bar = document.getElementById('detailTabs');
+      const left = target.offsetLeft - 24, right = target.offsetLeft + target.offsetWidth + 64 - bar.clientWidth;
+      if (bar.scrollLeft > left) bar.scrollLeft = Math.max(0, left);
+      else if (bar.scrollLeft < right) bar.scrollLeft = right;
+    }
+    detailTabs.forEach(tab => {
+      tab.addEventListener('click', () => setDetailTab(tab.dataset.detailTab));
+      tab.addEventListener('keydown', (e) => {
+        const usable = detailTabs.filter(t => !t.hidden);
+        const i = usable.indexOf(tab);
+        let next = null;
+        if (e.key === 'ArrowRight') next = usable[(i + 1) % usable.length];
+        else if (e.key === 'ArrowLeft') next = usable[(i - 1 + usable.length) % usable.length];
+        else if (e.key === 'Home') next = usable[0];
+        else if (e.key === 'End') next = usable[usable.length - 1];
+        if (!next) return;
+        e.preventDefault();
+        setDetailTab(next.dataset.detailTab, { focus: true });
+      });
+    });
+
+    let toastTimer = 0;
+    function showToast(message, cmd) {
+      const toast = document.getElementById('toast');
+      toast.innerHTML = esc(message) + (cmd ? `<code>${esc(cmd)}</code>` : '');
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 3200);
+    }
+
+    function writeClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+      return new Promise((resolve, reject) => {
+        const area = document.createElement('textarea');
+        area.value = text; area.setAttribute('readonly', ''); area.style.position = 'fixed'; area.style.opacity = '0';
+        document.body.append(area); area.select();
+        try { document.execCommand('copy') ? resolve() : reject(new Error('copy failed')); } catch (e) { reject(e); } finally { area.remove(); }
+      });
+    }
 
     window.quickCopyInstall = function(id) {
       const skill = appData.skills.find(s => s.id === id);
       if (!skill) return;
       const cmd = `.\\scripts\\install-skill.ps1 -Skill ${skill.id} -Agent all`;
-      navigator.clipboard.writeText(cmd).then(() => {
-        alert('คัดลอกคำสั่งติดตั้งสำหรับทุก Agent เรียบร้อยแล้ว:\n' + cmd);
-      });
+      writeClipboard(cmd).then(() => showToast('คัดลอกคำสั่งติดตั้งลงทุก Agent แล้ว', cmd))
+        .catch(() => showToast('คัดลอกอัตโนมัติไม่ได้ เลือกข้อความด้านล่างแล้วคัดลอกเอง', cmd));
     };
 
     window.quickCopyAllAgents = function() {
       const cmd = `powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skill.ps1 -Skill all -Agent all`;
-      navigator.clipboard.writeText(cmd).then(() => {
-        alert('คัดลอกคำสั่งติดตั้งทุก Skill สำหรับ All Agents (Antigravity, Claude, Codex) เรียบร้อยแล้ว:\n' + cmd);
-      });
+      writeClipboard(cmd).then(() => showToast('คัดลอกคำสั่งติดตั้งทุก Skill ลงทุก Agent แล้ว', cmd))
+        .catch(() => showToast('คัดลอกอัตโนมัติไม่ได้ เลือกข้อความด้านล่างแล้วคัดลอกเอง', cmd));
     };
 
     window.copyUniversalScript = function(btn) {
       const code = document.getElementById('terminalInstallCode').textContent.trim();
-      navigator.clipboard.writeText(code).then(() => {
-        const oldHtml = btn.innerHTML;
-        btn.innerHTML = 'Copied! ✓';
-        btn.style.background = '#10b981';
-        btn.style.borderColor = '#10b981';
-        setTimeout(() => {
-          btn.innerHTML = oldHtml;
-          btn.style.background = '';
-          btn.style.borderColor = '';
-        }, 2000);
-      });
+      copyText(code, btn);
     };
 
     function copyText(text, btn) {
-      navigator.clipboard.writeText(text).then(() => {
+      writeClipboard(text).then(() => {
         const oldText = btn.textContent;
-        btn.textContent = 'Copied! ✓';
-        btn.style.background = '#10b981';
-        setTimeout(() => {
-          btn.textContent = oldText;
-          btn.style.background = '';
-        }, 2000);
-      });
+        btn.textContent = 'คัดลอกแล้ว';
+        setTimeout(() => { btn.textContent = oldText; }, 1800);
+      }).catch(() => showToast('คัดลอกอัตโนมัติไม่ได้ เลือกข้อความแล้วคัดลอกเอง', text));
     }
 
     // View Switchers
     document.querySelectorAll('.view-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.view-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         currentView = btn.getAttribute('data-view');
+        try { localStorage.setItem('skills_catalog_view', currentView); } catch (e) {}
         renderSkills();
       });
     });
+    try {
+      const savedView = localStorage.getItem('skills_catalog_view');
+      if (['bento', 'card', 'list', 'table'].includes(savedView)) {
+        currentView = savedView;
+        document.querySelectorAll('.view-btn').forEach(b => {
+          const on = b.dataset.view === savedView;
+          b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on));
+        });
+      }
+    } catch (e) {}
 
     // Search input
     document.getElementById('searchInput').addEventListener('input', (e) => {
@@ -7878,12 +7059,12 @@
     function applyTheme(theme) {
       document.documentElement.setAttribute('data-theme', theme);
       document.body.setAttribute('data-theme', theme);
-      themeBtn.textContent = theme === 'dark' ? '☀️ โหมดสว่าง' : '🌓 โหมดสี';
+      themeBtn.textContent = theme === 'dark' ? 'โหมดสว่าง' : 'โหมดมืด';
       try { localStorage.setItem('skills_catalog_theme', theme); } catch (e) {}
     }
 
     themeBtn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme') || document.body.getAttribute('data-theme') || 'light';
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
       applyTheme(current === 'dark' ? 'light' : 'dark');
     });
 
@@ -7893,6 +7074,8 @@
         applyTheme('dark');
       }
     } catch (e) {}
+
+    window.addEventListener('hashchange', openFromHash);
 
     // Start
     initData();
